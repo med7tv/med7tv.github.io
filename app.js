@@ -1,0 +1,30 @@
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+function on(id,cls){var el=$(id);if(el)el.classList.toggle("on",cls)}
+var m=$("#menuBtn");if(m)m.onclick=function(){$("#drawer").classList.add("on")};
+var sb=$("#srchBtn");if(sb)sb.onclick=function(){$("#srch").classList.add("on");setTimeout(function(){$("#q").focus()},50)};
+var mb=$("#moreBtn");if(mb)mb.onclick=function(ev){ev.stopPropagation();$("#mm").classList.toggle("on")};
+document.addEventListener("click",function(ev){var mm=$("#mm");if(mm&&!ev.target.closest(".more"))mm.classList.remove("on");if(ev.target.id==="drawer")$("#drawer").classList.remove("on")});
+$$("[data-close]").forEach(function(b){b.onclick=function(){$("#drawer").classList.remove("on");$("#srch").classList.remove("on");$("#briefp").classList.remove("on")}});
+document.addEventListener("keydown",function(ev){if(ev.key==="Escape"){$$("[data-close]").forEach(function(b){b.click()})}});
+var bb=$("#briefBtn");if(bb)bb.onclick=function(){$("#briefp").classList.toggle("on")};
+var th=$("#thBtn");if(th)th.onclick=function(){var d=document.documentElement.dataset.th==="d";if(d){delete document.documentElement.dataset.th;try{localStorage.th="l"}catch(x){}}else{document.documentElement.dataset.th="d";try{localStorage.th="d"}catch(x){}}};
+$$("[data-scroll]").forEach(function(b){b.onclick=function(){var t=$("#tcs");t.scrollBy({left:-300*parseInt(b.dataset.scroll),behavior:"smooth"})}});
+var url=location.href.split("#")[0],ttl=document.title;
+$$("[data-share]").forEach(function(b){b.onclick=function(){if(navigator.share){navigator.share({title:ttl,url:url}).catch(function(){})}else{window.prompt("انسخ الرابط",url)}}});
+$$("[data-copy]").forEach(function(b){b.onclick=function(){var d=function(){b.textContent="تم النسخ"};if(navigator.clipboard){navigator.clipboard.writeText(url).then(d)}else{window.prompt("انسخ الرابط",url)}}});
+$$("[data-wa]").forEach(function(a){a.href="https://wa.me/?text="+encodeURIComponent(ttl+" "+url)});
+$$("[data-sum]").forEach(function(b){b.onclick=function(){b.parentNode.classList.toggle("off")}});
+var pb=$("#pbar"),st=$("#stick");
+if(pb){window.addEventListener("scroll",function(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);pb.style.width=(p*100)+"%";st.classList.toggle("on",h.scrollTop>420)},{passive:true})}
+var wx=$("#wx");
+if(wx&&window.fetch){fetch("https://api.open-meteo.com/v1/forecast?latitude=35.77&longitude=-5.80&current=temperature_2m,weather_code").then(function(r){return r.json()}).then(function(j){var c=j.current,w=c.weather_code,t=w===0?"صافٍ":w<4?"غائم جزئياً":w<50?"ضباب":w<70?"أمطار":w<80?"ثلوج":"عواصف";wx.textContent="طنجة "+Math.round(c.temperature_2m)+"° "+t}).catch(function(){})}
+})();
+function runSearch(){
+var q=(new URLSearchParams(location.search).get("q")||"").trim(),i=document.getElementById("sq");if(i)i.value=q;
+var out=document.getElementById("sr"),c=document.getElementById("sc");
+if(!q){c.textContent="اكتب كلمة للبحث.";return}
+var ws=q.split(/\s+/),res=(window.IDX||[]).filter(function(a){var s=(a.t+" "+a.d+" "+a.s+" "+a.x);return ws.every(function(w){return s.indexOf(w)>-1})});
+c.textContent=res.length+" نتيجة عن: "+q;
+out.innerHTML=res.map(function(a){return '<a class="row" href="'+a.u+'"><div><span class="k">'+a.s+'</span><h3>'+a.t+'</h3><p>'+a.d+'</p><small>'+a.dt+'</small></div></a>'}).join("");
+}
