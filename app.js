@@ -70,3 +70,11 @@ window.MED7_LOAD(i,function(d){b.classList.remove("ld");if(!d){b.textContent="\u
 (function(){var o=document.getElementById("briefBtn");if(!o)return;var b=o.cloneNode(false);b.textContent="\u0628\u0627\u0644\u0645\u062E\u062A\u0635\u0631";o.parentNode.replaceChild(b,o);var p=document.getElementById("briefp");if(p)p.style.display="none";var st=document.querySelector(".stories");var sec=st&&st.closest("section");if(sec)sec.id="brief";function go(){if(sec){sec.scrollIntoView({behavior:"smooth",block:"start"})}else{location.href="index.html#brief"}}b.addEventListener("click",go);if(sec&&location.hash==="#brief"){setTimeout(function(){sec.scrollIntoView({block:"start"})},400)}})();
 
 (function(){var sb=document.getElementById("srchBtn");if(sb&&!document.querySelector(".ib.lis")){var l=document.createElement("a");l.href="audio.html";l.className="ib lis";l.setAttribute("aria-label","\u0627\u0633\u0645\u0639 \u0627\u0644\u062E\u0628\u0631");l.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 4V5L7 9H3z"/><path d="M15 8.5a5 5 0 010 7M17.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>\u0627\u0633\u0645\u0639 \u0627\u0644\u062E\u0628\u0631</span>';sb.parentNode.insertBefore(l,sb)}var dp=document.querySelector(".drawer .dp");if(dp&&!dp.querySelector('a[href="audio.html"]')){var v=dp.querySelector('a[href="video.html"]');var d=document.createElement("a");d.href="audio.html";d.textContent="\u0627\u0644\u0623\u062E\u0628\u0627\u0631 \u0627\u0644\u0645\u0633\u0645\u0648\u0639\u0629";if(v)v.parentNode.insertBefore(d,v.nextSibling);else dp.appendChild(d)}})();
+
+(function(){var as=[].slice.call(document.querySelectorAll(".tt a .thl"));if(!as.length)return;
+as.forEach(function(sp){var lh=parseFloat(getComputedStyle(sp).lineHeight)||20,mx=Math.ceil(lh*2)+1,full=sp.textContent;
+sp.style.display="block";sp.style.overflow="hidden";sp.style.maxHeight=Math.ceil(lh*2)+"px";
+sp.textContent=full;if(sp.scrollHeight<=mx)return;
+var lo=0,hi=full.length;
+while(lo<hi){var mid=Math.ceil((lo+hi)/2);sp.textContent=full.slice(0,mid)+"\u2026";if(sp.scrollHeight<=mx)lo=mid;else hi=mid-1}
+sp.textContent=full.slice(0,lo).replace(/[\s\u060C.:]+$/,"")+"\u2026"})})();
