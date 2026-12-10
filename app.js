@@ -78,3 +78,5 @@ var mx=Math.ceil(lh*2)+1;sp.style.display="block";sp.style.overflow="hidden";sp.
 var lo=0,hi=full.length;while(lo<hi){var mid=Math.ceil((lo+hi)/2);sp.textContent=full.slice(0,mid)+"\u2026";if(sp.scrollHeight<=mx)lo=mid;else hi=mid-1}
 sp.textContent=full.slice(0,lo).replace(/[\s\u060C.:]+$/,"")+"\u2026"})}
 fit();var t;addEventListener("resize",function(){clearTimeout(t);t=setTimeout(fit,150)})})();
+/* favicons */
+(function(){var h=document.head;if(!h)return;[['icon','image/png','32x32','/favicon-32.png'],['icon','image/png','512x512','/favicon-512.png'],['apple-touch-icon','','','/favicon-180.png']].forEach(function(c){var l=document.createElement('link');l.rel=c[0];if(c[1])l.type=c[1];if(c[2])l.sizes=c[2];l.href=c[3];h.appendChild(l);});})();
