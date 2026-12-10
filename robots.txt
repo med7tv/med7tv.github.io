@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://med7tv.github.io/sitemap.xml
