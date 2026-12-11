@@ -155,3 +155,7 @@ html[data-th=d] .ph span{background:#0D1727;color:#fff}
 .thd{position:relative;z-index:2;min-width:0}
 .tickw{min-width:0;overflow:hidden}
 }
+
+@media(max-width:520px){
+.brief-btn{display:none}
+}
