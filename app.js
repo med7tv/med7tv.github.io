@@ -29,7 +29,7 @@ c.textContent=res.length+" نتيجة عن: "+q;
 out.innerHTML=res.map(function(a){return '<a class="row" href="'+a.u+'"><div><span class="k">'+a.s+'</span><h3>'+a.t+'</h3><p>'+a.d+'</p><small>'+a.dt+'</small></div></a>'}).join("");
 }
 
-(function(){var t=document.querySelector(".tt");if(!t)return;var w=document.createElement("div");w.className="tickw";t.parentNode.insertBefore(w,t);w.appendChild(t);t.innerHTML=t.innerHTML+t.innerHTML;t.classList.add("mv")})();
+(function(){var t=document.querySelector(".tt");if(!t)return;var w=document.createElement("div");w.className="tickw";t.parentNode.insertBefore(w,t);w.appendChild(t);t.innerHTML=t.innerHTML+t.innerHTML;t.classList.add("mv");function tkfit(){var vis=w.clientWidth||0,half=t.scrollWidth/2||0;if(!vis||!half)return;if(window.matchMedia("(max-width:520px)").matches){t.style.animationDuration=(half/(vis/8)).toFixed(1)+"s"}else{t.style.animationDuration=""}}tkfit();window.addEventListener("resize",tkfit)})();
 
 (function(){var sv=document.getElementById("sv");if(!sv)return;
 var its=[].slice.call(document.querySelectorAll(".tcs .tc")),R=window.MED7_RINGS||[],k=0,j=0,tmr=null;
