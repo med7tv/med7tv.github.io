@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://med7tv.github.io/sitemap.xml
+Sitemap: https://mawja7.com/sitemap.xml
