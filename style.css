@@ -138,3 +138,14 @@ html[data-th=d] .ph span{background:#0D1727;color:#fff}
 .thd{min-width:0;font-size:12px;padding:7px 10px;line-height:1.25;letter-spacing:0}
 .tt a{flex:0 0 calc(100vw - 136px);padding:8px 10px}
 }
+
+@media(max-width:520px){
+.tline{display:grid;grid-template-columns:1fr;gap:0;overflow:visible}
+.tline a{flex:none;width:auto;padding:8px 0;border-top:1px solid #ffffff2e}
+.tline a:first-child{border-top:0}
+.stories{scroll-snap-type:x mandatory;scrollbar-width:none}
+.stories::-webkit-scrollbar{display:none}
+.sw{flex:0 0 100%;scroll-snap-align:start}
+.sw .story{width:100%}
+.brief-btn{bottom:12px;left:12px;padding:6px 14px;font-size:13px}
+}
