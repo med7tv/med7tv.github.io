@@ -149,3 +149,9 @@ html[data-th=d] .ph span{background:#0D1727;color:#fff}
 .sw .story{width:100%}
 .brief-btn{bottom:12px;left:12px;padding:6px 14px;font-size:13px}
 }
+
+@media(max-width:520px){
+.tick{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:stretch}
+.thd{position:relative;z-index:2;min-width:0}
+.tickw{min-width:0;overflow:hidden}
+}
