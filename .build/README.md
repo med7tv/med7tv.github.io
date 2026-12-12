@@ -36,3 +36,10 @@ runs; anything not committed here is temporary.
    renders, the audio plays, the counts match.
 5. Publication date is the day the item goes live, in the article, the
    listings, the ticker, the search index and the sitemap.
+
+## The photograph block
+
+Above the image, the credit and nothing else: «تصوير: <photographer>، <source>، رخصة <licence>».
+The alt attribute carries the description of the picture and is never repeated as visible text.
+Anything a reader needs explaining (that the photograph shows the species and not the animal in
+the story, for instance) goes under the image in a fignote paragraph, not into the credit line.
