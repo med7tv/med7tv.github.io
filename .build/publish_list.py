@@ -68,6 +68,8 @@ def build():
             'عدد المواد: %d.</p>%s%s</div></main>') % (len(arts), ''.join(rows), head)
     s = re.sub(r'<main class="wrap">.*?</main>', body, tpl, flags=re.S)
     s = s.replace('<title>عن موجة 7</title>', '<title>ما نُشر | موجة 7</title>')
+    # a working list for us, not a page for search engines
+    s = s.replace('<meta name="viewport"', '<meta name="robots" content="noindex, nofollow"><meta name="viewport"', 1)
     s = s.replace('<meta name="description" content="عن موجة 7">',
                   '<meta name="description" content="كل ما نشر على موجة 7، بالتاريخ والقسم ورقم المقطع الصوتي">')
     s = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="https://mawja7.com/published.html">', s)
