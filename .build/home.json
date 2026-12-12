@@ -546,5 +546,250 @@
     }
    ]
   }
- ]
+ ],
+ "tline": [
+  {
+   "u": "eco-investment-commission-12th-session.html",
+   "date": "12 دجنبر 2026",
+   "title": "اللجنة الوطنية للاستثمارات تصادق على ثمانية مشاريع بقيمة تناهز 24,5 مليار درهم"
+  },
+  {
+   "u": "tech-youtube-likeness-detection-all-users.html",
+   "date": "12 دجنبر 2026",
+   "title": "يوتيوب يوسع كشف تشابه الوجه ليشمل كل المستخدمين داخل التطبيق"
+  },
+  {
+   "u": "eco-morocco-guest-of-honour-mali-investment-forum.html",
+   "date": "12 دجنبر 2026",
+   "title": "المغرب ضيف شرف المنتدى الدولي للاستثمار في مالي"
+  },
+  {
+   "u": "soc-education-social-dialogue-500-dh.html",
+   "date": "12 دجنبر 2026",
+   "title": "التعليم: زيادة وتعويض بـ500 درهم شهريا لفئات من الأطر ابتداء من يناير"
+  }
+ ],
+ "ticker": [
+  {
+   "u": "eco-investment-commission-12th-session.html",
+   "date": "12 دجنبر 2026",
+   "title": "اللجنة الوطنية للاستثمارات تصادق على ثمانية مشاريع بقيمة تناهز 24,5 مليار درهم"
+  },
+  {
+   "u": "tech-youtube-likeness-detection-all-users.html",
+   "date": "12 دجنبر 2026",
+   "title": "يوتيوب يوسع كشف تشابه الوجه ليشمل كل المستخدمين داخل التطبيق"
+  },
+  {
+   "u": "eco-morocco-guest-of-honour-mali-investment-forum.html",
+   "date": "12 دجنبر 2026",
+   "title": "المغرب ضيف شرف المنتدى الدولي للاستثمار في مالي"
+  }
+ ],
+ "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-investment-commission-12th-session.html",
+   "au": "150",
+   "img": "https://images.pexels.com/photos/37602851/pexels-photo-37602851.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "اللجنة الوطنية للاستثمارات تصادق على ثمانية مشاريع بقيمة تناهز 24,5 مليار درهم"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-youtube-likeness-detection-all-users.html",
+   "au": "149",
+   "img": "https://images.pexels.com/photos/36538952/pexels-photo-36538952.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "يوتيوب يوسع كشف تشابه الوجه لكل المستخدمين داخل التطبيق"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-morocco-guest-of-honour-mali-investment-forum.html",
+   "au": "148",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bamako_ACI_2000_Aeriel.jpg/1280px-Bamako_ACI_2000_Aeriel.jpg",
+   "title": "المغرب ضيف شرف المنتدى الدولي للاستثمار في مالي"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-education-social-dialogue-500-dh.html",
+   "au": "147",
+   "img": "https://images.pexels.com/photos/19064004/pexels-photo-19064004.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "زيادة وتعويض بـ500 درهم شهريا لفئات من الأطر التعليمية"
+  },
+  {
+   "cls": "c-culture",
+   "u": "cul-cinema-law-compliance-deadline-three-years.html",
+   "au": "146",
+   "img": "https://images.pexels.com/photos/7991486/pexels-photo-7991486.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "تمديد أجل ملاءمة المهنيين مع قانون السينما إلى ثلاث سنوات"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-aok-missour-onshore-review.html",
+   "au": "145",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Tidarin_missour_maroc.jpg/1280px-Tidarin_missour_maroc.jpg",
+   "title": "مؤشرات على نظام بترولي في ميسور شرق المغرب"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-trump-putin-ukraine-holiday-ceasefires.html",
+   "au": "144",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Winter_cityscape_Kiev_Ukraine.jpg/1280px-Winter_cityscape_Kiev_Ukraine.jpg",
+   "title": "ترامب: بوتين وافق على هدنتين في أوكرانيا وتبادل 3404 أسرى"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-israel-knesset-eisenkot-government.html",
+   "au": "143",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flickr_-_Government_Press_Office_%28GPO%29_-_The_Knesset_Building_in_Jerusalem.jpg/1280px-Flickr_-_Government_Press_Office_%28GPO%29_-_The_Knesset_Building_in_Jerusalem.jpg",
+   "title": "الكنيست يمنح الثقة لحكومة آيزنكوت ونتنياهو إلى المعارضة"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-bab-taza-spring-closure.html",
+   "au": "142",
+   "img": "https://images.pexels.com/photos/36110368/pexels-photo-36110368.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "إغلاق منبع «الماء البارد» بباب تازة بعد تحاليل أثبتت تلوثا ميكروبيا"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-high-cost-drugs-distribution-inquiry.html",
+   "au": "141",
+   "img": "https://images.pexels.com/photos/13105348/pexels-photo-13105348.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "صيادلة المغرب يطالبون بتحقيق في مسالك توزيع الأدوية الغالية"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-oldest-person-ethel-caterham-dies.html",
+   "au": "140",
+   "img": "https://images.pexels.com/photos/35025191/pexels-photo-35025191.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "رحيل إيثيل كاترهام أكبر معمّرة في العالم عن 117 عاما"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-pelagic-fishing-pause-december.html",
+   "au": "139",
+   "img": "https://images.pexels.com/photos/27076956/pexels-photo-27076956.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "توقف مؤقت لصيد الأسماك السطحية الصغيرة ابتداء من 20 دجنبر"
+  },
+  {
+   "cls": "c-sport",
+   "u": "sport-botola-r10-kawkab-tetouan.html",
+   "au": "138",
+   "img": "https://images.pexels.com/photos/29452636/pexels-photo-29452636.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "الكوكب المراكشي يعتلي الصدارة مؤقتا بفوزه على المغرب التطواني"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-narsa-plates-deadline-2026.html",
+   "au": "137",
+   "img": "https://images.pexels.com/photos/34037528/pexels-photo-34037528.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "نارسا: 31 دجنبر آخر أجل لتغيير لوحات فئة من المركبات"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-concrete-trucks-controls.html",
+   "au": "136",
+   "img": "https://images.pexels.com/photos/12032961/pexels-photo-12032961.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "طنجة تشدد مراقبة شاحنات الخرسانة بغرامة 5000 درهم وحجز 15 يوما"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-cni-24-billion-projects-december.html",
+   "au": "135",
+   "img": "https://images.pexels.com/photos/34718930/pexels-photo-34718930.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "اللجنة الوطنية للاستثمارات تصادق على مشاريع بـ24,5 مليار درهم"
+  },
+  {
+   "cls": "c-sport",
+   "u": "sport-womens-world-cup-2027-draw-morocco.html",
+   "au": "134",
+   "img": "https://images.pexels.com/photos/14397814/pexels-photo-14397814.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "مونديال السيدات 2027: المغرب مع إنجلترا وكولومبيا والدنمارك"
+  },
+  {
+   "cls": "c-politics",
+   "u": "pol-bayt-mal-al-quds-oic-coordination.html",
+   "au": "133",
+   "img": "https://images.pexels.com/photos/38445997/pexels-photo-38445997.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "بيت مال القدس تدعو إلى تنسيق برامج التعاون الإسلامي لدعم القدس"
+  },
+  {
+   "cls": "c-culture",
+   "u": "cul-casa-fashion-show-unforgettable-may-2027.html",
+   "au": "132",
+   "img": "https://images.pexels.com/photos/5389619/pexels-photo-5389619.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "لارا فابيان وفلوران بانيي وغارو في المغرب ماي 2027"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-iea-oil-market-report-december.html",
+   "au": "131",
+   "img": "https://images.pexels.com/photos/10407689/pexels-photo-10407689.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "وكالة الطاقة الدولية تتوقع فائضا نفطيا في 2027"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-ksar-el-kebir-library-idris-dahhak.html",
+   "au": "130",
+   "img": "https://images.pexels.com/photos/9712393/pexels-photo-9712393.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "القصر الكبير: تدشين مكتبة «إدريس الضحاك» ودرس افتتاحي حول الماء والبيئة"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-afcon-2027-three-opening-ceremonies.html",
+   "au": "129",
+   "img": "https://images.pexels.com/photos/21327105/pexels-photo-21327105.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "كأس إفريقيا 2027: ثلاثة حفلات افتتاح في كينيا وتنزانيا وأوغندا"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-dental-education-symposium-casablanca.html",
+   "au": "128",
+   "img": "https://images.pexels.com/photos/7108399/pexels-photo-7108399.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "طب الأسنان: 32 دولة بالدار البيضاء لصياغة معايير التكوين"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-ammc-campus-marche-capitaux.html",
+   "au": "127",
+   "img": "https://images.pexels.com/photos/5506053/pexels-photo-5506053.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "«كامبوس» الهيئة المغربية لسوق الرساميل تعرّف الطلبة بالبورصة والمهن المالية"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-preschool-fmps-bilan-2026.html",
+   "au": "126",
+   "img": "https://images.pexels.com/photos/6692955/pexels-photo-6692955.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "title": "المؤسسة المغربية للتعليم الأولي تعرض حصيلة 2022-2026 وتخطط لإدماج الذكاء الاصطناعي"
+  }
+ ],
+ "hero": {
+  "cls": "hero c-economy",
+  "layers": [
+   {
+    "on": true,
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Parc_eolien_Khalladi.jpg/1280px-Parc_eolien_Khalladi.jpg",
+    "u": "eco-afdb-loan-434-million-third-tranche.html",
+    "title": "الجريدة الرسمية: مرسوم بالموافقة على قرض من البنك الإفريقي للتنمية بأكثر من 434 مليون أورو"
+   },
+   {
+    "on": false,
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Cell_site_near_Hob_Lane_-_geograph.org.uk_-_2460306.jpg/1280px-Cell_site_near_Hob_Lane_-_geograph.org.uk_-_2460306.jpg",
+    "u": "soc-4g-coverage-disparities-cour-des-comptes.html",
+    "title": "المجلس الأعلى للحسابات: تغطية الجيل الرابع تبلغ 97,84 في المائة من السكان و52 في المائة فقط من التراب الوطني"
+   },
+   {
+    "on": false,
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lisbon_aerial_view_2017-04_--2.jpg/1280px-Lisbon_aerial_view_2017-04_--2.jpg",
+    "u": "pol-morocco-portugal-joint-declaration-2027.html",
+    "title": "المغرب والبرتغال يوقعان إعلانا مشتركا ويجعلان مونديال 2030 رافعة للعلاقات الاقتصادية"
+   },
+   {
+    "on": false,
+    "img": "https://images.pexels.com/photos/37036967/pexels-photo-37036967.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "u": "health-amo-cour-des-comptes-11-6-million.html",
+    "title": "المجلس الأعلى للحسابات: 11.6 مليون شخص خارج التغطية الفعلية للتأمين الإجباري عن المرض سنة 2025"
+   }
+  ]
+ }
 }

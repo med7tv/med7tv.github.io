@@ -53,6 +53,56 @@ def block_html(b):
     return head + '<div class="bg">' + big + '<div class="bs">' + ''.join(rest) + '</div></div></section>', []
 
 
+PLAY = ('<span class="pl"><svg viewBox="0 0 24 24" width="18" height="18" fill="#fff">'
+        '<path d="M3 9v6h4l5 4V5L7 9H3z"/><path d="M15 8.5a5 5 0 010 7M17.5 6a8.5 8.5 0 010 12" fill="none" '
+        'stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>')
+
+
+def link_html(it, with_span):
+    need = [k for k in ('u', 'date', 'title') if not it.get(k)]
+    if need:
+        return None, need
+    t = '<span class="thl">%s</span>' % it['title'] if with_span else it['title']
+    return '<a href="%s"><small>%s</small>%s</a>' % (it['u'], it['date'], t), []
+
+
+def stories_html(items):
+    out = []
+    for it in items:
+        need = [k for k in ('cls', 'u', 'au', 'img', 'title') if not str(it.get(k) or '')]
+        if need:
+            return None, ['%s: %s' % (it.get('u'), ','.join(need))]
+        play = PLAY if str(it['au']) != '0' else ''
+        out.append('<a class="story %s" href="%s" data-au="%s" style="background-image:linear-gradient(#0003,#000b),url(%s)">%s<b>%s</b></a>'
+                   % (it['cls'], it['u'], it['au'], it['img'], play, it['title']))
+    return ''.join(out), []
+
+
+def replace_region(page, start_marker, end_marker, new_inner):
+    i = page.find(start_marker)
+    if i < 0:
+        return None, '%s not found' % start_marker
+    j = page.find(end_marker, i)
+    if j < 0:
+        return None, '%s end not found' % end_marker
+    return page[:i + len(start_marker)] + new_inner + page[j:], None
+
+
+def hero_html(hero, tline):
+    layers = []
+    for it in hero['layers']:
+        need = [k for k in ('u', 'title', 'img') if not it.get(k)]
+        if need:
+            return None, ['hero %s: %s' % (it.get('u'), ','.join(need))]
+        layers.append('<div class="hlayer%s" style="background-image:linear-gradient(#0009,#000c),url(%s)">'
+                      '<div class="wrap hc"><a href="%s"><h1>%s</h1></a></div></div>'
+                      % (' on' if it.get('on') else '', it['img'], it['u'], it['title']))
+    if not layers:
+        return None, ['hero has no layers']
+    return ('<section class="%s" id="hero">' % hero['cls']) + ''.join(layers) + \
+           '<div class="wrap hc htline"><div class="tline">' + tline + '</div></div></section>', []
+
+
 def main():
     reg = json.load(open(REG, encoding='utf8'))
     s = open('index.html', encoding='utf8').read()
@@ -75,6 +125,49 @@ def main():
             problems.append('%s: section start not found' % b['name'])
             continue
         out = out[:sec_start] + html + out[sec_end:]
+    # ---- strips: the four-line ticker, the three-line ticker, and the story cards
+    for key, span in (('tline', False), ('ticker', True)):
+        if key in reg:
+            parts = []
+            for it in reg[key]:
+                h, miss = link_html(it, span)
+                if h is None:
+                    problems.append('%s %s: %s' % (key, it.get('u'), ','.join(miss)))
+                    parts = None
+                    break
+                parts.append(h)
+            if parts is not None:
+                marker = 'tline' if key == 'tline' else 'tt'
+                res, err = replace_region(out, '<div class="%s">' % marker,
+                                          '</div></div></section>' if key == 'tline' else '</div>', ''.join(parts))
+                if err:
+                    problems.append(err)
+                else:
+                    out = res
+    if 'stories' in reg:
+        html, miss = stories_html(reg['stories'])
+        if html is None:
+            problems.append('stories: %s' % '; '.join(miss))
+        else:
+            res, err = replace_region(out, '<div class="stories">', '</div>', html)
+            if err:
+                problems.append(err)
+            else:
+                out = res
+
+    if 'hero' in reg:
+        tl = ''.join(h for h in (link_html(it, False)[0] or '' for it in reg.get('tline', [])))
+        html, miss = hero_html(reg['hero'], tl)
+        if html is None:
+            problems.append('; '.join(miss))
+        else:
+            i = out.find('<section class="hero')
+            j = out.find('</section>', i) + len('</section>')
+            if i < 0:
+                problems.append('hero section not found')
+            else:
+                out = out[:i] + html + out[j:]
+
     if problems:
         for p in problems:
             print('FAIL', p)
