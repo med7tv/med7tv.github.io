@@ -34,7 +34,7 @@ var n0=[].slice.call(t.querySelectorAll("a")).length;
 t.innerHTML=t.innerHTML+t.innerHTML;t.classList.add("mv");
 var copy=[].slice.call(t.querySelectorAll("a"));
 function txt(a){var h=a.querySelector(".thl")||a;return h.textContent.replace(/\s+/g," ").trim()}
-function fit(){var total=0;copy.forEach(function(a,i){var n=txt(a).length;var px=Math.min(520,Math.max(200,Math.round(n*7.2+34)));a.style.flexBasis=px+"px";a.style.width=px+"px";if(i<n0)total+=Math.max(4,Math.round(n*0.22))});t.style.animationDuration=(total||30)+"s"}
+function fit(){var total=0;copy.forEach(function(a,i){a.style.whiteSpace="nowrap";a.style.width="auto";a.style.flexBasis="auto";var w=Math.ceil(a.scrollWidth)||Math.ceil(a.getBoundingClientRect().width);a.style.flexBasis=w+"px";a.style.width=w+"px";var n=txt(a).length;if(i<n0)total+=Math.max(4,Math.round(n*0.22))});t.style.animationDuration=(total||30)+"s"}
 fit();var r;window.addEventListener("resize",function(){clearTimeout(r);r=setTimeout(fit,150)})})();
 
 (function(){var sv=document.getElementById("sv");if(!sv)return;

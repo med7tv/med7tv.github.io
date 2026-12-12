@@ -79,7 +79,7 @@ a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}
 @media(max-width:520px){.bs>a:nth-child(odd)::after{display:none}}
 .svp2{position:absolute;top:8px;right:8px;left:8px;display:flex;gap:4px;z-index:3;direction:rtl}.svp2 i{flex:1;height:3px;background:#ffffff45;border-radius:2px;overflow:hidden}.svp2 i b{display:block;height:100%;width:0;background:#fff}
 .svn svg,.svp svg{width:22px;height:22px;display:block;margin:auto}
-.tt a{line-height:1.4;padding:8px 16px}
+.tt a{line-height:1.4;padding:8px 16px;white-space:nowrap}.tt .thl{white-space:nowrap}
 
 .tick{align-items:flex-start}
 .thd{align-self:stretch}
@@ -178,3 +178,4 @@ html[data-th=d] .ph span{background:#0D1727;color:#fff}
 .rbar .rc{background:none;border:0;color:#fff;font-size:26px;line-height:1;cursor:pointer;padding:0 4px;flex:none}
 body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
 @media(max-width:520px){.rbtn{font-size:16px}.rbar{padding:8px 10px;gap:8px}.rbar .rx{padding:6px 9px;font-size:11px}.rbar .rtt{font-size:14px}}
+@media(max-width:520px){.tt a small{display:none}.tt a{padding:10px 12px}}
