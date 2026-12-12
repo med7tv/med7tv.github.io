@@ -549,6 +549,11 @@
  ],
  "tline": [
   {
+   "u": "world-serbia-prva-iskra-explosions.html",
+   "date": "12 دجنبر 2026",
+   "title": "انفجارات في مصنع للمتفجرات قرب بلغراد: 11 قتيلا وأكثر من 1600 جريح"
+  },
+  {
    "u": "soc-education-council-decade-report.html",
    "date": "12 دجنبر 2026",
    "title": "المجلس الأعلى للتربية: تقدّم في المناهج وتعثّر في ترجمتها داخل الفصول"
@@ -562,15 +567,15 @@
    "u": "health-agadir-spoiled-meat-seizure.html",
    "date": "12 دجنبر 2026",
    "title": "أكادير: حجز ما بين 700 و800 كيلوغرام من لحوم وأسماك غير صالحة في مستودع داخل منزل"
-  },
-  {
-   "u": "cul-taghmaoui-mummy-4-casting.html",
-   "date": "12 دجنبر 2026",
-   "title": "سعيد التغماوي يكشف كواليس إقصائه من «المومياء 4»"
   }
  ],
  "ticker": [
   {
+   "u": "world-serbia-prva-iskra-explosions.html",
+   "date": "12 دجنبر 2026",
+   "title": "انفجارات في مصنع للمتفجرات قرب بلغراد: 11 قتيلا وأكثر من 1600 جريح"
+  },
+  {
    "u": "soc-education-council-decade-report.html",
    "date": "12 دجنبر 2026",
    "title": "المجلس الأعلى للتربية: تقدّم في المناهج وتعثّر في ترجمتها داخل الفصول"
@@ -579,14 +584,16 @@
    "u": "pol-omdh-youth-parliament-2026.html",
    "date": "12 دجنبر 2026",
    "title": "المنظمة المغربية لحقوق الإنسان: 37 برلمانيا تحت 35 سنة من أصل 395"
-  },
-  {
-   "u": "health-agadir-spoiled-meat-seizure.html",
-   "date": "12 دجنبر 2026",
-   "title": "أكادير: حجز ما بين 700 و800 كيلوغرام من لحوم وأسماك غير صالحة في مستودع داخل منزل"
   }
  ],
  "stories": [
+  {
+   "cls": "c-world",
+   "u": "world-serbia-prva-iskra-explosions.html",
+   "au": "160",
+   "img": "https://images.pexels.com/photos/33626643/pexels-photo-33626643.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "11 قتيلا وأكثر من 1600 جريح في انفجارات مصنع متفجرات بصربيا"
+  },
   {
    "cls": "c-society",
    "u": "soc-education-council-decade-report.html",
@@ -754,13 +761,6 @@
    "au": "135",
    "img": "https://images.pexels.com/photos/34718930/pexels-photo-34718930.jpeg?auto=compress&cs=tinysrgb&w=800",
    "title": "اللجنة الوطنية للاستثمارات تصادق على مشاريع بـ24,5 مليار درهم"
-  },
-  {
-   "cls": "c-sport",
-   "u": "sport-womens-world-cup-2027-draw-morocco.html",
-   "au": "134",
-   "img": "https://images.pexels.com/photos/14397814/pexels-photo-14397814.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "مونديال السيدات 2027: المغرب مع إنجلترا وكولومبيا والدنمارك"
   }
  ],
  "hero": {

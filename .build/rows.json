@@ -154,9 +154,10 @@
   },
   "world.html": {
    "groups": [
-    29
+    30
    ],
    "order": [
+    "world-serbia-prva-iskra-explosions.html",
     "world-israel-knesset-eisenkot-government.html",
     "world-oldest-person-ethel-caterham-dies.html",
     "world-afcon-2027-three-opening-ceremonies.html",
@@ -1869,6 +1870,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "world.html|world-serbia-prva-iskra-explosions.html": {
+   "u": "world-serbia-prva-iskra-explosions.html",
+   "dek": "صربيا تعلن الحداد ثلاثة أيام وحالة الطوارئ وتُجلي سكان بلدة باريتش، ووزير الدفاع في الحكومة المكلفة بتصريف الأعمال لا يستبعد عملا تخريبيا",
+   "img": "<img src=\"https://images.pexels.com/photos/33626643/pexels-photo-33626643.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"صورة جوية لمجمع صناعي كبير، صورة توضيحية وليست لمصنع برفا إيسكرا\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
   }
  }
 }
