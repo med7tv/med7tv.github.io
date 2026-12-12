@@ -10,12 +10,12 @@
 <div class="srch" id="srch"><button class="ib x" data-close>&times;</button><form action="search.html"><input name="q" id="q" placeholder="ابحث في موجة 7" autocomplete="off"><button>بحث</button></form></div><main class="wrap"><h1 class="sh">راديو موجة 7</h1>
 <p class="ar-sub">اسمع أخبار اليوم كاملة: مقالات موجة 7 مقروءة صوتيا، واحدة بعد الأخرى، دون توقف.</p>
 <div class="rdplayer"><button type="button" id="rdPlay" class="rdbig" aria-label="تشغيل">&#9654;</button>
-<div class="rdnow"><a id="rdTitle" href="#">أخبار اليوم</a><small id="rdMeta">اضغط التشغيل لسماع أخبار اليوم</small></div></div>
+<div class="rdnow"><a id="rdTitle" href="#">أخبار اليوم</a><small id="rdMeta">اضغط زر التشغيل لسماع أخبار اليوم</small></div></div>
 <h2 class="rdh">أحدث الأخبار</h2>
 <div id="rdDay" class="rdlist"></div>
 <h2 class="rdh">أرشيف الراديو</h2>
 <div id="rdAll" class="rdlist"></div>
-<noscript><p class="ar-sub">لتشغيل الأخبار المسموعة افتح <a href="audio.html">صفحة الأخبار المسموعة</a>.</p></noscript>
+<noscript><p class="ar-sub">لتشغيل الأخبار افتح <a href="audio.html">صفحة الأخبار المسموعة</a>.</p></noscript>
 </main>
 <footer class="ft"><div class="wrap fg">
 <div><a class="logo" href="index.html">Med7</a><p>موقع إخباري مغربي يغطي المغرب والعالم.</p></div>
@@ -41,7 +41,7 @@ ttl.textContent=it.t;ttl.href=it.u;meta.textContent=it.d;
 window.MED7_LOAD(it.n,function(d){if(!d)return;au=new Audio(d);au.onended=next;au.play().then(function(){setP(true)}).catch(function(){setP(false)})})}
 function next(){var day=window.MED7_RADIO_DAY||[];var k=-1;day.forEach(function(x,i){if(x.u===ttl.getAttribute("href"))k=i});var n=day[k+1];if(n)play(n);else setP(false)}
 pb.onclick=function(){if(au&&!au.paused){au.pause();setP(false)}else if(au){au.play();setP(true)}else{var day=window.MED7_RADIO_DAY||[];if(day.length)play(day[0])}};
-var sc=document.createElement("script");sc.src="radio.js";sc.onload=function(){paint();var day=window.MED7_RADIO_DAY||[];if(day.length){ttl.textContent=day[0].t;ttl.href=day[0].u;meta.textContent=day.length+" مواد من "+day[0].d}};document.head.appendChild(sc);
+var sc=document.createElement("script");sc.src="radio.js";sc.onload=function(){paint();var day=window.MED7_RADIO_DAY||[];if(day.length){ttl.textContent=day[0].t;ttl.href=day[0].u;meta.textContent=(day.length===1?"مادة واحدة":day.length===2?"مادتان":day.length<=10?day.length+" مواد":day.length+" مادة")+" من "+day[0].d}};document.head.appendChild(sc);
 })();
 </script>
 <style>
