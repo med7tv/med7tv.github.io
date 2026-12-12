@@ -176,5 +176,5 @@ html[data-th=d] .ph span{background:#0D1727;color:#fff}
 .rbar .rd{display:block;font-size:12px;color:#a9b4c6;margin-top:2px}
 .rbar .rx{color:#fff;background:#ffffff1f;border-radius:20px;padding:7px 12px;font-size:12px;font-weight:700;text-decoration:none;flex:none}
 .rbar .rc{background:none;border:0;color:#fff;font-size:26px;line-height:1;cursor:pointer;padding:0 4px;flex:none}
-body.rbar-on .briefp{padding-bottom:90px}
-@media(max-width:520px){.rbtn{font-size:16px}.rbar{padding:8px 10px;gap:8px}.rbar .rx{display:none}}
+body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
+@media(max-width:520px){.rbtn{font-size:16px}.rbar{padding:8px 10px;gap:8px}.rbar .rx{padding:6px 9px;font-size:11px}.rbar .rtt{font-size:14px}}
