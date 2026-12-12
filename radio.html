@@ -11,7 +11,7 @@
 <p class="ar-sub">اسمع أخبار اليوم كاملة: مقالات موجة 7 مقروءة صوتيا، واحدة بعد الأخرى، دون توقف.</p>
 <div class="rdplayer"><button type="button" id="rdPlay" class="rdbig" aria-label="تشغيل">&#9654;</button>
 <div class="rdnow"><a id="rdTitle" href="#">أخبار اليوم</a><small id="rdMeta">اضغط التشغيل لسماع أخبار اليوم</small></div></div>
-<h2 class="rdh">أخبار اليوم</h2>
+<h2 class="rdh">أحدث الأخبار</h2>
 <div id="rdDay" class="rdlist"></div>
 <h2 class="rdh">أرشيف الراديو</h2>
 <div id="rdAll" class="rdlist"></div>
@@ -34,7 +34,7 @@ d.querySelector(".rdp").onclick=function(ev){ev.stopPropagation();play(it)};
 return d}
 function paint(){var day=window.MED7_RADIO_DAY||[],all=window.MED7_RADIO||[];
 var dEl=document.getElementById("rdDay"),aEl=document.getElementById("rdAll");dEl.innerHTML="";aEl.innerHTML="";
-day.forEach(function(it){dEl.appendChild(row(it))});all.forEach(function(it){aEl.appendChild(row(it))})}
+(window.MED7_RADIO_LATEST||day).forEach(function(it){dEl.appendChild(row(it))});all.forEach(function(it){aEl.appendChild(row(it))})}
 function setP(p){pb.innerHTML=p?"&#10074;&#10074;":"&#9654;"}
 function play(it){if(au){au.onended=null;au.pause();au=null}
 ttl.textContent=it.t;ttl.href=it.u;meta.textContent=it.d;
