@@ -103,6 +103,14 @@ def check_home(problems):
         problems.append('home: ' + first)
 
 
+def check_picks(problems):
+    import subprocess
+    r = subprocess.run([sys.executable, '.build/gen_picks.py', '--check'], capture_output=True, text=True)
+    if r.returncode != 0:
+        first = (r.stdout.strip().splitlines() or ['picks differ from .build/picks.json'])[0]
+        problems.append('picks: ' + first)
+
+
 def check_lists(problems):
     import subprocess
     r = subprocess.run([sys.executable, '.build/publish_list.py', '--check'], capture_output=True, text=True)
@@ -122,6 +130,7 @@ def main():
     check_articles(problems, warnings, page)
     check_rows_registry(problems)
     check_home(problems)
+    check_picks(problems)
     check_lists(problems)
     if warnings:
         print(f'{len(warnings)} older page(s) short of the shape rules, not blocking:')
