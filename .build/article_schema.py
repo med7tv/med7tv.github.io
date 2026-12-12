@@ -31,6 +31,8 @@ SECTIONS = {
     'ثقافة وفن': ('culture.html', 'c-culture'),
     'حول العالم': ('world.html', 'c-world'),
     'فيديو': ('video.html', 'c-video'),
+    'صحة': ('health.html', 'c-health'),
+    'علوم وتكنولوجيا': ('tech.html', 'c-tech'),
 }
 
 REQUIRED = ('section', 'title', 'short', 'dek', 'body', 'summary', 'keys',
@@ -165,6 +167,8 @@ def validate(data, site=SITE):
                 errors.append('image: %s missing' % f)
         if isinstance(img.get('url'), str) and not re.match(r'^https?://', img['url']):
             errors.append('image: url is not http(s)')
+        if img.get('crop') is not None and img.get('crop') not in ('top', 'center', 'bottom'):
+            errors.append('image: crop is top, center or bottom')
         for f in ('credit', 'licence'):
             v = img.get(f)
             if isinstance(v, str) and norm(v) and not re.search(r'[A-Za-z]', v):

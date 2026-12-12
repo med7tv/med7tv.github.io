@@ -32,9 +32,10 @@
   },
   "politics.html": {
    "groups": [
-    11
+    12
    ],
    "order": [
+    "pol-omdh-youth-parliament-2026.html",
     "pol-king-congratulates-eisenkot-alquds.html",
     "pol-atlantic-dialogues-15th-edition-rabat.html",
     "pol-government-council-commercial-code-email.html",
@@ -189,10 +190,11 @@
   },
   "society.html": {
    "groups": [
-    2,
+    3,
     27
    ],
    "order": [
+    "soc-education-council-decade-report.html",
     "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
     "soc-narsa-plates-deadline-2026.html",
     "soc-preschool-fmps-bilan-2026.html",
@@ -226,9 +228,10 @@
   },
   "health.html": {
    "groups": [
-    22
+    23
    ],
    "order": [
+    "health-agadir-spoiled-meat-seizure.html",
     "health-dental-education-symposium-casablanca.html",
     "health-ouarzazate-leishmaniasis-emergency-plan.html",
     "health-amo-cour-des-comptes-11-6-million.html",
@@ -1842,6 +1845,30 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "health.html|health-agadir-spoiled-meat-seizure.html": {
+   "u": "health-agadir-spoiled-meat-seizure.html",
+   "dek": "رئيس قسم البيئة بالجماعة قال إن المكان ضم تجهيزات لتحضير الكفتة وطحن اللحوم، وإن المواد كانت موجهة إلى محلات تجارية",
+   "img": "<img src=\"https://images.pexels.com/photos/8910939/pexels-photo-8910939.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"صورة توضيحية لمستودع برفوف معدنية فارغة، وليست للمكان موضوع الخبر\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "politics.html|pol-omdh-youth-parliament-2026.html": {
+   "u": "pol-omdh-youth-parliament-2026.html",
+   "dek": "تقرير للمنظمة قدّم السبت بالرباط يقول إن المرشحين الشباب شكلوا 23.7 في المائة من الترشيحات مقابل 9.37 في المائة من المقاعد",
+   "img": "<img src=\"https://images.pexels.com/photos/39488866/pexels-photo-39488866.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"صورة توضيحية للعلم المغربي مرفوعا في سماء صافية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "society.html|soc-education-council-decade-report.html": {
+   "u": "soc-education-council-decade-report.html",
+   "dek": "تقرير صدر في نونبر الماضي يرصد تحسّن التمدرس والتعليم الأولي، ويبرز تراجع استمرارية تمدرس الأطفال في وضعية إعاقة",
+   "img": "<img src=\"https://images.pexels.com/photos/19064004/pexels-photo-19064004.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"قسم دراسي فارغ بمقاعد وطاولات بيضاء\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

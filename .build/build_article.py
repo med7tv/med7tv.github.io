@@ -63,22 +63,28 @@ def credit_line(img):
     return '، '.join(parts)
 
 
-def thumb(url, w=400, h=207):
+def thumb(url, w=400, h=207, crop='top'):
     if 'images.pexels.com' in url:
         u = re.sub(r'[?&][wh]=\d+', '', url)
+        u = re.sub(r'[?&]crop=\w+', '', u)
         u = re.sub(r'&&+', '&', u)
         if 'auto=' not in u:
             u += ('&' if '?' in u else '?') + 'auto=compress&cs=tinysrgb'
-        return u + '&w=%d&h=%d&fit=crop&crop=top' % (w, h)
+        return u + '&w=%d&h=%d&fit=crop&crop=%s' % (w, h, crop)
     if 'thumb.wikimedia.org' in url:
         return re.sub(r'/\d+px-', '/%dpx-' % w, url)
     return url
 
 
-def sized(url, w=1200, h=620):
-    """The variant the page asks for: cropped for Pexels, a set width for Commons."""
+def sized(url, w=1200, h=620, crop='top'):
+    """The variant the page asks for: cropped for Pexels, a set width for Commons.
+
+    The crop is the data file's, defaulting to the top. A photograph whose subject
+    sits low in the frame (a flag on its pole, desks under a high ceiling) needs
+    'center' or the card shows the sky or the ceiling instead of the subject.
+    """
     if 'images.pexels.com' in url:
-        return thumb(url, w, h)
+        return thumb(url, w, h, crop)
     if 'thumb.wikimedia.org' in url:
         return thumb(url, w)
     return url
@@ -106,7 +112,8 @@ def build_page(d, date_ar, next_row, rel_rows):
     title = d['title'].strip()
     dek = d['dek'].strip()
     summary = d['summary'].strip()
-    img = sized(d['image']['url'])
+    crop = (d['image'].get('crop') or 'top')
+    img = sized(d['image']['url'], 1200, 620, crop)
     alt = d['alt'].strip()
     credit = credit_line(d['image'])
     minutes = max(1, round(len(' '.join(d['body']).split()) / 100))
@@ -203,7 +210,8 @@ def add_clip_row(d, n, date_ar):
     assert not [r for r in rows if r['n'] == n], 'clip %d already has a row' % n
     assert not [r for r in rows if r['u'] == d['slug'] + '.html'], 'that article already has a clip'
     rows.append({'n': n, 'u': d['slug'] + '.html', 't': d['short'].strip(), 'd': date_ar,
-                 'img': thumb(d['image']['url'], 400, 207), 'imgstyle': '', 'hidden': False})
+                 'img': thumb(d['image']['url'], 400, 207, d['image'].get('crop') or 'top'),
+                 'imgstyle': '', 'hidden': False})
     json.dump(rows, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
 
@@ -212,7 +220,7 @@ def add_home(d, n, date_ar):
     reg = json.load(open(path, encoding='utf8'))
     page = d['slug'] + '.html'
     sec_page, sec_cls = schema.SECTIONS[d['section']]
-    story = {'cls': sec_cls, 'u': page, 'au': str(n), 'img': sized(d['image']['url']),
+    story = {'cls': sec_cls, 'u': page, 'au': str(n), 'img': sized(d['image']['url'], 1200, 620, d['image'].get('crop') or 'top'),
              'title': d['short'].strip()}
     reg['stories'] = [story] + [x for x in reg['stories'] if x['u'] != page][:24]
     for key, keep in (('tline', 4), ('ticker', 3)):
@@ -233,7 +241,7 @@ def add_section_row(d):
     sec['groups'][0] += 1
     reg['rows']['%s|%s' % (sec_page, page)] = {
         'u': page, 'dek': d['dek'].strip(),
-        'img': '<img src="%s" alt="%s" loading="lazy">' % (sized(d['image']['url']), d['alt'].strip()),
+        'img': '<img src="%s" alt="%s" loading="lazy">' % (sized(d['image']['url'], 1200, 620, d['image'].get('crop') or 'top'), d['alt'].strip()),
         'chip': d['section'], 'k': d['section'], 'cls': sec_cls + ' th'}
     json.dump(reg, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 

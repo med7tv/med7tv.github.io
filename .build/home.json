@@ -549,44 +549,65 @@
  ],
  "tline": [
   {
+   "u": "soc-education-council-decade-report.html",
+   "date": "12 دجنبر 2026",
+   "title": "المجلس الأعلى للتربية: تقدّم في المناهج وتعثّر في ترجمتها داخل الفصول"
+  },
+  {
+   "u": "pol-omdh-youth-parliament-2026.html",
+   "date": "12 دجنبر 2026",
+   "title": "المنظمة المغربية لحقوق الإنسان: 37 برلمانيا تحت 35 سنة من أصل 395"
+  },
+  {
+   "u": "health-agadir-spoiled-meat-seizure.html",
+   "date": "12 دجنبر 2026",
+   "title": "أكادير: حجز ما بين 700 و800 كيلوغرام من لحوم وأسماك غير صالحة في مستودع داخل منزل"
+  },
+  {
    "u": "cul-taghmaoui-mummy-4-casting.html",
    "date": "12 دجنبر 2026",
    "title": "سعيد التغماوي يكشف كواليس إقصائه من «المومياء 4»"
-  },
-  {
-   "u": "pol-king-congratulates-eisenkot-alquds.html",
-   "date": "12 دجنبر 2026",
-   "title": "الملك يهنئ آيزنكوت ويدعو إلى وقف الإجراءات التي تغير تركيبة القدس الشرقية"
-  },
-  {
-   "u": "sport-lekjaa-fourth-term-frmf.html",
-   "date": "12 دجنبر 2026",
-   "title": "لقجع يجدد الثقة رئيسا لجامعة الكرة لولاية رابعة"
-  },
-  {
-   "u": "eco-unbuilt-land-tax-increase-cap.html",
-   "date": "12 دجنبر 2026",
-   "title": "الداخلية تسقّف زيادات الرسم على الأراضي غير المبنية في 20 في المائة"
   }
  ],
  "ticker": [
   {
-   "u": "cul-taghmaoui-mummy-4-casting.html",
+   "u": "soc-education-council-decade-report.html",
    "date": "12 دجنبر 2026",
-   "title": "سعيد التغماوي يكشف كواليس إقصائه من «المومياء 4»"
+   "title": "المجلس الأعلى للتربية: تقدّم في المناهج وتعثّر في ترجمتها داخل الفصول"
   },
   {
-   "u": "pol-king-congratulates-eisenkot-alquds.html",
+   "u": "pol-omdh-youth-parliament-2026.html",
    "date": "12 دجنبر 2026",
-   "title": "الملك يهنئ آيزنكوت ويدعو إلى وقف الإجراءات التي تغير تركيبة القدس الشرقية"
+   "title": "المنظمة المغربية لحقوق الإنسان: 37 برلمانيا تحت 35 سنة من أصل 395"
   },
   {
-   "u": "sport-lekjaa-fourth-term-frmf.html",
+   "u": "health-agadir-spoiled-meat-seizure.html",
    "date": "12 دجنبر 2026",
-   "title": "لقجع يجدد الثقة رئيسا لجامعة الكرة لولاية رابعة"
+   "title": "أكادير: حجز ما بين 700 و800 كيلوغرام من لحوم وأسماك غير صالحة في مستودع داخل منزل"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-education-council-decade-report.html",
+   "au": "159",
+   "img": "https://images.pexels.com/photos/19064004/pexels-photo-19064004.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
+   "title": "حصيلة عشرية من إصلاح التعليم: تقدّم في المناهج وتعثّر في الفصول"
+  },
+  {
+   "cls": "c-politics",
+   "u": "pol-omdh-youth-parliament-2026.html",
+   "au": "158",
+   "img": "https://images.pexels.com/photos/39488866/pexels-photo-39488866.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
+   "title": "37 برلمانيا تحت 35 سنة من أصل 395"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-agadir-spoiled-meat-seizure.html",
+   "au": "157",
+   "img": "https://images.pexels.com/photos/8910939/pexels-photo-8910939.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "حجز 700 إلى 800 كيلوغرام من لحوم غير صالحة بأكادير"
+  },
   {
    "cls": "c-culture",
    "u": "cul-taghmaoui-mummy-4-casting.html",
@@ -740,27 +761,6 @@
    "au": "134",
    "img": "https://images.pexels.com/photos/14397814/pexels-photo-14397814.jpeg?auto=compress&cs=tinysrgb&w=800",
    "title": "مونديال السيدات 2027: المغرب مع إنجلترا وكولومبيا والدنمارك"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-bayt-mal-al-quds-oic-coordination.html",
-   "au": "133",
-   "img": "https://images.pexels.com/photos/38445997/pexels-photo-38445997.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "بيت مال القدس تدعو إلى تنسيق برامج التعاون الإسلامي لدعم القدس"
-  },
-  {
-   "cls": "c-culture",
-   "u": "cul-casa-fashion-show-unforgettable-may-2027.html",
-   "au": "132",
-   "img": "https://images.pexels.com/photos/5389619/pexels-photo-5389619.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "لارا فابيان وفلوران بانيي وغارو في المغرب ماي 2027"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-iea-oil-market-report-december.html",
-   "au": "131",
-   "img": "https://images.pexels.com/photos/10407689/pexels-photo-10407689.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "وكالة الطاقة الدولية تتوقع فائضا نفطيا في 2027"
   }
  ],
  "hero": {

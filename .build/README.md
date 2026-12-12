@@ -51,3 +51,7 @@ searched for, so the validator refuses a credit or licence with no Latin letters
 
 «رخصة» is dropped when the licence name already carries the word: «تصوير: Ollie Craig، Pexels،
 Pexels License», but «رخصة CC BY-SA 4.0».
+
+`image.crop` says which part of a Pexels photograph the card keeps: `top` (the default),
+`center` or `bottom`. A subject low in the frame needs `center`, or the card shows the sky
+above a flag or the ceiling above a classroom.
