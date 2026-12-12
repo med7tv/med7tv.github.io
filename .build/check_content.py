@@ -6,6 +6,8 @@ Checks, all against the files in this directory:
             appear inside another article, rows must run newest first
   articles  every article: no two pages share a summary box, no two share their key points
   shape     every article has a summary box, at least two key points, and a description
+  images    no photograph appears on two articles: one file, one story. Fatal for the page
+            under test, reported for older pages until their pictures are replaced
 Run it before uploading anything: python3 .build/check_content.py [--page NEWFILE]
 Contamination is always fatal. Shape problems (missing summary box, fewer than two key
 points) are fatal for the page named with --page and reported as warnings for older pages.
@@ -87,6 +89,33 @@ def check_articles(problems, warnings, page):
                 problems.append(f'articles: {label} shared by {", ".join(who)}')
 
 
+def photo_key(url):
+    m = re.search(r'photos/(\d{5,9})/', url)
+    return m.group(1) if m else url.split('?')[0]
+
+
+def check_images(problems, warnings, page):
+    """One photograph, one story.
+
+    A repeated picture is a fault, not a style choice: two articles sharing a file read as
+    decoration, and nobody notices until it is on the front page twice. Fatal when the page
+    under test is one of the two, reported for older pages until their pictures are replaced.
+    """
+    seen = defaultdict(list)
+    for f in sorted(glob.glob('*.html')):
+        if not ART.match(f):
+            continue
+        s = open(f, encoding='utf8').read()
+        m = re.search(r'<figure class="fig">.*?<img src="([^"]+)"', s, re.S)
+        if m:
+            seen[photo_key(m.group(1))].append(f)
+    for key, who in seen.items():
+        if len(who) < 2:
+            continue
+        msg = f'images: photograph {key} is used by {", ".join(who)}'
+        (problems if page in who else warnings).append(msg)
+
+
 def check_rows_registry(problems):
     import subprocess
     r = subprocess.run([sys.executable, '.build/gen_rows.py', '--check'], capture_output=True, text=True)
@@ -128,6 +157,7 @@ def main():
     problems, warnings = [], []
     check_rows(problems)
     check_articles(problems, warnings, page)
+    check_images(problems, warnings, page)
     check_rows_registry(problems)
     check_home(problems)
     check_picks(problems)
@@ -143,7 +173,7 @@ def main():
             print('FAIL', p)
         print(f'{len(problems)} problem(s): nothing may be uploaded until these are fixed')
         return 1
-    print('preflight ok: rows, summaries and key points are each their own story'
+    print('preflight ok: rows, summaries, key points and photographs are each their own story'
           + (f'; {page} passes the shape rules' if page else ''))
     return 0
 
