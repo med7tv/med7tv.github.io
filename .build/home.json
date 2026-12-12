@@ -549,6 +549,11 @@
  ],
  "tline": [
   {
+   "u": "pol-king-congratulates-eisenkot-alquds.html",
+   "date": "12 دجنبر 2026",
+   "title": "الملك يهنئ آيزنكوت ويدعو إلى وقف الإجراءات التي تغير تركيبة القدس الشرقية"
+  },
+  {
    "u": "sport-lekjaa-fourth-term-frmf.html",
    "date": "12 دجنبر 2026",
    "title": "لقجع يجدد الثقة رئيسا لجامعة الكرة لولاية رابعة"
@@ -562,15 +567,15 @@
    "u": "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
    "date": "12 دجنبر 2026",
    "title": "حديقة عين السبع الحيوانية تعلن أول فقس لببغاء المكاو الأزرق في المغرب"
-  },
-  {
-   "u": "eco-investment-commission-12th-session.html",
-   "date": "12 دجنبر 2026",
-   "title": "اللجنة الوطنية للاستثمارات تصادق على ثمانية مشاريع بقيمة تناهز 24,5 مليار درهم"
   }
  ],
  "ticker": [
   {
+   "u": "pol-king-congratulates-eisenkot-alquds.html",
+   "date": "12 دجنبر 2026",
+   "title": "الملك يهنئ آيزنكوت ويدعو إلى وقف الإجراءات التي تغير تركيبة القدس الشرقية"
+  },
+  {
    "u": "sport-lekjaa-fourth-term-frmf.html",
    "date": "12 دجنبر 2026",
    "title": "لقجع يجدد الثقة رئيسا لجامعة الكرة لولاية رابعة"
@@ -579,14 +584,16 @@
    "u": "eco-unbuilt-land-tax-increase-cap.html",
    "date": "12 دجنبر 2026",
    "title": "الداخلية تسقّف زيادات الرسم على الأراضي غير المبنية في 20 في المائة"
-  },
-  {
-   "u": "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
-   "date": "12 دجنبر 2026",
-   "title": "حديقة عين السبع الحيوانية تعلن أول فقس لببغاء المكاو الأزرق في المغرب"
   }
  ],
  "stories": [
+  {
+   "cls": "c-politics",
+   "u": "pol-king-congratulates-eisenkot-alquds.html",
+   "au": "155",
+   "img": "https://images.pexels.com/photos/38431289/pexels-photo-38431289.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "برقية الملك إلى آيزنكوت: تهدئة وحماية القدس الشرقية"
+  },
   {
    "cls": "c-sports",
    "u": "sport-lekjaa-fourth-term-frmf.html",
@@ -754,13 +761,6 @@
    "au": "130",
    "img": "https://images.pexels.com/photos/9712393/pexels-photo-9712393.jpeg?auto=compress&cs=tinysrgb&w=800",
    "title": "القصر الكبير: تدشين مكتبة «إدريس الضحاك» ودرس افتتاحي حول الماء والبيئة"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-afcon-2027-three-opening-ceremonies.html",
-   "au": "129",
-   "img": "https://images.pexels.com/photos/21327105/pexels-photo-21327105.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "كأس إفريقيا 2027: ثلاثة حفلات افتتاح في كينيا وتنزانيا وأوغندا"
   }
  ],
  "hero": {

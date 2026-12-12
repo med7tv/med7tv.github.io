@@ -32,9 +32,10 @@
   },
   "politics.html": {
    "groups": [
-    10
+    11
    ],
    "order": [
+    "pol-king-congratulates-eisenkot-alquds.html",
     "pol-atlantic-dialogues-15th-edition-rabat.html",
     "pol-government-council-commercial-code-email.html",
     "pol-morocco-portugal-joint-declaration-2027.html",
@@ -1824,6 +1825,14 @@
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "politics.html|pol-king-congratulates-eisenkot-alquds.html": {
+   "u": "pol-king-congratulates-eisenkot-alquds.html",
+   "dek": "برقية تهنئة إلى رئيس الحكومة الإسرائيلي الجديد تستحضر أصوله المغربية وتتمنى مرحلة تهدئة ولمّ الشمل",
+   "img": "<img src=\"https://images.pexels.com/photos/38431289/pexels-photo-38431289.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"سور القدس القديمة وقبة الصخرة من بعيد تحت سماء زرقاء\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }
