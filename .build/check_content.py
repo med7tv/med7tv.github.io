@@ -165,6 +165,20 @@ def check_logo_label(problems):
                         f'e.g. {", ".join(bad[:3])}')
 
 
+def check_credit_doubling(problems):
+    """A credit must not name the platform twice: «X، Pexels، Pexels License»."""
+    bad = []
+    for f in sorted(glob.glob('*.html')):
+        s = open(f, encoding='utf8').read()
+        for m in re.finditer(r'تصوير: ([^<]{0,120})', s):
+            t = m.group(1)
+            if re.search(r'Pexels، Pexels|Flickr، Flickr|Commons، Wikimedia', t):
+                bad.append(f)
+                break
+    if bad:
+        problems.append(f'credit: {len(bad)} page(s) name the platform twice, e.g. {", ".join(bad[:3])}')
+
+
 def main():
     page = None
     if '--page' in sys.argv:
@@ -178,6 +192,7 @@ def main():
     check_images(problems, warnings, page)
     check_rows_registry(problems)
     check_logo_label(problems)
+    check_credit_doubling(problems)
     check_home(problems)
     check_picks(problems)
     check_lists(problems)

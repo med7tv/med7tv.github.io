@@ -55,9 +55,10 @@ def credit_line(img):
     raw = img['credit'].strip()
     name, src = (raw.rsplit('/', 1) + [''])[:2] if '/' in raw else (raw, '')
     parts = ['تصوير: ' + name.strip()]
-    if src.strip():
-        parts.append(src.strip())
     lic = img['licence'].strip()
+    # «Pexels» + «Pexels License» says the platform twice; the licence name carries it
+    if src.strip() and src.strip().lower() not in lic.lower():
+        parts.append(src.strip())
     # «رخصة Pexels License» says it twice; CC names do not carry the word, so they keep it
     parts.append(lic if 'licen' in lic.lower() else 'رخصة ' + lic)
     return '، '.join(parts)
