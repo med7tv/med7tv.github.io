@@ -15,12 +15,29 @@
     "المكتب المديري الجديد أسند النيابات الأربع إلى رؤساء العصبات الاحترافية والهواة والنسوية والمتنوعة"
   ],
   "sources": [
-    {"name": "Hespress", "url": "https://www.hespress.com/%d9%81%d9%88%d8%b2%d9%8a-%d9%84%d9%82%d8%ac%d8%b9-%d9%8a%d9%88%d8%a7%d8%b5%d9%84-%d9%82%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%85%d9%84%d9%83%d9%8a%d8%a9-1854637.html", "date": "2026-12-12"},
-    {"name": "Al3omk", "url": "https://al3omk.com/1218640.html", "date": "2026-12-12"},
-    {"name": "Almaghribi.ma", "url": "https://almaghribi.ma/330612", "date": "2026-12-12"}
+    {
+      "name": "Hespress",
+      "url": "https://www.hespress.com/%d9%81%d9%88%d8%b2%d9%8a-%d9%84%d9%82%d8%ac%d8%b9-%d9%8a%d9%88%d8%a7%d8%b5%d9%84-%d9%82%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%85%d9%84%d9%83%d9%8a%d8%a9-1854637.html",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Al3omk",
+      "url": "https://al3omk.com/1218640.html",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Almaghribi.ma",
+      "url": "https://almaghribi.ma/330612",
+      "date": "2026-12-12"
+    }
   ],
-  "image": {"url": "https://images.pexels.com/photos/21327105/pexels-photo-21327105.jpeg", "credit": "Jan van der Wolf / Pexels", "licence": "Pexels License"},
+  "image": {
+    "url": "https://images.pexels.com/photos/24286614/pexels-photo-24286614.jpeg",
+    "credit": "Jan van der Wolf / Pexels",
+    "licence": "Pexels License",
+    "crop": "center"
+  },
   "slug": "sport-lekjaa-fourth-term-frmf",
   "short": "ولاية رابعة للقجع على رأس جامعة الكرة",
-  "alt": "خطوط بيضاء على عشب أخضر لملعب كرة قدم"
+  "alt": "إطار مرمى أحمر على عشب أخضر لملعب كرة قدم، وخط التماس الأبيض"
 }
