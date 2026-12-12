@@ -183,8 +183,11 @@ R2=json.loads(re.search(r'window\.MED7_RADIO=(\[.*?\]);',rd('radio.js'),re.S).gr
 print('radio',len(R2),'first',R2[0]['n'],R2[0]['u'][:40])
 print('idx',rd('idx.js').count('"u":'),'| sitemap',rd('sitemap.xml').count('<loc>'))
 
-# ---- preflight: refuse to finish if the site would carry a summary that belongs to another story
+# ---- the human list of what is published is rebuilt from the pages, then checked
 import subprocess, sys
+subprocess.run([sys.executable, SITE + '.build/publish_list.py'])
+
+# ---- preflight: refuse to finish if the site would carry a summary that belongs to another story
 rc = subprocess.run([sys.executable, SITE + '.build/check_content.py', '--page', H]).returncode
 if rc != 0:
     print('PREFLIGHT FAILED: fix what is listed above before uploading anything')
