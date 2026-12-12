@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Preflight for every page the site publishes. Exits non-zero on the first class of problem found.
+
+Checks, all against the files in this directory:
+  rows      section rows: two stories must not share a summary, a row's summary must not
+            appear inside another article, rows must run newest first
+  articles  every article: no two pages share a summary box, no two share their key points
+  shape     every article has a summary box, at least two key points, and a description
+Run it before uploading anything: python3 .build/check_content.py [--page NEWFILE]
+Contamination is always fatal. Shape problems (missing summary box, fewer than two key
+points) are fatal for the page named with --page and reported as warnings for older pages.
+"""
+import re, sys, os, glob
+from collections import defaultdict
+
+SECTIONS = ['tangier.html', 'politics.html', 'economy.html', 'sports.html', 'culture.html',
+            'world.html', 'society.html', 'health.html', 'tech.html']
+MONTHS = {'يناير': 1, 'فبراير': 2, 'مارس': 3, 'أبريل': 4, 'ماي': 5, 'يونيو': 6, 'يوليوز': 7,
+          'غشت': 8, 'شتنبر': 9, 'أكتوبر': 10, 'نونبر': 11, 'دجنبر': 12}
+ART = re.compile(r'^(tan|pol|eco|sport|cul|world|health|soc|tech|live)-')
+txt = lambda t: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', t)).strip()
+
+
+def adate(s):
+    m = re.search(r'(\d{1,2})\s+(\S+)\s+(\d{4})', s)
+    return (int(m.group(3)), MONTHS.get(m.group(2), 0), int(m.group(1))) if m else (0, 0, 0)
+
+
+def rows_of(path):
+    s = open(path, encoding='utf8').read()
+    out = []
+    for m in re.finditer(r'<a class="row" href="([^"]+)"[^>]*>.*?</a>', s, re.S):
+        blk = m.group(0)
+        p = re.search(r'<p>(.*?)</p>', blk, re.S)
+        d = re.search(r'<small>(.*?)</small>', blk, re.S)
+        out.append((m.group(1), txt(p.group(1)) if p else '', adate(d.group(1)) if d else (0, 0, 0)))
+    return out
+
+
+def check_rows(problems):
+    seen, articles = {}, []
+    for f in SECTIONS:
+        if not os.path.exists(f):
+            problems.append(f'{f}: missing')
+            continue
+        rows = rows_of(f)
+        articles += [h for h, _, _ in rows if os.path.exists(h)]
+        for href, dek, _ in rows:
+            if not dek or not os.path.exists(href):
+                continue
+            if dek in seen and seen[dek] != href:
+                problems.append(f'rows: {f} summary of {href} is also used by {seen[dek]}')
+            seen.setdefault(dek, href)
+        for i in range(len(rows) - 1):
+            if rows[i][2] < rows[i + 1][2]:
+                problems.append(f'rows: {f} lists {rows[i][0]} above {rows[i + 1][0]} but it is older')
+    for dek, href in seen.items():
+        for other in articles:
+            if other != href and dek in open(other, encoding='utf8').read():
+                problems.append(f'rows: summary of {href} also appears inside {other}')
+
+
+def check_articles(problems, warnings, page):
+    sums, keys = defaultdict(list), defaultdict(list)
+    for f in sorted(glob.glob('*.html')):
+        if not ART.match(f):
+            continue
+        s = open(f, encoding='utf8').read()
+        sb = re.search(r'<div class="sumbox">.*?<p>(.*?)</p>', s, re.S)
+        k = re.search(r"<ul class='keys'>(.*?)</ul>", s, re.S)
+        md = re.search(r'<meta name="description" content="([^"]*)"', s)
+        out = problems if f == page else warnings
+        if not sb or not txt(sb.group(1)):
+            out.append(f'articles: {f} has no summary box')
+        else:
+            sums[txt(sb.group(1))].append(f)
+        items = [txt(x) for x in re.findall(r'<li>(.*?)</li>', k.group(1), re.S)] if k else []
+        if len(items) < 2:
+            out.append(f'articles: {f} has {len(items)} key point(s)')
+        else:
+            keys['|'.join(items)].append(f)
+        if not md or len(txt(md.group(1))) < 40:
+            out.append(f'articles: {f} has no usable description')
+    for label, groups in (('summary box', sums), ('key points', keys)):
+        for who in groups.values():
+            if len(who) > 1:
+                problems.append(f'articles: {label} shared by {", ".join(who)}')
+
+
+def main():
+    page = None
+    if '--page' in sys.argv:
+        page = sys.argv[sys.argv.index('--page') + 1]
+        if not os.path.exists(page):
+            print(f'FAIL page under test does not exist: {page}')
+            return 1
+    problems, warnings = [], []
+    check_rows(problems)
+    check_articles(problems, warnings, page)
+    if warnings:
+        print(f'{len(warnings)} older page(s) short of the shape rules, not blocking:')
+        for w in warnings[:12]:
+            print(' warn', w)
+        if len(warnings) > 12:
+            print(f' warn ... {len(warnings) - 12} more')
+    if problems:
+        for p in problems:
+            print('FAIL', p)
+        print(f'{len(problems)} problem(s): nothing may be uploaded until these are fixed')
+        return 1
+    print('preflight ok: rows, summaries and key points are each their own story'
+          + (f'; {page} passes the shape rules' if page else ''))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
