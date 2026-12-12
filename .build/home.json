@@ -549,6 +549,11 @@
  ],
  "tline": [
   {
+   "u": "eco-unbuilt-land-tax-increase-cap.html",
+   "date": "12 دجنبر 2026",
+   "title": "الداخلية تسقّف زيادات الرسم على الأراضي غير المبنية في 20 في المائة"
+  },
+  {
    "u": "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
    "date": "12 دجنبر 2026",
    "title": "حديقة عين السبع الحيوانية تعلن أول فقس لببغاء المكاو الأزرق في المغرب"
@@ -562,15 +567,15 @@
    "u": "tech-youtube-likeness-detection-all-users.html",
    "date": "12 دجنبر 2026",
    "title": "يوتيوب يوسع كشف تشابه الوجه ليشمل كل المستخدمين داخل التطبيق"
-  },
-  {
-   "u": "eco-morocco-guest-of-honour-mali-investment-forum.html",
-   "date": "12 دجنبر 2026",
-   "title": "المغرب ضيف شرف المنتدى الدولي للاستثمار في مالي"
   }
  ],
  "ticker": [
   {
+   "u": "eco-unbuilt-land-tax-increase-cap.html",
+   "date": "12 دجنبر 2026",
+   "title": "الداخلية تسقّف زيادات الرسم على الأراضي غير المبنية في 20 في المائة"
+  },
+  {
    "u": "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
    "date": "12 دجنبر 2026",
    "title": "حديقة عين السبع الحيوانية تعلن أول فقس لببغاء المكاو الأزرق في المغرب"
@@ -579,14 +584,16 @@
    "u": "eco-investment-commission-12th-session.html",
    "date": "12 دجنبر 2026",
    "title": "اللجنة الوطنية للاستثمارات تصادق على ثمانية مشاريع بقيمة تناهز 24,5 مليار درهم"
-  },
-  {
-   "u": "tech-youtube-likeness-detection-all-users.html",
-   "date": "12 دجنبر 2026",
-   "title": "يوتيوب يوسع كشف تشابه الوجه ليشمل كل المستخدمين داخل التطبيق"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-unbuilt-land-tax-increase-cap.html",
+   "au": "153",
+   "img": "https://images.pexels.com/photos/7519198/pexels-photo-7519198.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "سقف 20 في المائة لزيادات الرسم على الأراضي غير المبنية"
+  },
   {
    "cls": "c-society",
    "u": "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
@@ -754,13 +761,6 @@
    "au": "128",
    "img": "https://images.pexels.com/photos/7108399/pexels-photo-7108399.jpeg?auto=compress&cs=tinysrgb&w=800",
    "title": "طب الأسنان: 32 دولة بالدار البيضاء لصياغة معايير التكوين"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-ammc-campus-marche-capitaux.html",
-   "au": "127",
-   "img": "https://images.pexels.com/photos/5506053/pexels-photo-5506053.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "«كامبوس» الهيئة المغربية لسوق الرساميل تعرّف الطلبة بالبورصة والمهن المالية"
   }
  ],
  "hero": {

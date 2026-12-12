@@ -1,207 +1,351 @@
-import re, json, base64, math, os
-SITE='/downloads/med7/site/'
-rd=lambda f: open(SITE+f,encoding='utf8').read()
-wr=lambda f,s: open(SITE+f,'w',encoding='utf8').write(s)
+#!/usr/bin/env python3
+"""Build one article, and every place it appears, from a data file.
 
-H='eco-aok-missour-onshore-review.html'
-TITLE='شركة أسترالية ترصد مؤشرات على نظام بترولي في ميسور شرق المغرب'
-SHORT='مؤشرات على نظام بترولي في ميسور شرق المغرب'
-DESC='أعلنت شركة «أوستراليان أويل كومباني» المدرجة في بورصة أستراليا أن مراجعتها الأولية للمعطيات التقنية الخاصة بمنطقة ميسور البرية في المغرب أكدت توفر العناصر الأساسية لنظام بترولي عامل، دون أي التزام ببرنامج حفر أو تقدير للاحتياطي.'
-DATE='12 دجنبر 2026'
-IMG='https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Tidarin_missour_maroc.jpg/1280px-Tidarin_missour_maroc.jpg'
-ALT='تلال داكنة على الأفق عند غروب الشمس في منطقة تيدارين بميسور'
-CAP='الصورة: غروب الشمس فوق تلال تيدارين في ميسور. تصوير: Medsik، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز.'
-BODY=[
-'أعلنت شركة «أوستراليان أويل كومباني» المدرجة في بورصة أستراليا، في بلاغ صادر يوم 10 دجنبر 2026، أن مراجعتها الأولية للمعطيات التقنية الخاصة بمنطقة ميسور البرية في المغرب أكدت توفر العناصر الأساسية لنظام بترولي عامل، من صخور مصدر مثبتة وصخور خزانات وغطاء ملحي إقليمي سميك.',
-'وأوضح البلاغ أن الهدف الرئيسي هو الحجر الرملي الثلاثي المحصور تحت الملح والبراكين الثلاثية، وهو النظام نفسه الذي يحتضن حقولا كبيرة للغاز والنفط في الجزائر وتونس، واكتشاف تندرارة للغاز وتطويره بشرق المغرب. وأضاف أن المنطقة تتضمن نظامين آخرين، الأول حجر رملي وكربونات من العصر القديم، والثاني بناءات كربوناتية من العصر الجوراسي، وأن المراجعة حددت «احتمالا» و«هدفا» أوليين يتقاسمان خصائص الخزان والغطاء والمصيدة مع حقول منتجة في المنطقة.',
-'وبحسب البلاغ، فإن المعطيات التي جرى تحليلها وفرها المكتب الوطني للهيدروكربورات والمعادن في إطار عقد استكشاف، وتشمل أعمالا حديثة أنجزها صاحبا الرخص السابقان، ريبسول وشل. ونقل البلاغ عن المدير العام للشركة كين مارشال قوله إن الفريق أمضى الأسابيع الثلاثة الماضية في تحليل حزمة المعطيات، وإن المراجعة الأولية تؤكد توفر صخور المصدر والخزان والغطاء الملحي.',
-'وفي ما يتصل بالتسويق، ذكر البلاغ أن النفط، في حال اكتشافه، يمكن تصديره بالشاحنات والسفن نحو مصاف بجنوب إسبانيا، وأن الغاز يمكن توجيهه إلى طلب محلي كبير وغير مغطى في المغرب وإلى التصدير نحو أوروبا عبر أنبوب المغرب العربي الأوروبي، ولاحقا عبر أنبوب الغاز الإفريقي الأطلسي. ولم يتضمن البلاغ أي التزام ببرنامج حفر، ولا أي تقدير للاحتياطي، ولا جدولا زمنيا للعمليات.']
-SUM=BODY[0]
-KEYS=['الهدف الرئيسي حجر رملي ثلاثي محصور تحت الملح والبراكين، وهو النظام نفسه الذي يحتضن حقولا كبيرة في الجزائر وتونس واكتشاف تندرارة بشرق المغرب',
-'المعطيات وفرها المكتب الوطني للهيدروكربورات والمعادن وتشمل أعمالا حديثة لريبسول وشل، والمدير العام كين مارشال يؤكد توفر صخور المصدر والخزان والغطاء الملحي',
-'البلاغ لا يتضمن أي التزام ببرنامج حفر، ولا تقدير للاحتياطي، ولا جدولا زمنيا للعمليات']
-def u(x): return f'<span style="word-break:break-all;overflow-wrap:anywhere">{x}</span>'
-ASX='https://www.marketindex.com.au/data-api/api/v1/announcements/XASX:AOK:6A1359883/pdf/inline/geological-prospectivity-review-missour-onshore-morocco'
-SRCS='المصادر: بلاغ الشركة إلى بورصة أستراليا، 10 دجنبر 2026 — '+u(ASX)+' — شمالي، 11 دجنبر 2026 — '+u('https://chamaly.ma/')
+Usage:
+    python3 .build/build_article.py .build/articles/<slug>.json [--clip /downloads/clipN-xxxx.mp3]
 
-# related economy cards + next
-e=rd('economy.html')
-rows=re.findall(r'<a class="row" href="([^"]+)"><div class="ph c-economy th"><img src="([^"]+)" alt="([^"]*)"[^>]*><span>اقتصاد</span></div><div><span class="k">اقتصاد</span><h3>([^<]+)</h3><p>[^<]*</p><small>([^<]+)</small>',e)
-assert len(rows)>=4, len(rows)
-NEXT=rows[0]
-REL=rows[:3]
+The data file is validated first (see article_schema.py); if it fails, nothing is
+written. Then, from that one file: the article page, its audio parts, the clip
+registry row, the homepage card and the two strips, the section row, the audio page
+row, the radio list, the search index entry and the sitemap entry. The generators
+run at the end, and the preflight has the last word.
 
-# ---- article page from the template ----
-tpl=rd('world-trump-putin-ukraine-holiday-ceasefires.html')
-OT='ترامب: بوتين وافق على هدنتين في أوكرانيا خلال الأعياد وتبادل 3404 أسرى'
-OD='أعلن ترامب أن بوتين وافق على هدنتين مؤقتتين في أوكرانيا خلال الأعياد، وعلى ترتيبات لتبادل 3404 أسرى، بينما قال زيلينسكي إن أوكرانيا تدعم الاقتراح دون تأكيد الاتفاق.'
-OH='world-trump-putin-ukraine-holiday-ceasefires.html'
-OIMG='https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Winter_cityscape_Kiev_Ukraine.jpg/1280px-Winter_cityscape_Kiev_Ukraine.jpg'
+The body, summary, key points and title are the news side's words. This script
+formats them and never rewrites them.
+"""
+import base64
+import datetime
+import json
+import math
+import os
+import re
+import subprocess
+import sys
 
-s=tpl
-def rep(old,new,cnt=1):
-    global s
-    assert s.count(old)==cnt, (old[:70], s.count(old))
-    s=s.replace(old,new)
+HERE = os.path.dirname(os.path.abspath(__file__))
+SITE = os.path.dirname(HERE) + '/'
+sys.path.insert(0, HERE)
+import article_schema as schema  # noqa: E402
 
-rep(f'<title>{OT} | موجة 7</title>', f'<title>{TITLE} | موجة 7</title>')
-rep(f'<meta name="description" content="{OD}">', f'<meta name="description" content="{DESC}">')
-rep(f'<link rel="canonical" href="https://mawja7.com/{OH}">', f'<link rel="canonical" href="https://mawja7.com/{H}">')
-rep(f'<meta property="og:url" content="https://mawja7.com/{OH}">', f'<meta property="og:url" content="https://mawja7.com/{H}">')
-rep(f'<meta property="og:image" content="{OIMG}">', f'<meta property="og:image" content="{IMG}">')
-rep(f'<meta name="twitter:image" content="{OIMG}">', f'<meta name="twitter:image" content="{IMG}">')
-rep(f'<meta name="twitter:title" content="{OT} | موجة 7">', f'<meta name="twitter:title" content="{TITLE} | موجة 7">')
-rep(f'<meta property="og:title" content="{OT} | موجة 7">', f'<meta property="og:title" content="{TITLE} | موجة 7">')
-rep(f'<meta name="twitter:description" content="{OD}">', f'<meta name="twitter:description" content="{DESC}">')
-rep(f'<meta property="og:description" content="{OD}">', f'<meta property="og:description" content="{DESC}">')
-rep('<a href="index.html">الرئيسية</a> &#8250; <a href="world.html">حول العالم</a>', '<a href="index.html">الرئيسية</a> &#8250; <a href="economy.html">اقتصاد</a>')
-rep('<span class="chip">حول العالم</span>', '<span class="chip">اقتصاد</span>')
-rep(f'<h1>{OT}</h1>', f'<h1>{TITLE}</h1>')
-rep(f'<p class="sub">{OD}</p>', f'<p class="sub">{DESC}</p>')
-rep('دقائق القراءة: 2', 'دقائق القراءة: 2')
-# next
-old_next=re.search(r'<a class="nextb" href="[^"]+"><b>التالي:</b> [^<]+</a>',s).group(0)
-rep(old_next, f'<a class="nextb" href="{NEXT[0]}"><b>التالي:</b> {NEXT[3]}</a>')
-# summary
-old_sum=re.search(r'(<div class="sumbox"><button class="sumh" data-sum>الخلاصة <i>&#9662;</i></button><p>)[^<]*(</p></div>)',s)
-rep(old_sum.group(0), old_sum.group(1)+SUM+old_sum.group(2))
-# keys
-old_keys=re.search(r"<ul class='keys'>.*?</ul>",s,re.S).group(0)
-rep(old_keys, "<ul class='keys'>"+''.join(f'<li>{k}</li>' for k in KEYS)+"</ul>")
-# figure: credit above the image, economy tint
-old_fig=re.search(r'<figure class="fig">.*?</figure>',s,re.S).group(0)
-new_fig=(f'<figure class="fig"><figcaption>{CAP}</figcaption>'
-         f'<div class="ph c-economy big"><img src="{IMG}" alt="{ALT}" loading="lazy"><span>اقتصاد</span></div></figure>')
-rep(old_fig, new_fig)
-# body
-old_txt=re.search(r'<div class="txt">.*?</div>',s,re.S).group(0)
-rep(old_txt, '<div class="txt">'+''.join(f'<p>{p}</p>' for p in BODY)+'</div>')
-# sources
-old_src=re.search(r'<p class="srcs" dir="auto">.*?</p>',s,re.S).group(0)
-rep(old_src, f'<p class="srcs" dir="auto">{SRCS}</p>')
-# related cards
-old_rel=re.search(r'<div class="g3">.*?</div></div></div>',s,re.S).group(0)
-cards=''.join(f'<a class="card" href="{h}"><div class="ph c-economy "><img src="{src}" alt="{alt}" loading="lazy"><span>اقتصاد</span></div><span class="k">اقتصاد</span><h3>{t}</h3><small>{d}</small></a>' for h,src,alt,t,d in REL)
-rep(old_rel, '<div class="g3">'+cards+'</div></div></div>')
-wr(H,s)
+rd = lambda f: open(SITE + f, encoding='utf8').read()
+wr = lambda f, s: open(SITE + f, 'w', encoding='utf8').write(s)
 
-# ---- audio parts ----
-clip='/downloads/clip145-4203c0e7.mp3'
-b=base64.b64encode(open(clip,'rb').read()).decode()
-full='data:audio/mpeg;base64,'+b
-k=math.ceil(len(full)/250000); size=math.ceil(len(full)/k)
-names=[]
-for j in range(k):
-    part=full[j*size:(j+1)*size]
-    name=f'audio145'+('' if j==0 else 'bcdef'[j-1])+'.js'
-    op='=' if j==0 else '+='
-    wr(name, f'(window.MED7_AUDIO=window.MED7_AUDIO||[])[144]{op}"{part}";')
-    names.append(name)
-print('audio parts',names,k)
+MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز',
+          'غشت', 'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
+SOURCE_AR = {'pexels': 'بيكسلز', 'wikimedia commons': 'ويكيميديا كومنز'}
+LICENCE_AR = {'pexels license': 'بيكسلز', 'pexels': 'بيكسلز'}
+SRC_TAG = '<span style="word-break:break-all;overflow-wrap:anywhere">%s</span>'
+FIGNOTE = '<p class="fignote" style="font-size:13px;color:#666;padding:6px 0 0">%s</p>'
 
-# ---- manifests ----
-def manifest_add(s,key,k):
-    m=re.search(r'MED7_PARTS=\{(.*?)\}',s,re.S)
-    assert f'"{key}":' not in m.group(1)
-    return s[:m.end(1)]+f',"{key}":{k}'+s[m.end(1):]
 
-# ---- homepage ----
-i=rd('index.html')
-card=(f'<a class="story c-economy" href="{H}" data-au="145" style="background-image:linear-gradient(#0003,#000b),url({IMG})">'
-      '<span class="pl"><svg viewBox="0 0 24 24" width="18" height="18" fill="#fff"><path d="M3 9v6h4l5 4V5L7 9H3z"/><path d="M15 8.5a5 5 0 010 7M17.5 6a8.5 8.5 0 010 12" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>'
-      f'<b>{SHORT}</b></a>')
-assert i.count('<div class="stories">')==1
-i=i.replace('<div class="stories">','<div class="stories">'+card,1)
-# tline
-m=re.search(r'<div class="tline">(.*?)</div></div></section>',i,re.S)
-items=re.findall(r'<a href=.*?</a>',m.group(1),re.S)
-items=[f'<a href="{H}"><small>{DATE}</small>{TITLE}</a>']+items[:3]
-i=i.replace(m.group(0),'<div class="tline">'+''.join(items)+'</div></div></section>')
-# hero .tt
-m2=re.search(r'<div class="tt">(.*?)</div>',i,re.S)
-items2=re.findall(r'<a href=.*?</a>',m2.group(1),re.S)
-items2=[f'<a href="{H}"><small>{DATE}</small><span class="thl">{TITLE}</span></a>']+items2[:2]
-i=i.replace(m2.group(0),'<div class="tt">'+''.join(items2)+'</div>')
-# trim stories to 25
-start=i.index('<div class="stories">')+len('<div class="stories">'); end=i.index('</div>',start)
-cards=re.findall(r'<a class="story .*?</a>',i[start:end],re.S)
-i=i[:start]+''.join(cards[:25])+i[end:]
-i=manifest_add(i,'145',k)
-wr('index.html',i)
+def ar_date(d):
+    return '%d %s %d' % (d.day, MONTHS[d.month - 1], d.year)
 
-# ---- audio page ----
-a=rd('audio.html')
-row=(f'<div class="ar-row" data-i="144"><img src="{IMG}" alt="" loading="lazy">'
-     f'<div class="ar-t"><a href="{H}">{SHORT}</a></div><button type="button" class="ar-p" aria-label="استمع">&#9654;</button></div>')
-a=a.replace('<div class="ar-list">','<div class="ar-list">'+row,1)
-a=manifest_add(a,'145',k)
-wr('audio.html',a)
 
-# ---- radio page manifest + radio.js playlist ----
-r=rd('radio.html'); r=manifest_add(r,'145',k); wr('radio.html',r)
-js=rd('radio.js')
-m=re.search(r'window\.MED7_RADIO=(\[.*?\]);',js,re.S)
-R=json.loads(m.group(1))
-R=[x for x in R if x['u']!=H]
-R.append({"n":145,"t":SHORT,"u":H,"d":DATE})
-R.sort(key=lambda x:-x['n'])
-js=js[:m.start(1)]+json.dumps(R,ensure_ascii=False)+js[m.end(1):]
-wr('radio.js',js)
+def ar_from_iso(s):
+    y, m, d = (int(x) for x in s.split('-'))
+    return ar_date(datetime.date(y, m, d))
 
-# ---- idx.js ----
-idx=rd('idx.js')
-head='window.IDX=['
-assert idx.startswith(head)
-entry={"t":TITLE,"u":H,"s":"اقتصاد","d":DESC,"dt":DATE,"x":' '.join(re.sub('<[^>]+>','',p) for p in BODY)}
-wr('idx.js', head+json.dumps(entry,ensure_ascii=False)+','+idx[len(head):])
 
-# ---- sitemap ----
-sm=rd('sitemap.xml')
-assert H not in sm
-entry=f'<url><loc>https://mawja7.com/{H}</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>'
-lines=sm.split('\n')
-for n,l in enumerate(lines):
-    mm=re.search(r'<loc>https://mawja7\.com/([^<]*)</loc>',l)
-    if mm and mm.group(1) > H:
-        lines.insert(n,entry); break
-else:
-    lines.insert(len(lines)-1,entry)
-wr('sitemap.xml','\n'.join(lines))
+def credit_line(img):
+    """تصوير: <photographer>، <source>، رخصة <licence> — short, above the image."""
+    raw = img['credit'].strip()
+    name, src = (raw.rsplit('/', 1) + [''])[:2] if '/' in raw else (raw, '')
+    name, src = name.strip(), src.strip()
+    parts = ['تصوير: ' + name]
+    if src:
+        parts.append(SOURCE_AR.get(src.lower(), src))
+    lic = img['licence'].strip()
+    parts.append('رخصة ' + LICENCE_AR.get(lic.lower(), lic))
+    return '، '.join(parts)
 
-# ---- checks ----
-p=rd(H)
-print('article',len(p),'| date',re.search(r'<b>نُشر:</b> ([^<]*)',p).group(1),'| title ok',TITLE in p)
-print('figcaption before img:', p.index('figcaption')<p.index('<img'))
-print('last para kept:', 'لا جدولا زمنيا للعمليات' in p)
-print('sources:', p.count('marketindex'), p.count('chamaly'))
-print('stories', rd('index.html').count('<a class="story '), '| au145', 'data-au="145"' in rd('index.html'))
-print('audio rows', rd('audio.html').count('class="ar-row"'), '| first i', re.search(r'data-i="(\d+)"',rd('audio.html')).group(1))
-for f in ('index.html','audio.html','radio.html'):
-    mp=json.loads(re.search(r'MED7_PARTS=(\{.*?\})',rd(f),re.S).group(1))
-    print(f,'manifest',len(mp),'145:',mp.get('145'))
-R2=json.loads(re.search(r'window\.MED7_RADIO=(\[.*?\]);',rd('radio.js'),re.S).group(1))
-print('radio',len(R2),'first',R2[0]['n'],R2[0]['u'][:40])
-print('idx',rd('idx.js').count('"u":'),'| sitemap',rd('sitemap.xml').count('<loc>'))
 
-# ---- register the new row, then let the generator write the row list
-import json as _json, subprocess
-_reg = _json.load(open(SITE + '.build/rows.json', encoding='utf8'))
-_sec = 'economy.html'
-_key = '%s|%s' % (_sec, H)
-_reg['sections'][_sec]['order'].insert(0, H)
-_reg['sections'][_sec]['groups'][0] += 1
-_reg['rows'][_key] = {'u': H, 'dek': DESC, 'img': '<img src="%s" alt="%s" loading="lazy">' % (IMG, ALT),
-                      'chip': 'اقتصاد', 'k': 'اقتصاد', 'cls': 'c-economy th'}
-_json.dump(_reg, open(SITE + '.build/rows.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
-subprocess.run([sys.executable, SITE + '.build/gen_rows.py'])
+def thumb(url, w=400, h=207):
+    if 'images.pexels.com' in url:
+        u = re.sub(r'[?&][wh]=\d+', '', url)
+        u = re.sub(r'&&+', '&', u)
+        if 'auto=' not in u:
+            u += ('&' if '?' in u else '?') + 'auto=compress&cs=tinysrgb'
+        return u + '&w=%d&h=%d&fit=crop&crop=top' % (w, h)
+    if 'thumb.wikimedia.org' in url:
+        return re.sub(r'/\d+px-', '/%dpx-' % w, url)
+    return url
 
-# ---- the human list of what is published is rebuilt from the pages, then checked
-import subprocess, sys
-subprocess.run([sys.executable, SITE + '.build/publish_list.py'])
 
-# ---- preflight: refuse to finish if the site would carry a summary that belongs to another story
-rc = subprocess.run([sys.executable, SITE + '.build/check_content.py', '--page', H]).returncode
-if rc != 0:
-    print('PREFLIGHT FAILED: fix what is listed above before uploading anything')
-    sys.exit(1)
-print('preflight passed for', H)
+def sized(url, w=1200, h=620):
+    """The variant the page asks for: cropped for Pexels, a set width for Commons."""
+    if 'images.pexels.com' in url:
+        return thumb(url, w, h)
+    if 'thumb.wikimedia.org' in url:
+        return thumb(url, w)
+    return url
+
+
+def newest_article():
+    rows = json.load(open(SITE + '.build/clips.json', encoding='utf8'))
+    return max(rows, key=lambda r: r['n'])['u']
+
+
+def section_rows(page, cls):
+    s = rd(page)
+    pat = (r'<a class="row" href="([^"]+)"><div class="ph ' + cls + r' th">'
+           r'<img src="([^"]*)" alt="([^"]*)"[^>]*><span>[^<]*</span></div>'
+           r'<div><span class="k">[^<]*</span><h3>(.*?)</h3><p>.*?</p><small>([^<]*)</small>')
+    return [{'u': m.group(1), 'img': m.group(2), 'alt': m.group(3),
+             'title': m.group(4), 'date': m.group(5)}
+            for m in re.finditer(pat, s, re.S)]
+
+
+def build_page(d, date_ar, next_row, rel_rows):
+    page = d['slug'] + '.html'
+    sec_page, sec_cls = schema.SECTIONS[d['section']]
+    sec_name = d['section']
+    title = d['title'].strip()
+    dek = d['dek'].strip()
+    summary = d['summary'].strip()
+    img = sized(d['image']['url'])
+    alt = d['alt'].strip()
+    credit = credit_line(d['image'])
+    minutes = max(1, round(len(' '.join(d['body']).split()) / 100))
+    srcs = ' — '.join('«%s»، %s — %s' % (s['name'].strip(), ar_from_iso(s['date']), SRC_TAG % s['url'])
+                      for s in d['sources'])
+    srcs = 'المصادر: ' + srcs
+
+    s = rd(newest_article())
+    assert page not in s
+
+    def rep(pat, repl, what):
+        nonlocal s
+        s2, n = re.subn(pat, repl, s, count=1, flags=re.S)
+        assert n == 1, 'template: %s not found' % what
+        s = s2
+
+    rep(r'<title>.*?</title>', lambda m: '<title>%s | موجة 7</title>' % title, 'title')
+    for pat, val, what in (
+            (r'<meta name="description" content="[^"]*">',
+             '<meta name="description" content="%s">' % dek, 'description'),
+            (r'<link rel="canonical" href="[^"]*">',
+             '<link rel="canonical" href="https://mawja7.com/%s">' % page, 'canonical'),
+            (r'<meta property="og:url" content="[^"]*">',
+             '<meta property="og:url" content="https://mawja7.com/%s">' % page, 'og:url'),
+            (r'<meta property="og:image" content="[^"]*">',
+             '<meta property="og:image" content="%s">' % img, 'og:image'),
+            (r'<meta name="twitter:image" content="[^"]*">',
+             '<meta name="twitter:image" content="%s">' % img, 'twitter:image'),
+            (r'<meta name="twitter:title" content="[^"]*">',
+             '<meta name="twitter:title" content="%s | موجة 7">' % title, 'twitter:title'),
+            (r'<meta property="og:title" content="[^"]*">',
+             '<meta property="og:title" content="%s | موجة 7">' % title, 'og:title'),
+            (r'<meta name="twitter:description" content="[^"]*">',
+             '<meta name="twitter:description" content="%s">' % dek, 'twitter:description'),
+            (r'<meta property="og:description" content="[^"]*">',
+             '<meta property="og:description" content="%s">' % dek, 'og:description')):
+        rep(pat, lambda m, v=val: v, what)
+
+    rep(r'<nav class="bc">.*?</nav>',
+        lambda m: '<nav class="bc"><a href="index.html">الرئيسية</a> &#8250; '
+                  '<a href="%s">%s</a></nav>' % (sec_page, sec_name), 'breadcrumb')
+    rep(r'<span class="chip">.*?</span>',
+        lambda m: '<span class="chip">%s</span>' % sec_name, 'chip')
+    rep(r'<h1>.*?</h1>', lambda m: '<h1>%s</h1>' % title, 'h1')
+    rep(r'<p class="sub">.*?</p>', lambda m: '<p class="sub">%s</p>' % dek, 'sub')
+    rep(r'<span>دقائق القراءة: \d+</span>',
+        lambda m: '<span>دقائق القراءة: %d</span>' % minutes, 'reading minutes')
+    rep(r'<b>نُشر:</b>\s*[^<]*', lambda m: '<b>نُشر:</b> ' + date_ar, 'date')
+    rep(r'<a class="nextb" href="[^"]*"><b>التالي:</b>[^<]*</a>',
+        lambda m: '<a class="nextb" href="%s"><b>التالي:</b> %s</a>' % (next_row['u'], next_row['title']),
+        'next link')
+    rep(r'(data-sum>.*?</button><p>).*?(</p>)',
+        lambda m: m.group(1) + summary + m.group(2), 'summary box')
+    rep(r"<ul class='keys'>.*?</ul>",
+        lambda m: "<ul class='keys'>" + ''.join('<li>%s</li>' % k for k in d['keys']) + '</ul>', 'key points')
+    fig = ('<figure class="fig"><figcaption>%s</figcaption>'
+           '<div class="ph %s big"><img src="%s" alt="%s" loading="lazy"><span>%s</span></div>%s</figure>'
+           % (credit, sec_cls, img, alt, sec_name,
+              FIGNOTE % d['fignote'] if d.get('fignote') else ''))
+    rep(r'<figure class="fig">.*?</figure>', lambda m: fig, 'figure')
+    rep(r'<div class="txt">.*?</div>',
+        lambda m: '<div class="txt">' + ''.join('<p>%s</p>' % p for p in d['body']) + '</div>', 'body')
+    rep(r'<p class="srcs" dir="auto">.*?</p>',
+        lambda m: '<p class="srcs" dir="auto">%s</p>' % srcs, 'sources line')
+    cards = ''.join(
+        '<a class="card" href="%s"><div class="ph %s "><img src="%s" alt="%s" loading="lazy">'
+        '<span>%s</span></div><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
+        % (r['u'], sec_cls, r['img'], r['alt'], sec_name, sec_name, r['title'], r['date'])
+        for r in rel_rows)
+    rep(r'(<div class="g3">).*?(</div></div></div>)', lambda m: m.group(1) + cards + m.group(2),
+        'related cards')
+    wr(page, s)
+    return page
+
+
+def write_audio(n, clip_path):
+    b = base64.b64encode(open(clip_path, 'rb').read()).decode()
+    full = 'data:audio/mpeg;base64,' + b
+    k = math.ceil(len(full) / 250000)
+    size = math.ceil(len(full) / k)
+    names = []
+    for j in range(k):
+        part = full[j * size:(j + 1) * size]
+        name = 'audio%d%s.js' % (n, '' if j == 0 else 'bcdef'[j - 1])
+        wr(name, '(window.MED7_AUDIO=window.MED7_AUDIO||[])[%d]%s"%s";'
+           % (n - 1, '=' if j == 0 else '+=', part))
+        names.append(name)
+    return names, k
+
+
+def add_clip_row(d, n, date_ar):
+    path = SITE + '.build/clips.json'
+    rows = json.load(open(path, encoding='utf8'))
+    assert not [r for r in rows if r['n'] == n], 'clip %d already has a row' % n
+    assert not [r for r in rows if r['u'] == d['slug'] + '.html'], 'that article already has a clip'
+    rows.append({'n': n, 'u': d['slug'] + '.html', 't': d['short'].strip(), 'd': date_ar,
+                 'img': thumb(d['image']['url'], 400, 207), 'imgstyle': '', 'hidden': False})
+    json.dump(rows, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+
+
+def add_home(d, n, date_ar):
+    path = SITE + '.build/home.json'
+    reg = json.load(open(path, encoding='utf8'))
+    page = d['slug'] + '.html'
+    sec_page, sec_cls = schema.SECTIONS[d['section']]
+    story = {'cls': sec_cls, 'u': page, 'au': str(n), 'img': sized(d['image']['url']),
+             'title': d['short'].strip()}
+    reg['stories'] = [story] + [x for x in reg['stories'] if x['u'] != page][:24]
+    for key, keep in (('tline', 4), ('ticker', 3)):
+        if key in reg:
+            item = {'u': page, 'date': date_ar, 'title': d['title'].strip()}
+            reg[key] = [item] + [x for x in reg[key] if x['u'] != page][:keep - 1]
+    json.dump(reg, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+
+
+def add_section_row(d):
+    path = SITE + '.build/rows.json'
+    reg = json.load(open(path, encoding='utf8'))
+    page = d['slug'] + '.html'
+    sec_page, sec_cls = schema.SECTIONS[d['section']]
+    sec = reg['sections'][sec_page]
+    assert page not in sec['order'], 'that article is already in the section order'
+    sec['order'].insert(0, page)
+    sec['groups'][0] += 1
+    reg['rows']['%s|%s' % (sec_page, page)] = {
+        'u': page, 'dek': d['dek'].strip(),
+        'img': '<img src="%s" alt="%s" loading="lazy">' % (sized(d['image']['url']), d['alt'].strip()),
+        'chip': d['section'], 'k': d['section'], 'cls': sec_cls + ' th'}
+    json.dump(reg, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+
+
+def add_index_entry(d, date_ar):
+    page = d['slug'] + '.html'
+    idx = rd('idx.js')
+    head = 'window.IDX=['
+    assert idx.startswith(head), 'idx.js does not start with the expected head'
+    assert '"u":"%s"' % page not in idx
+    entry = {'t': d['title'].strip(), 'u': page, 's': d['section'], 'd': d['dek'].strip(),
+             'dt': date_ar, 'x': ' '.join(re.sub('<[^>]+>', '', p) for p in d['body'])}
+    wr('idx.js', head + json.dumps(entry, ensure_ascii=False) + ',' + idx[len(head):])
+
+
+def add_sitemap(d, day):
+    page = d['slug'] + '.html'
+    sm = rd('sitemap.xml')
+    assert page not in sm, 'that article is already in the sitemap'
+    entry = ('<url><loc>https://mawja7.com/%s</loc><lastmod>%s</lastmod><priority>0.7</priority></url>'
+             % (page, day.isoformat()))
+    lines = sm.split('\n')
+    for i, line in enumerate(lines):
+        m = re.search(r'<loc>https://mawja7\.com/([^<]*)</loc>', line)
+        if m and m.group(1) > page:
+            lines.insert(i, entry)
+            break
+    else:
+        lines.insert(len(lines) - 1, entry)
+    wr('sitemap.xml', '\n'.join(lines))
+
+
+def main(argv):
+    if len(argv) < 2:
+        print('usage: build_article.py <data.json> [--clip /downloads/clipN.mp3]')
+        return 2
+    data_path = argv[1]
+    clip_path = argv[argv.index('--clip') + 1] if '--clip' in argv else None
+
+    d = json.load(open(data_path, encoding='utf8'))
+    errors, warnings = schema.validate(d)
+    for w in warnings:
+        print('warn:', w)
+    if errors:
+        for e in errors:
+            print('FAIL:', e)
+        print('nothing built: %d problem(s) in %s' % (len(errors), data_path))
+        return 1
+
+    day = datetime.date.today()
+    date_ar = d.get('date') or ar_date(day)
+    sec_page, sec_cls = schema.SECTIONS[d['section']]
+    rows_before = section_rows(sec_page, sec_cls)
+    assert rows_before, 'the section page has no rows to draw on'
+    next_row, rel_rows = rows_before[0], rows_before[:3]
+
+    clips = json.load(open(SITE + '.build/clips.json', encoding='utf8'))
+    top = max(r['n'] for r in clips)
+    if clip_path:
+        m = re.search(r'clip(\d+)', os.path.basename(clip_path))
+        assert m, 'the clip file name carries no number'
+        n = int(m.group(1))
+        assert n > top, 'clip %d is not newer than the newest clip (%d)' % (n, top)
+        if n != top + 1:
+            print('warn: clip %d leaves a gap after %d; the player reads parts by number, '
+                  'so the gap is harmless, but the numbers no longer run in a row' % (n, top))
+    else:
+        n = top + 1
+
+    page = build_page(d, date_ar, next_row, rel_rows)
+    print('article  ', page, '| date', date_ar, '| next', next_row['u'])
+
+    if clip_path:
+        names, k = write_audio(n, clip_path)
+        print('audio    ', ', '.join(names), '| %d part(s)' % k)
+    add_clip_row(d, n, date_ar)
+    add_home(d, n, date_ar)
+    add_section_row(d)
+    add_index_entry(d, date_ar)
+    add_sitemap(d, day)
+
+    for cmd in (['.build/gen_clips.py', 'write'], ['.build/gen_rows.py'],
+                ['.build/gen_home.py'], ['.build/publish_list.py']):
+        rc = subprocess.run([sys.executable, SITE + cmd[0]] + cmd[1:]).returncode
+        print('%-24s exit %d' % (cmd[0], rc))
+        if rc != 0:
+            print('STOPPED: %s failed' % cmd[0])
+            return 1
+
+    rc = subprocess.run([sys.executable, SITE + '.build/check_content.py', '--page', page]).returncode
+    if rc != 0:
+        print('PREFLIGHT FAILED: fix what is listed above before uploading anything')
+        return 1
+
+    # what the page and the lists actually carry, read back from the files
+    p = rd(page)
+    print('--- read back')
+    print('title               ', d['title'].strip() in p)
+    print('credit above image  ', p.index('<figcaption>') < p.index('<img'))
+    print('credit              ', credit_line(d['image']))
+    print('last body para kept ', d['body'][-1][:40] in p)
+    print('sources             ', sum(p.count(s['url']) for s in d['sources']), 'of', len(d['sources']))
+    print('reading minutes     ', re.search(r'دقائق القراءة: (\d+)', p).group(1))
+    print('stories             ', rd('index.html').count('<a class="story '), '| card au=%d' % n,
+          ('data-au="%d"' % n) in rd('index.html'))
+    print('audio rows          ', rd('audio.html').count('class="ar-row"'), '| first i',
+          re.search(r'data-i="(\d+)"', rd('audio.html')).group(1))
+    mp = json.loads(re.search(r'MED7_PARTS=(\{.*?\})', rd('index.html'), re.S).group(1))
+    print('manifest            ', len(mp), '| %d: %s' % (n, mp.get(str(n))))
+    radio = json.loads(re.search(r'window\.MED7_RADIO=(\[.*?\]);', rd('radio.js'), re.S).group(1))
+    print('radio               ', len(radio), '| first', radio[0]['n'], radio[0]['u'])
+    print('idx entries         ', rd('idx.js').count('"u":'), '| sitemap urls', rd('sitemap.xml').count('<loc>'))
+    print('preflight passed for', page)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))

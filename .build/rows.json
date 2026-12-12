@@ -49,9 +49,10 @@
   },
   "economy.html": {
    "groups": [
-    39
+    40
    ],
    "order": [
+    "eco-unbuilt-land-tax-increase-cap.html",
     "eco-investment-commission-12th-session.html",
     "eco-aok-missour-onshore-review.html",
     "eco-pelagic-fishing-pause-december.html",
@@ -1806,6 +1807,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "economy.html|eco-unbuilt-land-tax-increase-cap.html": {
+   "u": "eco-unbuilt-land-tax-increase-cap.html",
+   "dek": "دورية للفتيت تدعو الجماعات إلى دورات استثنائية قبل متم السنة، والأسعار الجديدة تبدأ في فاتح يناير 2027",
+   "img": "<img src=\"https://images.pexels.com/photos/7519198/pexels-photo-7519198.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"صورة جوية لأرض خالية مكسوة بالإسمنت وسط مساحة حضرية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+"""Validate one article data file before anything is built from it.
+
+Usage:
+    python3 .build/article_schema.py .build/articles/<slug>.json
+
+The data file is the news side's: it carries the article as plain text. This
+script says whether the build may use it, and writes nothing.
+
+A file that fails prints one line per problem and exits non-zero. The build runs
+this first and stops on any problem, so a bad file never reaches a page.
+
+The last check is the one that matters most: a title, short, dek or summary that
+is identical to a published article's stops the build. Not similar, identical.
+"""
+import json
+import os
+import re
+import sys
+import html
+
+SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
+
+# section name -> the page it belongs to, and the colour class its blocks carry
+SECTIONS = {
+    'اقتصاد': ('economy.html', 'c-economy'),
+    'مجتمع': ('society.html', 'c-society'),
+    'طنجة': ('tangier.html', 'c-tangier'),
+    'سياسة': ('politics.html', 'c-politics'),
+    'رياضة': ('sports.html', 'c-sports'),
+    'ثقافة وفن': ('culture.html', 'c-culture'),
+    'حول العالم': ('world.html', 'c-world'),
+    'فيديو': ('video.html', 'c-video'),
+}
+
+REQUIRED = ('section', 'title', 'short', 'dek', 'body', 'summary', 'keys',
+            'sources', 'image', 'slug', 'alt')
+OPTIONAL = ('fignote', 'date', 'clip', 'byline')
+
+# pages that are not articles, so they hold no article fields
+LIST_PAGES = ('index.html', 'audio.html', 'radio.html', 'search.html', 'published.html')
+
+
+def norm(s):
+    return re.sub(r'\s+', ' ', (s or '')).strip()
+
+
+def check_plain(errors, where, value):
+    if isinstance(value, str) and ('<' in value or '>' in value):
+        errors.append('%s: carries HTML markup; the data file holds plain text' % where)
+
+
+def site_text(site=SITE):
+    """Every field the identity guard compares, read from the pages and the clip list."""
+    idx = {'title': {}, 'dek': {}, 'summary': {}, 'short': {}}
+    section_pages = {p for p, _ in SECTIONS.values()}
+    for name in sorted(os.listdir(site)):
+        if not name.endswith('.html') or name in LIST_PAGES or name in section_pages:
+            continue
+        page = open(site + name, encoding='utf8').read()
+        if '<main class="wrap artw">' not in page:
+            continue
+        for field, pat in (('title', r'<h1>(.*?)</h1>'),
+                           ('dek', r'<p class="sub">(.*?)</p>'),
+                           ('summary', r'data-sum>.*?</button><p>(.*?)</p>')):
+            m = re.search(pat, page, re.S)
+            if not m:
+                continue
+            v = norm(html.unescape(re.sub(r'<[^>]+>', '', m.group(1))))
+            if v:
+                idx[field].setdefault(v, name)
+    audio = site + 'audio.html'
+    if os.path.exists(audio):
+        for m in re.finditer(r'<div class="ar-t"><a href="([^"]+)">([^<]*)</a></div>',
+                             open(audio, encoding='utf8').read()):
+            v = norm(html.unescape(m.group(2)))
+            if v:
+                idx['short'].setdefault(v, m.group(1))
+    reg = site + '.build/clips.json'
+    if os.path.exists(reg):
+        for r in json.load(open(reg, encoding='utf8')):
+            v = norm(r.get('t'))
+            if v:
+                idx['short'].setdefault(v, r.get('u', ''))
+    return idx
+
+
+def validate(data, site=SITE):
+    errors, warnings = [], []
+    if not isinstance(data, dict):
+        return ['the file is not a JSON object'], warnings
+
+    for k in data:
+        if k not in REQUIRED and k not in OPTIONAL:
+            warnings.append('%s: not part of the shape, ignored by the build' % k)
+    for k in REQUIRED:
+        if k not in data:
+            errors.append('%s: missing' % k)
+    if errors:
+        return errors, warnings
+
+    for k in ('section', 'title', 'short', 'dek', 'summary', 'slug', 'alt'):
+        v = data.get(k)
+        if not isinstance(v, str) or not norm(v):
+            errors.append('%s: empty' % k)
+        else:
+            check_plain(errors, k, v)
+    if data.get('fignote') is not None:
+        if not isinstance(data['fignote'], str) or not norm(data['fignote']):
+            errors.append('fignote: empty')
+        else:
+            check_plain(errors, 'fignote', data['fignote'])
+
+    if data.get('section') not in SECTIONS:
+        errors.append('section: %r is not one of %s' % (data.get('section'), '، '.join(SECTIONS)))
+
+    slug = data.get('slug') or ''
+    if slug and not re.match(r'^[a-z0-9]+(-[a-z0-9]+)*$', slug):
+        errors.append('slug: %r is not a lowercase hyphenated name' % slug)
+    elif slug and os.path.exists(site + slug + '.html'):
+        errors.append('slug: %s already exists; a new item needs its own name' % (slug + '.html'))
+
+    body = data.get('body')
+    if not isinstance(body, list) or not body:
+        errors.append('body: needs a list of plain paragraphs')
+    else:
+        for n, p in enumerate(body, 1):
+            if not isinstance(p, str) or not norm(p):
+                errors.append('body %d: empty paragraph' % n)
+            else:
+                check_plain(errors, 'body %d' % n, p)
+
+    keys = data.get('keys')
+    if not isinstance(keys, list) or len(keys) < 2:
+        errors.append('keys: needs at least two key points')
+    else:
+        for n, k in enumerate(keys, 1):
+            if not isinstance(k, str) or not norm(k):
+                errors.append('keys %d: empty' % n)
+            else:
+                check_plain(errors, 'keys %d' % n, k)
+
+    srcs = data.get('sources')
+    if not isinstance(srcs, list) or not srcs:
+        errors.append('sources: needs at least one source')
+    else:
+        for n, s in enumerate(srcs, 1):
+            if not isinstance(s, dict):
+                errors.append('sources %d: not an object' % n)
+                continue
+            for f in ('name', 'url', 'date'):
+                if not isinstance(s.get(f), str) or not norm(s.get(f)):
+                    errors.append('sources %d: %s missing' % (n, f))
+            if isinstance(s.get('url'), str) and not re.match(r'^https?://', s['url']):
+                errors.append('sources %d: url is not http(s)' % n)
+            if isinstance(s.get('date'), str) and not re.match(r'^\d{4}-\d{2}-\d{2}$', s['date']):
+                errors.append('sources %d: date is not YYYY-MM-DD' % n)
+
+    img = data.get('image')
+    if not isinstance(img, dict):
+        errors.append('image: not an object')
+    else:
+        for f in ('url', 'credit', 'licence'):
+            if not isinstance(img.get(f), str) or not norm(img.get(f)):
+                errors.append('image: %s missing' % f)
+        if isinstance(img.get('url'), str) and not re.match(r'^https?://', img['url']):
+            errors.append('image: url is not http(s)')
+
+    if data.get('date') is not None and not isinstance(data['date'], str):
+        errors.append('date: the override is text, as in 12 دجنبر 2026')
+
+    if not errors:
+        idx = site_text(site)
+        for field in ('title', 'short', 'dek', 'summary'):
+            v = norm(data.get(field))
+            if v and v in idx[field]:
+                errors.append('%s: identical to %s, which is already published' % (field, idx[field][v]))
+
+    return errors, warnings
+
+
+def main(argv):
+    if len(argv) < 2:
+        print('usage: article_schema.py <data.json>')
+        return 2
+    try:
+        data = json.load(open(argv[1], encoding='utf8'))
+    except Exception as e:
+        print('FAIL: cannot read %s: %s' % (argv[1], e))
+        return 1
+    errors, warnings = validate(data)
+    for w in warnings:
+        print('warn:', w)
+    for e in errors:
+        print('FAIL:', e)
+    if errors:
+        print('%d problem(s): nothing built' % len(errors))
+        return 1
+    print('ok: %s (%s, %d paragraphs, %d keys, %d sources)'
+          % (data['slug'], data['section'], len(data['body']), len(data['keys']), len(data['sources'])))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))
