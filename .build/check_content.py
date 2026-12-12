@@ -87,6 +87,14 @@ def check_articles(problems, warnings, page):
                 problems.append(f'articles: {label} shared by {", ".join(who)}')
 
 
+def check_rows_registry(problems):
+    import subprocess
+    r = subprocess.run([sys.executable, '.build/gen_rows.py', '--check'], capture_output=True, text=True)
+    if r.returncode != 0:
+        first = (r.stdout.strip().splitlines() or ['rows differ from .build/rows.json'])[0]
+        problems.append('rows: ' + first)
+
+
 def check_lists(problems):
     import subprocess
     r = subprocess.run([sys.executable, '.build/publish_list.py', '--check'], capture_output=True, text=True)
@@ -104,6 +112,7 @@ def main():
     problems, warnings = [], []
     check_rows(problems)
     check_articles(problems, warnings, page)
+    check_rows_registry(problems)
     check_lists(problems)
     if warnings:
         print(f'{len(warnings)} older page(s) short of the shape rules, not blocking:')

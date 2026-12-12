@@ -183,6 +183,18 @@ R2=json.loads(re.search(r'window\.MED7_RADIO=(\[.*?\]);',rd('radio.js'),re.S).gr
 print('radio',len(R2),'first',R2[0]['n'],R2[0]['u'][:40])
 print('idx',rd('idx.js').count('"u":'),'| sitemap',rd('sitemap.xml').count('<loc>'))
 
+# ---- register the new row, then let the generator write the row list
+import json as _json, subprocess
+_reg = _json.load(open(SITE + '.build/rows.json', encoding='utf8'))
+_sec = 'economy.html'
+_key = '%s|%s' % (_sec, H)
+_reg['sections'][_sec]['order'].insert(0, H)
+_reg['sections'][_sec]['groups'][0] += 1
+_reg['rows'][_key] = {'u': H, 'dek': DESC, 'img': '<img src="%s" alt="%s" loading="lazy">' % (IMG, ALT),
+                      'chip': 'اقتصاد', 'k': 'اقتصاد', 'cls': 'c-economy th'}
+_json.dump(_reg, open(SITE + '.build/rows.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+subprocess.run([sys.executable, SITE + '.build/gen_rows.py'])
+
 # ---- the human list of what is published is rebuilt from the pages, then checked
 import subprocess, sys
 subprocess.run([sys.executable, SITE + '.build/publish_list.py'])
