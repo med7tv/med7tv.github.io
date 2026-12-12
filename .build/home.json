@@ -549,6 +549,11 @@
  ],
  "tline": [
   {
+   "u": "sport-lekjaa-fourth-term-frmf.html",
+   "date": "12 دجنبر 2026",
+   "title": "لقجع يجدد الثقة رئيسا لجامعة الكرة لولاية رابعة"
+  },
+  {
    "u": "eco-unbuilt-land-tax-increase-cap.html",
    "date": "12 دجنبر 2026",
    "title": "الداخلية تسقّف زيادات الرسم على الأراضي غير المبنية في 20 في المائة"
@@ -562,15 +567,15 @@
    "u": "eco-investment-commission-12th-session.html",
    "date": "12 دجنبر 2026",
    "title": "اللجنة الوطنية للاستثمارات تصادق على ثمانية مشاريع بقيمة تناهز 24,5 مليار درهم"
-  },
-  {
-   "u": "tech-youtube-likeness-detection-all-users.html",
-   "date": "12 دجنبر 2026",
-   "title": "يوتيوب يوسع كشف تشابه الوجه ليشمل كل المستخدمين داخل التطبيق"
   }
  ],
  "ticker": [
   {
+   "u": "sport-lekjaa-fourth-term-frmf.html",
+   "date": "12 دجنبر 2026",
+   "title": "لقجع يجدد الثقة رئيسا لجامعة الكرة لولاية رابعة"
+  },
+  {
    "u": "eco-unbuilt-land-tax-increase-cap.html",
    "date": "12 دجنبر 2026",
    "title": "الداخلية تسقّف زيادات الرسم على الأراضي غير المبنية في 20 في المائة"
@@ -579,14 +584,16 @@
    "u": "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
    "date": "12 دجنبر 2026",
    "title": "حديقة عين السبع الحيوانية تعلن أول فقس لببغاء المكاو الأزرق في المغرب"
-  },
-  {
-   "u": "eco-investment-commission-12th-session.html",
-   "date": "12 دجنبر 2026",
-   "title": "اللجنة الوطنية للاستثمارات تصادق على ثمانية مشاريع بقيمة تناهز 24,5 مليار درهم"
   }
  ],
  "stories": [
+  {
+   "cls": "c-sports",
+   "u": "sport-lekjaa-fourth-term-frmf.html",
+   "au": "154",
+   "img": "https://images.pexels.com/photos/21327105/pexels-photo-21327105.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "ولاية رابعة للقجع على رأس جامعة الكرة"
+  },
   {
    "cls": "c-economy",
    "u": "eco-unbuilt-land-tax-increase-cap.html",
@@ -754,13 +761,6 @@
    "au": "129",
    "img": "https://images.pexels.com/photos/21327105/pexels-photo-21327105.jpeg?auto=compress&cs=tinysrgb&w=800",
    "title": "كأس إفريقيا 2027: ثلاثة حفلات افتتاح في كينيا وتنزانيا وأوغندا"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-dental-education-symposium-casablanca.html",
-   "au": "128",
-   "img": "https://images.pexels.com/photos/7108399/pexels-photo-7108399.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "طب الأسنان: 32 دولة بالدار البيضاء لصياغة معايير التكوين"
   }
  ],
  "hero": {

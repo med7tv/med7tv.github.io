@@ -96,10 +96,11 @@
   },
   "sports.html": {
    "groups": [
-    3,
+    4,
     15
    ],
    "order": [
+    "sport-lekjaa-fourth-term-frmf.html",
     "sport-womens-world-cup-2027-draw-morocco.html",
     "sport-futsal-fifa-ranking-fifth.html",
     "sport-regragui-rennes-coach.html",
@@ -1815,6 +1816,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "sports.html|sport-lekjaa-fourth-term-frmf.html": {
+   "u": "sport-lekjaa-fourth-term-frmf.html",
+   "dek": "الجمع العام الانتخابي بالمعمورة صادق عليه كمرشح وحيد، وأقر المكتب المديري الجديد",
+   "img": "<img src=\"https://images.pexels.com/photos/21327105/pexels-photo-21327105.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"خطوط بيضاء على عشب أخضر لملعب كرة قدم\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }
