@@ -1,0 +1,38 @@
+# Build tooling for mawja7.com
+
+Nothing in this folder is published: GitHub Pages skips files and folders whose
+names begin with a dot or an underscore. Verified by fetching
+https://mawja7.com/.build/clips.json after the first commit.
+
+The repository is the only place that matters. A workspace can be wiped between
+runs; anything not committed here is temporary.
+
+## What is here
+
+- `clips.json` — one row per audio clip: number, article, title, date,
+  thumbnail, hidden flag. The audio files on disk decide what exists; this file
+  says what we know about each one.
+- `gen_clips.py` — writes the clip manifest into index.html, audio.html and
+  radio.html, the audio page rows, and the radio list, all from `clips.json`.
+  It stops the build if a clip file has no row or a row has no file, and if the
+  three manifest copies disagree. `check` reports, `write` applies.
+- `build_article.py` — builds an article page and its placements (homepage card,
+  ticker, section row, audio row, search index, sitemap) from the newest article
+  page as a template.
+- `chunk_upload.py` — cuts files into chunks the browser can carry to the
+  GitHub upload page.
+- `version_sweep.py` — keeps `style.css?v=` and `app.js?v=` the same on every
+  page, and fails loudly when pages disagree.
+
+## Rules that have cost us something
+
+1. One source per list. Two copies of the same data drift, and the drift shows
+   up as a user-visible symptom, not as an error.
+2. Never trust a local checkout over the deployed site. Uploads go through the
+   web interface, so the repository can be behind what readers see.
+3. Commons images: take the thumbnail path from Special:FilePath, never a
+   guessed hash path.
+4. Verify on the live site at 360 before saying anything is done: the page
+   renders, the audio plays, the counts match.
+5. Publication date is the day the item goes live, in the article, the
+   listings, the ticker, the search index and the sitemap.
