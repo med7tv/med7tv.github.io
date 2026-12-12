@@ -87,6 +87,13 @@ def check_articles(problems, warnings, page):
                 problems.append(f'articles: {label} shared by {", ".join(who)}')
 
 
+def check_lists(problems):
+    import subprocess
+    r = subprocess.run([sys.executable, '.build/publish_list.py', '--check'], capture_output=True, text=True)
+    if r.returncode != 0:
+        problems.append('lists: ' + (r.stdout.strip().splitlines()[0] if r.stdout.strip() else 'published list and sitemap disagree'))
+
+
 def main():
     page = None
     if '--page' in sys.argv:
@@ -97,6 +104,7 @@ def main():
     problems, warnings = [], []
     check_rows(problems)
     check_articles(problems, warnings, page)
+    check_lists(problems)
     if warnings:
         print(f'{len(warnings)} older page(s) short of the shape rules, not blocking:')
         for w in warnings[:12]:

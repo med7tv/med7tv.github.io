@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""One human-readable list of everything published, and a check that it agrees with the sitemap.
+
+Usage:
+    python3 .build/publish_list.py          # rebuild published.html from the article pages
+    python3 .build/publish_list.py --check  # report disagreements with sitemap.xml, change nothing
+
+The truth is the article pages themselves: every page matching the article pattern is a
+published story, and its date, section, title and clip number are read from that page (the
+clip number from .build/clips.json). Both published.html and sitemap.xml are meant to
+describe that same set, so a page in one and not the other is a defect.
+"""
+import re, os, sys, json, glob
+
+ART = re.compile(r'^(tan|pol|eco|sport|cul|world|health|soc|tech|live)-')
+MONTHS = {'يناير': 1, 'فبراير': 2, 'مارس': 3, 'أبريل': 4, 'ماي': 5, 'يونيو': 6, 'يوليوز': 7,
+          'غشت': 8, 'شتنبر': 9, 'أكتوبر': 10, 'نونبر': 11, 'دجنبر': 12}
+
+
+def adate(s):
+    m = re.search(r'(\d{1,2})\s+(\S+)\s+(\d{4})', s)
+    return (int(m.group(3)), MONTHS.get(m.group(2), 0), int(m.group(1))) if m else (0, 0, 0)
+
+
+def articles():
+    out = []
+    for f in sorted(glob.glob('*.html')):
+        if not ART.match(f):
+            continue
+        s = open(f, encoding='utf8').read()
+        d = re.search(r'<b>نُشر:</b> ([^<]*)</div>', s)
+        t = re.search(r'<h1>(.*?)</h1>', s, re.S)
+        c = re.search(r'<span class="chip">([^<]*)</span>', s)
+        out.append({'u': f, 'date': d.group(1).strip() if d else '', 'dt': adate(d.group(1)) if d else (0, 0, 0),
+                    't': re.sub(r'<[^>]+>', '', t.group(1)).strip() if t else f,
+                    's': c.group(1).strip() if c else ''})
+    out.sort(key=lambda a: (tuple(-x for x in a['dt']), a['u']))
+    return out
+
+
+def clips():
+    if not os.path.exists('.build/clips.json'):
+        return {}
+    return {r['u']: r['n'] for r in json.load(open('.build/clips.json', encoding='utf8'))}
+
+
+def sitemap_urls():
+    s = open('sitemap.xml', encoding='utf8').read()
+    return set(re.findall(r'<loc>https://mawja7\.com/([^<]+)</loc>', s))
+
+
+def build():
+    arts, cl = articles(), clips()
+    rows = []
+    for a in arts:
+        n = cl.get(a['u'])
+        rows.append(
+            '<div class="pubrow"><small>%s</small><span class="k">%s</span>'
+            '<a href="%s">%s</a>%s</div>' % (
+                a['date'], a['s'], a['u'], a['t'],
+                '<span class="pcl">مقطع %d</span>' % n if n else ''))
+    tpl = open('about.html', encoding='utf8').read()
+    head = ('<style>.pubrow{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;'
+            'padding:9px 0;border-bottom:1px solid #0001}.pubrow small{color:#666;min-width:104px}'
+            '.pubrow a{flex:1;min-width:200px;font-weight:600}.pcl{color:#666;font-size:12px}</style>')
+    body = ('<main class="wrap"><h1 class="sh">ما نُشر</h1><div class="txt abt">'
+            '<p>كل مادة نشرت على الموقع، من الأحدث إلى الأقدم: التاريخ، القسم، العنوان، ورقم المقطع الصوتي إن وُجد. '
+            'عدد المواد: %d.</p>%s%s</div></main>') % (len(arts), ''.join(rows), head)
+    s = re.sub(r'<main class="wrap">.*?</main>', body, tpl, flags=re.S)
+    s = s.replace('<title>عن موجة 7</title>', '<title>ما نُشر | موجة 7</title>')
+    s = s.replace('<meta name="description" content="عن موجة 7">',
+                  '<meta name="description" content="كل ما نشر على موجة 7، بالتاريخ والقسم ورقم المقطع الصوتي">')
+    s = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="https://mawja7.com/published.html">', s)
+    open('published.html', 'w', encoding='utf8').write(s)
+    print('published.html written:', len(arts), 'articles')
+
+
+def check():
+    arts = {a['u'] for a in articles()}
+    sm = sitemap_urls()
+    missing_in_sitemap = sorted(arts - sm)
+    missing_on_site = sorted(u for u in sm - arts if ART.match(u))
+    other = sorted(u for u in sm - arts if not ART.match(u))
+    if missing_in_sitemap:
+        print('FAIL published but not in sitemap:', missing_in_sitemap[:8])
+    if missing_on_site:
+        print('FAIL in sitemap but no page:', missing_on_site[:8])
+    if missing_in_sitemap or missing_on_site:
+        print('the article pages are the truth; sitemap.xml has drifted')
+        return 1
+    print('sitemap agrees with the %d article pages (%d other URLs listed)' % (len(arts), len(other)))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(check() if '--check' in sys.argv else (build() or 0))
