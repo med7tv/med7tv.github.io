@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    23
+    24
    ],
    "order": [
+    "tan-bus-depot-centre-tender.html",
     "tan-concrete-trucks-controls.html",
     "tan-ksar-el-kebir-library-idris-dahhak.html",
     "tan-club-med-yasmina-renovation-cabo-negro.html",
@@ -1896,6 +1897,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "tangier.html|tan-bus-depot-centre-tender.html": {
+   "u": "tan-bus-depot-centre-tender.html",
+   "dek": "«طنجة موبيليتي» تفتح الأظرفة يوم 31 دجنبر، والمشروع يشمل ورشة للصيانة ومحطة للغسل وحفرتين تقنيتين لحافلات من 12 مترا",
+   "img": "<img src=\"https://images.pexels.com/photos/33814734/pexels-photo-33814734.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"ورشة ميكانيكية مجهزة برافعات لصيانة المركبات، صورة توضيحية وليست لموقع المشروع بطنجة\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }

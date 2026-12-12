@@ -549,6 +549,11 @@
  ],
  "tline": [
   {
+   "u": "tan-bus-depot-centre-tender.html",
+   "date": "12 دجنبر 2026",
+   "title": "طنجة: طلب عروض لبناء مركز لإيواء الحافلات بـ27,36 مليون درهم"
+  },
+  {
    "u": "soc-ifrane-snow-clearance-plan.html",
    "date": "12 دجنبر 2026",
    "title": "إفران تعبّئ 17 آلية لإزالة الثلوج عن 10 محاور طرقية"
@@ -562,15 +567,15 @@
    "u": "world-serbia-prva-iskra-explosions.html",
    "date": "12 دجنبر 2026",
    "title": "انفجارات في مصنع للمتفجرات قرب بلغراد: 11 قتيلا وأكثر من 1600 جريح"
-  },
-  {
-   "u": "soc-education-council-decade-report.html",
-   "date": "12 دجنبر 2026",
-   "title": "المجلس الأعلى للتربية: تقدّم في المناهج وتعثّر في ترجمتها داخل الفصول"
   }
  ],
  "ticker": [
   {
+   "u": "tan-bus-depot-centre-tender.html",
+   "date": "12 دجنبر 2026",
+   "title": "طنجة: طلب عروض لبناء مركز لإيواء الحافلات بـ27,36 مليون درهم"
+  },
+  {
    "u": "soc-ifrane-snow-clearance-plan.html",
    "date": "12 دجنبر 2026",
    "title": "إفران تعبّئ 17 آلية لإزالة الثلوج عن 10 محاور طرقية"
@@ -579,14 +584,16 @@
    "u": "sport-khbabez-glory-title-arnhem.html",
    "date": "12 دجنبر 2026",
    "title": "خبابز يستعيد لقب «غلوري» للوزن نصف الثقيل بقرار منقسم على توشاسي"
-  },
-  {
-   "u": "world-serbia-prva-iskra-explosions.html",
-   "date": "12 دجنبر 2026",
-   "title": "انفجارات في مصنع للمتفجرات قرب بلغراد: 11 قتيلا وأكثر من 1600 جريح"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tangier",
+   "u": "tan-bus-depot-centre-tender.html",
+   "au": "0",
+   "img": "https://images.pexels.com/photos/33814734/pexels-photo-33814734.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "طنجة: مركز لإيواء الحافلات بـ27,36 مليون درهم في طور طلب العروض"
+  },
   {
    "cls": "c-society",
    "u": "soc-ifrane-snow-clearance-plan.html",
@@ -754,13 +761,6 @@
    "au": "138",
    "img": "https://images.pexels.com/photos/29452636/pexels-photo-29452636.jpeg?auto=compress&cs=tinysrgb&w=800",
    "title": "الكوكب المراكشي يعتلي الصدارة مؤقتا بفوزه على المغرب التطواني"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-narsa-plates-deadline-2026.html",
-   "au": "137",
-   "img": "https://images.pexels.com/photos/34037528/pexels-photo-34037528.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "نارسا: 31 دجنبر آخر أجل لتغيير لوحات فئة من المركبات"
   }
  ],
  "hero": {
