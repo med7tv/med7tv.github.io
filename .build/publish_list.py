@@ -28,7 +28,7 @@ def articles():
         if not ART.match(f):
             continue
         s = open(f, encoding='utf8').read()
-        d = re.search(r'<b>نُشر:</b> ([^<]*)</div>', s)
+        d = re.search(r'<b>نُشر:</b>\s*([^<·]*)', s)
         t = re.search(r'<h1>(.*?)</h1>', s, re.S)
         c = re.search(r'<span class="chip">([^<]*)</span>', s)
         out.append({'u': f, 'date': d.group(1).strip() if d else '', 'dt': adate(d.group(1)) if d else (0, 0, 0),
