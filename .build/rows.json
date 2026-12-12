@@ -1865,7 +1865,7 @@
   "society.html|soc-education-council-decade-report.html": {
    "u": "soc-education-council-decade-report.html",
    "dek": "تقرير صدر في نونبر الماضي يرصد تحسّن التمدرس والتعليم الأولي، ويبرز تراجع استمرارية تمدرس الأطفال في وضعية إعاقة",
-   "img": "<img src=\"https://images.pexels.com/photos/19064004/pexels-photo-19064004.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"قسم دراسي فارغ بمقاعد وطاولات بيضاء\" loading=\"lazy\">",
+   "img": "<img src=\"https://images.pexels.com/photos/19064004/pexels-photo-19064004.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=bottom\" alt=\"قسم دراسي فارغ بمقاعد وطاولات بيضاء\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
