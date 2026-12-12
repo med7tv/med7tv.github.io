@@ -45,6 +45,9 @@ Anything a reader needs explaining (that the photograph shows the species and no
 the story, for instance) goes under the image in a fignote paragraph, not into the credit line.
 
 Platform and licence names stay in Latin, exactly as written: «Pexels»، «Pexels License»،
-«CC BY-SA 4.0»، «Wikimedia Commons». Only the Arabic words around them are Arabic («تصوير:»،
-«رخصة»). A reader may want to look the licence up, and a transliterated name cannot be searched
-for, so the validator refuses a credit or licence with no Latin letters in it.
+«CC BY-SA 4.0»، «Wikimedia Commons»، «Flickr». Only the Arabic words around them are Arabic
+(«تصوير:»، «رخصة»). A reader may want to look the licence up, and a transliterated name cannot be
+searched for, so the validator refuses a credit or licence with no Latin letters in it.
+
+«رخصة» is dropped when the licence name already carries the word: «تصوير: Ollie Craig، Pexels،
+Pexels License», but «رخصة CC BY-SA 4.0».
