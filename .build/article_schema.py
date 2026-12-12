@@ -165,6 +165,11 @@ def validate(data, site=SITE):
                 errors.append('image: %s missing' % f)
         if isinstance(img.get('url'), str) and not re.match(r'^https?://', img['url']):
             errors.append('image: url is not http(s)')
+        for f in ('credit', 'licence'):
+            v = img.get(f)
+            if isinstance(v, str) and norm(v) and not re.search(r'[A-Za-z]', v):
+                errors.append('image: %s keeps the platform and licence names in Latin, '
+                              'exactly as they are written; %r cannot be looked up' % (f, v))
 
     if data.get('date') is not None and not isinstance(data['date'], str):
         errors.append('date: the override is text, as in 12 دجنبر 2026')

@@ -32,8 +32,6 @@ wr = lambda f, s: open(SITE + f, 'w', encoding='utf8').write(s)
 
 MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز',
           'غشت', 'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
-SOURCE_AR = {'pexels': 'بيكسلز', 'wikimedia commons': 'ويكيميديا كومنز'}
-LICENCE_AR = {'pexels license': 'بيكسلز', 'pexels': 'بيكسلز'}
 SRC_TAG = '<span style="word-break:break-all;overflow-wrap:anywhere">%s</span>'
 FIGNOTE = '<p class="fignote" style="font-size:13px;color:#666;padding:6px 0 0">%s</p>'
 
@@ -48,15 +46,18 @@ def ar_from_iso(s):
 
 
 def credit_line(img):
-    """تصوير: <photographer>، <source>، رخصة <licence> — short, above the image."""
+    """تصوير: <photographer>، <source>، رخصة <licence> — short, above the image.
+
+    Platform and licence names stay in Latin exactly as the data file writes them.
+    A reader may want to look one up, and a transliterated name cannot be searched,
+    so nothing here translates them.
+    """
     raw = img['credit'].strip()
     name, src = (raw.rsplit('/', 1) + [''])[:2] if '/' in raw else (raw, '')
-    name, src = name.strip(), src.strip()
-    parts = ['تصوير: ' + name]
-    if src:
-        parts.append(SOURCE_AR.get(src.lower(), src))
-    lic = img['licence'].strip()
-    parts.append('رخصة ' + LICENCE_AR.get(lic.lower(), lic))
+    parts = ['تصوير: ' + name.strip()]
+    if src.strip():
+        parts.append(src.strip())
+    parts.append('رخصة ' + img['licence'].strip())
     return '، '.join(parts)
 
 

@@ -43,3 +43,8 @@ Above the image, the credit and nothing else: «تصوير: <photographer>، <so
 The alt attribute carries the description of the picture and is never repeated as visible text.
 Anything a reader needs explaining (that the photograph shows the species and not the animal in
 the story, for instance) goes under the image in a fignote paragraph, not into the credit line.
+
+Platform and licence names stay in Latin, exactly as written: «Pexels»، «Pexels License»،
+«CC BY-SA 4.0»، «Wikimedia Commons». Only the Arabic words around them are Arabic («تصوير:»،
+«رخصة»). A reader may want to look the licence up, and a transliterated name cannot be searched
+for, so the validator refuses a credit or licence with no Latin letters in it.
