@@ -549,6 +549,11 @@
  ],
  "tline": [
   {
+   "u": "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
+   "date": "12 دجنبر 2026",
+   "title": "حديقة عين السبع الحيوانية تعلن أول فقس لببغاء المكاو الأزرق في المغرب"
+  },
+  {
    "u": "eco-investment-commission-12th-session.html",
    "date": "12 دجنبر 2026",
    "title": "اللجنة الوطنية للاستثمارات تصادق على ثمانية مشاريع بقيمة تناهز 24,5 مليار درهم"
@@ -562,15 +567,15 @@
    "u": "eco-morocco-guest-of-honour-mali-investment-forum.html",
    "date": "12 دجنبر 2026",
    "title": "المغرب ضيف شرف المنتدى الدولي للاستثمار في مالي"
-  },
-  {
-   "u": "soc-education-social-dialogue-500-dh.html",
-   "date": "12 دجنبر 2026",
-   "title": "التعليم: زيادة وتعويض بـ500 درهم شهريا لفئات من الأطر ابتداء من يناير"
   }
  ],
  "ticker": [
   {
+   "u": "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
+   "date": "12 دجنبر 2026",
+   "title": "حديقة عين السبع الحيوانية تعلن أول فقس لببغاء المكاو الأزرق في المغرب"
+  },
+  {
    "u": "eco-investment-commission-12th-session.html",
    "date": "12 دجنبر 2026",
    "title": "اللجنة الوطنية للاستثمارات تصادق على ثمانية مشاريع بقيمة تناهز 24,5 مليار درهم"
@@ -579,14 +584,16 @@
    "u": "tech-youtube-likeness-detection-all-users.html",
    "date": "12 دجنبر 2026",
    "title": "يوتيوب يوسع كشف تشابه الوجه ليشمل كل المستخدمين داخل التطبيق"
-  },
-  {
-   "u": "eco-morocco-guest-of-honour-mali-investment-forum.html",
-   "date": "12 دجنبر 2026",
-   "title": "المغرب ضيف شرف المنتدى الدولي للاستثمار في مالي"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
+   "au": "151",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/017_Hyacinth_macaw_flying_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-017_Hyacinth_macaw_flying_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+   "title": "حديقة عين السبع الحيوانية تعلن أول فقس لببغاء المكاو الأزرق في المغرب"
+  },
   {
    "cls": "c-economy",
    "u": "eco-investment-commission-12th-session.html",
@@ -754,13 +761,6 @@
    "au": "127",
    "img": "https://images.pexels.com/photos/5506053/pexels-photo-5506053.jpeg?auto=compress&cs=tinysrgb&w=800",
    "title": "«كامبوس» الهيئة المغربية لسوق الرساميل تعرّف الطلبة بالبورصة والمهن المالية"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-preschool-fmps-bilan-2026.html",
-   "au": "126",
-   "img": "https://images.pexels.com/photos/6692955/pexels-photo-6692955.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "المؤسسة المغربية للتعليم الأولي تعرض حصيلة 2022-2026 وتخطط لإدماج الذكاء الاصطناعي"
   }
  ],
  "hero": {

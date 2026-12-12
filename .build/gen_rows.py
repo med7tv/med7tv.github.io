@@ -75,12 +75,17 @@ def main():
                 groups.append(cur)
                 cur = [b]
         groups.append(cur)
-        if [len(g) for g in groups] != spec['groups']:
-            problems.append(f'{page}: page has {[len(g) for g in groups]} rows per block, registry says {spec["groups"]}')
-            continue
+        page_groups = [len(g) for g in groups]
+        if page_groups != spec['groups']:
+            if CHECK:
+                problems.append(f'{page}: page has {page_groups} rows per block, registry says {spec["groups"]}')
+                continue
+            if len(page_groups) != len(spec['groups']):
+                problems.append(f'{page}: page has {len(page_groups)} blocks, registry says {len(spec["groups"])}')
+                continue
+        sizes = [len(g) for g in groups] if CHECK else spec['groups']
         segs, pos = [], 0
-        for g in groups:
-            n = len(g)
+        for n in sizes:
             segs.append(''.join(blocks[pos:pos + n]))
             pos += n
         out = s

@@ -185,10 +185,11 @@
   },
   "society.html": {
    "groups": [
-    1,
+    2,
     27
    ],
    "order": [
+    "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
     "soc-narsa-plates-deadline-2026.html",
     "soc-preschool-fmps-bilan-2026.html",
     "soc-housing-new-family-patterns-benmoussa.html",
@@ -1797,6 +1798,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "society.html|soc-ain-sebaa-hyacinth-macaw-first-hatching.html": {
+   "u": "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
+   "dek": "الفرخ أُطلق عليه اسم «ريو»، والحديقة تولت حضانة البيضة اصطناعيا وتربيته يوميا",
+   "img": "<img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/017_Hyacinth_macaw_flying_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-017_Hyacinth_macaw_flying_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg\" alt=\"ببغاء مكاو أزرق بجناحين مفتوحتين يحلق بين أغصان شجرية خضراء\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
