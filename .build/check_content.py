@@ -147,6 +147,24 @@ def check_lists(problems):
         problems.append('lists: ' + (r.stdout.strip().splitlines()[0] if r.stdout.strip() else 'published list and sitemap disagree'))
 
 
+def check_logo_label(problems):
+    """Every logo link must name itself for a screen reader.
+
+    The wordmark is a CSS background, so the link's only accessible name is its
+    text, which is the template leftover "Med7". aria-label «موجة 7» replaces it.
+    """
+    bad = []
+    for f in sorted(glob.glob('*.html')):
+        s = open(f, encoding='utf8').read()
+        for m in re.finditer(r'<a class="logo"[^>]*>', s):
+            if 'aria-label="موجة 7"' not in m.group(0):
+                bad.append(f)
+                break
+    if bad:
+        problems.append(f'logo: {len(bad)} page(s) with a logo link that has no aria-label, '
+                        f'e.g. {", ".join(bad[:3])}')
+
+
 def main():
     page = None
     if '--page' in sys.argv:
@@ -159,6 +177,7 @@ def main():
     check_articles(problems, warnings, page)
     check_images(problems, warnings, page)
     check_rows_registry(problems)
+    check_logo_label(problems)
     check_home(problems)
     check_picks(problems)
     check_lists(problems)
