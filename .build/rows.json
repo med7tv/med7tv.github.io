@@ -124,10 +124,11 @@
   },
   "culture.html": {
    "groups": [
-    1,
+    2,
     19
    ],
    "order": [
+    "cul-taghmaoui-mummy-4-casting.html",
     "cul-casa-fashion-show-unforgettable-may-2027.html",
     "culture-tanger-performing-arts-festival-22.html",
     "culture-prix-versailles-stade-rabat-2026.html",
@@ -1833,6 +1834,14 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "culture.html|cul-taghmaoui-mummy-4-casting.html": {
+   "u": "cul-taghmaoui-mummy-4-casting.html",
+   "dek": "الممثل المغربي قال إنه بلغ المرحلة النهائية في الاختيار قبل أن يقع على ممثل تركي، وتحدث عن مسلسل سعودي مصري بإشراف مخرج أمريكي",
+   "img": "<img src=\"https://images.pexels.com/photos/34084909/pexels-photo-34084909.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"بكرة فيلم سينمائي قديمة تحت ضوء دافئ\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }

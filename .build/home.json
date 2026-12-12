@@ -549,6 +549,11 @@
  ],
  "tline": [
   {
+   "u": "cul-taghmaoui-mummy-4-casting.html",
+   "date": "12 دجنبر 2026",
+   "title": "سعيد التغماوي يكشف كواليس إقصائه من «المومياء 4»"
+  },
+  {
    "u": "pol-king-congratulates-eisenkot-alquds.html",
    "date": "12 دجنبر 2026",
    "title": "الملك يهنئ آيزنكوت ويدعو إلى وقف الإجراءات التي تغير تركيبة القدس الشرقية"
@@ -562,15 +567,15 @@
    "u": "eco-unbuilt-land-tax-increase-cap.html",
    "date": "12 دجنبر 2026",
    "title": "الداخلية تسقّف زيادات الرسم على الأراضي غير المبنية في 20 في المائة"
-  },
-  {
-   "u": "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
-   "date": "12 دجنبر 2026",
-   "title": "حديقة عين السبع الحيوانية تعلن أول فقس لببغاء المكاو الأزرق في المغرب"
   }
  ],
  "ticker": [
   {
+   "u": "cul-taghmaoui-mummy-4-casting.html",
+   "date": "12 دجنبر 2026",
+   "title": "سعيد التغماوي يكشف كواليس إقصائه من «المومياء 4»"
+  },
+  {
    "u": "pol-king-congratulates-eisenkot-alquds.html",
    "date": "12 دجنبر 2026",
    "title": "الملك يهنئ آيزنكوت ويدعو إلى وقف الإجراءات التي تغير تركيبة القدس الشرقية"
@@ -579,14 +584,16 @@
    "u": "sport-lekjaa-fourth-term-frmf.html",
    "date": "12 دجنبر 2026",
    "title": "لقجع يجدد الثقة رئيسا لجامعة الكرة لولاية رابعة"
-  },
-  {
-   "u": "eco-unbuilt-land-tax-increase-cap.html",
-   "date": "12 دجنبر 2026",
-   "title": "الداخلية تسقّف زيادات الرسم على الأراضي غير المبنية في 20 في المائة"
   }
  ],
  "stories": [
+  {
+   "cls": "c-culture",
+   "u": "cul-taghmaoui-mummy-4-casting.html",
+   "au": "156",
+   "img": "https://images.pexels.com/photos/34084909/pexels-photo-34084909.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "التغماوي يكشف كواليس إقصائه من «المومياء 4»"
+  },
   {
    "cls": "c-politics",
    "u": "pol-king-congratulates-eisenkot-alquds.html",
@@ -754,13 +761,6 @@
    "au": "131",
    "img": "https://images.pexels.com/photos/10407689/pexels-photo-10407689.jpeg?auto=compress&cs=tinysrgb&w=800",
    "title": "وكالة الطاقة الدولية تتوقع فائضا نفطيا في 2027"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-ksar-el-kebir-library-idris-dahhak.html",
-   "au": "130",
-   "img": "https://images.pexels.com/photos/9712393/pexels-photo-9712393.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "القصر الكبير: تدشين مكتبة «إدريس الضحاك» ودرس افتتاحي حول الماء والبيئة"
   }
  ],
  "hero": {
