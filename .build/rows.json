@@ -2,7 +2,7 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    27
+    26
    ],
    "order": [
     "tangier-school-land-shortage-academy.html",
@@ -23,8 +23,8 @@
     "tan-train-tangier.html",
     "health-caravan-fahs-anjra.html",
     "sport-irt-fus-draw.html",
-    "tan-awrash-qurb.html",
     "eco-boujmil-wind-farm.html",
+    "tan-awrash-qurb.html",
     "tan-art-60years.html",
     "tan-irt-assembly.html",
     "soc-weather.html",
@@ -32,11 +32,12 @@
     "tan-film-festival.html",
     "tan-transport-2030.html",
     "sport-botola-r8.html"
-   ]
+   ],
+   "lead": 1
   },
   "politics.html": {
    "groups": [
-    12
+    11
    ],
    "order": [
     "pol-omdh-youth-parliament-2026.html",
@@ -48,14 +49,15 @@
     "pol-finance-final-vote.html",
     "pol-finance-second-reading.html",
     "pol-minurso.html",
-    "pol-budget-2027.html",
+    "pol-gaza-force.html",
     "pol-pensions-bill.html",
-    "pol-gaza-force.html"
-   ]
+    "pol-budget-2027.html"
+   ],
+   "lead": 1
   },
   "economy.html": {
    "groups": [
-    42
+    41
    ],
    "order": [
     "eco-morocco-inspectors-marpol-annex-vi.html",
@@ -100,11 +102,12 @@
     "eco-growth-2027.html",
     "eco-ocp.html",
     "eco-tourism.html"
-   ]
+   ],
+   "lead": 1
   },
   "sports.html": {
    "groups": [
-    7,
+    6,
     15
    ],
    "order": [
@@ -118,9 +121,9 @@
     "sport-wahbi-attacking-philosophy.html",
     "sport-futsal-morocco-kuwait.html",
     "sport-fifa-2030-inspection.html",
-    "sport-beach-final-result.html",
-    "sport-globe-soccer-2026.html",
     "sport-betis-atletico.html",
+    "sport-globe-soccer-2026.html",
+    "sport-beach-final-result.html",
     "sport-irt-fus-draw.html",
     "sport-wydad-zemamra.html",
     "sport-botola-r9.html",
@@ -130,11 +133,12 @@
     "sport-caf-award.html",
     "sport-botola-r8.html",
     "sport-dwarf-final.html"
-   ]
+   ],
+   "lead": 1
   },
   "culture.html": {
    "groups": [
-    3,
+    2,
     19
    ],
    "order": [
@@ -149,8 +153,8 @@
     "cul-tetouan-film-schools-festival.html",
     "cul-kutina-chellah-exhibition.html",
     "cul-meknes-theatre-festival.html",
-    "cul-halfa-unesco.html",
     "cul-dar-si-said-reopens.html",
+    "cul-halfa-unesco.html",
     "cul-samaa-taza.html",
     "cul-khouribga-doc.html",
     "cul-zellige-ministry.html",
@@ -160,11 +164,12 @@
     "cul-agadir.html",
     "culture-marrakech-2026.html",
     "cul-zagora.html"
-   ]
+   ],
+   "lead": 1
   },
   "world.html": {
    "groups": [
-    31
+    30
    ],
    "order": [
     "world-belgium-de-wever-government-resignation.html",
@@ -186,8 +191,8 @@
     "world-trump-shutdown-troops-ukraine.html",
     "world-doha-forum-gaza-plans.html",
     "world-unsc-2840-health-care.html",
-    "world-kallas-kushner.html",
     "world-un-humanitarian-appeal-2027.html",
+    "world-kallas-kushner.html",
     "world-barow-gambia.html",
     "eco-oecd-global-growth.html",
     "world-doha-iran-gulf.html",
@@ -198,11 +203,12 @@
     "world-yemen-warning.html",
     "world-mauritania-migrants.html",
     "world-gaza-storm.html"
-   ]
+   ],
+   "lead": 1
   },
   "society.html": {
    "groups": [
-    7,
+    6,
     27
    ],
    "order": [
@@ -230,21 +236,22 @@
     "soc-preschool-teachers-parliament.html",
     "tan-motorbike-deaths-dec.html",
     "soc-weather-tuesday-atlas-frost.html",
-    "soc-riyada-union.html",
-    "soc-higher-ed-flexible.html",
     "soc-disability-survey.html",
     "health-afrobarometer-bribes.html",
     "health-nurses-parliament-protest.html",
-    "soc-bus-crash.html",
+    "soc-higher-ed-flexible.html",
+    "soc-riyada-union.html",
     "soc-weather-orange.html",
+    "soc-bus-crash.html",
     "soc-weather.html",
-    "tan-transport-2030.html",
-    "soc-riyada.html"
-   ]
+    "soc-riyada.html",
+    "tan-transport-2030.html"
+   ],
+   "lead": 1
   },
   "health.html": {
    "groups": [
-    27
+    26
    ],
    "order": [
     "health-azilal-medical-caravans-1411.html",
@@ -263,28 +270,30 @@
     "health-who-wash-3-8-million-lives.html",
     "health-aids-sidaction-2026.html",
     "world-unsc-2840-health-care.html",
-    "health-chu-ibn-sina-rabat.html",
     "health-pharmacists-supply-substitution.html",
     "soc-disability-survey.html",
     "health-afrobarometer-bribes.html",
     "health-nurses-parliament-protest.html",
     "health-pj21-hmidi.html",
+    "health-chu-ibn-sina-rabat.html",
     "health-caravan-fahs-anjra.html",
+    "health-diphtheria.html",
     "health-adhd-meds.html",
     "health-has-session.html",
-    "health-budget-2027.html",
-    "health-diphtheria.html"
-   ]
+    "health-budget-2027.html"
+   ],
+   "lead": 1
   },
   "tech.html": {
    "groups": [
-    3
+    2
    ],
    "order": [
     "tech-patent-applications-per-100-articles-morocco.html",
     "tech-adopt-ai.html",
     "tech-ai-courts.html"
-   ]
+   ],
+   "lead": 1
   }
  },
  "rows": {
@@ -1809,7 +1818,7 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th",
-   "date": "9 نونبر 2026"
+   "date": "6 دجنبر 2026"
   },
   "tech.html|tech-adopt-ai.html": {
    "u": "tech-adopt-ai.html",

@@ -16,6 +16,13 @@ runs; anything not committed here is temporary.
   radio.html, the audio page rows, and the radio list, all from `clips.json`.
   It stops the build if a clip file has no row or a row has no file, and if the
   three manifest copies disagree. `check` reports, `write` applies.
+- `gen_fresh.py` — renews every lead and list from the newest story: each section page's
+  row order and lead, the homepage blocks, hero, ticker, headline strip and brief cards,
+  and the «اختيارات التحرير» box. It writes the registries and then runs the generators,
+  so one command leaves every page consistent. `--check` reports what is stale without
+  touching anything; the daily check runs it.
+- `gen_brief.py` — builds `brief.html`, the «بالمختصر» page, from the newest items in
+  `clips.json`. The homepage's brief cards and this page are one list.
 - `build_article.py` — builds an article page and its placements (homepage card,
   ticker, section row, audio row, search index, sitemap) from the newest article
   page as a template.
@@ -55,3 +62,6 @@ Pexels License», but «رخصة CC BY-SA 4.0».
 `image.crop` says which part of a Pexels photograph the card keeps: `top` (the default),
 `center` or `bottom`. A subject low in the frame needs `center`, or the card shows the sky
 above a flag or the ceiling above a classroom.
+7. Leads and lists are derived, never typed. A section's lead and its homepage block follow
+   the newest story in `.build/rows.json`; the picks box and the brief page follow the newest
+   stories site-wide. `gen_fresh.py --check` is the test that they still do.

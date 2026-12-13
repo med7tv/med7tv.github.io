@@ -332,8 +332,8 @@ def main(argv):
     add_index_entry(d, date_ar)
     add_sitemap(d, day)
 
-    for cmd in (['.build/gen_clips.py', 'write'], ['.build/gen_rows.py'],
-                ['.build/gen_home.py'], ['.build/publish_list.py']):
+    for cmd in (['.build/gen_clips.py', 'write'], ['.build/gen_fresh.py'],
+                ['.build/gen_brief.py'], ['.build/publish_list.py']):
         rc = subprocess.run([sys.executable, SITE + cmd[0]] + cmd[1:]).returncode
         print('%-24s exit %d' % (cmd[0], rc))
         if rc != 0:

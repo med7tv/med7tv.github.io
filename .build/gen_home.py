@@ -112,15 +112,18 @@ def main():
         if html is None:
             problems.append('%s: %s' % (b['name'], '; '.join(miss)))
             continue
+        # look for the block in the page as it stands now: an earlier block that
+        # changed length moves everything below it, and offsets taken from the
+        # original string would cut the wrong region
         if b.get('sec'):
-            start = s.find('<h2><a href="%s">%s</a></h2>' % (b['sec'], b['name']))
+            start = out.find('<h2><a href="%s">%s</a></h2>' % (b['sec'], b['name']))
         else:
-            start = s.find('<h2>%s</h2>' % b['name'])
+            start = out.find('<h2>%s</h2>' % b['name'])
         if start < 0:
             problems.append('%s: heading not found on the page' % b['name'])
             continue
-        sec_start = s.rfind('<section class="wrap blk">', 0, start)
-        sec_end = s.find('</section>', start) + len('</section>')
+        sec_start = out.rfind('<section class="wrap blk">', 0, start)
+        sec_end = out.find('</section>', start) + len('</section>')
         if sec_start < 0:
             problems.append('%s: section start not found' % b['name'])
             continue

@@ -6,7 +6,9 @@ Usage:
     python3 .build/gen_rows.py --check    # compare with what is in the pages, change nothing
 
 One source: .build/rows.json holds, for each section, the order of its rows and each row's
-own line, image and label. Title and date come from the article page unless the row
+own line, image and label. A section whose page carries a lead (`"lead": 1`) draws that lead
+from the top of the same order, so the row list starts at the second item and the story is
+never printed twice on one page. Title and date come from the article page unless the row
 overrides them. The script refuses to write a row it cannot fill completely, rather than
 leaving a blank in the page.
 """
@@ -51,7 +53,8 @@ def main():
             problems.append(f'{page}: missing page')
             continue
         blocks = []
-        for u in spec['order']:
+        # the page's lead shows the first item of the order, so the row list starts after it
+        for u in spec['order'][spec.get('lead', 0):]:
             r = reg['rows'].get('%s|%s' % (page, u))
             if r is None:
                 problems.append(f'{page}: {u} has no row data')
