@@ -107,14 +107,13 @@
   },
   "sports.html": {
    "groups": [
-    6,
+    5,
     15
    ],
    "order": [
     "sport-frmf-lekjaa-reelected.html",
     "sport-zabiri-third-top-scorer-la-liga.html",
     "sport-khbabez-glory-title-arnhem.html",
-    "sport-lekjaa-fourth-term-frmf.html",
     "sport-womens-world-cup-2027-draw-morocco.html",
     "sport-futsal-fifa-ranking-fifth.html",
     "sport-regragui-rennes-coach.html",
@@ -1851,14 +1850,6 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
-  },
-  "sports.html|sport-lekjaa-fourth-term-frmf.html": {
-   "u": "sport-lekjaa-fourth-term-frmf.html",
-   "dek": "الجمع العام الانتخابي بالمعمورة صادق عليه كمرشح وحيد، وأقر المكتب المديري الجديد",
-   "img": "<img src=\"https://images.pexels.com/photos/24286614/pexels-photo-24286614.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"إطار مرمى أحمر على عشب أخضر لملعب كرة قدم، وخط التماس الأبيض\" loading=\"lazy\">",
-   "chip": "رياضة",
-   "k": "رياضة",
-   "cls": "c-sports th"
   },
   "politics.html|pol-king-congratulates-eisenkot-alquds.html": {
    "u": "pol-king-congratulates-eisenkot-alquds.html",
