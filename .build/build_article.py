@@ -188,10 +188,7 @@ def build_page(d, date_ar, next_row, rel_rows):
         lambda m: m.group(1) + summary + m.group(2), 'summary box')
     rep(r"<ul class='keys'>.*?</ul>",
         lambda m: "<ul class='keys'>" + ''.join('<li>%s</li>' % k for k in d['keys']) + '</ul>', 'key points')
-    fig = ('<figure class="fig">%s'
-           '<div class="ph %s big"><img src="%s" alt="%s" loading="lazy"><span>%s</span></div>%s</figure>'
-           % ('<figcaption>%s</figcaption>' % credit if credit else '', sec_cls, img, alt, sec_name,
-              FIGNOTE % d['fignote'] if d.get('fignote') else ''))
+    fig = figure_html(d, sec_cls, img, credit, alt, sec_name)
     rep(r'<figure class="fig">.*?</figure>', lambda m: fig, 'figure')
     rep(r'<div class="txt">.*?</div>',
         lambda m: '<div class="txt">' + ''.join('<p>%s</p>' % p for p in d['body']) + '</div>', 'body')
@@ -291,6 +288,21 @@ def add_sitemap(d, day):
     else:
         lines.insert(len(lines) - 1, entry)
     wr('sitemap.xml', '\n'.join(lines))
+
+
+def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
+    """The article figure, built in one place so reimage.py cannot drift from it.
+
+    A badge that would land on a watermark moves to the opposite corner of the
+    picture: an article sets "badge": "left" in its data file.
+    """
+    bstyle = ' style="margin-right:auto"' if d.get('badge') == 'left' else ''
+    return ('<figure class="fig">%s'
+            '<div class="ph %s big"><img src="%s" alt="%s" loading="lazy"><span%s>%s</span></div>%s</figure>'
+            % ('<figcaption>%s</figcaption>' % credit if credit else '', sec_cls, img,
+               alt if alt is not None else d.get('alt', ''), bstyle,
+               sec_name if sec_name is not None else d['section'],
+               FIGNOTE % d['fignote'] if d.get('fignote') else ''))
 
 
 def main(argv):

@@ -58,10 +58,7 @@ def main(argv):
     credit = b.credit_line(d['image'])
 
     s = open(SITE + page, encoding='utf8').read()
-    fig = ('<figure class="fig">%s'
-           '<div class="ph %s big"><img src="%s" alt="%s" loading="lazy"><span>%s</span></div>%s</figure>'
-           % ('<figcaption>%s</figcaption>' % credit if credit else '', sec_cls, big, d['alt'], d['section'],
-              b.FIGNOTE % d['fignote'] if d.get('fignote') else ''))
+    fig = b.figure_html(d, sec_cls, big, credit)
     s, n = re.subn(r'<figure class="fig">.*?</figure>', lambda m: fig, s, count=1, flags=re.S)
     assert n == 1, 'no figure on %s' % page
     s = re.sub(r'(<meta property="og:image" content=")[^"]*(">)', lambda m: m.group(1) + big + m.group(2), s, count=1)
