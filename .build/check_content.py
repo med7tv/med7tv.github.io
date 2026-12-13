@@ -243,6 +243,36 @@ def local_image(url):
     return ''
 
 
+def check_fit(problems):
+    """An article that renders the whole photograph must declare the picture's real
+    shape, or the panel falls back to a crop that can eat a watermark at the edge."""
+    import glob, json, os
+    from PIL import Image
+    for f in glob.glob('.build/articles/*.json'):
+        d = json.load(open(f, encoding='utf8'))
+        if d.get('fit') != 'full':
+            continue
+        page = d['slug'] + '.html'
+        if not os.path.exists(page):
+            continue
+        html = open(page, encoding='utf8').read()
+        asp = d.get('aspect') or ''
+        if not asp:
+            problems.append('fit: %s renders full frame but declares no aspect' % d['slug'])
+            continue
+        if 'aspect-ratio:%s' % asp not in html:
+            problems.append('fit: %s page does not carry aspect-ratio:%s' % (d['slug'], asp))
+        img = d['image']['url'].split('/')[-1].split('?')[0]
+        if os.path.exists(img):
+            w, h = Image.open(img).size
+            try:
+                a = float(asp.split('/')[0]) / float(asp.split('/')[1])
+            except Exception:
+                a = 0.0
+            if not a or abs(a - w / h) / (w / h) > 0.005:
+                problems.append('fit: %s declares %s but the picture is %dx%d' % (d['slug'], asp, w, h))
+
+
 def check_hygiene(problems, warnings, page=None):
     """A page cannot go up with a printed URL, an empty source line, a broken figure,
     or a template token left in the text."""
@@ -317,6 +347,7 @@ def main():
     check_picks(problems)
     check_lists(problems)
     check_hygiene(problems, warnings, page)
+    check_fit(problems)
     if warnings:
         print(f'{len(warnings)} older page(s) short of the shape rules, not blocking:')
         for w in warnings[:12]:

@@ -297,10 +297,18 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
     picture: an article sets "badge": "left" in its data file.
     """
     bstyle = ' style="margin-right:auto"' if d.get('badge') == 'left' else ''
+    # fit: "full" renders the whole photograph. The panel is as wide as the column
+    # and taller than most photographs, so the default cover crop eats their sides;
+    # on a photo whose watermark sits at the edge that is cropping the mark.
+    ph_style = img_style = ''
+    if d.get('fit') == 'full':
+        img_style = ' style="object-fit:contain"'
+        if d.get('aspect'):
+            ph_style = ' style="aspect-ratio:%s;min-height:0"' % d['aspect']
     return ('<figure class="fig">%s'
-            '<div class="ph %s big"><img src="%s" alt="%s" loading="lazy"><span%s>%s</span></div>%s</figure>'
-            % ('<figcaption>%s</figcaption>' % credit if credit else '', sec_cls, img,
-               alt if alt is not None else d.get('alt', ''), bstyle,
+            '<div class="ph %s big"%s><img src="%s" alt="%s" loading="lazy"%s><span%s>%s</span></div>%s</figure>'
+            % ('<figcaption>%s</figcaption>' % credit if credit else '', sec_cls, ph_style, img,
+               alt if alt is not None else d.get('alt', ''), img_style, bstyle,
                sec_name if sec_name is not None else d['section'],
                FIGNOTE % d['fignote'] if d.get('fignote') else ''))
 
