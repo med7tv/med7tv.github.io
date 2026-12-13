@@ -549,6 +549,16 @@
  ],
  "tline": [
   {
+   "u": "tan-fst-tanger-water-survey-devices.html",
+   "date": "13 دجنبر 2026",
+   "title": "كلية العلوم والتقنيات بطنجة تقتني أجهزة للمسح المائي وقياس الأعماق"
+  },
+  {
+   "u": "soc-moroccan-phd-honoured-denmark.html",
+   "date": "13 دجنبر 2026",
+   "title": "باحث مغربي ينال الدكتوراه بجامعة وجدة ويُحتفي به في الدنمارك"
+  },
+  {
    "u": "tan-bus-depot-centre-tender.html",
    "date": "12 دجنبر 2026",
    "title": "طنجة: طلب عروض لبناء مركز لإيواء الحافلات بـ27,36 مليون درهم"
@@ -557,36 +567,40 @@
    "u": "soc-ifrane-snow-clearance-plan.html",
    "date": "12 دجنبر 2026",
    "title": "إفران تعبّئ 17 آلية لإزالة الثلوج عن 10 محاور طرقية"
-  },
-  {
-   "u": "sport-khbabez-glory-title-arnhem.html",
-   "date": "12 دجنبر 2026",
-   "title": "خبابز يستعيد لقب «غلوري» للوزن نصف الثقيل بقرار منقسم على توشاسي"
-  },
-  {
-   "u": "world-serbia-prva-iskra-explosions.html",
-   "date": "12 دجنبر 2026",
-   "title": "انفجارات في مصنع للمتفجرات قرب بلغراد: 11 قتيلا وأكثر من 1600 جريح"
   }
  ],
  "ticker": [
   {
+   "u": "tan-fst-tanger-water-survey-devices.html",
+   "date": "13 دجنبر 2026",
+   "title": "كلية العلوم والتقنيات بطنجة تقتني أجهزة للمسح المائي وقياس الأعماق"
+  },
+  {
+   "u": "soc-moroccan-phd-honoured-denmark.html",
+   "date": "13 دجنبر 2026",
+   "title": "باحث مغربي ينال الدكتوراه بجامعة وجدة ويُحتفي به في الدنمارك"
+  },
+  {
    "u": "tan-bus-depot-centre-tender.html",
    "date": "12 دجنبر 2026",
    "title": "طنجة: طلب عروض لبناء مركز لإيواء الحافلات بـ27,36 مليون درهم"
-  },
-  {
-   "u": "soc-ifrane-snow-clearance-plan.html",
-   "date": "12 دجنبر 2026",
-   "title": "إفران تعبّئ 17 آلية لإزالة الثلوج عن 10 محاور طرقية"
-  },
-  {
-   "u": "sport-khbabez-glory-title-arnhem.html",
-   "date": "12 دجنبر 2026",
-   "title": "خبابز يستعيد لقب «غلوري» للوزن نصف الثقيل بقرار منقسم على توشاسي"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tangier",
+   "u": "tan-fst-tanger-water-survey-devices.html",
+   "au": "165",
+   "img": "https://images.pexels.com/photos/28951459/pexels-photo-28951459.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "طنجة: كلية العلوم والتقنيات تقتني أجهزة للمسح المائي وقياس الأعماق"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-moroccan-phd-honoured-denmark.html",
+   "au": "164",
+   "img": "https://images.pexels.com/photos/11456020/pexels-photo-11456020.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "باحث مغربي ينال الدكتوراه بوجدة ويُكرَّم في الدنمارك"
+  },
   {
    "cls": "c-tangier",
    "u": "tan-bus-depot-centre-tender.html",
@@ -747,20 +761,6 @@
    "au": "140",
    "img": "https://images.pexels.com/photos/35025191/pexels-photo-35025191.jpeg?auto=compress&cs=tinysrgb&w=800",
    "title": "رحيل إيثيل كاترهام أكبر معمّرة في العالم عن 117 عاما"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-pelagic-fishing-pause-december.html",
-   "au": "139",
-   "img": "https://images.pexels.com/photos/27076956/pexels-photo-27076956.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "توقف مؤقت لصيد الأسماك السطحية الصغيرة ابتداء من 20 دجنبر"
-  },
-  {
-   "cls": "c-sport",
-   "u": "sport-botola-r10-kawkab-tetouan.html",
-   "au": "138",
-   "img": "https://images.pexels.com/photos/29452636/pexels-photo-29452636.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "الكوكب المراكشي يعتلي الصدارة مؤقتا بفوزه على المغرب التطواني"
   }
  ],
  "hero": {

@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    24
+    25
    ],
    "order": [
+    "tan-fst-tanger-water-survey-devices.html",
     "tan-bus-depot-centre-tender.html",
     "tan-concrete-trucks-controls.html",
     "tan-ksar-el-kebir-library-idris-dahhak.html",
@@ -193,10 +194,11 @@
   },
   "society.html": {
    "groups": [
-    4,
+    5,
     27
    ],
    "order": [
+    "soc-moroccan-phd-honoured-denmark.html",
     "soc-ifrane-snow-clearance-plan.html",
     "soc-education-council-decade-report.html",
     "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
@@ -1905,6 +1907,22 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "tangier.html|tan-fst-tanger-water-survey-devices.html": {
+   "u": "tan-fst-tanger-water-survey-devices.html",
+   "dek": "طلب عروض عدد 213/2026 يشمل جهاز تحديد مواقع بدقة السنتيمتر ومسبارا لقياس جودة الماء وجهازا لقياس الأعماق، وآخر أجل لتلقي العروض 15 دجنبر",
+   "img": "<img src=\"https://images.pexels.com/photos/28951459/pexels-photo-28951459.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"صورة جوية لسد وبحيرة بين تلال وأشجار، صورة توضيحية لمسطح مائي\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
+  },
+  "society.html|soc-moroccan-phd-honoured-denmark.html": {
+   "u": "soc-moroccan-phd-honoured-denmark.html",
+   "dek": "منير بوحوت ناقش أطروحة عن نوازل الأسرة المسلمة في الغرب بالأنموذج الدنماركي، والنادي المغربي بتوستروب نظم حفل تكريم بحضور أفراد من الجالية",
+   "img": "<img src=\"https://images.pexels.com/photos/11456020/pexels-photo-11456020.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"قاعة مكتبة قديمة برفوف كتب وطاولات دراسة فارغة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
