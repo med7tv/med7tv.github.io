@@ -194,10 +194,11 @@
   },
   "society.html": {
    "groups": [
-    5,
+    6,
     27
    ],
    "order": [
+    "soc-ighil-al-haouz-earthquake-explained.html",
     "soc-moroccan-phd-honoured-denmark.html",
     "soc-ifrane-snow-clearance-plan.html",
     "soc-education-council-decade-report.html",
@@ -234,9 +235,10 @@
   },
   "health.html": {
    "groups": [
-    25
+    26
    ],
    "order": [
+    "health-footballers-mnd-risk-study.html",
     "health-moroccan-ai-brain-tumor-mri-research.html",
     "health-tanger-hospital-workplace-stress-study.html",
     "health-agadir-spoiled-meat-seizure.html",
@@ -1941,6 +1943,22 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "health.html|health-footballers-mnd-risk-study.html": {
+   "u": "health-footballers-mnd-risk-study.html",
+   "dek": "بحث شمل أكثر من ستة وعشرين ألف لاعب بريطاني سابق، عرضت نتائجه في مؤتمر علمي، ويؤكد باحثوه أنه لا يثبت أن كرة القدم تسبب المرض.",
+   "img": "<img src=\"https://images.pexels.com/photos/4680027/pexels-photo-4680027.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"مدرجات ملعب فارغة بمقاعد خضراء من زاوية عالية، بلا لاعبين ولا جمهور، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "society.html|soc-ighil-al-haouz-earthquake-explained.html": {
+   "u": "soc-ighil-al-haouz-earthquake-explained.html",
+   "dek": "هزة بقوة 3.4 درجات صبيحة الخميس 10 دجنبر شعر بها السكان بشكل خفيف، ومدير المعهد يربطها بالنشاط الزلزالي المستمر منذ شتنبر 2023.",
+   "img": "<img src=\"https://images.pexels.com/photos/37684071/pexels-photo-37684071.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"سفوح صخرية جافة في جبال الأطلس تحت سماء بغيوم، بلا مبان ولا أشخاص، صورة توضيحية لطبيعة المنطقة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

@@ -549,6 +549,16 @@
  ],
  "tline": [
   {
+   "u": "soc-ighil-al-haouz-earthquake-explained.html",
+   "date": "13 دجنبر 2026",
+   "title": "المعهد الوطني للجيوفيزياء يوضح أسباب هزة إغيل بالحوز"
+  },
+  {
+   "u": "health-footballers-mnd-risk-study.html",
+   "date": "13 دجنبر 2026",
+   "title": "دراسة: لاعبو كرة القدم المحترفون يواجهون ضعف خطر الوفاة بمرض العصبون الحركي"
+  },
+  {
    "u": "health-moroccan-ai-brain-tumor-mri-research.html",
    "date": "13 دجنبر 2026",
    "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في قراءة صور الرنين المغناطيسي وتصنيف أورام الدماغ"
@@ -557,36 +567,40 @@
    "u": "health-tanger-hospital-workplace-stress-study.html",
    "date": "13 دجنبر 2026",
    "title": "دراسة: الضغط المهني يرتبط سلبا بانتماء العاملين للمستشفيات العمومية بطنجة"
-  },
-  {
-   "u": "tan-fst-tanger-water-survey-devices.html",
-   "date": "13 دجنبر 2026",
-   "title": "كلية العلوم والتقنيات بطنجة تقتني أجهزة للمسح المائي وقياس الأعماق"
-  },
-  {
-   "u": "soc-moroccan-phd-honoured-denmark.html",
-   "date": "13 دجنبر 2026",
-   "title": "باحث مغربي ينال الدكتوراه بجامعة وجدة ويُحتفي به في الدنمارك"
   }
  ],
  "ticker": [
   {
+   "u": "soc-ighil-al-haouz-earthquake-explained.html",
+   "date": "13 دجنبر 2026",
+   "title": "المعهد الوطني للجيوفيزياء يوضح أسباب هزة إغيل بالحوز"
+  },
+  {
+   "u": "health-footballers-mnd-risk-study.html",
+   "date": "13 دجنبر 2026",
+   "title": "دراسة: لاعبو كرة القدم المحترفون يواجهون ضعف خطر الوفاة بمرض العصبون الحركي"
+  },
+  {
    "u": "health-moroccan-ai-brain-tumor-mri-research.html",
    "date": "13 دجنبر 2026",
    "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في قراءة صور الرنين المغناطيسي وتصنيف أورام الدماغ"
-  },
-  {
-   "u": "health-tanger-hospital-workplace-stress-study.html",
-   "date": "13 دجنبر 2026",
-   "title": "دراسة: الضغط المهني يرتبط سلبا بانتماء العاملين للمستشفيات العمومية بطنجة"
-  },
-  {
-   "u": "tan-fst-tanger-water-survey-devices.html",
-   "date": "13 دجنبر 2026",
-   "title": "كلية العلوم والتقنيات بطنجة تقتني أجهزة للمسح المائي وقياس الأعماق"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-ighil-al-haouz-earthquake-explained.html",
+   "au": "169",
+   "img": "https://images.pexels.com/photos/37684071/pexels-photo-37684071.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "هزة خفيفة بإغيل وشرح للمعهد الوطني للجيوفيزياء"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-footballers-mnd-risk-study.html",
+   "au": "168",
+   "img": "https://images.pexels.com/photos/4680027/pexels-photo-4680027.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "ضعف خطر مرض العصبون الحركي لدى لاعبي كرة القدم المحترفين"
+  },
   {
    "cls": "c-health",
    "u": "health-moroccan-ai-brain-tumor-mri-research.html",
@@ -747,20 +761,6 @@
    "au": "144",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Winter_cityscape_Kiev_Ukraine.jpg/1280px-Winter_cityscape_Kiev_Ukraine.jpg",
    "title": "ترامب: بوتين وافق على هدنتين في أوكرانيا وتبادل 3404 أسرى"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-israel-knesset-eisenkot-government.html",
-   "au": "143",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flickr_-_Government_Press_Office_%28GPO%29_-_The_Knesset_Building_in_Jerusalem.jpg/1280px-Flickr_-_Government_Press_Office_%28GPO%29_-_The_Knesset_Building_in_Jerusalem.jpg",
-   "title": "الكنيست يمنح الثقة لحكومة آيزنكوت ونتنياهو إلى المعارضة"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-bab-taza-spring-closure.html",
-   "au": "142",
-   "img": "https://images.pexels.com/photos/36110368/pexels-photo-36110368.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "إغلاق منبع «الماء البارد» بباب تازة بعد تحاليل أثبتت تلوثا ميكروبيا"
   }
  ],
  "hero": {
