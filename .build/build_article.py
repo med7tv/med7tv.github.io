@@ -127,9 +127,10 @@ def build_page(d, date_ar, next_row, rel_rows):
     alt = d['alt'].strip()
     credit = credit_line(d['image'])
     minutes = max(1, round(len(' '.join(d['body']).split()) / 100))
-    srcs = ' — '.join('«%s»، %s — %s' % (s['name'].strip(), ar_from_iso(s['date']), SRC_TAG % s['url'])
-                      for s in d['sources'])
-    srcs = 'المصادر: ' + srcs
+    # One readable line per source; the URL is the link behind the name, never printed.
+    srcs = '\n    '.join('<p class="srcs" dir="auto">المصدر: '
+                         '<a href="%s" rel="nofollow noopener" target="_blank">%s</a></p>'
+                         % (s['url'], s['name'].strip()) for s in d['sources'])
 
     s = rd(newest_article())
     assert page not in s
@@ -195,7 +196,7 @@ def build_page(d, date_ar, next_row, rel_rows):
     rep(r'<div class="txt">.*?</div>',
         lambda m: '<div class="txt">' + ''.join('<p>%s</p>' % p for p in d['body']) + '</div>', 'body')
     rep(r'<p class="srcs" dir="auto">.*?</p>',
-        lambda m: '<p class="srcs" dir="auto">%s</p>' % srcs, 'sources line')
+        lambda m: srcs, 'sources line')
     cards = ''.join(
         '<a class="card" href="%s"><div class="ph %s "><img src="%s" alt="%s" loading="lazy">'
         '<span>%s</span></div><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
