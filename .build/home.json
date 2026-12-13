@@ -324,6 +324,18 @@
    "items": [
     {
      "type": "big",
+     "u": "world-somali-airlines-resume-35-years.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://mawja7.com/somali-airlines-2026.jpg\" alt=\"طائرة تابعة للخطوط الجوية الصومالية على مدرج مطار مقديشو وعاملان يقتربان منها\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-gibraltar-picardo-leaves-office.html",
      "wrap": false,
      "cls": "c-world ",
@@ -368,18 +380,6 @@
      "k": "حول العالم",
      "title": "الملك فيليب يقبل استقالة حكومة دي ويفر بعد فشل مفاوضات الميزانية",
      "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-serbia-prva-iskra-explosions.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://images.pexels.com/photos/33626643/pexels-photo-33626643.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"صورة جوية لمجمع صناعي كبير، صورة توضيحية وليست لمصنع برفا إيسكرا\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "انفجارات في مصنع للمتفجرات قرب بلغراد: 11 قتيلا وأكثر من 1600 جريح",
-     "date": "12 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "world-somali-airlines-resume-35-years.html",
+   "date": "13 دجنبر 2026",
+   "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما"
+  },
+  {
    "u": "eco-crypto-half-value-slide.html",
    "date": "13 دجنبر 2026",
    "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها"
@@ -550,15 +555,15 @@
    "u": "world-pope-leo-new-cardinals-february.html",
    "date": "13 دجنبر 2026",
    "title": "البابا ليو الرابع عشر يعين سبعة كرادلة جدد في 22 فبراير"
-  },
-  {
-   "u": "cul-lee-majors-dies-87.html",
-   "date": "13 دجنبر 2026",
-   "title": "رحيل لي ماجورز بطل «رجل الستة ملايين دولار» عن 87 عاما"
   }
  ],
  "ticker": [
   {
+   "u": "world-somali-airlines-resume-35-years.html",
+   "date": "13 دجنبر 2026",
+   "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما"
+  },
+  {
    "u": "eco-crypto-half-value-slide.html",
    "date": "13 دجنبر 2026",
    "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها"
@@ -567,14 +572,16 @@
    "u": "world-gibraltar-picardo-leaves-office.html",
    "date": "13 دجنبر 2026",
    "title": "رئيس حكومة جبل طارق يعلن مغادرته منصبه في 17 دجنبر بعد 15 عاما"
-  },
-  {
-   "u": "world-pope-leo-new-cardinals-february.html",
-   "date": "13 دجنبر 2026",
-   "title": "البابا ليو الرابع عشر يعين سبعة كرادلة جدد في 22 فبراير"
   }
  ],
  "stories": [
+  {
+   "cls": "c-world",
+   "u": "world-somali-airlines-resume-35-years.html",
+   "au": "192",
+   "img": "https://mawja7.com/somali-airlines-2026.jpg",
+   "title": "الخطوط الصومالية تعود بعد 35 عاما"
+  },
   {
    "cls": "c-economy",
    "u": "eco-crypto-half-value-slide.html",
@@ -742,20 +749,19 @@
    "au": "168",
    "img": "https://images.pexels.com/photos/4680027/pexels-photo-4680027.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
    "title": "ضعف خطر مرض العصبون الحركي لدى لاعبي كرة القدم المحترفين"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-moroccan-ai-brain-tumor-mri-research.html",
-   "au": "167",
-   "img": "https://images.pexels.com/photos/15410078/pexels-photo-15410078.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
-   "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في تصنيف أورام الدماغ"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-world",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/somali-airlines-2026.jpg",
+    "u": "world-somali-airlines-resume-35-years.html",
+    "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما"
+   },
+   {
+    "on": false,
     "img": "https://images.pexels.com/photos/5980585/pexels-photo-5980585.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
     "u": "eco-crypto-half-value-slide.html",
     "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها"
@@ -771,12 +777,6 @@
     "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-angelus/1797160313435.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg",
     "u": "world-pope-leo-new-cardinals-february.html",
     "title": "البابا ليو الرابع عشر يعين سبعة كرادلة جدد في 22 فبراير"
-   },
-   {
-    "on": false,
-    "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lee_Majors_1972.JPG",
-    "u": "cul-lee-majors-dies-87.html",
-    "title": "رحيل لي ماجورز بطل «رجل الستة ملايين دولار» عن 87 عاما"
    }
   ]
  }

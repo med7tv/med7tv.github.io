@@ -172,9 +172,10 @@
   },
   "world.html": {
    "groups": [
-    33
+    34
    ],
    "order": [
+    "world-somali-airlines-resume-35-years.html",
     "world-gibraltar-picardo-leaves-office.html",
     "world-pope-leo-new-cardinals-february.html",
     "world-iran-gas-largest-trade-center.html",
@@ -2157,6 +2158,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "world.html|world-somali-airlines-resume-35-years.html": {
+   "u": "world-somali-airlines-resume-35-years.html",
+   "dek": "مراسم إطلاق رسمي بمطار مقديشو بحضور الرئيس حسن شيخ محمود، والتلفزيون الرسمي يتحدث عن هبوط ثلاث طائرات.",
+   "img": "<img src=\"https://mawja7.com/somali-airlines-2026.jpg\" alt=\"طائرة تابعة للخطوط الجوية الصومالية على مدرج مطار مقديشو وعاملان يقتربان منها\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
   }
  }
 }
