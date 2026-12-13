@@ -269,9 +269,10 @@
   },
   "tech.html": {
    "groups": [
-    2
+    3
    ],
    "order": [
+    "tech-patent-applications-per-100-articles-morocco.html",
     "tech-adopt-ai.html",
     "tech-ai-courts.html"
    ]
@@ -1968,6 +1969,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "tech.html|tech-patent-applications-per-100-articles-morocco.html": {
+   "u": "tech-patent-applications-per-100-articles-morocco.html",
+   "dek": "بحث في مجلة دولية يرصد اتساع الفجوة بين إنتاج المعرفة العلمية وتثمينها التكنولوجيا في المغرب بين 1980 و2024.",
+   "img": "<img src=\"https://images.pexels.com/photos/8851078/pexels-photo-8851078.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=bottom\" alt=\"أدوات مخبرية زجاجية: أنابيب اختبار ملوّنة ودوارق وكؤوس على طاولة مختبر بيضاء، بلا أشخاص ولا نصوص، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }

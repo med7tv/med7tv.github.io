@@ -549,6 +549,11 @@
  ],
  "tline": [
   {
+   "u": "tech-patent-applications-per-100-articles-morocco.html",
+   "date": "13 دجنبر 2026",
+   "title": "دراسة: طلبات براءات الاختراع لكل مئة مقال علمي تنخفض بنحو 72 في المائة"
+  },
+  {
    "u": "tan-cereal-planting-rain-tangier-farmers.html",
    "date": "13 دجنبر 2026",
    "title": "فلاحو جهة طنجة يستعجلون الأمطار لاستكمال زراعة الحبوب"
@@ -562,15 +567,15 @@
    "u": "health-footballers-mnd-risk-study.html",
    "date": "13 دجنبر 2026",
    "title": "دراسة: لاعبو كرة القدم المحترفون يواجهون ضعف خطر الوفاة بمرض العصبون الحركي"
-  },
-  {
-   "u": "health-moroccan-ai-brain-tumor-mri-research.html",
-   "date": "13 دجنبر 2026",
-   "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في قراءة صور الرنين المغناطيسي وتصنيف أورام الدماغ"
   }
  ],
  "ticker": [
   {
+   "u": "tech-patent-applications-per-100-articles-morocco.html",
+   "date": "13 دجنبر 2026",
+   "title": "دراسة: طلبات براءات الاختراع لكل مئة مقال علمي تنخفض بنحو 72 في المائة"
+  },
+  {
    "u": "tan-cereal-planting-rain-tangier-farmers.html",
    "date": "13 دجنبر 2026",
    "title": "فلاحو جهة طنجة يستعجلون الأمطار لاستكمال زراعة الحبوب"
@@ -579,14 +584,16 @@
    "u": "soc-ighil-al-haouz-earthquake-explained.html",
    "date": "13 دجنبر 2026",
    "title": "المعهد الوطني للجيوفيزياء يوضح أسباب هزة إغيل بالحوز"
-  },
-  {
-   "u": "health-footballers-mnd-risk-study.html",
-   "date": "13 دجنبر 2026",
-   "title": "دراسة: لاعبو كرة القدم المحترفون يواجهون ضعف خطر الوفاة بمرض العصبون الحركي"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tech",
+   "u": "tech-patent-applications-per-100-articles-morocco.html",
+   "au": "171",
+   "img": "https://images.pexels.com/photos/8851078/pexels-photo-8851078.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=bottom",
+   "title": "الفجوة تتسع بين النشر العلمي وبراءات الاختراع في المغرب"
+  },
   {
    "cls": "c-tangier",
    "u": "tan-cereal-planting-rain-tangier-farmers.html",
@@ -754,13 +761,6 @@
    "au": "146",
    "img": "https://images.pexels.com/photos/7991486/pexels-photo-7991486.jpeg?auto=compress&cs=tinysrgb&w=800",
    "title": "تمديد أجل ملاءمة المهنيين مع قانون السينما إلى ثلاث سنوات"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-aok-missour-onshore-review.html",
-   "au": "145",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Tidarin_missour_maroc.jpg/1280px-Tidarin_missour_maroc.jpg",
-   "title": "مؤشرات على نظام بترولي في ميسور شرق المغرب"
   }
  ],
  "hero": {
