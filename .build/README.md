@@ -21,6 +21,8 @@ runs; anything not committed here is temporary.
   and the «اختيارات التحرير» box. It writes the registries and then runs the generators,
   so one command leaves every page consistent. `--check` reports what is stale without
   touching anything; the daily check runs it.
+- `check_links.py` — every internal page link resolves to a file. The daily check runs it
+  first, because a dead link reaches a reader before it reaches us.
 - `gen_brief.py` — builds `brief.html`, the «بالمختصر» page, from the newest items in
   `clips.json`. The homepage's brief cards and this page are one list.
 - `build_article.py` — builds an article page and its placements (homepage card,
