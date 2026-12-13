@@ -21,6 +21,12 @@ runs; anything not committed here is temporary.
   and the «اختيارات التحرير» box. It writes the registries and then runs the generators,
   so one command leaves every page consistent. `--check` reports what is stale without
   touching anything; the daily check runs it.
+- `check_render.py` — reads the pages' visible text and reports what a reader should never see:
+  percent-encoded strings, raw addresses printed as text outside the sources line, links with no
+  text, a headline that swallowed two fields, images with a broken src, and template leftovers
+  ({{ }}, ${ }, %s, undefined, NaN, [[ ]]). `--live` checks what mawja7.com actually serves
+  instead of the checkout. A picture slot with no photo, and an image with no alt text, are
+  printed as notes: the fix there is a photo or a caption, not markup.
 - `check_links.py` — every internal page link resolves to a file. The daily check runs it
   first, because a dead link reaches a reader before it reaches us.
 - `gen_brief.py` — builds `brief.html`, the «بالمختصر» page, from the newest items in
