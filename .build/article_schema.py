@@ -113,6 +113,17 @@ def validate(data, site=SITE):
         else:
             check_plain(errors, 'fignote', data['fignote'])
 
+    if data.get('byline') is not None:
+        by = data['byline']
+        if not isinstance(by, str):
+            errors.append('byline: needs a place name or an empty string')
+        elif by.strip():
+            if len(by.strip()) > 25 or '<' in by or re.search(r'\d', by):
+                errors.append('byline: %r is not a short place name' % by)
+            elif by.strip() == 'طنجة' and data.get('section') != 'طنجة':
+                warnings.append('byline: طنجة on a %s story; keep it only if the story '
+                                'happens in Tangier' % data.get('section'))
+
     if data.get('section') not in SECTIONS:
         errors.append('section: %r is not one of %s' % (data.get('section'), '، '.join(SECTIONS)))
 

@@ -179,6 +179,45 @@ def check_credit_doubling(problems):
         problems.append(f'credit: {len(bad)} page(s) name the platform twice, e.g. {", ".join(bad[:3])}')
 
 
+def check_byline(problems, warnings):
+    """The place after the byline follows the story, never the template.
+
+    Two forms are allowed: «بقلم: هيئة تحرير موجة 7» for a story with no city anchor,
+    and «... - <place>» when the story happens somewhere. A Tangier-section page must
+    carry طنجة; any other page that carries a place is named for review, because only
+    the story can say whether the city is right.
+    """
+    ok = re.compile(r'^بقلم: هيئة تحرير موجة 7( - [^<\d]{2,25})?$')
+    # a signed opinion piece names its author instead of the editorial board
+    opinion = re.compile(r'^نص رأي: [^<>\d]{3,60}$')
+    malformed, missing_tangier, placed = [], [], []
+    for f in sorted(glob.glob('*.html')):
+        s = open(f, encoding='utf8').read()
+        if '<main class="wrap artw">' not in s:
+            continue
+        m = re.search(r'<div class="by">(.*?)</div>', s, re.S)
+        if not m:
+            continue
+        by = txt(m.group(1))
+        if not (ok.match(by) or opinion.match(by)):
+            malformed.append(f)
+            continue
+        tangier = 'class="ph c-tangier big"' in s
+        if tangier and ' - طنجة' not in by:
+            missing_tangier.append(f)
+        elif not tangier and ' - ' in by and not opinion.match(by):
+            placed.append((f, by.split(' - ')[-1]))
+    if malformed:
+        problems.append(f'byline: {len(malformed)} page(s) with a malformed byline, '
+                        f'e.g. {", ".join(malformed[:3])}')
+    if missing_tangier:
+        problems.append(f'byline: {len(missing_tangier)} Tangier page(s) with no طنجة tag, '
+                        f'e.g. {", ".join(missing_tangier[:3])}')
+    if placed:
+        warnings.append(f'byline: {len(placed)} page(s) outside the Tangier section carry a place '
+                        f'({placed[0][1]}), e.g. {placed[0][0]}')
+
+
 def main():
     page = None
     if '--page' in sys.argv:
@@ -193,6 +232,7 @@ def main():
     check_rows_registry(problems)
     check_logo_label(problems)
     check_credit_doubling(problems)
+    check_byline(problems, warnings)
     check_home(problems)
     check_picks(problems)
     check_lists(problems)

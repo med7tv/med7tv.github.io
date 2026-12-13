@@ -163,6 +163,14 @@ def build_page(d, date_ar, next_row, rel_rows):
     rep(r'<span>دقائق القراءة: \d+</span>',
         lambda m: '<span>دقائق القراءة: %d</span>' % minutes, 'reading minutes')
     rep(r'<b>نُشر:</b>\s*[^<]*', lambda m: '<b>نُشر:</b> ' + date_ar, 'date')
+    # the place after the byline follows the story: the section page's own city
+    # (Tangier) for Tangier items, an explicit city when the data file names one,
+    # and no place at all for national, health or world items with no city anchor.
+    place = (d.get('byline') or '').strip()
+    if not place and d['section'] == 'طنجة':
+        place = 'طنجة'
+    byline = 'بقلم: <b>هيئة تحرير موجة 7</b>' + (' - ' + place if place else '')
+    rep(r'<div class="by">.*?</div>', lambda m: '<div class="by">%s</div>' % byline, 'byline')
     rep(r'<a class="nextb" href="[^"]*"><b>التالي:</b>[^<]*</a>',
         lambda m: '<a class="nextb" href="%s"><b>التالي:</b> %s</a>' % (next_row['u'], next_row['title']),
         'next link')
