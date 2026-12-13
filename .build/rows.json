@@ -234,9 +234,10 @@
   },
   "health.html": {
    "groups": [
-    24
+    25
    ],
    "order": [
+    "health-moroccan-ai-brain-tumor-mri-research.html",
     "health-tanger-hospital-workplace-stress-study.html",
     "health-agadir-spoiled-meat-seizure.html",
     "health-dental-education-symposium-casablanca.html",
@@ -1929,6 +1930,14 @@
    "u": "health-tanger-hospital-workplace-stress-study.html",
    "dek": "بحث لجامعة عبد المالك السعدي شمل 221 مهنيا صحيا وإداريا بعمالة طنجة أصيلة، ووجد أن التوازن بين الحياة المهنية والشخصية هو العامل الأكثر ارتباطا بتعزيز الانتماء",
    "img": "<img src=\"https://images.pexels.com/photos/29948395/pexels-photo-29948395.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"ممر طويل واسع ومضيء في مؤسسة صحية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-moroccan-ai-brain-tumor-mri-research.html": {
+   "u": "health-moroccan-ai-brain-tumor-mri-research.html",
+   "dek": "دراستان في العدد نفسه من مجلة علمية واحدة، وقاعدة بيانات تتجاوز سبعة آلاف صورة.",
+   "img": "<img src=\"https://images.pexels.com/photos/15410078/pexels-photo-15410078.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"مجسم للدماغ بلون فاتح موضوع على طبق أزرق، صورة توضيحية لموضوع الدماغ وليست صورة مريض ولا صورة أشعة\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"

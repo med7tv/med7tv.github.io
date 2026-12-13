@@ -549,6 +549,11 @@
  ],
  "tline": [
   {
+   "u": "health-moroccan-ai-brain-tumor-mri-research.html",
+   "date": "13 دجنبر 2026",
+   "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في قراءة صور الرنين المغناطيسي وتصنيف أورام الدماغ"
+  },
+  {
    "u": "health-tanger-hospital-workplace-stress-study.html",
    "date": "13 دجنبر 2026",
    "title": "دراسة: الضغط المهني يرتبط سلبا بانتماء العاملين للمستشفيات العمومية بطنجة"
@@ -562,15 +567,15 @@
    "u": "soc-moroccan-phd-honoured-denmark.html",
    "date": "13 دجنبر 2026",
    "title": "باحث مغربي ينال الدكتوراه بجامعة وجدة ويُحتفي به في الدنمارك"
-  },
-  {
-   "u": "tan-bus-depot-centre-tender.html",
-   "date": "12 دجنبر 2026",
-   "title": "طنجة: طلب عروض لبناء مركز لإيواء الحافلات بـ27,36 مليون درهم"
   }
  ],
  "ticker": [
   {
+   "u": "health-moroccan-ai-brain-tumor-mri-research.html",
+   "date": "13 دجنبر 2026",
+   "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في قراءة صور الرنين المغناطيسي وتصنيف أورام الدماغ"
+  },
+  {
    "u": "health-tanger-hospital-workplace-stress-study.html",
    "date": "13 دجنبر 2026",
    "title": "دراسة: الضغط المهني يرتبط سلبا بانتماء العاملين للمستشفيات العمومية بطنجة"
@@ -579,14 +584,16 @@
    "u": "tan-fst-tanger-water-survey-devices.html",
    "date": "13 دجنبر 2026",
    "title": "كلية العلوم والتقنيات بطنجة تقتني أجهزة للمسح المائي وقياس الأعماق"
-  },
-  {
-   "u": "soc-moroccan-phd-honoured-denmark.html",
-   "date": "13 دجنبر 2026",
-   "title": "باحث مغربي ينال الدكتوراه بجامعة وجدة ويُحتفي به في الدنمارك"
   }
  ],
  "stories": [
+  {
+   "cls": "c-health",
+   "u": "health-moroccan-ai-brain-tumor-mri-research.html",
+   "au": "167",
+   "img": "https://images.pexels.com/photos/15410078/pexels-photo-15410078.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في تصنيف أورام الدماغ"
+  },
   {
    "cls": "c-health",
    "u": "health-tanger-hospital-workplace-stress-study.html",
@@ -754,13 +761,6 @@
    "au": "142",
    "img": "https://images.pexels.com/photos/36110368/pexels-photo-36110368.jpeg?auto=compress&cs=tinysrgb&w=800",
    "title": "إغلاق منبع «الماء البارد» بباب تازة بعد تحاليل أثبتت تلوثا ميكروبيا"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-high-cost-drugs-distribution-inquiry.html",
-   "au": "141",
-   "img": "https://images.pexels.com/photos/13105348/pexels-photo-13105348.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "صيادلة المغرب يطالبون بتحقيق في مسالك توزيع الأدوية الغالية"
   }
  ],
  "hero": {
