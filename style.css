@@ -179,3 +179,6 @@ html[data-th=d] .ph span{background:#0D1727;color:#fff}
 body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
 @media(max-width:520px){.rbtn{font-size:16px}.rbar{padding:8px 10px;gap:8px}.rbar .rx{padding:6px 9px;font-size:11px}.rbar .rtt{font-size:14px}}
 @media(max-width:520px){.tt a small{display:none}.tt a{padding:10px 12px}}
+
+/* فيديو: القسم يفتح حين يُنشر أول فيديو. لا رابط قسم فارغ في القائمة حتى ذلك الحين. */
+.nav a[href="video.html"],.dp a[href="video.html"],.ft a[href="video.html"]{display:none}
