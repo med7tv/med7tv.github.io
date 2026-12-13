@@ -101,10 +101,11 @@
   },
   "sports.html": {
    "groups": [
-    5,
+    6,
     15
    ],
    "order": [
+    "sport-zabiri-third-top-scorer-la-liga.html",
     "sport-khbabez-glory-title-arnhem.html",
     "sport-lekjaa-fourth-term-frmf.html",
     "sport-womens-world-cup-2027-draw-morocco.html",
@@ -158,9 +159,10 @@
   },
   "world.html": {
    "groups": [
-    30
+    31
    ],
    "order": [
+    "world-belgium-de-wever-government-resignation.html",
     "world-serbia-prva-iskra-explosions.html",
     "world-israel-knesset-eisenkot-government.html",
     "world-oldest-person-ethel-caterham-dies.html",
@@ -1977,6 +1979,22 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "sports.html|sport-zabiri-third-top-scorer-la-liga.html": {
+   "u": "sport-zabiri-third-top-scorer-la-liga.html",
+   "dek": "مهاجم راسينغ سانتاندير المغربي، 21 عاما، يواصل التهديف في أول موسم له بالدوري الإسباني.",
+   "img": "<img src=\"https://images.pexels.com/photos/9296988/pexels-photo-9296988.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"إطار مرمى أبيض على عشب أخضر في ضباب كثيف، بلا لاعبين ولا جمهور، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "world.html|world-belgium-de-wever-government-resignation.html": {
+   "u": "world-belgium-de-wever-government-resignation.html",
+   "dek": "بلجيكا تدخل مرحلة تصريف الأعمال بعد خلاف داخل الائتلاف الخماسي حول خفض العجز والإنفاق الصحي والضرائب.",
+   "img": "<img src=\"https://images.pexels.com/photos/41468873/pexels-photo-41468873.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"العلم البلجيكي مرفوع على سطح مبنى تحت سماء رمادية، بلا أشخاص ولا نصوص\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
   }
  }
 }

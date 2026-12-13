@@ -549,6 +549,16 @@
  ],
  "tline": [
   {
+   "u": "world-belgium-de-wever-government-resignation.html",
+   "date": "13 دجنبر 2026",
+   "title": "الملك فيليب يقبل استقالة حكومة دي ويفر بعد فشل مفاوضات الميزانية"
+  },
+  {
+   "u": "sport-zabiri-third-top-scorer-la-liga.html",
+   "date": "13 دجنبر 2026",
+   "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا وهدف واحد يفصله عن مبابي"
+  },
+  {
    "u": "tech-patent-applications-per-100-articles-morocco.html",
    "date": "13 دجنبر 2026",
    "title": "دراسة: طلبات براءات الاختراع لكل مئة مقال علمي تنخفض بنحو 72 في المائة"
@@ -557,36 +567,40 @@
    "u": "tan-cereal-planting-rain-tangier-farmers.html",
    "date": "13 دجنبر 2026",
    "title": "فلاحو جهة طنجة يستعجلون الأمطار لاستكمال زراعة الحبوب"
-  },
-  {
-   "u": "soc-ighil-al-haouz-earthquake-explained.html",
-   "date": "13 دجنبر 2026",
-   "title": "المعهد الوطني للجيوفيزياء يوضح أسباب هزة إغيل بالحوز"
-  },
-  {
-   "u": "health-footballers-mnd-risk-study.html",
-   "date": "13 دجنبر 2026",
-   "title": "دراسة: لاعبو كرة القدم المحترفون يواجهون ضعف خطر الوفاة بمرض العصبون الحركي"
   }
  ],
  "ticker": [
   {
+   "u": "world-belgium-de-wever-government-resignation.html",
+   "date": "13 دجنبر 2026",
+   "title": "الملك فيليب يقبل استقالة حكومة دي ويفر بعد فشل مفاوضات الميزانية"
+  },
+  {
+   "u": "sport-zabiri-third-top-scorer-la-liga.html",
+   "date": "13 دجنبر 2026",
+   "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا وهدف واحد يفصله عن مبابي"
+  },
+  {
    "u": "tech-patent-applications-per-100-articles-morocco.html",
    "date": "13 دجنبر 2026",
    "title": "دراسة: طلبات براءات الاختراع لكل مئة مقال علمي تنخفض بنحو 72 في المائة"
-  },
-  {
-   "u": "tan-cereal-planting-rain-tangier-farmers.html",
-   "date": "13 دجنبر 2026",
-   "title": "فلاحو جهة طنجة يستعجلون الأمطار لاستكمال زراعة الحبوب"
-  },
-  {
-   "u": "soc-ighil-al-haouz-earthquake-explained.html",
-   "date": "13 دجنبر 2026",
-   "title": "المعهد الوطني للجيوفيزياء يوضح أسباب هزة إغيل بالحوز"
   }
  ],
  "stories": [
+  {
+   "cls": "c-world",
+   "u": "world-belgium-de-wever-government-resignation.html",
+   "au": "173",
+   "img": "https://images.pexels.com/photos/41468873/pexels-photo-41468873.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
+   "title": "استقالة حكومة دي ويفر وبلجيكا في تصريف الأعمال"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-zabiri-third-top-scorer-la-liga.html",
+   "au": "172",
+   "img": "https://images.pexels.com/photos/9296988/pexels-photo-9296988.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا"
+  },
   {
    "cls": "c-tech",
    "u": "tech-patent-applications-per-100-articles-morocco.html",
@@ -747,20 +761,6 @@
    "au": "148",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bamako_ACI_2000_Aeriel.jpg/1280px-Bamako_ACI_2000_Aeriel.jpg",
    "title": "المغرب ضيف شرف المنتدى الدولي للاستثمار في مالي"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-education-social-dialogue-500-dh.html",
-   "au": "147",
-   "img": "https://images.pexels.com/photos/19064004/pexels-photo-19064004.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "زيادة وتعويض بـ500 درهم شهريا لفئات من الأطر التعليمية"
-  },
-  {
-   "cls": "c-culture",
-   "u": "cul-cinema-law-compliance-deadline-three-years.html",
-   "au": "146",
-   "img": "https://images.pexels.com/photos/7991486/pexels-photo-7991486.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "تمديد أجل ملاءمة المهنيين مع قانون السينما إلى ثلاث سنوات"
   }
  ],
  "hero": {
