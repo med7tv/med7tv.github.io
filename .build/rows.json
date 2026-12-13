@@ -54,9 +54,10 @@
   },
   "economy.html": {
    "groups": [
-    40
+    41
    ],
    "order": [
+    "eco-uk-goods-exports-morocco-october.html",
     "eco-unbuilt-land-tax-increase-cap.html",
     "eco-investment-commission-12th-session.html",
     "eco-aok-missour-onshore-review.html",
@@ -130,10 +131,11 @@
   },
   "culture.html": {
    "groups": [
-    2,
+    3,
     19
    ],
    "order": [
+    "cul-tamazight-legal-thesis-fes.html",
     "cul-taghmaoui-mummy-4-casting.html",
     "cul-casa-fashion-show-unforgettable-may-2027.html",
     "culture-tanger-performing-arts-festival-22.html",
@@ -1995,6 +1997,22 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "economy.html|eco-uk-goods-exports-morocco-october.html": {
+   "u": "eco-uk-goods-exports-morocco-october.html",
+   "dek": "ثلاثة أضعاف ما سجلته في شتنبر، في شهر تراجعت فيه الصادرات السلعية البريطانية الإجمالية بنسبة 1,5 في المائة.",
+   "img": "<img src=\"https://images.pexels.com/photos/32843666/pexels-photo-32843666.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"سفينتا شحن في عرض البحر تحت سماء فاتحة، بلا أشخاص ولا نصوص، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "culture.html|cul-tamazight-legal-thesis-fes.html": {
+   "u": "cul-tamazight-legal-thesis-fes.html",
+   "dek": "الباحث عزيز حركاتي نال ميزة «مشرف جدا» عن معجم قانوني أمازيغي، ويقول إن التحدي كان الانتقال من الترجمة اللفظية إلى النقل المفهومي.",
+   "img": "<img src=\"https://images.pexels.com/photos/17428653/pexels-photo-17428653.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"قاعة مطالعة فارغة برفوف كتب ومصابيح على الطاولات، بلا أشخاص ولا نصوص، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }

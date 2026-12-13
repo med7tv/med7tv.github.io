@@ -549,6 +549,16 @@
  ],
  "tline": [
   {
+   "u": "cul-tamazight-legal-thesis-fes.html",
+   "date": "13 دجنبر 2026",
+   "title": "أطروحة دكتوراه محررة بالكامل بالأمازيغية وحرف تيفيناغ تناقش بجامعة فاس"
+  },
+  {
+   "u": "eco-uk-goods-exports-morocco-october.html",
+   "date": "13 دجنبر 2026",
+   "title": "صادرات بريطانيا من السلع إلى المغرب تقفز إلى 220 مليون جنيه في أكتوبر"
+  },
+  {
    "u": "world-belgium-de-wever-government-resignation.html",
    "date": "13 دجنبر 2026",
    "title": "الملك فيليب يقبل استقالة حكومة دي ويفر بعد فشل مفاوضات الميزانية"
@@ -557,36 +567,40 @@
    "u": "sport-zabiri-third-top-scorer-la-liga.html",
    "date": "13 دجنبر 2026",
    "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا وهدف واحد يفصله عن مبابي"
-  },
-  {
-   "u": "tech-patent-applications-per-100-articles-morocco.html",
-   "date": "13 دجنبر 2026",
-   "title": "دراسة: طلبات براءات الاختراع لكل مئة مقال علمي تنخفض بنحو 72 في المائة"
-  },
-  {
-   "u": "tan-cereal-planting-rain-tangier-farmers.html",
-   "date": "13 دجنبر 2026",
-   "title": "فلاحو جهة طنجة يستعجلون الأمطار لاستكمال زراعة الحبوب"
   }
  ],
  "ticker": [
   {
+   "u": "cul-tamazight-legal-thesis-fes.html",
+   "date": "13 دجنبر 2026",
+   "title": "أطروحة دكتوراه محررة بالكامل بالأمازيغية وحرف تيفيناغ تناقش بجامعة فاس"
+  },
+  {
+   "u": "eco-uk-goods-exports-morocco-october.html",
+   "date": "13 دجنبر 2026",
+   "title": "صادرات بريطانيا من السلع إلى المغرب تقفز إلى 220 مليون جنيه في أكتوبر"
+  },
+  {
    "u": "world-belgium-de-wever-government-resignation.html",
    "date": "13 دجنبر 2026",
    "title": "الملك فيليب يقبل استقالة حكومة دي ويفر بعد فشل مفاوضات الميزانية"
-  },
-  {
-   "u": "sport-zabiri-third-top-scorer-la-liga.html",
-   "date": "13 دجنبر 2026",
-   "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا وهدف واحد يفصله عن مبابي"
-  },
-  {
-   "u": "tech-patent-applications-per-100-articles-morocco.html",
-   "date": "13 دجنبر 2026",
-   "title": "دراسة: طلبات براءات الاختراع لكل مئة مقال علمي تنخفض بنحو 72 في المائة"
   }
  ],
  "stories": [
+  {
+   "cls": "c-culture",
+   "u": "cul-tamazight-legal-thesis-fes.html",
+   "au": "174",
+   "img": "https://images.pexels.com/photos/17428653/pexels-photo-17428653.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
+   "title": "دكتوراه كاملة بالأمازيغية وحرف تيفيناغ بجامعة فاس"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-uk-goods-exports-morocco-october.html",
+   "au": "175",
+   "img": "https://images.pexels.com/photos/32843666/pexels-photo-32843666.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
+   "title": "صادرات بريطانيا إلى المغرب تقفز إلى 220 مليون جنيه"
+  },
   {
    "cls": "c-world",
    "u": "world-belgium-de-wever-government-resignation.html",
@@ -747,20 +761,6 @@
    "au": "150",
    "img": "https://images.pexels.com/photos/37602851/pexels-photo-37602851.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
    "title": "اللجنة الوطنية للاستثمارات تصادق على ثمانية مشاريع بقيمة تناهز 24,5 مليار درهم"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-youtube-likeness-detection-all-users.html",
-   "au": "149",
-   "img": "https://images.pexels.com/photos/36538952/pexels-photo-36538952.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "يوتيوب يوسع كشف تشابه الوجه لكل المستخدمين داخل التطبيق"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-morocco-guest-of-honour-mali-investment-forum.html",
-   "au": "148",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bamako_ACI_2000_Aeriel.jpg/1280px-Bamako_ACI_2000_Aeriel.jpg",
-   "title": "المغرب ضيف شرف المنتدى الدولي للاستثمار في مالي"
   }
  ],
  "hero": {
