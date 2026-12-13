@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-french-greens-melenchon-2027.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://images.pexels.com/photos/38922467/pexels-photo-38922467.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"علم فرنسا يرفرف على سارية أمام سماء زرقاء صافية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "الخضر الفرنسيون يصوّتون لصالح دعم ميلانشون في رئاسية 2027",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-omdh-youth-parliament-2026.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -117,18 +129,6 @@
      "title": "مجلس الحكومة يصادق على جعل البريد الإلكتروني بيانا إلزاميا في السجل التجاري",
      "date": "10 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-morocco-portugal-joint-declaration-2027.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lisbon_aerial_view_2017-04_--2.jpg/1280px-Lisbon_aerial_view_2017-04_--2.jpg\" alt=\"منظر جوي لمدينة لشبونة ومصب نهر تاجة\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "المغرب والبرتغال يوقعان إعلانا مشتركا ويجعلان مونديال 2030 رافعة للعلاقات الاقتصادية",
-     "date": "10 دجنبر 2026",
-     "dek": ""
     }
    ]
   },
@@ -138,61 +138,61 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-morocco-inspectors-marpol-annex-vi.html",
+     "u": "eco-crypto-half-value-slide.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://images.pexels.com/photos/5980585/pexels-photo-5980585.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"قطع نقدية ذهبية تحمل شعار بيتكوين مصفوفة على سطح لامع، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-casablanca-bourse-red-week-december.html",
+     "wrap": true,
+     "cls": "c-economy th",
+     "img": "<img src=\"https://images.pexels.com/photos/37787973/pexels-photo-37787973.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"منظر لمدينة الدار البيضاء عند الغروب فوق سطوح المباني، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "بورصة الدار البيضاء تغلق أسبوعا أحمر ومازي عند أدنى مستوى هذه السنة",
+     "date": "13 دجنبر 2026",
+     "dek": "المؤشر الرئيسي خسر 3,29 في المائة خلال الأسبوع ليستقر عند 16.185,95 نقطة، وتراجع 56 قيمة من أصل 67."
+    },
+    {
+     "type": "row",
+     "u": "eco-morocco-inspectors-marpol-annex-vi.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/emsa-marpol-training.jpg\" alt=\"مشاركون في تدريب لبرنامج SAFEMED التابع للوكالة الأوروبية للسلامة البحرية أمام شعار الوكالة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مفتشون مغاربة في تدريب دولي على قواعد خفض انبعاثات السفن بتركيا",
      "date": "13 دجنبر 2026",
-     "dek": ""
+     "dek": "اثنان وعشرون مفتشا من عشر دول متوسطية تابعوا تكوينا على الملحق السادس من اتفاقية ماربول بين أكتوبر ودجنبر."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-uk-goods-exports-morocco-october.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/uk-trade-port-2026.jpg\" alt=\"رافعة حاويات فوق سفينة في ميناء\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "صادرات بريطانيا من السلع إلى المغرب تقفز إلى 220 مليون جنيه في أكتوبر",
      "date": "13 دجنبر 2026",
-     "dek": "ثلاثة أضعاف ما سجلته في شتنبر، في شهر تراجعت فيه الصادرات السلعية البريطانية الإجمالية بنسبة 1,5 في المائة."
-    },
-    {
-     "type": "row",
-     "u": "eco-unbuilt-land-tax-increase-cap.html",
-     "wrap": true,
-     "cls": "c-economy th",
-     "img": "<img src=\"https://images.pexels.com/photos/7519198/pexels-photo-7519198.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"صورة جوية لأرض خالية مكسوة بالإسمنت وسط مساحة حضرية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الداخلية تسقّف زيادات الرسم على الأراضي غير المبنية في 20 في المائة",
-     "date": "12 دجنبر 2026",
-     "dek": "دورية للفتيت تدعو الجماعات إلى دورات استثنائية قبل متم السنة، والأسعار الجديدة تبدأ في فاتح يناير 2027"
-    },
-    {
-     "type": "card",
-     "u": "eco-investment-commission-12th-session.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://images.pexels.com/photos/37602851/pexels-photo-37602851.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"قاعة صناعية واسعة بمعدات وأنابيب معدنية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "اللجنة الوطنية للاستثمارات تصادق على ثمانية مشاريع بقيمة تناهز 24,5 مليار درهم",
-     "date": "12 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "card",
-     "u": "eco-aok-missour-onshore-review.html",
+     "u": "eco-unbuilt-land-tax-increase-cap.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Tidarin_missour_maroc.jpg/1280px-Tidarin_missour_maroc.jpg\" alt=\"تلال داكنة على الأفق عند غروب الشمس في منطقة تيدارين بميسور\" loading=\"lazy\">",
+     "img": "<img src=\"https://images.pexels.com/photos/7519198/pexels-photo-7519198.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"صورة جوية لأرض خالية مكسوة بالإسمنت وسط مساحة حضرية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
-     "title": "شركة أسترالية ترصد مؤشرات على نظام بترولي في ميسور شرق المغرب",
+     "title": "الداخلية تسقّف زيادات الرسم على الأراضي غير المبنية في 20 في المائة",
      "date": "12 دجنبر 2026",
      "dek": ""
     }
@@ -258,27 +258,39 @@
    "items": [
     {
      "type": "big",
-     "u": "cul-tamazight-legal-thesis-fes.html",
+     "u": "cul-lee-majors-dies-87.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/thesis-tamazight-fes-2026.jpg\" alt=\"لجنة المناقشة أمام شاشة تعرض نصا بحرف تيفيناغ خلال مناقشة الأطروحة بكلية الآداب سايس بفاس\" loading=\"lazy\">",
+     "img": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/3/34/Lee_Majors_1972.JPG\" alt=\"صورة رسمية بالأبيض والأسود للممثل لي ماجورز من سنة 1972\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
-     "title": "أطروحة دكتوراه محررة بالكامل بالأمازيغية وحرف تيفيناغ تناقش بجامعة فاس",
+     "title": "رحيل لي ماجورز بطل «رجل الستة ملايين دولار» عن 87 عاما",
      "date": "13 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "cul-taghmaoui-mummy-4-casting.html",
+     "u": "cul-tamazight-legal-thesis-fes.html",
      "wrap": true,
      "cls": "c-culture th",
+     "img": "<img src=\"https://mawja7.com/thesis-tamazight-fes-2026.jpg\" alt=\"لجنة المناقشة أمام شاشة تعرض نصا بحرف تيفيناغ خلال مناقشة الأطروحة بكلية الآداب سايس بفاس\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "أطروحة دكتوراه محررة بالكامل بالأمازيغية وحرف تيفيناغ تناقش بجامعة فاس",
+     "date": "13 دجنبر 2026",
+     "dek": "الباحث عزيز حركاتي نال ميزة «مشرف جدا» عن معجم قانوني أمازيغي، ويقول إن التحدي كان الانتقال من الترجمة اللفظية إلى النقل المفهومي."
+    },
+    {
+     "type": "card",
+     "u": "cul-taghmaoui-mummy-4-casting.html",
+     "wrap": false,
+     "cls": "c-culture ",
      "img": "<img src=\"https://images.pexels.com/photos/19374140/pexels-photo-19374140.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"ثلاثة أجهزة عرض سينمائية قديمة في قاعة بأضواء برتقالية، أمامها مقعدان\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "سعيد التغماوي يكشف كواليس إقصائه من «المومياء 4»",
      "date": "12 دجنبر 2026",
-     "dek": "الممثل المغربي قال إنه بلغ المرحلة النهائية في الاختيار قبل أن يقع على ممثل تركي، وتحدث عن مسلسل سعودي مصري بإشراف مخرج أمريكي"
+     "dek": ""
     },
     {
      "type": "card",
@@ -303,18 +315,6 @@
      "title": "انطلاق الدورة الثانية والعشرين لمهرجان طنجة الدولي للفنون المشهدية بتكريم صالح زمانان وأمين ناسور",
      "date": "11 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "culture-prix-versailles-stade-rabat-2026.html",
-     "wrap": false,
-     "cls": "c-culture ",
-     "img": "<img src=\"https://images.pexels.com/photos/35347467/pexels-photo-35347467.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"سقف ملعب حديث ينفتح على السماء الزرقاء في حلقة دائرية\" loading=\"lazy\">",
-     "label": "ثقافة وفن",
-     "k": "ثقافة وفن",
-     "title": "تتويج ملعب الأمير مولاي عبد الله بالرباط بجائزة «فرساي 2026» للهندسة المعمارية بمقر اليونسكو",
-     "date": "10 دجنبر 2026",
-     "dek": ""
     }
    ]
   },
@@ -324,6 +324,42 @@
    "items": [
     {
      "type": "big",
+     "u": "world-gibraltar-picardo-leaves-office.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/b/b3/Fabian_Picardo_%282018%29.jpg\" alt=\"فابيان بيكاردو خلال برنامج تلفزيوني في استوديو بهيئة الإذاعة العامة في جبل طارق\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "رئيس حكومة جبل طارق يعلن مغادرته منصبه في 17 دجنبر بعد 15 عاما",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "world-pope-leo-new-cardinals-february.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-angelus/1797160313435.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg\" alt=\"البابا ليو الرابع عشر يقرأ إعلانه من نافذة ساحة القديس بطرس\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "البابا ليو الرابع عشر يعين سبعة كرادلة جدد في 22 فبراير",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "world-iran-gas-largest-trade-center.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://snn.ir/media/371629e2ZTp3ZWJwfGY6MzcyODQwMy53ZWJwfGZ1aTozNjg4NDUyfGw6ZmF8djox.webp\" alt=\"فنيو شركة الغاز يفحصون عدادا خارج مبنى في طهران، ضمن إجراءات ضبط الاستهلاك\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "إيران تقطع الغاز عن أكبر مركز تجاري في البلاد مع تفاقم أزمة الطاقة",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-belgium-de-wever-government-resignation.html",
      "wrap": false,
      "cls": "c-world ",
@@ -345,42 +381,6 @@
      "title": "انفجارات في مصنع للمتفجرات قرب بلغراد: 11 قتيلا وأكثر من 1600 جريح",
      "date": "12 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-israel-knesset-eisenkot-government.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flickr_-_Government_Press_Office_%28GPO%29_-_The_Knesset_Building_in_Jerusalem.jpg/1280px-Flickr_-_Government_Press_Office_%28GPO%29_-_The_Knesset_Building_in_Jerusalem.jpg\" alt=\"مبنى الكنيست الإسرائيلي في القدس من الجو\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "الكنيست يمنح الثقة لحكومة آيزنكوت ونتنياهو ينتقل إلى المعارضة",
-     "date": "12 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-oldest-person-ethel-caterham-dies.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://images.pexels.com/photos/35025191/pexels-photo-35025191.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"طريق ريفي ضيق بين الحقول في الريف الإنكليزي في فصل الشتاء\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "رحيل إيثيل كاترهام، أكبر معمّرة في العالم، عن 117 عاما",
-     "date": "12 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-afcon-2027-three-opening-ceremonies.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://images.pexels.com/photos/21327105/pexels-photo-21327105.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"أرضية ملعب عشبية بخطوطها البيضاء\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "كأس إفريقيا 2027: الكاف يقرر إقامة حفل افتتاح في كل من كينيا وتنزانيا وأوغندا",
-     "date": "11 دجنبر 2026",
-     "dek": ""
     }
    ]
   },
@@ -390,15 +390,27 @@
    "items": [
     {
      "type": "big",
-     "u": "society-tinhir-cooperatives-ile-saint-denis.html",
+     "u": "soc-lemris-fire-berkane.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://al3omk.com/wp-content/uploads/2026/12/6b1ebd1acc315.webp\" alt=\"هيكل مطعم متفحم تتصاعد منه سحب الدخان مع خراطيم إطفاء ممددة على الأرض\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "حريق يلتهم مطاعم بقرية لمريس في إقليم بركان",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "society-tinhir-cooperatives-ile-saint-denis.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/tinghir-cooperatives-paris-2026.jpg\" alt=\"رواق تعاونية للمنتوجات المجالية داخل المعرض المقام بضواحي باريس\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس",
      "date": "13 دجنبر 2026",
-     "dek": ""
+     "dek": "ثلاث تعاونيات قدمت منتجات الورد العطري والأزياء الأمازيغية والحلويات في إيل سان دوني."
     },
     {
      "type": "row",
@@ -413,16 +425,16 @@
      "dek": "هزة بقوة 3.4 درجات صبيحة الخميس 10 دجنبر شعر بها السكان بشكل خفيف، ومدير المعهد يربطها بالنشاط الزلزالي المستمر منذ شتنبر 2023."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-moroccan-phd-honoured-denmark.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://images.pexels.com/photos/11456020/pexels-photo-11456020.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"قاعة مكتبة قديمة برفوف كتب وطاولات دراسة فارغة، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "باحث مغربي ينال الدكتوراه بجامعة وجدة ويُحتفي به في الدنمارك",
      "date": "13 دجنبر 2026",
-     "dek": "منير بوحوت ناقش أطروحة عن نوازل الأسرة المسلمة في الغرب بالأنموذج الدنماركي، والنادي المغربي بتوستروب نظم حفل تكريم بحضور أفراد من الجالية"
+     "dek": ""
     },
     {
      "type": "card",
@@ -433,18 +445,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "إفران تعبّئ 17 آلية لإزالة الثلوج عن 10 محاور طرقية",
-     "date": "12 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-education-council-decade-report.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://images.pexels.com/photos/30281236/pexels-photo-30281236.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"مقاعد وطاولات دراسية فارغة داخل قسم تحت ضوء الشمس\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "المجلس الأعلى للتربية: تقدّم في المناهج وتعثّر في ترجمتها داخل الفصول",
      "date": "12 دجنبر 2026",
      "dek": ""
     }
@@ -510,26 +510,26 @@
    "items": [
     {
      "type": "big",
-     "u": "tech-patent-applications-per-100-articles-morocco.html",
+     "u": "tech-meta-whatsapp-ai-assistants-ban.html",
      "wrap": false,
      "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/patents-lab-2026.jpg\" alt=\"باحثة تنظر في مجهر داخل مختبر علمي\" loading=\"lazy\">",
+     "img": "<img src=\"https://images.pexels.com/photos/30909364/pexels-photo-30909364.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"يد تمسك هاتفا بشاشة فارغة، صورة توضيحية لا تخص تطبيقا بعينه\" loading=\"lazy\">",
      "label": "علوم وتكنولوجيا",
      "k": "علوم وتكنولوجيا",
-     "title": "دراسة: طلبات براءات الاختراع لكل مئة مقال علمي تنخفض بنحو 72 في المائة",
+     "title": "ميتا تمنع مساعدات الذكاء الاصطناعي الخارجية من استخدام واتساب ابتداء من 14 دجنبر",
      "date": "13 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "card",
-     "u": "tech-adopt-ai.html",
+     "u": "tech-ride-hailing-regulation-2030.html",
      "wrap": false,
      "cls": "c-tech ",
-     "img": "<img src=\"https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"شريحة إلكترونية\" loading=\"lazy\">",
+     "img": "<img src=\"https://images.pexels.com/photos/11761176/pexels-photo-11761176.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"شارع فارغ تحت أضواء المصابيح في ساعة متأخرة، صورة توضيحية\" loading=\"lazy\">",
      "label": "علوم وتكنولوجيا",
      "k": "علوم وتكنولوجيا",
-     "title": "وزير الذكاء الاصطناعي يعرض الاستراتيجية المغربية في قمة «Adopt AI» بباريس",
-     "date": "3 دجنبر 2026",
+     "title": "مطالب برلمانية ومهنية بتقنين النقل عبر التطبيقات قبل مونديال 2030",
+     "date": "13 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,44 +537,121 @@
  ],
  "tline": [
   {
-   "u": "sport-frmf-lekjaa-reelected.html",
+   "u": "eco-crypto-half-value-slide.html",
    "date": "13 دجنبر 2026",
-   "title": "لقجع يعاد انتخابه على رأس جامعة الكرة لولاية جديدة"
+   "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها"
   },
   {
-   "u": "society-tinhir-cooperatives-ile-saint-denis.html",
+   "u": "world-gibraltar-picardo-leaves-office.html",
    "date": "13 دجنبر 2026",
-   "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس"
+   "title": "رئيس حكومة جبل طارق يعلن مغادرته منصبه في 17 دجنبر بعد 15 عاما"
   },
   {
-   "u": "health-azilal-medical-caravans-1411.html",
+   "u": "world-pope-leo-new-cardinals-february.html",
    "date": "13 دجنبر 2026",
-   "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا"
+   "title": "البابا ليو الرابع عشر يعين سبعة كرادلة جدد في 22 فبراير"
   },
   {
-   "u": "eco-morocco-inspectors-marpol-annex-vi.html",
+   "u": "cul-lee-majors-dies-87.html",
    "date": "13 دجنبر 2026",
-   "title": "مفتشون مغاربة في تدريب دولي على قواعد خفض انبعاثات السفن بتركيا"
+   "title": "رحيل لي ماجورز بطل «رجل الستة ملايين دولار» عن 87 عاما"
   }
  ],
  "ticker": [
   {
-   "u": "sport-frmf-lekjaa-reelected.html",
+   "u": "eco-crypto-half-value-slide.html",
    "date": "13 دجنبر 2026",
-   "title": "لقجع يعاد انتخابه على رأس جامعة الكرة لولاية جديدة"
+   "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها"
   },
   {
-   "u": "society-tinhir-cooperatives-ile-saint-denis.html",
+   "u": "world-gibraltar-picardo-leaves-office.html",
    "date": "13 دجنبر 2026",
-   "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس"
+   "title": "رئيس حكومة جبل طارق يعلن مغادرته منصبه في 17 دجنبر بعد 15 عاما"
   },
   {
-   "u": "health-azilal-medical-caravans-1411.html",
+   "u": "world-pope-leo-new-cardinals-february.html",
    "date": "13 دجنبر 2026",
-   "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا"
+   "title": "البابا ليو الرابع عشر يعين سبعة كرادلة جدد في 22 فبراير"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-crypto-half-value-slide.html",
+   "au": "191",
+   "img": "https://images.pexels.com/photos/5980585/pexels-photo-5980585.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
+   "title": "العملات المشفرة تفقد نصف قيمتها"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-gibraltar-picardo-leaves-office.html",
+   "au": "190",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fabian_Picardo_%282018%29.jpg",
+   "title": "بيكاردو يغادر حكومة جبل طارق في 17 دجنبر"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-pope-leo-new-cardinals-february.html",
+   "au": "189",
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-angelus/1797160313435.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg",
+   "title": "البابا يعين سبعة كرادلة جدد في فبراير"
+  },
+  {
+   "cls": "c-culture",
+   "u": "cul-lee-majors-dies-87.html",
+   "au": "188",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lee_Majors_1972.JPG",
+   "title": "رحيل لي ماجورز عن 87 عاما"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-meta-whatsapp-ai-assistants-ban.html",
+   "au": "187",
+   "img": "https://images.pexels.com/photos/30909364/pexels-photo-30909364.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
+   "title": "ميتا تمنع المساعدات الخارجية من واتساب"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-iran-gas-largest-trade-center.html",
+   "au": "186",
+   "img": "https://snn.ir/media/371629e2ZTp3ZWJwfGY6MzcyODQwMy53ZWJwfGZ1aTozNjg4NDUyfGw6ZmF8djox.webp",
+   "title": "إيران تقطع الغاز عن أكبر مركز تجاري في البلاد"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-lemris-fire-berkane.html",
+   "au": "185",
+   "img": "https://al3omk.com/wp-content/uploads/2026/12/6b1ebd1acc315.webp",
+   "title": "حريق يلتهم مطاعم بلمريس في بركان"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-casablanca-bourse-red-week-december.html",
+   "au": "184",
+   "img": "https://images.pexels.com/photos/37787973/pexels-photo-37787973.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
+   "title": "مازي يغلق عند أدنى مستوى له هذه السنة"
+  },
+  {
+   "cls": "c-politics",
+   "u": "pol-french-greens-melenchon-2027.html",
+   "au": "183",
+   "img": "https://images.pexels.com/photos/38922467/pexels-photo-38922467.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
+   "title": "الخضر الفرنسيون يدعمون ميلانشون في 2027"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-ride-hailing-regulation-2030.html",
+   "au": "182",
+   "img": "https://images.pexels.com/photos/11761176/pexels-photo-11761176.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
+   "title": "مطالب بتقنين النقل عبر التطبيقات قبل 2030"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-euro-digital-bam-2026.html",
+   "au": "181",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn.jpg",
+   "title": "بنك المغرب يوضح أثر اليورو الرقمي على الدرهم"
+  },
   {
    "cls": "c-sports",
    "u": "sport-frmf-lekjaa-reelected.html",
@@ -672,111 +749,34 @@
    "au": "167",
    "img": "https://images.pexels.com/photos/15410078/pexels-photo-15410078.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
    "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في تصنيف أورام الدماغ"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-tanger-hospital-workplace-stress-study.html",
-   "au": "166",
-   "img": "https://images.pexels.com/photos/29948395/pexels-photo-29948395.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
-   "title": "دراسة بطنجة: الضغط المهني يضعف انتماء العاملين للمستشفيات"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-fst-tanger-water-survey-devices.html",
-   "au": "165",
-   "img": "https://images.pexels.com/photos/28951459/pexels-photo-28951459.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
-   "title": "طنجة: كلية العلوم والتقنيات تقتني أجهزة للمسح المائي وقياس الأعماق"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-moroccan-phd-honoured-denmark.html",
-   "au": "164",
-   "img": "https://images.pexels.com/photos/11456020/pexels-photo-11456020.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
-   "title": "باحث مغربي ينال الدكتوراه بوجدة ويُكرَّم في الدنمارك"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-bus-depot-centre-tender.html",
-   "au": "163",
-   "img": "https://images.pexels.com/photos/33814734/pexels-photo-33814734.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
-   "title": "طنجة: مركز لإيواء الحافلات بـ27,36 مليون درهم في طور طلب العروض"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-ifrane-snow-clearance-plan.html",
-   "au": "162",
-   "img": "https://images.pexels.com/photos/35427149/pexels-photo-35427149.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
-   "title": "إفران: 17 آلية لإزالة الثلوج عن 10 محاور طرقية هذا الموسم"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-khbabez-glory-title-arnhem.html",
-   "au": "161",
-   "img": "https://images.pexels.com/photos/14856113/pexels-photo-14856113.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
-   "title": "خبابز يستعيد لقب «غلوري» للوزن نصف الثقيل بفوزه على توشاسي"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-serbia-prva-iskra-explosions.html",
-   "au": "160",
-   "img": "https://images.pexels.com/photos/33626643/pexels-photo-33626643.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
-   "title": "11 قتيلا وأكثر من 1600 جريح في انفجارات مصنع متفجرات بصربيا"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-education-council-decade-report.html",
-   "au": "159",
-   "img": "https://images.pexels.com/photos/30281236/pexels-photo-30281236.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
-   "title": "حصيلة عشرية من إصلاح التعليم: تقدّم في المناهج وتعثّر في الفصول"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-omdh-youth-parliament-2026.html",
-   "au": "158",
-   "img": "https://images.pexels.com/photos/39488866/pexels-photo-39488866.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
-   "title": "37 برلمانيا تحت 35 سنة من أصل 395"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-agadir-spoiled-meat-seizure.html",
-   "au": "157",
-   "img": "https://images.pexels.com/photos/8910939/pexels-photo-8910939.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
-   "title": "حجز 700 إلى 800 كيلوغرام من لحوم غير صالحة بأكادير"
-  },
-  {
-   "cls": "c-culture",
-   "u": "cul-taghmaoui-mummy-4-casting.html",
-   "au": "156",
-   "img": "https://images.pexels.com/photos/19374140/pexels-photo-19374140.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
-   "title": "التغماوي يكشف كواليس إقصائه من «المومياء 4»"
   }
  ],
  "hero": {
-  "cls": "hero c-sports",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/frmf-assembly-2026.jpg",
-    "u": "sport-frmf-lekjaa-reelected.html",
-    "title": "لقجع يعاد انتخابه على رأس جامعة الكرة لولاية جديدة"
+    "img": "https://images.pexels.com/photos/5980585/pexels-photo-5980585.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
+    "u": "eco-crypto-half-value-slide.html",
+    "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/tinghir-cooperatives-paris-2026.jpg",
-    "u": "society-tinhir-cooperatives-ile-saint-denis.html",
-    "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس"
+    "img": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fabian_Picardo_%282018%29.jpg",
+    "u": "world-gibraltar-picardo-leaves-office.html",
+    "title": "رئيس حكومة جبل طارق يعلن مغادرته منصبه في 17 دجنبر بعد 15 عاما"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/azilal-health-caravan-2026.jpg",
-    "u": "health-azilal-medical-caravans-1411.html",
-    "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا"
+    "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-angelus/1797160313435.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg",
+    "u": "world-pope-leo-new-cardinals-february.html",
+    "title": "البابا ليو الرابع عشر يعين سبعة كرادلة جدد في 22 فبراير"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/emsa-marpol-training.jpg",
-    "u": "eco-morocco-inspectors-marpol-annex-vi.html",
-    "title": "مفتشون مغاربة في تدريب دولي على قواعد خفض انبعاثات السفن بتركيا"
+    "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lee_Majors_1972.JPG",
+    "u": "cul-lee-majors-dies-87.html",
+    "title": "رحيل لي ماجورز بطل «رجل الستة ملايين دولار» عن 87 عاما"
    }
   ]
  }

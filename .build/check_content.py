@@ -314,6 +314,12 @@ def check_hygiene(problems, warnings, page=None):
                     if rel and (not os.path.exists(rel) or os.path.getsize(rel) == 0):
                         problems.append(f'hygiene: {f}: image missing on disk {rel!r}')
 
+        # The publication date is the Arabic line the lists read back. A raw ISO date
+        # parses as no date at all, so the story sorts last and loses its card.
+        m = re.search(r'نُشر:</b>\s*([^<·]*)', s)
+        if m and not re.match(r'^\s*\d{1,2}\s+\S+\s+\d{4}', m.group(1)):
+            problems.append(f'hygiene: {f}: publication date not in Arabic form {m.group(1).strip()!r}')
+
         # An agency frame is licensed to the outlet that bought it, not to us.
         for m in re.finditer(r'<figure class="fig">.*?<img [^>]*src="([^"]+)"', s, re.S):
             host = m.group(1).split('/')[2].lower() if '://' in m.group(1) else ''

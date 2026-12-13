@@ -331,7 +331,14 @@ def main(argv):
         return 1
 
     day = datetime.date.today()
-    date_ar = d.get('date') or ar_date(day)
+    # a data file may carry the date as ISO (2026-12-13) or as the Arabic line the page
+    # shows. An ISO date used to print raw, and every list that reads the page then
+    # parsed it as no date at all: the story sorted last and never got a homepage card.
+    raw_date = (d.get('date') or '').strip()
+    if re.match(r'^\d{4}-\d{1,2}-\d{1,2}$', raw_date):
+        date_ar = ar_from_iso(raw_date)
+    else:
+        date_ar = raw_date or ar_date(day)
     sec_page, sec_cls = schema.SECTIONS[d['section']]
     rows_before = section_rows(sec_page, sec_cls)
     assert rows_before, 'the section page has no rows to draw on'
