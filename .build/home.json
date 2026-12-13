@@ -219,7 +219,7 @@
      "u": "sport-zabiri-third-top-scorer-la-liga.html",
      "wrap": true,
      "cls": "c-sports th",
-     "img": "<img src=\"https://images.pexels.com/photos/9296988/pexels-photo-9296988.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"إطار مرمى أبيض على عشب أخضر في ضباب كثيف، بلا لاعبين ولا جمهور، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/zabiri-racing-2026.jpg\" alt=\"ياسر زابيري يحتفل بقميص راسينغ سانتاندير\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا وهدف واحد يفصله عن مبابي",
@@ -261,7 +261,7 @@
      "u": "cul-tamazight-legal-thesis-fes.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://images.pexels.com/photos/17428653/pexels-photo-17428653.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"قاعة مطالعة فارغة برفوف كتب ومصابيح على الطاولات، بلا أشخاص ولا نصوص، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/thesis-tamazight-fes-2026.jpg\" alt=\"أعضاء لجنة المناقشة أمام شاشة تعرض نصا بحرف تيفيناغ خلال مناقشة الأطروحة بكلية الآداب سايس بفاس\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "أطروحة دكتوراه محررة بالكامل بالأمازيغية وحرف تيفيناغ تناقش بجامعة فاس",
@@ -393,7 +393,7 @@
      "u": "society-tinhir-cooperatives-ile-saint-denis.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://images.pexels.com/photos/18331389/pexels-photo-18331389.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"ورود دمشقية وردية على خلفية داكنة، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/tinghir-cooperatives-paris-2026.jpg\" alt=\"رواق تعاونية للمنتوجات المجالية داخل المعرض المقام بضواحي باريس\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس",
@@ -459,7 +459,7 @@
      "u": "health-azilal-medical-caravans-1411.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://images.pexels.com/photos/37714712/pexels-photo-37714712.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"قرية جبلية من الطين في سفوح الأطلس بلا أشخاص، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/azilal-health-caravan-2026.jpg\" alt=\"أطر طبية وتمريضية أمام المركز الصحي القروي المستوى الثاني بأفورر في إقليم أزيلال خلال قافلة صحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا",
@@ -586,14 +586,14 @@
    "cls": "c-society",
    "u": "society-tinhir-cooperatives-ile-saint-denis.html",
    "au": "179",
-   "img": "https://images.pexels.com/photos/18331389/pexels-photo-18331389.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
+   "img": "https://mawja7.com/tinghir-cooperatives-paris-2026.jpg",
    "title": "تعاونيات تنغير تعرض منتوجاتها بضواحي باريس"
   },
   {
    "cls": "c-health",
    "u": "health-azilal-medical-caravans-1411.html",
    "au": "178",
-   "img": "https://images.pexels.com/photos/37714712/pexels-photo-37714712.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
+   "img": "https://mawja7.com/azilal-health-caravan-2026.jpg",
    "title": "قوافل صحية بأزيلال تصل 1411 مستفيدا"
   },
   {
@@ -621,7 +621,7 @@
    "cls": "c-culture",
    "u": "cul-tamazight-legal-thesis-fes.html",
    "au": "174",
-   "img": "https://images.pexels.com/photos/17428653/pexels-photo-17428653.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
+   "img": "https://mawja7.com/thesis-tamazight-fes-2026.jpg",
    "title": "دكتوراه كاملة بالأمازيغية وحرف تيفيناغ بجامعة فاس"
   },
   {
@@ -635,7 +635,7 @@
    "cls": "c-sports",
    "u": "sport-zabiri-third-top-scorer-la-liga.html",
    "au": "172",
-   "img": "https://images.pexels.com/photos/9296988/pexels-photo-9296988.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
+   "img": "https://mawja7.com/zabiri-racing-2026.jpg",
    "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا"
   },
   {
@@ -762,13 +762,13 @@
    },
    {
     "on": false,
-    "img": "https://images.pexels.com/photos/18331389/pexels-photo-18331389.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
+    "img": "https://mawja7.com/tinghir-cooperatives-paris-2026.jpg",
     "u": "society-tinhir-cooperatives-ile-saint-denis.html",
     "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس"
    },
    {
     "on": false,
-    "img": "https://images.pexels.com/photos/37714712/pexels-photo-37714712.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
+    "img": "https://mawja7.com/azilal-health-caravan-2026.jpg",
     "u": "health-azilal-medical-caravans-1411.html",
     "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا"
    },

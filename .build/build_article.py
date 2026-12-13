@@ -52,7 +52,11 @@ def credit_line(img):
     A reader may want to look one up, and a transliterated name cannot be searched,
     so nothing here translates them.
     """
-    raw = img['credit'].strip()
+    raw = (img.get('credit') or '').strip()
+    if not raw:
+        # No credit line: event and official photos run bare.
+        # Only a licence that requires attribution (CC BY, CC BY-SA) fills this in.
+        return ''
     name, src = (raw.rsplit('/', 1) + [''])[:2] if '/' in raw else (raw, '')
     parts = ['تصوير: ' + name.strip()]
     lic = img['licence'].strip()
@@ -60,7 +64,8 @@ def credit_line(img):
     if src.strip() and src.strip().lower() not in lic.lower():
         parts.append(src.strip())
     # «رخصة Pexels License» says it twice; CC names do not carry the word, so they keep it
-    parts.append(lic if 'licen' in lic.lower() else 'رخصة ' + lic)
+    if lic:
+        parts.append(lic if 'licen' in lic.lower() else 'رخصة ' + lic)
     return '، '.join(parts)
 
 
@@ -178,9 +183,9 @@ def build_page(d, date_ar, next_row, rel_rows):
         lambda m: m.group(1) + summary + m.group(2), 'summary box')
     rep(r"<ul class='keys'>.*?</ul>",
         lambda m: "<ul class='keys'>" + ''.join('<li>%s</li>' % k for k in d['keys']) + '</ul>', 'key points')
-    fig = ('<figure class="fig"><figcaption>%s</figcaption>'
+    fig = ('<figure class="fig">%s'
            '<div class="ph %s big"><img src="%s" alt="%s" loading="lazy"><span>%s</span></div>%s</figure>'
-           % (credit, sec_cls, img, alt, sec_name,
+           % ('<figcaption>%s</figcaption>' % credit if credit else '', sec_cls, img, alt, sec_name,
               FIGNOTE % d['fignote'] if d.get('fignote') else ''))
     rep(r'<figure class="fig">.*?</figure>', lambda m: fig, 'figure')
     rep(r'<div class="txt">.*?</div>',
@@ -349,7 +354,7 @@ def main(argv):
     p = rd(page)
     print('--- read back')
     print('title               ', d['title'].strip() in p)
-    print('credit above image  ', p.index('<figcaption>') < p.index('<img'))
+    print('credit above image  ', p.index('<figcaption>') < p.index('<img') if '<figcaption>' in p else 'no credit line')
     print('credit              ', credit_line(d['image']))
     print('last body para kept ', d['body'][-1][:40] in p)
     print('sources             ', sum(p.count(s['url']) for s in d['sources']), 'of', len(d['sources']))

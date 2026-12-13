@@ -173,14 +173,17 @@ def validate(data, site=SITE):
     if not isinstance(img, dict):
         errors.append('image: not an object')
     else:
-        for f in ('url', 'credit', 'licence'):
-            if not isinstance(img.get(f), str) or not norm(img.get(f)):
-                errors.append('image: %s missing' % f)
+        if not isinstance(img.get('url'), str) or not norm(img.get('url')):
+            errors.append('image: url missing')
+        lic = img.get('licence') if isinstance(img.get('licence'), str) else ''
+        # Credit lines are off by default; only a licence that requires attribution keeps one.
+        if re.search(r'CC[\s-]?BY', lic, re.I) and (not isinstance(img.get('credit'), str) or not norm(img.get('credit'))):
+            errors.append('image: licence %r requires attribution in credit' % lic)
         if isinstance(img.get('url'), str) and not re.match(r'^https?://', img['url']):
             errors.append('image: url is not http(s)')
         if img.get('crop') is not None and img.get('crop') not in ('top', 'center', 'bottom'):
             errors.append('image: crop is top, center or bottom')
-        for f in ('credit', 'licence'):
+        for f in ('licence',):
             v = img.get(f)
             if isinstance(v, str) and norm(v) and not re.search(r'[A-Za-z]', v):
                 errors.append('image: %s keeps the platform and licence names in Latin, '
