@@ -14,6 +14,8 @@ import os
 import re
 import sys
 
+from concurrent.futures import ThreadPoolExecutor
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE) + '/'
 
@@ -33,6 +35,63 @@ def pages():
     return out
 
 
+BASE = 'https://mawja7.com/'
+UA = {'User-Agent': 'Mozilla/5.0 (med7 link check)'}
+
+
+def _status(url):
+    import urllib.request, urllib.error
+    req = urllib.request.Request(url, headers=UA)
+    try:
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return r.status
+    except urllib.error.HTTPError as e:
+        return e.code
+    except Exception as e:
+        return 'ERR %s' % type(e).__name__
+
+
+def _get(url):
+    import urllib.request
+    req = urllib.request.Request(url, headers=UA)
+    try:
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return r.read().decode('utf8', 'ignore')
+    except Exception:
+        return ''
+
+
+def live_check():
+    """Ask the live host for every internal target the live pages link to.
+
+    A page can be right on disk and still be served old, or link to a file removed
+    after the last deploy; only the host itself settles that.
+    """
+    pages_live = pages()
+    targets, where = set(), {}
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        fetched = dict(zip(pages_live, ex.map(lambda p: _get(BASE + p), pages_live)))
+    for p in pages_live:
+        html = fetched[p]
+        if not html:
+            targets.add(p)
+            where.setdefault(p, set()).add('<page did not load>')
+            continue
+        for href in set(re.findall(r'href="([^"#:]+\.html)(?:#[^"]*)?"', html)):
+            targets.add(href)
+            where.setdefault(href, set()).add(p)
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        codes = dict(zip(sorted(targets), ex.map(lambda t: _status(BASE + t), sorted(targets))))
+    bad = {t: c for t, c in codes.items() if c != 200}
+    if bad:
+        for t, c in sorted(bad.items()):
+            print('LIVE FAIL %s -> %s (linked from %s)' % (t, c, ', '.join(sorted(where.get(t, []))[:3])))
+        print('%d live link(s) failing across %d page(s)' % (len(bad), len(pages_live)))
+        return 1
+    print('live links ok: %d targets answer 200 across %d live pages' % (len(targets), len(pages_live)))
+    return 0
+
+
 def main():
     broken = {}
     for p in pages():
@@ -50,4 +109,6 @@ def main():
 
 
 if __name__ == '__main__':
+    if '--live' in sys.argv:
+        sys.exit(live_check())
     sys.exit(main())

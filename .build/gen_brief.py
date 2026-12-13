@@ -9,6 +9,7 @@ The homepage's brief cards and this page are the same list: the newest items in
 .build/clips.json. The page is rebuilt on every publish so «بالمختصر» never shows a
 week-old strip.
 """
+import datetime
 import json
 import os
 import re
@@ -44,9 +45,9 @@ def build():
     cards = []
     for c in clips[:LIMIT]:
         name, cls = meta(c['u'])
-        cards.append('<a class="card" href="%s"><div class="ph %s "><img src="%s" alt="%s" loading="lazy">'
+        cards.append('<a class="card" href="%s"><div class="ph %s "><img src="%s" alt="" loading="lazy">'
                      '<span>%s</span></div><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
-                     % (c['u'], cls, c['img'], c['t'].replace('"', ''), name, name, c['t'], c['d']))
+                     % (c['u'], cls, c['img'], name, name, c['t'], c['d']))
     tpl = open(SITE + 'about.html', encoding='utf8').read()
     body = ('<main class="wrap"><h1 class="sh">بالمختصر</h1><div class="txt abt">'
             '<p>أهم الأخبار في سطور، من الأحدث إلى الأقدم: %d مادة.</p></div>'
@@ -67,6 +68,11 @@ def build():
         s = s.replace(old, new)
     s = re.sub(r'<link rel="canonical" href="[^"]*">',
                '<link rel="canonical" href="https://mawja7.com/brief.html">', s)
+    # A build stamp makes a stale deploy visible at a glance; it goes in before the
+    # --check comparison so the check and the written file agree.
+    stamp = datetime.datetime.now().strftime('%Y-%m-%d %H:%M')
+    s = s.replace('<h1 class="sh">بالمختصر</h1>',
+                  '<h1 class="sh">بالمختصر</h1><!-- brief build %s -->' % stamp, 1)
     if CHECK:
         cur = open(SITE + 'brief.html', encoding='utf8').read() if os.path.exists(SITE + 'brief.html') else ''
         if cur != s:
