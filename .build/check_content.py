@@ -226,6 +226,11 @@ SRC_BLOCK = re.compile(r'<p class="srcs"[^>]*>(.*?)</p>', re.S)
 SRC_LINK = re.compile(r'<a [^>]*>(.*?)</a>', re.S)
 FIGURE = re.compile(r'<figure class="fig">(.*?)</figure>', re.S)
 IMG_SRC = re.compile(r'<img [^>]*src="([^"]*)"')
+# photographs still hotlinked from a CDN we have not migrated yet; empty it when the
+# Pexels pass lands and the rule becomes "nothing off-site at all"
+PENDING_HOSTS = ('images.pexels.com',)
+
+
 AGENCIES = ('gettyimages', 'shutterstock', 'alamy', 'reuters.com', 'afp.com', 'apimages')
 TOKENS = ('{{', '}}', '{%', '%s', '%d', 'TODO', 'TBD', 'PLACEHOLDER', 'undefined', 'NaN')
 
@@ -319,6 +324,17 @@ def check_hygiene(problems, warnings, page=None):
         m = re.search(r'نُشر:</b>\s*([^<·]*)', s)
         if m and not re.match(r'^\s*\d{1,2}\s+\S+\s+\d{4}', m.group(1)):
             problems.append(f'hygiene: {f}: publication date not in Arabic form {m.group(1).strip()!r}')
+
+        # A photograph must be served from the site's own host: a hotlink goes blank
+        # the day the source moves, blocks us, or goes down.
+        for m in re.finditer(r'<img [^>]*src="([^"]+)"', s):
+            u = m.group(1)
+            if u.startswith('https://mawja7.com/') or not u.startswith('http'):
+                continue
+            host = u.split('/')[2].lower()
+            if any(p in host for p in PENDING_HOSTS):
+                continue
+            problems.append(f'hygiene: {f}: photograph served off-site from {host}')
 
         # An agency frame is licensed to the outlet that bought it, not to us.
         for m in re.finditer(r'<figure class="fig">.*?<img [^>]*src="([^"]+)"', s, re.S):
