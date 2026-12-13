@@ -104,10 +104,11 @@
   },
   "sports.html": {
    "groups": [
-    6,
+    7,
     15
    ],
    "order": [
+    "sport-frmf-lekjaa-reelected.html",
     "sport-zabiri-third-top-scorer-la-liga.html",
     "sport-khbabez-glory-title-arnhem.html",
     "sport-lekjaa-fourth-term-frmf.html",
@@ -2049,6 +2050,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "sports.html|sport-frmf-lekjaa-reelected.html": {
+   "u": "sport-frmf-lekjaa-reelected.html",
+   "dek": "الجمع العام الانتخابي انعقد السبت بالمعمورة، وصادق بالإجماع على التقريرين الأدبي والمالي وعلى تحيين أنظمة الجامعة.",
+   "img": "<img src=\"https://images.pexels.com/photos/33267122/pexels-photo-33267122.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"زاوية ملعب كرة قدم بخط أبيض على العشب الأخضر، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }

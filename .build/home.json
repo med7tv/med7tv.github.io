@@ -549,6 +549,11 @@
  ],
  "tline": [
   {
+   "u": "sport-frmf-lekjaa-reelected.html",
+   "date": "13 دجنبر 2026",
+   "title": "لقجع يعاد انتخابه على رأس جامعة الكرة لولاية جديدة"
+  },
+  {
    "u": "society-tinhir-cooperatives-ile-saint-denis.html",
    "date": "13 دجنبر 2026",
    "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس"
@@ -562,15 +567,15 @@
    "u": "eco-morocco-inspectors-marpol-annex-vi.html",
    "date": "13 دجنبر 2026",
    "title": "مفتشون مغاربة في تدريب دولي على قواعد خفض انبعاثات السفن بتركيا"
-  },
-  {
-   "u": "tangier-school-land-shortage-academy.html",
-   "date": "13 دجنبر 2026",
-   "title": "ندرة الوعاء العقاري تعرقل بناء مدارس جديدة بطنجة"
   }
  ],
  "ticker": [
   {
+   "u": "sport-frmf-lekjaa-reelected.html",
+   "date": "13 دجنبر 2026",
+   "title": "لقجع يعاد انتخابه على رأس جامعة الكرة لولاية جديدة"
+  },
+  {
    "u": "society-tinhir-cooperatives-ile-saint-denis.html",
    "date": "13 دجنبر 2026",
    "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس"
@@ -579,14 +584,16 @@
    "u": "health-azilal-medical-caravans-1411.html",
    "date": "13 دجنبر 2026",
    "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا"
-  },
-  {
-   "u": "eco-morocco-inspectors-marpol-annex-vi.html",
-   "date": "13 دجنبر 2026",
-   "title": "مفتشون مغاربة في تدريب دولي على قواعد خفض انبعاثات السفن بتركيا"
   }
  ],
  "stories": [
+  {
+   "cls": "c-sports",
+   "u": "sport-frmf-lekjaa-reelected.html",
+   "au": "180",
+   "img": "https://images.pexels.com/photos/33267122/pexels-photo-33267122.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
+   "title": "لقجع يعاد انتخابه رئيسا لجامعة الكرة"
+  },
   {
    "cls": "c-society",
    "u": "society-tinhir-cooperatives-ile-saint-denis.html",
@@ -754,13 +761,6 @@
    "au": "156",
    "img": "https://images.pexels.com/photos/19374140/pexels-photo-19374140.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
    "title": "التغماوي يكشف كواليس إقصائه من «المومياء 4»"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-king-congratulates-eisenkot-alquds.html",
-   "au": "155",
-   "img": "https://images.pexels.com/photos/38431289/pexels-photo-38431289.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
-   "title": "برقية الملك إلى آيزنكوت: تهدئة وحماية القدس الشرقية"
   }
  ],
  "hero": {
