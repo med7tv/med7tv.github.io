@@ -1,0 +1,783 @@
+{
+ "blocks": [
+  {
+   "sec": "tangier.html",
+   "name": "طنجة",
+   "items": [
+    {
+     "type": "big",
+     "u": "tangier-school-land-shortage-academy.html",
+     "wrap": false,
+     "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/tangier-academy-council-2026.jpg\" alt=\"أعضاء المجلس الإداري للأكاديمية الجهوية للتربية والتكوين بجهة طنجة تطوان الحسيمة في دورة دجنبر\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "ندرة الوعاء العقاري تعرقل بناء مدارس جديدة بطنجة",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-cereal-planting-rain-tangier-farmers.html",
+     "wrap": true,
+     "cls": "c-tangier th",
+     "img": "<img src=\"https://mawja7.com/tangier-cereal-field-2026.jpg\" alt=\"حقل حبوب غمرته مياه الأمطار في الجهة الشمالية\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "فلاحو جهة طنجة يستعجلون الأمطار لاستكمال زراعة الحبوب",
+     "date": "13 دجنبر 2026",
+     "dek": "توقعات تساقطات الأسبوع المقبل تدفع إلى توسيع المساحات، وغلاء الأسمدة وثمن الحرث يرفعان الكلفة."
+    },
+    {
+     "type": "row",
+     "u": "tan-fst-tanger-water-survey-devices.html",
+     "wrap": true,
+     "cls": "c-tangier th",
+     "img": "<img src=\"https://images.pexels.com/photos/28951459/pexels-photo-28951459.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"صورة جوية لسد وبحيرة بين تلال وأشجار، صورة توضيحية لمسطح مائي\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "كلية العلوم والتقنيات بطنجة تقتني أجهزة للمسح المائي وقياس الأعماق",
+     "date": "13 دجنبر 2026",
+     "dek": "طلب عروض عدد 213/2026 يشمل جهاز تحديد مواقع بدقة السنتيمتر ومسبارا لقياس جودة الماء وجهازا لقياس الأعماق، وآخر أجل لتلقي العروض 15 دجنبر"
+    },
+    {
+     "type": "card",
+     "u": "tan-bus-depot-centre-tender.html",
+     "wrap": false,
+     "cls": "c-tangier ",
+     "img": "<img src=\"https://images.pexels.com/photos/33814734/pexels-photo-33814734.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"ورشة ميكانيكية مجهزة برافعات لصيانة المركبات، صورة توضيحية وليست لموقع المشروع بطنجة\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "طنجة: طلب عروض لبناء مركز لإيواء الحافلات بـ27,36 مليون درهم",
+     "date": "12 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "tan-concrete-trucks-controls.html",
+     "wrap": false,
+     "cls": "c-tangier ",
+     "img": "<img src=\"https://images.pexels.com/photos/12032961/pexels-photo-12032961.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"شاحنة خلط خرسانة من الأعلى في ورش بناء\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "طنجة تشدد مراقبة شاحنات الخرسانة: غرامة خمسة آلاف درهم وحجز لا يقل عن خمسة عشر يوما",
+     "date": "11 دجنبر 2026",
+     "dek": ""
+    }
+   ]
+  },
+  {
+   "sec": "politics.html",
+   "name": "سياسة",
+   "items": [
+    {
+     "type": "big",
+     "u": "pol-omdh-youth-parliament-2026.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://images.pexels.com/photos/39488866/pexels-photo-39488866.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"صورة توضيحية للعلم المغربي مرفوعا في سماء صافية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "المنظمة المغربية لحقوق الإنسان: 37 برلمانيا تحت 35 سنة من أصل 395",
+     "date": "12 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "pol-king-congratulates-eisenkot-alquds.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://images.pexels.com/photos/38431289/pexels-photo-38431289.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"سور القدس القديمة وقبة الصخرة من بعيد تحت سماء زرقاء\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "الملك يهنئ آيزنكوت ويدعو إلى وقف الإجراءات التي تغير تركيبة القدس الشرقية",
+     "date": "12 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "pol-atlantic-dialogues-15th-edition-rabat.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://images.pexels.com/photos/11023717/pexels-photo-11023717.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"ساحل صخري على المحيط الأطلسي بأمواج متلاطمة\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "انطلاق الدورة الخامسة عشرة من «الحوارات الأطلسية» بالرباط بمشاركة أكثر من 450 شخصا من 67 دولة",
+     "date": "10 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "pol-government-council-commercial-code-email.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://images.pexels.com/photos/5793947/pexels-photo-5793947.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"حاسوب محمول مفتوح على مكتب أبيض\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "مجلس الحكومة يصادق على جعل البريد الإلكتروني بيانا إلزاميا في السجل التجاري",
+     "date": "10 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "pol-morocco-portugal-joint-declaration-2027.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lisbon_aerial_view_2017-04_--2.jpg/1280px-Lisbon_aerial_view_2017-04_--2.jpg\" alt=\"منظر جوي لمدينة لشبونة ومصب نهر تاجة\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "المغرب والبرتغال يوقعان إعلانا مشتركا ويجعلان مونديال 2030 رافعة للعلاقات الاقتصادية",
+     "date": "10 دجنبر 2026",
+     "dek": ""
+    }
+   ]
+  },
+  {
+   "sec": "economy.html",
+   "name": "اقتصاد",
+   "items": [
+    {
+     "type": "big",
+     "u": "eco-morocco-inspectors-marpol-annex-vi.html",
+     "wrap": false,
+     "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/emsa-marpol-training.jpg\" alt=\"مشاركون في تدريب لبرنامج SAFEMED التابع للوكالة الأوروبية للسلامة البحرية أمام شعار الوكالة\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "مفتشون مغاربة في تدريب دولي على قواعد خفض انبعاثات السفن بتركيا",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-uk-goods-exports-morocco-october.html",
+     "wrap": true,
+     "cls": "c-economy th",
+     "img": "<img src=\"https://mawja7.com/uk-trade-port-2026.jpg\" alt=\"رافعة حاويات فوق سفينة في ميناء\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "صادرات بريطانيا من السلع إلى المغرب تقفز إلى 220 مليون جنيه في أكتوبر",
+     "date": "13 دجنبر 2026",
+     "dek": "ثلاثة أضعاف ما سجلته في شتنبر، في شهر تراجعت فيه الصادرات السلعية البريطانية الإجمالية بنسبة 1,5 في المائة."
+    },
+    {
+     "type": "row",
+     "u": "eco-unbuilt-land-tax-increase-cap.html",
+     "wrap": true,
+     "cls": "c-economy th",
+     "img": "<img src=\"https://images.pexels.com/photos/7519198/pexels-photo-7519198.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"صورة جوية لأرض خالية مكسوة بالإسمنت وسط مساحة حضرية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "الداخلية تسقّف زيادات الرسم على الأراضي غير المبنية في 20 في المائة",
+     "date": "12 دجنبر 2026",
+     "dek": "دورية للفتيت تدعو الجماعات إلى دورات استثنائية قبل متم السنة، والأسعار الجديدة تبدأ في فاتح يناير 2027"
+    },
+    {
+     "type": "card",
+     "u": "eco-investment-commission-12th-session.html",
+     "wrap": false,
+     "cls": "c-economy ",
+     "img": "<img src=\"https://images.pexels.com/photos/37602851/pexels-photo-37602851.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"قاعة صناعية واسعة بمعدات وأنابيب معدنية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "اللجنة الوطنية للاستثمارات تصادق على ثمانية مشاريع بقيمة تناهز 24,5 مليار درهم",
+     "date": "12 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "eco-aok-missour-onshore-review.html",
+     "wrap": false,
+     "cls": "c-economy ",
+     "img": "<img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Tidarin_missour_maroc.jpg/1280px-Tidarin_missour_maroc.jpg\" alt=\"تلال داكنة على الأفق عند غروب الشمس في منطقة تيدارين بميسور\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "شركة أسترالية ترصد مؤشرات على نظام بترولي في ميسور شرق المغرب",
+     "date": "12 دجنبر 2026",
+     "dek": ""
+    }
+   ]
+  },
+  {
+   "sec": "sports.html",
+   "name": "رياضة",
+   "items": [
+    {
+     "type": "big",
+     "u": "sport-frmf-lekjaa-reelected.html",
+     "wrap": false,
+     "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/frmf-assembly-2026.jpg\" alt=\"فوزي لقجع يتحدث خلف منصة الجمع العام الانتخابي، وإلى جانبه علم المغرب وصورة الملك محمد السادس\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "لقجع يعاد انتخابه على رأس جامعة الكرة لولاية جديدة",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-zabiri-third-top-scorer-la-liga.html",
+     "wrap": true,
+     "cls": "c-sports th",
+     "img": "<img src=\"https://mawja7.com/zabiri-racing-2026.jpg\" alt=\"ياسر زابيري بقميص راسينغ سانتاندير\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا وهدف واحد يفصله عن مبابي",
+     "date": "13 دجنبر 2026",
+     "dek": "مهاجم راسينغ سانتاندير المغربي، 21 عاما، يواصل التهديف في أول موسم له بالدوري الإسباني."
+    },
+    {
+     "type": "row",
+     "u": "sport-khbabez-glory-title-arnhem.html",
+     "wrap": true,
+     "cls": "c-sports th",
+     "img": "<img src=\"https://images.pexels.com/photos/14856113/pexels-photo-14856113.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"حلبة ملاكمة فارغة داخل قاعة رياضية مضاءة، صورة توضيحية وليست لقاعة غيلر دوم\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "خبابز يستعيد لقب «غلوري» للوزن نصف الثقيل بقرار منقسم على توشاسي",
+     "date": "12 دجنبر 2026",
+     "dek": "المقاتل المغربي يفوز على مواطنه محمد توشاسي بعد خمس جولات في «غلوري كوليزيون 10» بقاعة غيلر دوم بأرنهام الهولندية"
+    },
+    {
+     "type": "card",
+     "u": "sport-womens-world-cup-2027-draw-morocco.html",
+     "wrap": false,
+     "cls": "c-sport ",
+     "img": "<img src=\"https://images.pexels.com/photos/14397814/pexels-photo-14397814.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"مدرجات ملعب فارغة بمقاعد برتقالية\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "مونديال السيدات 2027: المغرب في المجموعة الثانية إلى جانب إنجلترا وكولومبيا والدنمارك",
+     "date": "11 دجنبر 2026",
+     "dek": ""
+    }
+   ]
+  },
+  {
+   "sec": "culture.html",
+   "name": "ثقافة وفن",
+   "items": [
+    {
+     "type": "big",
+     "u": "cul-tamazight-legal-thesis-fes.html",
+     "wrap": false,
+     "cls": "c-culture ",
+     "img": "<img src=\"https://mawja7.com/thesis-tamazight-fes-2026.jpg\" alt=\"لجنة المناقشة أمام شاشة تعرض نصا بحرف تيفيناغ خلال مناقشة الأطروحة بكلية الآداب سايس بفاس\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "أطروحة دكتوراه محررة بالكامل بالأمازيغية وحرف تيفيناغ تناقش بجامعة فاس",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "cul-taghmaoui-mummy-4-casting.html",
+     "wrap": true,
+     "cls": "c-culture th",
+     "img": "<img src=\"https://images.pexels.com/photos/19374140/pexels-photo-19374140.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"ثلاثة أجهزة عرض سينمائية قديمة في قاعة بأضواء برتقالية، أمامها مقعدان\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "سعيد التغماوي يكشف كواليس إقصائه من «المومياء 4»",
+     "date": "12 دجنبر 2026",
+     "dek": "الممثل المغربي قال إنه بلغ المرحلة النهائية في الاختيار قبل أن يقع على ممثل تركي، وتحدث عن مسلسل سعودي مصري بإشراف مخرج أمريكي"
+    },
+    {
+     "type": "card",
+     "u": "cul-casa-fashion-show-unforgettable-may-2027.html",
+     "wrap": false,
+     "cls": "c-culture ",
+     "img": "<img src=\"https://images.pexels.com/photos/5389619/pexels-photo-5389619.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"أضواء مسرح بنفسجية على خشبة فارغة\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "لارا فابيان وفلوران بانيي وغارو في المغرب: موعدان موسيقيان في ماي 2027",
+     "date": "11 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "culture-tanger-performing-arts-festival-22.html",
+     "wrap": false,
+     "cls": "c-culture ",
+     "img": "<img src=\"https://images.pexels.com/photos/12616962/pexels-photo-12616962.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"قاعة مسرح فارغة بمقاعد مظلمة وستارة حمراء مضاءة\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "انطلاق الدورة الثانية والعشرين لمهرجان طنجة الدولي للفنون المشهدية بتكريم صالح زمانان وأمين ناسور",
+     "date": "11 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "culture-prix-versailles-stade-rabat-2026.html",
+     "wrap": false,
+     "cls": "c-culture ",
+     "img": "<img src=\"https://images.pexels.com/photos/35347467/pexels-photo-35347467.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"سقف ملعب حديث ينفتح على السماء الزرقاء في حلقة دائرية\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "تتويج ملعب الأمير مولاي عبد الله بالرباط بجائزة «فرساي 2026» للهندسة المعمارية بمقر اليونسكو",
+     "date": "10 دجنبر 2026",
+     "dek": ""
+    }
+   ]
+  },
+  {
+   "sec": "world.html",
+   "name": "حول العالم",
+   "items": [
+    {
+     "type": "big",
+     "u": "world-belgium-de-wever-government-resignation.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://mawja7.com/de-wever-palais-2026.jpg\" alt=\"بارت دي ويفر يدخل سيارة أمام القصر الملكي في بروكسل\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "الملك فيليب يقبل استقالة حكومة دي ويفر بعد فشل مفاوضات الميزانية",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "world-serbia-prva-iskra-explosions.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://images.pexels.com/photos/33626643/pexels-photo-33626643.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"صورة جوية لمجمع صناعي كبير، صورة توضيحية وليست لمصنع برفا إيسكرا\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "انفجارات في مصنع للمتفجرات قرب بلغراد: 11 قتيلا وأكثر من 1600 جريح",
+     "date": "12 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "world-israel-knesset-eisenkot-government.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flickr_-_Government_Press_Office_%28GPO%29_-_The_Knesset_Building_in_Jerusalem.jpg/1280px-Flickr_-_Government_Press_Office_%28GPO%29_-_The_Knesset_Building_in_Jerusalem.jpg\" alt=\"مبنى الكنيست الإسرائيلي في القدس من الجو\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "الكنيست يمنح الثقة لحكومة آيزنكوت ونتنياهو ينتقل إلى المعارضة",
+     "date": "12 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "world-oldest-person-ethel-caterham-dies.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://images.pexels.com/photos/35025191/pexels-photo-35025191.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"طريق ريفي ضيق بين الحقول في الريف الإنكليزي في فصل الشتاء\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "رحيل إيثيل كاترهام، أكبر معمّرة في العالم، عن 117 عاما",
+     "date": "12 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "world-afcon-2027-three-opening-ceremonies.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://images.pexels.com/photos/21327105/pexels-photo-21327105.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"أرضية ملعب عشبية بخطوطها البيضاء\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "كأس إفريقيا 2027: الكاف يقرر إقامة حفل افتتاح في كل من كينيا وتنزانيا وأوغندا",
+     "date": "11 دجنبر 2026",
+     "dek": ""
+    }
+   ]
+  },
+  {
+   "sec": "society.html",
+   "name": "مجتمع",
+   "items": [
+    {
+     "type": "big",
+     "u": "society-tinhir-cooperatives-ile-saint-denis.html",
+     "wrap": false,
+     "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/tinghir-cooperatives-paris-2026.jpg\" alt=\"رواق تعاونية للمنتوجات المجالية داخل المعرض المقام بضواحي باريس\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-ighil-al-haouz-earthquake-explained.html",
+     "wrap": true,
+     "cls": "c-society th",
+     "img": "<img src=\"https://images.pexels.com/photos/37684071/pexels-photo-37684071.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"سفوح صخرية جافة في جبال الأطلس تحت سماء بغيوم، بلا مبان ولا أشخاص، صورة توضيحية لطبيعة المنطقة\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "المعهد الوطني للجيوفيزياء يوضح أسباب هزة إغيل بالحوز",
+     "date": "13 دجنبر 2026",
+     "dek": "هزة بقوة 3.4 درجات صبيحة الخميس 10 دجنبر شعر بها السكان بشكل خفيف، ومدير المعهد يربطها بالنشاط الزلزالي المستمر منذ شتنبر 2023."
+    },
+    {
+     "type": "row",
+     "u": "soc-moroccan-phd-honoured-denmark.html",
+     "wrap": true,
+     "cls": "c-society th",
+     "img": "<img src=\"https://images.pexels.com/photos/11456020/pexels-photo-11456020.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"قاعة مكتبة قديمة برفوف كتب وطاولات دراسة فارغة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "باحث مغربي ينال الدكتوراه بجامعة وجدة ويُحتفي به في الدنمارك",
+     "date": "13 دجنبر 2026",
+     "dek": "منير بوحوت ناقش أطروحة عن نوازل الأسرة المسلمة في الغرب بالأنموذج الدنماركي، والنادي المغربي بتوستروب نظم حفل تكريم بحضور أفراد من الجالية"
+    },
+    {
+     "type": "card",
+     "u": "soc-ifrane-snow-clearance-plan.html",
+     "wrap": false,
+     "cls": "c-society ",
+     "img": "<img src=\"https://images.pexels.com/photos/35427149/pexels-photo-35427149.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"مجرى مائي وثلوج خفيفة بين أشجار إفران في فصل الشتاء، صورة توضيحية وليست من الأيام الأخيرة\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "إفران تعبّئ 17 آلية لإزالة الثلوج عن 10 محاور طرقية",
+     "date": "12 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "soc-education-council-decade-report.html",
+     "wrap": false,
+     "cls": "c-society ",
+     "img": "<img src=\"https://images.pexels.com/photos/30281236/pexels-photo-30281236.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"مقاعد وطاولات دراسية فارغة داخل قسم تحت ضوء الشمس\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "المجلس الأعلى للتربية: تقدّم في المناهج وتعثّر في ترجمتها داخل الفصول",
+     "date": "12 دجنبر 2026",
+     "dek": ""
+    }
+   ]
+  },
+  {
+   "sec": "health.html",
+   "name": "صحة",
+   "items": [
+    {
+     "type": "big",
+     "u": "health-azilal-medical-caravans-1411.html",
+     "wrap": false,
+     "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/azilal-health-caravan-2026.jpg\" alt=\"أطر طبية وتمريضية أمام المركز الصحي القروي المستوى الثاني بأفورر في إقليم أزيلال خلال قافلة صحية\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-footballers-mnd-risk-study.html",
+     "wrap": true,
+     "cls": "c-health th",
+     "img": "<img src=\"https://images.pexels.com/photos/4680027/pexels-photo-4680027.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"مدرجات ملعب فارغة بمقاعد خضراء من زاوية عالية، بلا لاعبين ولا جمهور، صورة توضيحية\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "دراسة: لاعبو كرة القدم المحترفون يواجهون ضعف خطر الوفاة بمرض العصبون الحركي",
+     "date": "13 دجنبر 2026",
+     "dek": "بحث شمل أكثر من ستة وعشرين ألف لاعب بريطاني سابق، عرضت نتائجه في مؤتمر علمي، ويؤكد باحثوه أنه لا يثبت أن كرة القدم تسبب المرض."
+    },
+    {
+     "type": "card",
+     "u": "health-moroccan-ai-brain-tumor-mri-research.html",
+     "wrap": false,
+     "cls": "c-health ",
+     "img": "<img src=\"https://images.pexels.com/photos/15410078/pexels-photo-15410078.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"مجسم للدماغ بلون فاتح موضوع على طبق أزرق، صورة توضيحية لموضوع الدماغ وليست صورة مريض ولا صورة أشعة\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في قراءة صور الرنين المغناطيسي وتصنيف أورام الدماغ",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "health-tanger-hospital-workplace-stress-study.html",
+     "wrap": false,
+     "cls": "c-health ",
+     "img": "<img src=\"https://images.pexels.com/photos/29948395/pexels-photo-29948395.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"ممر طويل واسع ومضيء في مؤسسة صحية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "دراسة: الضغط المهني يرتبط سلبا بانتماء العاملين للمستشفيات العمومية بطنجة",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    }
+   ]
+  },
+  {
+   "sec": "tech.html",
+   "name": "علوم وتكنولوجيا",
+   "items": [
+    {
+     "type": "big",
+     "u": "tech-patent-applications-per-100-articles-morocco.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/patents-lab-2026.jpg\" alt=\"باحثة تنظر في مجهر داخل مختبر علمي\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "دراسة: طلبات براءات الاختراع لكل مئة مقال علمي تنخفض بنحو 72 في المائة",
+     "date": "13 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "tech-adopt-ai.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://images.pexels.com/photos/37052613/pexels-photo-37052613.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"شريحة إلكترونية\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "وزير الذكاء الاصطناعي يعرض الاستراتيجية المغربية في قمة «Adopt AI» بباريس",
+     "date": "3 دجنبر 2026",
+     "dek": ""
+    }
+   ]
+  }
+ ],
+ "tline": [
+  {
+   "u": "sport-frmf-lekjaa-reelected.html",
+   "date": "13 دجنبر 2026",
+   "title": "لقجع يعاد انتخابه على رأس جامعة الكرة لولاية جديدة"
+  },
+  {
+   "u": "society-tinhir-cooperatives-ile-saint-denis.html",
+   "date": "13 دجنبر 2026",
+   "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس"
+  },
+  {
+   "u": "health-azilal-medical-caravans-1411.html",
+   "date": "13 دجنبر 2026",
+   "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا"
+  },
+  {
+   "u": "eco-morocco-inspectors-marpol-annex-vi.html",
+   "date": "13 دجنبر 2026",
+   "title": "مفتشون مغاربة في تدريب دولي على قواعد خفض انبعاثات السفن بتركيا"
+  }
+ ],
+ "ticker": [
+  {
+   "u": "sport-frmf-lekjaa-reelected.html",
+   "date": "13 دجنبر 2026",
+   "title": "لقجع يعاد انتخابه على رأس جامعة الكرة لولاية جديدة"
+  },
+  {
+   "u": "society-tinhir-cooperatives-ile-saint-denis.html",
+   "date": "13 دجنبر 2026",
+   "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس"
+  },
+  {
+   "u": "health-azilal-medical-caravans-1411.html",
+   "date": "13 دجنبر 2026",
+   "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا"
+  }
+ ],
+ "stories": [
+  {
+   "cls": "c-sports",
+   "u": "sport-frmf-lekjaa-reelected.html",
+   "au": "180",
+   "img": "https://mawja7.com/frmf-assembly-2026.jpg",
+   "title": "لقجع يعاد انتخابه رئيسا لجامعة الكرة"
+  },
+  {
+   "cls": "c-society",
+   "u": "society-tinhir-cooperatives-ile-saint-denis.html",
+   "au": "179",
+   "img": "https://mawja7.com/tinghir-cooperatives-paris-2026.jpg",
+   "title": "تعاونيات تنغير تعرض منتوجاتها بضواحي باريس"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-azilal-medical-caravans-1411.html",
+   "au": "178",
+   "img": "https://mawja7.com/azilal-health-caravan-2026.jpg",
+   "title": "قوافل صحية بأزيلال تصل 1411 مستفيدا"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-morocco-inspectors-marpol-annex-vi.html",
+   "au": "177",
+   "img": "https://mawja7.com/emsa-marpol-training.jpg",
+   "title": "تدريب دولي لمفتشين مغاربة على انبعاثات السفن"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tangier-school-land-shortage-academy.html",
+   "au": "176",
+   "img": "https://mawja7.com/tangier-academy-council-2026.jpg",
+   "title": "ندرة العقار تعرقل بناء مدارس جديدة بطنجة"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-uk-goods-exports-morocco-october.html",
+   "au": "175",
+   "img": "https://mawja7.com/uk-trade-port-2026.jpg",
+   "title": "صادرات بريطانيا إلى المغرب تقفز إلى 220 مليون جنيه"
+  },
+  {
+   "cls": "c-culture",
+   "u": "cul-tamazight-legal-thesis-fes.html",
+   "au": "174",
+   "img": "https://mawja7.com/thesis-tamazight-fes-2026.jpg",
+   "title": "دكتوراه كاملة بالأمازيغية وحرف تيفيناغ بجامعة فاس"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-belgium-de-wever-government-resignation.html",
+   "au": "173",
+   "img": "https://mawja7.com/de-wever-palais-2026.jpg",
+   "title": "استقالة حكومة دي ويفر وبلجيكا في تصريف الأعمال"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-zabiri-third-top-scorer-la-liga.html",
+   "au": "172",
+   "img": "https://mawja7.com/zabiri-racing-2026.jpg",
+   "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-patent-applications-per-100-articles-morocco.html",
+   "au": "171",
+   "img": "https://mawja7.com/patents-lab-2026.jpg",
+   "title": "الفجوة تتسع بين النشر العلمي وبراءات الاختراع في المغرب"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-cereal-planting-rain-tangier-farmers.html",
+   "au": "170",
+   "img": "https://mawja7.com/tangier-cereal-field-2026.jpg",
+   "title": "فلاحو الشمال يستكملون زراعة الحبوب قبل الأمطار"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-ighil-al-haouz-earthquake-explained.html",
+   "au": "169",
+   "img": "https://images.pexels.com/photos/37684071/pexels-photo-37684071.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
+   "title": "هزة خفيفة بإغيل وشرح للمعهد الوطني للجيوفيزياء"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-footballers-mnd-risk-study.html",
+   "au": "168",
+   "img": "https://images.pexels.com/photos/4680027/pexels-photo-4680027.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
+   "title": "ضعف خطر مرض العصبون الحركي لدى لاعبي كرة القدم المحترفين"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-moroccan-ai-brain-tumor-mri-research.html",
+   "au": "167",
+   "img": "https://images.pexels.com/photos/15410078/pexels-photo-15410078.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
+   "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في تصنيف أورام الدماغ"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-tanger-hospital-workplace-stress-study.html",
+   "au": "166",
+   "img": "https://images.pexels.com/photos/29948395/pexels-photo-29948395.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
+   "title": "دراسة بطنجة: الضغط المهني يضعف انتماء العاملين للمستشفيات"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-fst-tanger-water-survey-devices.html",
+   "au": "165",
+   "img": "https://images.pexels.com/photos/28951459/pexels-photo-28951459.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
+   "title": "طنجة: كلية العلوم والتقنيات تقتني أجهزة للمسح المائي وقياس الأعماق"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-moroccan-phd-honoured-denmark.html",
+   "au": "164",
+   "img": "https://images.pexels.com/photos/11456020/pexels-photo-11456020.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
+   "title": "باحث مغربي ينال الدكتوراه بوجدة ويُكرَّم في الدنمارك"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-bus-depot-centre-tender.html",
+   "au": "163",
+   "img": "https://images.pexels.com/photos/33814734/pexels-photo-33814734.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
+   "title": "طنجة: مركز لإيواء الحافلات بـ27,36 مليون درهم في طور طلب العروض"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-ifrane-snow-clearance-plan.html",
+   "au": "162",
+   "img": "https://images.pexels.com/photos/35427149/pexels-photo-35427149.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
+   "title": "إفران: 17 آلية لإزالة الثلوج عن 10 محاور طرقية هذا الموسم"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-khbabez-glory-title-arnhem.html",
+   "au": "161",
+   "img": "https://images.pexels.com/photos/14856113/pexels-photo-14856113.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
+   "title": "خبابز يستعيد لقب «غلوري» للوزن نصف الثقيل بفوزه على توشاسي"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-serbia-prva-iskra-explosions.html",
+   "au": "160",
+   "img": "https://images.pexels.com/photos/33626643/pexels-photo-33626643.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
+   "title": "11 قتيلا وأكثر من 1600 جريح في انفجارات مصنع متفجرات بصربيا"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-education-council-decade-report.html",
+   "au": "159",
+   "img": "https://images.pexels.com/photos/30281236/pexels-photo-30281236.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
+   "title": "حصيلة عشرية من إصلاح التعليم: تقدّم في المناهج وتعثّر في الفصول"
+  },
+  {
+   "cls": "c-politics",
+   "u": "pol-omdh-youth-parliament-2026.html",
+   "au": "158",
+   "img": "https://images.pexels.com/photos/39488866/pexels-photo-39488866.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
+   "title": "37 برلمانيا تحت 35 سنة من أصل 395"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-agadir-spoiled-meat-seizure.html",
+   "au": "157",
+   "img": "https://images.pexels.com/photos/8910939/pexels-photo-8910939.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
+   "title": "حجز 700 إلى 800 كيلوغرام من لحوم غير صالحة بأكادير"
+  },
+  {
+   "cls": "c-culture",
+   "u": "cul-taghmaoui-mummy-4-casting.html",
+   "au": "156",
+   "img": "https://images.pexels.com/photos/19374140/pexels-photo-19374140.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=center",
+   "title": "التغماوي يكشف كواليس إقصائه من «المومياء 4»"
+  }
+ ],
+ "hero": {
+  "cls": "hero c-sports",
+  "layers": [
+   {
+    "on": true,
+    "img": "https://mawja7.com/frmf-assembly-2026.jpg",
+    "u": "sport-frmf-lekjaa-reelected.html",
+    "title": "لقجع يعاد انتخابه على رأس جامعة الكرة لولاية جديدة"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/tinghir-cooperatives-paris-2026.jpg",
+    "u": "society-tinhir-cooperatives-ile-saint-denis.html",
+    "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/azilal-health-caravan-2026.jpg",
+    "u": "health-azilal-medical-caravans-1411.html",
+    "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/emsa-marpol-training.jpg",
+    "u": "eco-morocco-inspectors-marpol-annex-vi.html",
+    "title": "مفتشون مغاربة في تدريب دولي على قواعد خفض انبعاثات السفن بتركيا"
+   }
+  ]
+ }
+}

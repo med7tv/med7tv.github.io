@@ -226,6 +226,7 @@ SRC_BLOCK = re.compile(r'<p class="srcs"[^>]*>(.*?)</p>', re.S)
 SRC_LINK = re.compile(r'<a [^>]*>(.*?)</a>', re.S)
 FIGURE = re.compile(r'<figure class="fig">(.*?)</figure>', re.S)
 IMG_SRC = re.compile(r'<img [^>]*src="([^"]*)"')
+AGENCIES = ('gettyimages', 'shutterstock', 'alamy', 'reuters.com', 'afp.com', 'apimages')
 TOKENS = ('{{', '}}', '{%', '%s', '%d', 'TODO', 'TBD', 'PLACEHOLDER', 'undefined', 'NaN')
 
 
@@ -282,6 +283,12 @@ def check_hygiene(problems, warnings, page=None):
                     rel = local_image(src.group(1))
                     if rel and (not os.path.exists(rel) or os.path.getsize(rel) == 0):
                         problems.append(f'hygiene: {f}: image missing on disk {rel!r}')
+
+        # An agency frame is licensed to the outlet that bought it, not to us.
+        for m in re.finditer(r'<figure class="fig">.*?<img [^>]*src="([^"]+)"', s, re.S):
+            host = m.group(1).split('/')[2].lower() if '://' in m.group(1) else ''
+            if any(a in host for a in AGENCIES):
+                problems.append(f'hygiene: {f}: agency photograph {host} - use the subject\'s own or an official image')
 
         for tok in TOKENS:
             if tok in body:
