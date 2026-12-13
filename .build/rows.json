@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    26
+    27
    ],
    "order": [
+    "tangier-school-land-shortage-academy.html",
     "tan-cereal-planting-rain-tangier-farmers.html",
     "tan-fst-tanger-water-survey-devices.html",
     "tan-bus-depot-centre-tender.html",
@@ -54,9 +55,10 @@
   },
   "economy.html": {
    "groups": [
-    41
+    42
    ],
    "order": [
+    "eco-morocco-inspectors-marpol-annex-vi.html",
     "eco-uk-goods-exports-morocco-october.html",
     "eco-unbuilt-land-tax-increase-cap.html",
     "eco-investment-commission-12th-session.html",
@@ -2013,6 +2015,22 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "tangier.html|tangier-school-land-shortage-academy.html": {
+   "u": "tangier-school-land-shortage-academy.html",
+   "dek": "المجلس الإداري للأكاديمية الجهوية ناقش الخصاص، مع تدفق نحو عشرين ألف تلميذ جديد على مدارس المدينة كل سنة.",
+   "img": "<img src=\"https://images.pexels.com/photos/36159721/pexels-photo-36159721.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"قسم دراسي فارغ بطاولات خشبية قرب نافذة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
+  },
+  "economy.html|eco-morocco-inspectors-marpol-annex-vi.html": {
+   "u": "eco-morocco-inspectors-marpol-annex-vi.html",
+   "dek": "اثنان وعشرون مفتشا من عشر دول متوسطية تابعوا تكوينا على الملحق السادس من اتفاقية ماربول بين أكتوبر ودجنبر.",
+   "img": "<img src=\"https://images.pexels.com/photos/39687045/pexels-photo-39687045.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"سفينة حاويات في عرض البحر ودخان يخرج من مدخنتها، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
