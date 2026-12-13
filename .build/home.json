@@ -549,6 +549,11 @@
  ],
  "tline": [
   {
+   "u": "health-tanger-hospital-workplace-stress-study.html",
+   "date": "13 دجنبر 2026",
+   "title": "دراسة: الضغط المهني يرتبط سلبا بانتماء العاملين للمستشفيات العمومية بطنجة"
+  },
+  {
    "u": "tan-fst-tanger-water-survey-devices.html",
    "date": "13 دجنبر 2026",
    "title": "كلية العلوم والتقنيات بطنجة تقتني أجهزة للمسح المائي وقياس الأعماق"
@@ -562,15 +567,15 @@
    "u": "tan-bus-depot-centre-tender.html",
    "date": "12 دجنبر 2026",
    "title": "طنجة: طلب عروض لبناء مركز لإيواء الحافلات بـ27,36 مليون درهم"
-  },
-  {
-   "u": "soc-ifrane-snow-clearance-plan.html",
-   "date": "12 دجنبر 2026",
-   "title": "إفران تعبّئ 17 آلية لإزالة الثلوج عن 10 محاور طرقية"
   }
  ],
  "ticker": [
   {
+   "u": "health-tanger-hospital-workplace-stress-study.html",
+   "date": "13 دجنبر 2026",
+   "title": "دراسة: الضغط المهني يرتبط سلبا بانتماء العاملين للمستشفيات العمومية بطنجة"
+  },
+  {
    "u": "tan-fst-tanger-water-survey-devices.html",
    "date": "13 دجنبر 2026",
    "title": "كلية العلوم والتقنيات بطنجة تقتني أجهزة للمسح المائي وقياس الأعماق"
@@ -579,14 +584,16 @@
    "u": "soc-moroccan-phd-honoured-denmark.html",
    "date": "13 دجنبر 2026",
    "title": "باحث مغربي ينال الدكتوراه بجامعة وجدة ويُحتفي به في الدنمارك"
-  },
-  {
-   "u": "tan-bus-depot-centre-tender.html",
-   "date": "12 دجنبر 2026",
-   "title": "طنجة: طلب عروض لبناء مركز لإيواء الحافلات بـ27,36 مليون درهم"
   }
  ],
  "stories": [
+  {
+   "cls": "c-health",
+   "u": "health-tanger-hospital-workplace-stress-study.html",
+   "au": "166",
+   "img": "https://images.pexels.com/photos/29948395/pexels-photo-29948395.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "دراسة بطنجة: الضغط المهني يضعف انتماء العاملين للمستشفيات"
+  },
   {
    "cls": "c-tangier",
    "u": "tan-fst-tanger-water-survey-devices.html",
@@ -754,13 +761,6 @@
    "au": "141",
    "img": "https://images.pexels.com/photos/13105348/pexels-photo-13105348.jpeg?auto=compress&cs=tinysrgb&w=800",
    "title": "صيادلة المغرب يطالبون بتحقيق في مسالك توزيع الأدوية الغالية"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-oldest-person-ethel-caterham-dies.html",
-   "au": "140",
-   "img": "https://images.pexels.com/photos/35025191/pexels-photo-35025191.jpeg?auto=compress&cs=tinysrgb&w=800",
-   "title": "رحيل إيثيل كاترهام أكبر معمّرة في العالم عن 117 عاما"
   }
  ],
  "hero": {

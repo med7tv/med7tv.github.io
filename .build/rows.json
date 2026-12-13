@@ -234,9 +234,10 @@
   },
   "health.html": {
    "groups": [
-    23
+    24
    ],
    "order": [
+    "health-tanger-hospital-workplace-stress-study.html",
     "health-agadir-spoiled-meat-seizure.html",
     "health-dental-education-symposium-casablanca.html",
     "health-ouarzazate-leishmaniasis-emergency-plan.html",
@@ -1923,6 +1924,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "health.html|health-tanger-hospital-workplace-stress-study.html": {
+   "u": "health-tanger-hospital-workplace-stress-study.html",
+   "dek": "بحث لجامعة عبد المالك السعدي شمل 221 مهنيا صحيا وإداريا بعمالة طنجة أصيلة، ووجد أن التوازن بين الحياة المهنية والشخصية هو العامل الأكثر ارتباطا بتعزيز الانتماء",
+   "img": "<img src=\"https://images.pexels.com/photos/29948395/pexels-photo-29948395.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"ممر طويل واسع ومضيء في مؤسسة صحية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
