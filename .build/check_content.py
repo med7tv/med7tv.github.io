@@ -218,6 +218,79 @@ def check_byline(problems, warnings):
                         f'({placed[0][1]}), e.g. {placed[0][0]}')
 
 
+# --- render hygiene: the classes of bug that must never reach the live site ---------------
+NO_SCRIPT = re.compile(r'<(script|style)\b.*?</\1>', re.S | re.I)
+PCT = re.compile(r'%(?:[0-9A-Fa-f]{2})')
+RAWURL = re.compile(r'https?://')
+SRC_BLOCK = re.compile(r'<p class="srcs"[^>]*>(.*?)</p>', re.S)
+SRC_LINK = re.compile(r'<a [^>]*>(.*?)</a>', re.S)
+FIGURE = re.compile(r'<figure class="fig">(.*?)</figure>', re.S)
+IMG_SRC = re.compile(r'<img [^>]*src="([^"]*)"')
+TOKENS = ('{{', '}}', '{%', '%s', '%d', 'TODO', 'TBD', 'PLACEHOLDER', 'undefined', 'NaN')
+
+
+def visible(s):
+    """Text a reader sees: scripts, styles and tags stripped."""
+    return txt(NO_SCRIPT.sub(' ', s))
+
+
+def local_image(url):
+    if url.startswith('https://mawja7.com/'):
+        return url.split('mawja7.com/', 1)[1]
+    if url.startswith('/'):
+        return url.lstrip('/')
+    return ''
+
+
+def check_hygiene(problems, warnings, page=None):
+    """A page cannot go up with a printed URL, an empty source line, a broken figure,
+    or a template token left in the text."""
+    for f in sorted(glob.glob('*.html')):
+        s = open(f, encoding='utf8').read()
+        body = visible(s)
+
+        m = PCT.search(body)
+        if m:
+            i = max(0, m.start() - 25)
+            problems.append(f'hygiene: {f}: percent-encoded text {body[i:m.start() + 12]!r}')
+        m = RAWURL.search(body)
+        if m:
+            i = max(0, m.start() - 25)
+            problems.append(f'hygiene: {f}: raw URL printed {body[i:m.start() + 45]!r}')
+
+        for block in SRC_BLOCK.findall(s):
+            name = txt(block).replace('المصدر:', '').replace('المصادر:', '').strip()
+            if not name:
+                problems.append(f'hygiene: {f}: empty source line {block[:60]!r}')
+            for link in SRC_LINK.findall(block):
+                t = txt(link).strip()
+                if len(t) > 40:
+                    problems.append(f'hygiene: {f}: source link text {len(t)} characters: {t[:60]!r}')
+
+        if ART.match(f):
+            # A missing photograph blocks a new page; on older pages it is reported
+            # until the picture is found, so the rest of the site can still publish.
+            sink = problems if (page and f == page) else warnings
+            fig = FIGURE.search(s)
+            if not fig:
+                sink.append(f'hygiene: {f}: no figure')
+            else:
+                src = IMG_SRC.search(fig.group(1))
+                if not src or not src.group(1).strip():
+                    sink.append(f'hygiene: {f}: figure has no image')
+                else:
+                    rel = local_image(src.group(1))
+                    if rel and (not os.path.exists(rel) or os.path.getsize(rel) == 0):
+                        problems.append(f'hygiene: {f}: image missing on disk {rel!r}')
+
+        for tok in TOKENS:
+            if tok in body:
+                i = body.find(tok)
+                problems.append(f'hygiene: {f}: template token {tok!r} in the text: {body[max(0, i-25):i+25]!r}')
+                break
+
+
+
 def main():
     page = None
     if '--page' in sys.argv:
@@ -236,6 +309,7 @@ def main():
     check_home(problems)
     check_picks(problems)
     check_lists(problems)
+    check_hygiene(problems, warnings, page)
     if warnings:
         print(f'{len(warnings)} older page(s) short of the shape rules, not blocking:')
         for w in warnings[:12]:
