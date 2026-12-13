@@ -58,6 +58,10 @@ def credit_line(img):
         # Only a licence that requires attribution (CC BY, CC BY-SA) fills this in.
         return ''
     name, src = (raw.rsplit('/', 1) + [''])[:2] if '/' in raw else (raw, '')
+    lic = img['licence'].strip()
+    if not lic:
+        # Outlet name only, in the same small caption type: no «تصوير:» lead.
+        return name.strip()
     parts = ['تصوير: ' + name.strip()]
     lic = img['licence'].strip()
     # «Pexels» + «Pexels License» says the platform twice; the licence name carries it
