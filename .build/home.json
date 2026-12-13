@@ -549,6 +549,11 @@
  ],
  "tline": [
   {
+   "u": "tan-cereal-planting-rain-tangier-farmers.html",
+   "date": "13 دجنبر 2026",
+   "title": "فلاحو جهة طنجة يستعجلون الأمطار لاستكمال زراعة الحبوب"
+  },
+  {
    "u": "soc-ighil-al-haouz-earthquake-explained.html",
    "date": "13 دجنبر 2026",
    "title": "المعهد الوطني للجيوفيزياء يوضح أسباب هزة إغيل بالحوز"
@@ -562,15 +567,15 @@
    "u": "health-moroccan-ai-brain-tumor-mri-research.html",
    "date": "13 دجنبر 2026",
    "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في قراءة صور الرنين المغناطيسي وتصنيف أورام الدماغ"
-  },
-  {
-   "u": "health-tanger-hospital-workplace-stress-study.html",
-   "date": "13 دجنبر 2026",
-   "title": "دراسة: الضغط المهني يرتبط سلبا بانتماء العاملين للمستشفيات العمومية بطنجة"
   }
  ],
  "ticker": [
   {
+   "u": "tan-cereal-planting-rain-tangier-farmers.html",
+   "date": "13 دجنبر 2026",
+   "title": "فلاحو جهة طنجة يستعجلون الأمطار لاستكمال زراعة الحبوب"
+  },
+  {
    "u": "soc-ighil-al-haouz-earthquake-explained.html",
    "date": "13 دجنبر 2026",
    "title": "المعهد الوطني للجيوفيزياء يوضح أسباب هزة إغيل بالحوز"
@@ -579,14 +584,16 @@
    "u": "health-footballers-mnd-risk-study.html",
    "date": "13 دجنبر 2026",
    "title": "دراسة: لاعبو كرة القدم المحترفون يواجهون ضعف خطر الوفاة بمرض العصبون الحركي"
-  },
-  {
-   "u": "health-moroccan-ai-brain-tumor-mri-research.html",
-   "date": "13 دجنبر 2026",
-   "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في قراءة صور الرنين المغناطيسي وتصنيف أورام الدماغ"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tangier",
+   "u": "tan-cereal-planting-rain-tangier-farmers.html",
+   "au": "170",
+   "img": "https://images.pexels.com/photos/16326244/pexels-photo-16326244.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top",
+   "title": "فلاحو الشمال يستكملون زراعة الحبوب قبل الأمطار"
+  },
   {
    "cls": "c-society",
    "u": "soc-ighil-al-haouz-earthquake-explained.html",
@@ -754,13 +761,6 @@
    "au": "145",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Tidarin_missour_maroc.jpg/1280px-Tidarin_missour_maroc.jpg",
    "title": "مؤشرات على نظام بترولي في ميسور شرق المغرب"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-trump-putin-ukraine-holiday-ceasefires.html",
-   "au": "144",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Winter_cityscape_Kiev_Ukraine.jpg/1280px-Winter_cityscape_Kiev_Ukraine.jpg",
-   "title": "ترامب: بوتين وافق على هدنتين في أوكرانيا وتبادل 3404 أسرى"
   }
  ],
  "hero": {

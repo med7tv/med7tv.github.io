@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    25
+    26
    ],
    "order": [
+    "tan-cereal-planting-rain-tangier-farmers.html",
     "tan-fst-tanger-water-survey-devices.html",
     "tan-bus-depot-centre-tender.html",
     "tan-concrete-trucks-controls.html",
@@ -1959,6 +1960,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "tangier.html|tan-cereal-planting-rain-tangier-farmers.html": {
+   "u": "tan-cereal-planting-rain-tangier-farmers.html",
+   "dek": "توقعات تساقطات الأسبوع المقبل تدفع إلى توسيع المساحات، وغلاء الأسمدة وثمن الحرث يرفعان الكلفة.",
+   "img": "<img src=\"https://images.pexels.com/photos/16326244/pexels-photo-16326244.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"أرض محروثة في صفوف وبادرات حبوب صغيرة على تربة رطبة، بلا أشخاص ولا آلات، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
