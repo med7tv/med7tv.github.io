@@ -58,9 +58,10 @@
   },
   "economy.html": {
    "groups": [
-    43
+    44
    ],
    "order": [
+    "eco-cement-price-rise-december.html",
     "eco-crypto-half-value-slide.html",
     "eco-casablanca-bourse-red-week-december.html",
     "eco-morocco-inspectors-marpol-annex-vi.html",
@@ -2166,6 +2167,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "economy.html|eco-cement-price-rise-december.html": {
+   "u": "eco-cement-price-rise-december.html",
+   "dek": "فاعلون في قطاع البناء يقولون إن الزيادة تعادل 60 درهما للطن، وينفون ما تردد عن زيادات تصل إلى 20 درهما للكيس.",
+   "img": "<img src=\"https://mawja7.com/cement-price-2026.jpg\" alt=\"مالج يحمل مسحوق إسمنت فوق حجر بناء إسمنتي\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-crypto-half-value-slide.html",
+     "u": "eco-cement-price-rise-december.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/cement-price-2026.jpg\" alt=\"مالج يحمل مسحوق إسمنت فوق حجر بناء إسمنتي\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر",
+     "date": "14 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-crypto-half-value-slide.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://images.pexels.com/photos/5980585/pexels-photo-5980585.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"قطع نقدية ذهبية تحمل شعار بيتكوين مصفوفة على سطح لامع، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها",
      "date": "13 دجنبر 2026",
-     "dek": ""
+     "dek": "بيتكوين عند نحو 48 ألف دولار بعد تراجعها دون 50 ألفا، وإيثريوم وريبل تخسران 70 و78 في المائة من قممهما."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "المؤشر الرئيسي خسر 3,29 في المائة خلال الأسبوع ليستقر عند 16.185,95 نقطة، وتراجع 56 قيمة من أصل 67."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-morocco-inspectors-marpol-annex-vi.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/emsa-marpol-training.jpg\" alt=\"مشاركون في تدريب لبرنامج SAFEMED التابع للوكالة الأوروبية للسلامة البحرية أمام شعار الوكالة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مفتشون مغاربة في تدريب دولي على قواعد خفض انبعاثات السفن بتركيا",
      "date": "13 دجنبر 2026",
-     "dek": "اثنان وعشرون مفتشا من عشر دول متوسطية تابعوا تكوينا على الملحق السادس من اتفاقية ماربول بين أكتوبر ودجنبر."
+     "dek": ""
     },
     {
      "type": "card",
@@ -182,18 +194,6 @@
      "k": "اقتصاد",
      "title": "صادرات بريطانيا من السلع إلى المغرب تقفز إلى 220 مليون جنيه في أكتوبر",
      "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-unbuilt-land-tax-increase-cap.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://images.pexels.com/photos/7519198/pexels-photo-7519198.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"صورة جوية لأرض خالية مكسوة بالإسمنت وسط مساحة حضرية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الداخلية تسقّف زيادات الرسم على الأراضي غير المبنية في 20 في المائة",
-     "date": "12 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-cement-price-rise-december.html",
+   "date": "14 دجنبر 2026",
+   "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
+  },
+  {
    "u": "world-somali-airlines-resume-35-years.html",
    "date": "13 دجنبر 2026",
    "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما"
@@ -550,15 +555,15 @@
    "u": "world-gibraltar-picardo-leaves-office.html",
    "date": "13 دجنبر 2026",
    "title": "رئيس حكومة جبل طارق يعلن مغادرته منصبه في 17 دجنبر بعد 15 عاما"
-  },
-  {
-   "u": "world-pope-leo-new-cardinals-february.html",
-   "date": "13 دجنبر 2026",
-   "title": "البابا ليو الرابع عشر يعين سبعة كرادلة جدد في 22 فبراير"
   }
  ],
  "ticker": [
   {
+   "u": "eco-cement-price-rise-december.html",
+   "date": "14 دجنبر 2026",
+   "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
+  },
+  {
    "u": "world-somali-airlines-resume-35-years.html",
    "date": "13 دجنبر 2026",
    "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما"
@@ -567,14 +572,16 @@
    "u": "eco-crypto-half-value-slide.html",
    "date": "13 دجنبر 2026",
    "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها"
-  },
-  {
-   "u": "world-gibraltar-picardo-leaves-office.html",
-   "date": "13 دجنبر 2026",
-   "title": "رئيس حكومة جبل طارق يعلن مغادرته منصبه في 17 دجنبر بعد 15 عاما"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-cement-price-rise-december.html",
+   "au": "193",
+   "img": "https://mawja7.com/cement-price-2026.jpg",
+   "title": "زيادة مرتقبة في سعر كيس الإسمنت"
+  },
   {
    "cls": "c-world",
    "u": "world-somali-airlines-resume-35-years.html",
@@ -742,20 +749,19 @@
    "au": "169",
    "img": "https://images.pexels.com/photos/37684071/pexels-photo-37684071.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
    "title": "هزة خفيفة بإغيل وشرح للمعهد الوطني للجيوفيزياء"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-footballers-mnd-risk-study.html",
-   "au": "168",
-   "img": "https://images.pexels.com/photos/4680027/pexels-photo-4680027.jpeg?auto=compress&cs=tinysrgb&w=400&h=207&fit=crop&crop=top",
-   "title": "ضعف خطر مرض العصبون الحركي لدى لاعبي كرة القدم المحترفين"
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/cement-price-2026.jpg",
+    "u": "eco-cement-price-rise-december.html",
+    "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/somali-airlines-2026-2.jpg",
     "u": "world-somali-airlines-resume-35-years.html",
     "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/images/87b007d68a.jpg",
     "u": "world-gibraltar-picardo-leaves-office.html",
     "title": "رئيس حكومة جبل طارق يعلن مغادرته منصبه في 17 دجنبر بعد 15 عاما"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/33d2707a4b.jpg",
-    "u": "world-pope-leo-new-cardinals-february.html",
-    "title": "البابا ليو الرابع عشر يعين سبعة كرادلة جدد في 22 فبراير"
    }
   ]
  }
