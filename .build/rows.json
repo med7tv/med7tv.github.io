@@ -261,9 +261,10 @@
   },
   "health.html": {
    "groups": [
-    26
+    27
    ],
    "order": [
+    "health-saudi-cardiac-mission-tangier-december.html",
     "health-azilal-medical-caravans-1411.html",
     "health-footballers-mnd-risk-study.html",
     "health-moroccan-ai-brain-tumor-mri-research.html",
@@ -2193,6 +2194,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "health.html|health-saudi-cardiac-mission-tangier-december.html": {
+   "u": "health-saudi-cardiac-mission-tangier-december.html",
+   "dek": "25 متطوعا من مركز الملك سلمان للإغاثة يعملون بالمركز الاستشفائي الجامعي محمد السادس إلى غاية 19 دجنبر، مع تكوين أطر مغربية.",
+   "img": "<img src=\"https://mawja7.com/images/c9649f18b9.jpg\" alt=\"جراحان بقفازات وقبعات عملية أثناء تدخل جراحي، وخلفهما لافتة تحمل شعار المملكة العربية السعودية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }

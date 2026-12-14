@@ -456,27 +456,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-azilal-medical-caravans-1411.html",
+     "u": "health-saudi-cardiac-mission-tangier-december.html",
      "wrap": false,
      "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/images/c9649f18b9.jpg\" alt=\"جراحان بقفازات وقبعات عملية أثناء تدخل جراحي، وخلفهما لافتة تحمل شعار المملكة العربية السعودية\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة",
+     "date": "14 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-azilal-medical-caravans-1411.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/azilal-health-caravan-2026.jpg\" alt=\"أطر طبية وتمريضية أمام المركز الصحي القروي المستوى الثاني بأفورر في إقليم أزيلال خلال قافلة صحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا",
      "date": "13 دجنبر 2026",
-     "dek": ""
+     "dek": "عشر جماعات ترابية شملتها القوافل بين 4 و12 دجنبر، في إطار عملية «رعاية» والاستعداد لموجة البرد."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-footballers-mnd-risk-study.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://images.pexels.com/photos/4680027/pexels-photo-4680027.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"مدرجات ملعب فارغة بمقاعد خضراء من زاوية عالية، بلا لاعبين ولا جمهور، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "دراسة: لاعبو كرة القدم المحترفون يواجهون ضعف خطر الوفاة بمرض العصبون الحركي",
      "date": "13 دجنبر 2026",
-     "dek": "بحث شمل أكثر من ستة وعشرين ألف لاعب بريطاني سابق، عرضت نتائجه في مؤتمر علمي، ويؤكد باحثوه أنه لا يثبت أن كرة القدم تسبب المرض."
+     "dek": ""
     },
     {
      "type": "card",
@@ -487,18 +499,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في قراءة صور الرنين المغناطيسي وتصنيف أورام الدماغ",
-     "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-tanger-hospital-workplace-stress-study.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://images.pexels.com/photos/29948395/pexels-photo-29948395.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"ممر طويل واسع ومضيء في مؤسسة صحية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "دراسة: الضغط المهني يرتبط سلبا بانتماء العاملين للمستشفيات العمومية بطنجة",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "health-saudi-cardiac-mission-tangier-december.html",
+   "date": "14 دجنبر 2026",
+   "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
+  },
+  {
    "u": "tech-meta-apps-outage-december-14.html",
    "date": "14 دجنبر 2026",
    "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
@@ -550,15 +555,15 @@
    "u": "eco-cement-price-rise-december.html",
    "date": "14 دجنبر 2026",
    "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
-  },
-  {
-   "u": "world-somali-airlines-resume-35-years.html",
-   "date": "13 دجنبر 2026",
-   "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما"
   }
  ],
  "ticker": [
   {
+   "u": "health-saudi-cardiac-mission-tangier-december.html",
+   "date": "14 دجنبر 2026",
+   "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
+  },
+  {
    "u": "tech-meta-apps-outage-december-14.html",
    "date": "14 دجنبر 2026",
    "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
@@ -567,14 +572,16 @@
    "u": "world-gansu-earthquake-39-dead.html",
    "date": "14 دجنبر 2026",
    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
-  },
-  {
-   "u": "eco-cement-price-rise-december.html",
-   "date": "14 دجنبر 2026",
-   "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
   }
  ],
  "stories": [
+  {
+   "cls": "c-health",
+   "u": "health-saudi-cardiac-mission-tangier-december.html",
+   "au": "196",
+   "img": "https://mawja7.com/images/c9649f18b9.jpg",
+   "title": "بعثة سعودية تجري عمليات قلب لأطفال بطنجة"
+  },
   {
    "cls": "c-tech",
    "u": "tech-meta-apps-outage-december-14.html",
@@ -742,20 +749,19 @@
    "au": "172",
    "img": "https://mawja7.com/zabiri-racing-2026.jpg",
    "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-patent-applications-per-100-articles-morocco.html",
-   "au": "171",
-   "img": "https://mawja7.com/patents-lab-2026.jpg",
-   "title": "الفجوة تتسع بين النشر العلمي وبراءات الاختراع في المغرب"
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/images/c9649f18b9.jpg",
+    "u": "health-saudi-cardiac-mission-tangier-december.html",
+    "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
+   },
+   {
+    "on": false,
     "img": "https://images.pexels.com/photos/12876449/pexels-photo-12876449.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
     "u": "tech-meta-apps-outage-december-14.html",
     "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/cement-price-2026.jpg",
     "u": "eco-cement-price-rise-december.html",
     "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/somali-airlines-2026-2.jpg",
-    "u": "world-somali-airlines-resume-35-years.html",
-    "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما"
    }
   ]
  }
