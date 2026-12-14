@@ -26,6 +26,9 @@ runs; anything not committed here is temporary.
   (400x207 thumbnail), rewrites every reference in the pages and registries, and records the
   source in `.build/images.json`. `--scan` lists what is still off-site. After it runs,
   `check_content.py` refuses any page that points at another host.
+- `check_assets.py` — asks the live host for every photograph the pages name and every audio
+  part the clip manifest says exists, and checks that clips.json and MED7_PARTS agree. A blank
+  picture or a silent player is the failure this catches; both daily checks run it.
 - `check_deploy.py` — compares every page on mawja7.com with the checkout, byte for byte, and
   prints both build stamps (`style.css?v=`, `app.js?v=`) so a page the host is still serving
   from the previous build is named as older rather than just "different". A clean repository
