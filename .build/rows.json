@@ -308,9 +308,10 @@
   },
   "tech.html": {
    "groups": [
-    8
+    9
    ],
    "order": [
+    "tech-court-of-accounts-5g-report.html",
     "tech-microsoft-outage-indigo-flight-cancellations.html",
     "tech-oncf-cybersecurity-tender-17m.html",
     "tech-meta-apps-outage-december-14.html",
@@ -2319,6 +2320,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "tech.html|tech-court-of-accounts-5g-report.html": {
+   "u": "tech-court-of-accounts-5g-report.html",
+   "dek": "التقرير السنوي 2025-2026 يسجل أن مشاريع الوكالة الوطنية لتقنين المواصلات انصبت على الجوانب التقنية والتنظيمية، ويشير إلى مشروع صناعي بطنجة يُعد الأول من نوعه في إفريقيا.",
+   "img": "<img src=\"https://mawja7.com/images/1bd33ae555.jpg\" alt=\"صورة قريبة لهوائي اتصالات مثبت على برج معدني، مع وحدات تقنية وأسلاك موصولة به\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }

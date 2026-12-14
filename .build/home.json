@@ -510,6 +510,18 @@
    "items": [
     {
      "type": "big",
+     "u": "tech-court-of-accounts-5g-report.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/images/1bd33ae555.jpg\" alt=\"صورة قريبة لهوائي اتصالات مثبت على برج معدني، مع وحدات تقنية وأسلاك موصولة به\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته",
+     "date": "14 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -519,24 +531,17 @@
      "title": "عطل في خدمات مايكروسوفت يلغي 287 رحلة لإنديغو ويؤثر على أزيد من 51 ألف مسافر",
      "date": "14 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tech-oncf-cybersecurity-tender-17m.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/images/1308f787c2.jpg\" alt=\"قطار البراق السريع متوقف في محطة طنجة المدينة، وإلى جانبه رصيف ولوحات إرشادية للمكتب الوطني للسكك الحديدية\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "المكتب الوطني للسكك الحديدية يخصص أزيد من 17 مليون درهم لأمنه المعلوماتي",
-     "date": "14 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
   {
+   "u": "tech-court-of-accounts-5g-report.html",
+   "date": "14 دجنبر 2026",
+   "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته"
+  },
+  {
    "u": "eco-marrakech-public-transport-court-of-accounts.html",
    "date": "14 دجنبر 2026",
    "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش"
@@ -550,15 +555,15 @@
    "u": "eco-lekjaa-oral-questions-support-pensions.html",
    "date": "14 دجنبر 2026",
    "title": "لقجع: 19.4 مليار درهم لدعم غاز البوتان والسكر والدقيق ورفع الحد الأدنى للمعاشات إلى 1700 درهم"
-  },
-  {
-   "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
-   "date": "14 دجنبر 2026",
-   "title": "توقعات بارتفاع محصول القمح إلى 7.5 ملايين طن وتغطية نحو ثلاثة أرباع الاستهلاك الوطني"
   }
  ],
  "ticker": [
   {
+   "u": "tech-court-of-accounts-5g-report.html",
+   "date": "14 دجنبر 2026",
+   "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته"
+  },
+  {
    "u": "eco-marrakech-public-transport-court-of-accounts.html",
    "date": "14 دجنبر 2026",
    "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش"
@@ -567,14 +572,16 @@
    "u": "eco-tax-expenditures-report-2024-2025.html",
    "date": "14 دجنبر 2026",
    "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025"
-  },
-  {
-   "u": "eco-lekjaa-oral-questions-support-pensions.html",
-   "date": "14 دجنبر 2026",
-   "title": "لقجع: 19.4 مليار درهم لدعم غاز البوتان والسكر والدقيق ورفع الحد الأدنى للمعاشات إلى 1700 درهم"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tech",
+   "u": "tech-court-of-accounts-5g-report.html",
+   "au": "210",
+   "img": "https://mawja7.com/images/1bd33ae555.jpg",
+   "title": "مجلس الحسابات ينتقد غياب خارطة طريق قطاعية للجيل الخامس"
+  },
   {
    "cls": "c-economy",
    "u": "eco-marrakech-public-transport-court-of-accounts.html",
@@ -742,20 +749,19 @@
    "au": "186",
    "img": "https://mawja7.com/images/51383fa66e.jpg",
    "title": "إيران تقطع الغاز عن أكبر مركز تجاري في البلاد"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-lemris-fire-berkane.html",
-   "au": "185",
-   "img": "https://mawja7.com/images/b4bf30c785.jpg",
-   "title": "حريق يلتهم مطاعم بلمريس في بركان"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/images/1bd33ae555.jpg",
+    "u": "tech-court-of-accounts-5g-report.html",
+    "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/images/591a1ad6d2.jpg",
     "u": "eco-marrakech-public-transport-court-of-accounts.html",
     "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/images/2b5cf01b03.jpg",
     "u": "eco-lekjaa-oral-questions-support-pensions.html",
     "title": "لقجع: 19.4 مليار درهم لدعم غاز البوتان والسكر والدقيق ورفع الحد الأدنى للمعاشات إلى 1700 درهم"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/db813da2cb.jpg",
-    "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
-    "title": "توقعات بارتفاع محصول القمح إلى 7.5 ملايين طن وتغطية نحو ثلاثة أرباع الاستهلاك الوطني"
    }
   ]
  }
