@@ -308,6 +308,11 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
         img_style = ' style="object-fit:contain"'
         if d.get('aspect'):
             ph_style = ' style="aspect-ratio:%s;min-height:0"' % d['aspect']
+    # maxw: a photograph smaller than the column is shown at its own width, centred,
+    # never blown up to fill the panel: "maxw": 570 in the data file.
+    if d.get('maxw'):
+        cap = 'max-width:%dpx;margin:0 auto' % int(d['maxw'])
+        ph_style = ph_style[:-1] + ';' + cap + '"' if ph_style else ' style="%s"' % cap
     return ('<figure class="fig">%s'
             '<div class="ph %s big"%s><img src="%s" alt="%s" loading="lazy"%s><span%s>%s</span></div>%s</figure>'
             % ('<figcaption>%s</figcaption>' % credit if credit else '', sec_cls, ph_style, img,
