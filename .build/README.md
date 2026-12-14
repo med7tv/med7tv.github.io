@@ -21,6 +21,11 @@ runs; anything not committed here is temporary.
   and the «اختيارات التحرير» box. It writes the registries and then runs the generators,
   so one command leaves every page consistent. `--check` reports what is stale without
   touching anything; the daily check runs it.
+- `localise_images.py` — serves every photograph from our own host. It downloads each
+  off-site image once, stores `images/<sha1-10>.jpg` (1200 wide) and `<sha1-10>t.jpg`
+  (400x207 thumbnail), rewrites every reference in the pages and registries, and records the
+  source in `.build/images.json`. `--scan` lists what is still off-site. After it runs,
+  `check_content.py` refuses any page that points at another host.
 - `check_deploy.py` — compares every page on mawja7.com with the checkout, byte for byte, and
   prints both build stamps (`style.css?v=`, `app.js?v=`) so a page the host is still serving
   from the previous build is named as older rather than just "different". A clean repository
