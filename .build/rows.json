@@ -59,9 +59,10 @@
   },
   "economy.html": {
    "groups": [
-    51
+    52
    ],
    "order": [
+    "eco-marrakech-public-transport-court-of-accounts.html",
     "eco-tax-expenditures-report-2024-2025.html",
     "eco-lekjaa-oral-questions-support-pensions.html",
     "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
@@ -2307,6 +2308,14 @@
    "u": "eco-tax-expenditures-report-2024-2025.html",
    "dek": "في التقرير حول النفقات الجبائية الصادر مع مشروع قانون المالية لسنة 2026: الضريبة على القيمة المضافة تمثل نحو نصف التكلفة، وأغلب التدابير الاستثنائية اتُخذ قبل سنة 2020.",
    "img": "<img src=\"https://mawja7.com/images/1f889cfdcc.jpg\" alt=\"أوراق نقدية مغربية من فئتي 200 و100 و50 درهما وقطع نقدية موضوعة على سطح داكن\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-marrakech-public-transport-court-of-accounts.html": {
+   "u": "eco-marrakech-public-transport-court-of-accounts.html",
+   "dek": "المجلس الأعلى للحسابات، في تقريره السنوي 2025-2026، يسجل ارتفاع حظيرة المركبات بالعمالة من 234 ألف وحدة سنة 2019 إلى 323 ألفا سنة 2024، وبقاء تصميم التهيئة العمرانية لسنة 1995.",
+   "img": "<img src=\"https://mawja7.com/images/591a1ad6d2.jpg\" alt=\"ساحة جامع الفنا بمراكش ليلا، بأكشاك الطعام والمارة والمارة والدراجات النارية المتوقفة\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"

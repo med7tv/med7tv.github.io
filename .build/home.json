@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-tax-expenditures-report-2024-2025.html",
+     "u": "eco-marrakech-public-transport-court-of-accounts.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/images/591a1ad6d2.jpg\" alt=\"ساحة جامع الفنا بمراكش ليلا، بأكشاك الطعام والمارة والمارة والدراجات النارية المتوقفة\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش",
+     "date": "14 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-tax-expenditures-report-2024-2025.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/images/1f889cfdcc.jpg\" alt=\"أوراق نقدية مغربية من فئتي 200 و100 و50 درهما وقطع نقدية موضوعة على سطح داكن\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025",
      "date": "14 دجنبر 2026",
-     "dek": ""
+     "dek": "في التقرير حول النفقات الجبائية الصادر مع مشروع قانون المالية لسنة 2026: الضريبة على القيمة المضافة تمثل نحو نصف التكلفة، وأغلب التدابير الاستثنائية اتُخذ قبل سنة 2020."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "وزير الاقتصاد والمالية أعلن في جلسة الأسئلة الشفوية بمجلس النواب أن رفع المعاشات سيهم 557 ألف مستفيد سنة 2027، وأن معاشات الأرامل سترتفع من 50 إلى 100 في المائة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/images/db813da2cb.jpg\" alt=\"سنابل قمح ذهبية ناضجة في حقل، تحت سماء زرقاء صافية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "توقعات بارتفاع محصول القمح إلى 7.5 ملايين طن وتغطية نحو ثلاثة أرباع الاستهلاك الوطني",
      "date": "14 دجنبر 2026",
-     "dek": "التقرير الشهري لوزارة الزراعة الأمريكية يتوقع تراجع واردات المغرب من القمح بنحو 44 في المائة خلال الموسم التسويقي 2026-2027."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الملك: المنتجات المصنعة تمثل نحو 87 في المائة من صادرات السلع الوطنية",
-     "date": "14 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-casablanca-water-reservoir-15k-households.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/images/704abcf052.jpg\" alt=\"عامل بزي أزرق يفتح غطاء قناة للماء في شارع بالدار البيضاء، وخلفه صومعة مسجد الحسن الثاني ونخيل\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب",
      "date": "14 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-marrakech-public-transport-court-of-accounts.html",
+   "date": "14 دجنبر 2026",
+   "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش"
+  },
+  {
    "u": "eco-tax-expenditures-report-2024-2025.html",
    "date": "14 دجنبر 2026",
    "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025"
@@ -550,15 +555,15 @@
    "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
    "date": "14 دجنبر 2026",
    "title": "توقعات بارتفاع محصول القمح إلى 7.5 ملايين طن وتغطية نحو ثلاثة أرباع الاستهلاك الوطني"
-  },
-  {
-   "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
-   "date": "14 دجنبر 2026",
-   "title": "عطل في خدمات مايكروسوفت يلغي 287 رحلة لإنديغو ويؤثر على أزيد من 51 ألف مسافر"
   }
  ],
  "ticker": [
   {
+   "u": "eco-marrakech-public-transport-court-of-accounts.html",
+   "date": "14 دجنبر 2026",
+   "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش"
+  },
+  {
    "u": "eco-tax-expenditures-report-2024-2025.html",
    "date": "14 دجنبر 2026",
    "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025"
@@ -567,14 +572,16 @@
    "u": "eco-lekjaa-oral-questions-support-pensions.html",
    "date": "14 دجنبر 2026",
    "title": "لقجع: 19.4 مليار درهم لدعم غاز البوتان والسكر والدقيق ورفع الحد الأدنى للمعاشات إلى 1700 درهم"
-  },
-  {
-   "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
-   "date": "14 دجنبر 2026",
-   "title": "توقعات بارتفاع محصول القمح إلى 7.5 ملايين طن وتغطية نحو ثلاثة أرباع الاستهلاك الوطني"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-marrakech-public-transport-court-of-accounts.html",
+   "au": "209",
+   "img": "https://mawja7.com/images/591a1ad6d2.jpg",
+   "title": "الحافلات 6 في المائة من تنقلات مراكش اليومية"
+  },
   {
    "cls": "c-economy",
    "u": "eco-tax-expenditures-report-2024-2025.html",
@@ -742,13 +749,6 @@
    "au": "185",
    "img": "https://mawja7.com/images/b4bf30c785.jpg",
    "title": "حريق يلتهم مطاعم بلمريس في بركان"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-casablanca-bourse-red-week-december.html",
-   "au": "184",
-   "img": "https://mawja7.com/images/78f5227afbt.jpg",
-   "title": "مازي يغلق عند أدنى مستوى له هذه السنة"
   }
  ],
  "hero": {
@@ -756,6 +756,12 @@
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/images/591a1ad6d2.jpg",
+    "u": "eco-marrakech-public-transport-court-of-accounts.html",
+    "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/images/1f889cfdcc.jpg",
     "u": "eco-tax-expenditures-report-2024-2025.html",
     "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/images/db813da2cb.jpg",
     "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
     "title": "توقعات بارتفاع محصول القمح إلى 7.5 ملايين طن وتغطية نحو ثلاثة أرباع الاستهلاك الوطني"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/42371e20ec.jpg",
-    "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
-    "title": "عطل في خدمات مايكروسوفت يلغي 287 رحلة لإنديغو ويؤثر على أزيد من 51 ألف مسافر"
    }
   ]
  }
