@@ -226,9 +226,10 @@ SRC_BLOCK = re.compile(r'<p class="srcs"[^>]*>(.*?)</p>', re.S)
 SRC_LINK = re.compile(r'<a [^>]*>(.*?)</a>', re.S)
 FIGURE = re.compile(r'<figure class="fig">(.*?)</figure>', re.S)
 IMG_SRC = re.compile(r'<img [^>]*src="([^"]*)"')
-# photographs still hotlinked from a CDN we have not migrated yet; empty it when the
-# Pexels pass lands and the rule becomes "nothing off-site at all"
-PENDING_HOSTS = ('images.pexels.com',)
+# No host is exempt any more: every photograph is served from images/ on our own host.
+# A page that points at another host fails the preflight, because a hotlink goes blank the
+# day the source moves, blocks us or goes down.
+PENDING_HOSTS = ()
 
 
 AGENCIES = ('gettyimages', 'shutterstock', 'alamy', 'reuters.com', 'afp.com', 'apimages')

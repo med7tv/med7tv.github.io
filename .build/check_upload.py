@@ -10,6 +10,8 @@ outside .build - is a mistake and stops the upload.
 import os, re, subprocess, sys
 
 TOP = re.compile(r'^[A-Za-z0-9._-]+\.(html|jpg|jpeg|png|svg|webp|css|js|xml|txt|md)$')
+# the site's own photographs live in images/ and are published like any page
+IMAGE = re.compile(r'^images/[A-Za-z0-9._-]+\.(jpg|jpeg|png|svg|webp)$')
 ROOT_OK = {'CNAME', 'robots.txt', 'README.md', '.gitignore'}
 BUILD = '.build/'
 
@@ -32,6 +34,8 @@ def bad(path):
     if path.startswith(BUILD):
         return False
     if path in ROOT_OK:
+        return False
+    if IMAGE.match(path):
         return False
     if '/' in path or '\\' in path:
         return True
