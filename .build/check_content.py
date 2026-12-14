@@ -350,6 +350,26 @@ def check_hygiene(problems, warnings, page=None):
 
 
 
+def check_sources(problems):
+    """A page must carry exactly the source lines its own data file names: one story,
+    one set of sources. The builder used to replace only the first line of the newest
+    page, so a new story inherited the sources of the one before it."""
+    import glob, json
+    for f in glob.glob('.build/articles/*.json'):
+        d = json.load(open(f, encoding='utf8'))
+        page = d['slug'] + '.html'
+        if not os.path.exists(page):
+            continue
+        want = [(x['url'].strip(), x['name'].strip()) for x in d.get('sources', [])]
+        got = []
+        for m in SRC_BLOCK.finditer(open(page, encoding='utf8').read()):
+            link = re.search(r'<a href="([^"]*)"[^>]*>(.*?)</a>', m.group(1), re.S)
+            got.append((link.group(1).strip(), txt(link.group(2)).strip()) if link else ('', ''))
+        if got != want:
+            problems.append(f'sources: {page}: {len(got)} source line(s) on the page, '
+                            f'{len(want)} in its data file')
+
+
 def main():
     page = None
     if '--page' in sys.argv:
@@ -370,6 +390,7 @@ def main():
     check_lists(problems)
     check_hygiene(problems, warnings, page)
     check_fit(problems)
+    check_sources(problems)
     if warnings:
         print(f'{len(warnings)} older page(s) short of the shape rules, not blocking:')
         for w in warnings[:12]:

@@ -192,7 +192,10 @@ def build_page(d, date_ar, next_row, rel_rows):
     rep(r'<figure class="fig">.*?</figure>', lambda m: fig, 'figure')
     rep(r'<div class="txt">.*?</div>',
         lambda m: '<div class="txt">' + ''.join('<p>%s</p>' % p for p in d['body']) + '</div>', 'body')
-    rep(r'<p class="srcs" dir="auto">.*?</p>',
+    # The template is the newest page, and it may carry more than one source line.
+    # Replace the whole run: matching only the first left the rest in place, so every
+    # new story inherited the previous story's sources.
+    rep(r'(?:<p class="srcs" dir="auto">.*?</p>\s*)+',
         lambda m: srcs, 'sources line')
     cards = ''.join(
         '<a class="card" href="%s"><div class="ph %s "><img src="%s" alt="%s" loading="lazy">'
