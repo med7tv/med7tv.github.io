@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tangier-school-land-shortage-academy.html",
+     "u": "tan-tanger-med-car-smuggling-verdict.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/images/535ff5dff5.jpg\" alt=\"منظر جوي لميناء طنجة المتوسط من البحر، مع الأرصفة والرافعات والمياه المحيطة\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا",
+     "date": "14 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tangier-school-land-shortage-academy.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/tangier-academy-council-2026.jpg\" alt=\"أعضاء المجلس الإداري للأكاديمية الجهوية للتربية والتكوين بجهة طنجة تطوان الحسيمة في دورة دجنبر\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "ندرة الوعاء العقاري تعرقل بناء مدارس جديدة بطنجة",
      "date": "13 دجنبر 2026",
-     "dek": ""
+     "dek": "المجلس الإداري للأكاديمية الجهوية ناقش الخصاص، مع تدفق نحو عشرين ألف تلميذ جديد على مدارس المدينة كل سنة."
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "توقعات تساقطات الأسبوع المقبل تدفع إلى توسيع المساحات، وغلاء الأسمدة وثمن الحرث يرفعان الكلفة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tan-fst-tanger-water-survey-devices.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"https://images.pexels.com/photos/28951459/pexels-photo-28951459.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"صورة جوية لسد وبحيرة بين تلال وأشجار، صورة توضيحية لمسطح مائي\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "كلية العلوم والتقنيات بطنجة تقتني أجهزة للمسح المائي وقياس الأعماق",
      "date": "13 دجنبر 2026",
-     "dek": "طلب عروض عدد 213/2026 يشمل جهاز تحديد مواقع بدقة السنتيمتر ومسبارا لقياس جودة الماء وجهازا لقياس الأعماق، وآخر أجل لتلقي العروض 15 دجنبر"
+     "dek": ""
     },
     {
      "type": "card",
@@ -50,18 +62,6 @@
      "k": "طنجة",
      "title": "طنجة: طلب عروض لبناء مركز لإيواء الحافلات بـ27,36 مليون درهم",
      "date": "12 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-concrete-trucks-controls.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"https://images.pexels.com/photos/12032961/pexels-photo-12032961.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"شاحنة خلط خرسانة من الأعلى في ورش بناء\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "طنجة تشدد مراقبة شاحنات الخرسانة: غرامة خمسة آلاف درهم وحجز لا يقل عن خمسة عشر يوما",
-     "date": "11 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "tan-tanger-med-car-smuggling-verdict.html",
+   "date": "14 دجنبر 2026",
+   "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
+  },
+  {
    "u": "health-saudi-cardiac-mission-tangier-december.html",
    "date": "14 دجنبر 2026",
    "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
@@ -550,15 +555,15 @@
    "u": "world-gansu-earthquake-39-dead.html",
    "date": "14 دجنبر 2026",
    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
-  },
-  {
-   "u": "eco-cement-price-rise-december.html",
-   "date": "14 دجنبر 2026",
-   "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
   }
  ],
  "ticker": [
   {
+   "u": "tan-tanger-med-car-smuggling-verdict.html",
+   "date": "14 دجنبر 2026",
+   "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
+  },
+  {
    "u": "health-saudi-cardiac-mission-tangier-december.html",
    "date": "14 دجنبر 2026",
    "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
@@ -567,14 +572,16 @@
    "u": "tech-meta-apps-outage-december-14.html",
    "date": "14 دجنبر 2026",
    "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
-  },
-  {
-   "u": "world-gansu-earthquake-39-dead.html",
-   "date": "14 دجنبر 2026",
-   "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tangier",
+   "u": "tan-tanger-med-car-smuggling-verdict.html",
+   "au": "197",
+   "img": "https://mawja7.com/images/535ff5dff5.jpg",
+   "title": "غرامة بأكثر من 83 مليون درهم في ملف تهريب سيارات بطنجة"
+  },
   {
    "cls": "c-health",
    "u": "health-saudi-cardiac-mission-tangier-december.html",
@@ -742,20 +749,19 @@
    "au": "173",
    "img": "https://mawja7.com/de-wever-palais-2026.jpg",
    "title": "استقالة حكومة دي ويفر وبلجيكا في تصريف الأعمال"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-zabiri-third-top-scorer-la-liga.html",
-   "au": "172",
-   "img": "https://mawja7.com/zabiri-racing-2026.jpg",
-   "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-tangier",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/images/535ff5dff5.jpg",
+    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/images/c9649f18b9.jpg",
     "u": "health-saudi-cardiac-mission-tangier-december.html",
     "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/gansu-earthquake-2026.jpg",
     "u": "world-gansu-earthquake-39-dead.html",
     "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/cement-price-2026.jpg",
-    "u": "eco-cement-price-rise-december.html",
-    "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
    }
   ]
  }

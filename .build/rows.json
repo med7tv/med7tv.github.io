@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    26
+    27
    ],
    "order": [
+    "tan-tanger-med-car-smuggling-verdict.html",
     "tangier-school-land-shortage-academy.html",
     "tan-cereal-planting-rain-tangier-farmers.html",
     "tan-fst-tanger-water-survey-devices.html",
@@ -2202,6 +2203,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "tangier.html|tan-tanger-med-car-smuggling-verdict.html": {
+   "u": "tan-tanger-med-car-smuggling-verdict.html",
+   "dek": "غرفة الجنايات الابتدائية بمحكمة الاستئناف بطنجة أدانت ثمانية متهمين بأحكام تراوحت بين ثلاث وست سنوات، وبرأت متهمًا تاسعًا، في ملف سيارات مقتناة بقروض بنكية وموجهة إلى إسبانيا.",
+   "img": "<img src=\"https://mawja7.com/images/535ff5dff5.jpg\" alt=\"منظر جوي لميناء طنجة المتوسط من البحر، مع الأرصفة والرافعات والمياه المحيطة\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
