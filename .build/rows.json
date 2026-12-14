@@ -59,9 +59,10 @@
   },
   "economy.html": {
    "groups": [
-    46
+    47
    ],
    "order": [
+    "eco-casablanca-water-reservoir-15k-households.html",
     "eco-interior-circular-3365-unbuilt-land-tax.html",
     "eco-parliament-car-rental-tender-december.html",
     "eco-cement-price-rise-december.html",
@@ -145,10 +146,11 @@
   },
   "culture.html": {
    "groups": [
-    3,
+    4,
     19
    ],
    "order": [
+    "cul-anmugar-caftan-festival-taroudant.html",
     "cul-lee-majors-dies-87.html",
     "cul-tamazight-legal-thesis-fes.html",
     "cul-taghmaoui-mummy-4-casting.html",
@@ -1521,7 +1523,7 @@
   "society.html|soc-fez-policewomen-suspension.html": {
    "u": "soc-fez-policewomen-suspension.html",
    "dek": "المديرية العامة للأمن الوطني: إحداهما برتبة مقدم شرطة رئيس بمطار فاس سايس والأخرى برتبة مقدم شرطة بالأمن العمومي، وأحيل المشتبه فيهم على النيابة العامة.",
-   "img": null,
+   "img": "<img src=\"https://mawja7.com/images/d7fecba30e.jpg\" alt=\"يدان تمسكان زوجا من الأصفاد المعدنية في ضوء خافت\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2235,6 +2237,22 @@
    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
    "dek": "دورية لوزير الداخلية تحمل الرقم 3365 وتاريخ 5 مارس 2026 تحدد أسعار الرسم بين 15 و30 درهما للمتر المربع في المناطق المجهزة، وتُلزم الجماعات بإعداد خرائط وبطاقات تقنية لكل حي أو دوار قبل تحديد الأسعار.",
    "img": "<img src=\"https://mawja7.com/images/8759b85527.jpg\" alt=\"واجهة مقر جماعة بركان خلف سياج حديدي، مع علم مغربي فوق المبنى\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "culture.html|cul-anmugar-caftan-festival-taroudant.html": {
+   "u": "cul-anmugar-caftan-festival-taroudant.html",
+   "dek": "المعرض، الذي امتد من 10 إلى 13 دجنبر، احتفى بالقفطان المغربي بعد عام من إدراجه في قائمة التراث الثقافي غير المادي للإنسانية، وتناول مسألة التقليد ونسب الزي إلى ثقافات أخرى.",
+   "img": "<img src=\"https://mawja7.com/images/a4b3230c23.jpg\" alt=\"مصممة أزياء بمنديل رمادي ونظارة تقف في رواق معرض وتشير إلى قفطان أبيض مطروز على مجسم، وخلفها قفاطين معلقة وزخرفة جبسية ملونة\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
+  },
+  "economy.html|eco-casablanca-water-reservoir-15k-households.html": {
+   "u": "eco-casablanca-water-reservoir-15k-households.html",
+   "dek": "الشركة الجهوية متعددة الخدمات الدار البيضاء-سطات تقول إن تشغيل خزان «المجاطية أولاد طالب» بكلفة 54 مليون درهم أنهى ضعف الضغط في المكانسة الشمالية وشارع طاح بعين الشق.",
+   "img": "<img src=\"https://mawja7.com/images/704abcf052.jpg\" alt=\"عامل بزي أزرق يفتح غطاء قناة للماء في شارع بالدار البيضاء، وخلفه صومعة مسجد الحسن الثاني ونخيل\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"

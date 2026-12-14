@@ -2,290 +2,290 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "u": "eco-casablanca-water-reservoir-15k-households.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
+   },
+   {
+    "u": "cul-anmugar-caftan-festival-taroudant.html",
+    "n": "2",
+    "k": "ثقافة وفن",
+    "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
+   },
+   {
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
    },
    {
     "u": "eco-parliament-car-rental-tender-december.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
    },
    {
     "u": "sport-regragui-rennes-december.html",
-    "n": "3",
+    "n": "5",
     "k": "رياضة",
     "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
-   },
-   {
-    "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "4",
-    "k": "صحة",
-    "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
-   },
-   {
-    "u": "tech-meta-apps-outage-december-14.html",
-    "n": "5",
-    "k": "علوم وتكنولوجيا",
-    "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
    }
   ],
   "politics.html": [
    {
-    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "u": "eco-casablanca-water-reservoir-15k-households.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
+   },
+   {
+    "u": "cul-anmugar-caftan-festival-taroudant.html",
+    "n": "2",
+    "k": "ثقافة وفن",
+    "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
+   },
+   {
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
    },
    {
     "u": "eco-parliament-car-rental-tender-december.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
    },
    {
     "u": "sport-regragui-rennes-december.html",
-    "n": "3",
+    "n": "5",
     "k": "رياضة",
     "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
-   },
-   {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
-    "n": "4",
-    "k": "طنجة",
-    "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
-   },
-   {
-    "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
    }
   ],
   "economy.html": [
    {
-    "u": "sport-regragui-rennes-december.html",
+    "u": "cul-anmugar-caftan-festival-taroudant.html",
     "n": "1",
+    "k": "ثقافة وفن",
+    "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
+   },
+   {
+    "u": "sport-regragui-rennes-december.html",
+    "n": "2",
     "k": "رياضة",
     "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
    },
    {
     "u": "tan-tanger-med-car-smuggling-verdict.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
    },
    {
     "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "3",
+    "n": "4",
     "k": "صحة",
     "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
    },
    {
     "u": "tech-meta-apps-outage-december-14.html",
-    "n": "4",
+    "n": "5",
     "k": "علوم وتكنولوجيا",
     "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
-   },
-   {
-    "u": "world-gansu-earthquake-39-dead.html",
-    "n": "5",
-    "k": "حول العالم",
-    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
    }
   ],
   "sports.html": [
    {
-    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "u": "eco-casablanca-water-reservoir-15k-households.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
+   },
+   {
+    "u": "cul-anmugar-caftan-festival-taroudant.html",
+    "n": "2",
+    "k": "ثقافة وفن",
+    "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
+   },
+   {
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
    },
    {
     "u": "eco-parliament-car-rental-tender-december.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
    },
    {
     "u": "tan-tanger-med-car-smuggling-verdict.html",
-    "n": "3",
+    "n": "5",
     "k": "طنجة",
     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
-   },
-   {
-    "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "4",
-    "k": "صحة",
-    "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
-   },
-   {
-    "u": "tech-meta-apps-outage-december-14.html",
-    "n": "5",
-    "k": "علوم وتكنولوجيا",
-    "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
    }
   ],
   "culture.html": [
    {
-    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "u": "eco-casablanca-water-reservoir-15k-households.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
+   },
+   {
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
    },
    {
     "u": "eco-parliament-car-rental-tender-december.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
    },
    {
     "u": "sport-regragui-rennes-december.html",
-    "n": "3",
+    "n": "4",
     "k": "رياضة",
     "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
    },
    {
     "u": "tan-tanger-med-car-smuggling-verdict.html",
-    "n": "4",
+    "n": "5",
     "k": "طنجة",
     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
-   },
-   {
-    "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
    }
   ],
   "world.html": [
    {
-    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "u": "eco-casablanca-water-reservoir-15k-households.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
+   },
+   {
+    "u": "cul-anmugar-caftan-festival-taroudant.html",
+    "n": "2",
+    "k": "ثقافة وفن",
+    "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
+   },
+   {
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
    },
    {
     "u": "eco-parliament-car-rental-tender-december.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
    },
    {
     "u": "sport-regragui-rennes-december.html",
-    "n": "3",
+    "n": "5",
     "k": "رياضة",
     "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
-   },
-   {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
-    "n": "4",
-    "k": "طنجة",
-    "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
-   },
-   {
-    "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
    }
   ],
   "society.html": [
    {
-    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "u": "eco-casablanca-water-reservoir-15k-households.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
+   },
+   {
+    "u": "cul-anmugar-caftan-festival-taroudant.html",
+    "n": "2",
+    "k": "ثقافة وفن",
+    "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
+   },
+   {
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
    },
    {
     "u": "eco-parliament-car-rental-tender-december.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
    },
    {
     "u": "sport-regragui-rennes-december.html",
-    "n": "3",
+    "n": "5",
     "k": "رياضة",
     "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
-   },
-   {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
-    "n": "4",
-    "k": "طنجة",
-    "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
-   },
-   {
-    "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
    }
   ],
   "health.html": [
    {
-    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "u": "eco-casablanca-water-reservoir-15k-households.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
+   },
+   {
+    "u": "cul-anmugar-caftan-festival-taroudant.html",
+    "n": "2",
+    "k": "ثقافة وفن",
+    "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
+   },
+   {
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
    },
    {
     "u": "eco-parliament-car-rental-tender-december.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
    },
    {
     "u": "sport-regragui-rennes-december.html",
-    "n": "3",
+    "n": "5",
     "k": "رياضة",
     "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
-   },
-   {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
-    "n": "4",
-    "k": "طنجة",
-    "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
-   },
-   {
-    "u": "tech-meta-apps-outage-december-14.html",
-    "n": "5",
-    "k": "علوم وتكنولوجيا",
-    "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
    }
   ],
   "tech.html": [
    {
-    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "u": "eco-casablanca-water-reservoir-15k-households.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
+   },
+   {
+    "u": "cul-anmugar-caftan-festival-taroudant.html",
+    "n": "2",
+    "k": "ثقافة وفن",
+    "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
+   },
+   {
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
    },
    {
     "u": "eco-parliament-car-rental-tender-december.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
    },
    {
     "u": "sport-regragui-rennes-december.html",
-    "n": "3",
+    "n": "5",
     "k": "رياضة",
     "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
-   },
-   {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
-    "n": "4",
-    "k": "طنجة",
-    "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
-   },
-   {
-    "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
    }
   ]
  }

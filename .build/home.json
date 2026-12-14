@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+     "u": "eco-casablanca-water-reservoir-15k-households.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/images/704abcf052.jpg\" alt=\"عامل بزي أزرق يفتح غطاء قناة للماء في شارع بالدار البيضاء، وخلفه صومعة مسجد الحسن الثاني ونخيل\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب",
+     "date": "14 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/images/8759b85527.jpg\" alt=\"واجهة مقر جماعة بركان خلف سياج حديدي، مع علم مغربي فوق المبنى\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة",
      "date": "14 دجنبر 2026",
-     "dek": ""
+     "dek": "دورية لوزير الداخلية تحمل الرقم 3365 وتاريخ 5 مارس 2026 تحدد أسعار الرسم بين 15 و30 درهما للمتر المربع في المناطق المجهزة، وتُلزم الجماعات بإعداد خرائط وبطاقات تقنية لكل حي أو دوار قبل تحديد الأسعار."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "دفتر التحملات يشمل حافلات صغيرة من 17 مقعدا وسيارات فاخرة لاستقبال الشخصيات ومركبات من ستة مقاعد، مع الوقود ورسوم الطرق السيارة وأجور السائقين."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-cement-price-rise-december.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/cement-price-2026.jpg\" alt=\"مالج يحمل مسحوق إسمنت فوق حجر بناء إسمنتي\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر",
      "date": "14 دجنبر 2026",
-     "dek": "فاعلون في قطاع البناء يقولون إن الزيادة تعادل 60 درهما للطن، وينفون ما تردد عن زيادات تصل إلى 20 درهما للكيس."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها",
-     "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-casablanca-bourse-red-week-december.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/images/78f5227afb.jpg\" alt=\"منظر لمدينة الدار البيضاء عند الغروب فوق سطوح المباني، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "بورصة الدار البيضاء تغلق أسبوعا أحمر ومازي عند أدنى مستوى هذه السنة",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -258,27 +258,39 @@
    "items": [
     {
      "type": "big",
-     "u": "cul-lee-majors-dies-87.html",
+     "u": "cul-anmugar-caftan-festival-taroudant.html",
      "wrap": false,
      "cls": "c-culture ",
+     "img": "<img src=\"https://mawja7.com/images/a4b3230c23.jpg\" alt=\"مصممة أزياء بمنديل رمادي ونظارة تقف في رواق معرض وتشير إلى قفطان أبيض مطروز على مجسم، وخلفها قفاطين معلقة وزخرفة جبسية ملونة\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي",
+     "date": "14 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "cul-lee-majors-dies-87.html",
+     "wrap": true,
+     "cls": "c-culture th",
      "img": "<img src=\"https://mawja7.com/images/31d91c4b15.jpg\" alt=\"صورة رسمية بالأبيض والأسود للممثل لي ماجورز من سنة 1972\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "رحيل لي ماجورز بطل «رجل الستة ملايين دولار» عن 87 عاما",
      "date": "13 دجنبر 2026",
-     "dek": ""
+     "dek": "أعلنت زوجته وفاته السبت، ودعت الأسرة إلى التبرع لصالح أبحاث مرض الذئبة بدل إرسال الزهور."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "cul-tamazight-legal-thesis-fes.html",
-     "wrap": true,
-     "cls": "c-culture th",
+     "wrap": false,
+     "cls": "c-culture ",
      "img": "<img src=\"https://mawja7.com/thesis-tamazight-fes-2026.jpg\" alt=\"لجنة المناقشة أمام شاشة تعرض نصا بحرف تيفيناغ خلال مناقشة الأطروحة بكلية الآداب سايس بفاس\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "أطروحة دكتوراه محررة بالكامل بالأمازيغية وحرف تيفيناغ تناقش بجامعة فاس",
      "date": "13 دجنبر 2026",
-     "dek": "الباحث عزيز حركاتي نال ميزة «مشرف جدا» عن معجم قانوني أمازيغي، ويقول إن التحدي كان الانتقال من الترجمة اللفظية إلى النقل المفهومي."
+     "dek": ""
     },
     {
      "type": "card",
@@ -301,18 +313,6 @@
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "لارا فابيان وفلوران بانيي وغارو في المغرب: موعدان موسيقيان في ماي 2027",
-     "date": "11 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "culture-tanger-performing-arts-festival-22.html",
-     "wrap": false,
-     "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/images/e1684b1eca.jpg\" alt=\"قاعة مسرح فارغة بمقاعد مظلمة وستارة حمراء مضاءة\" loading=\"lazy\">",
-     "label": "ثقافة وفن",
-     "k": "ثقافة وفن",
-     "title": "انطلاق الدورة الثانية والعشرين لمهرجان طنجة الدولي للفنون المشهدية بتكريم صالح زمانان وأمين ناسور",
      "date": "11 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,16 @@
  ],
  "tline": [
   {
+   "u": "eco-casablanca-water-reservoir-15k-households.html",
+   "date": "14 دجنبر 2026",
+   "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
+  },
+  {
+   "u": "cul-anmugar-caftan-festival-taroudant.html",
+   "date": "14 دجنبر 2026",
+   "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
+  },
+  {
    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
    "date": "14 دجنبر 2026",
    "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
@@ -545,36 +555,40 @@
    "u": "eco-parliament-car-rental-tender-december.html",
    "date": "14 دجنبر 2026",
    "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
-  },
-  {
-   "u": "sport-regragui-rennes-december.html",
-   "date": "14 دجنبر 2026",
-   "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
-  },
-  {
-   "u": "tan-tanger-med-car-smuggling-verdict.html",
-   "date": "14 دجنبر 2026",
-   "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
   }
  ],
  "ticker": [
   {
+   "u": "eco-casablanca-water-reservoir-15k-households.html",
+   "date": "14 دجنبر 2026",
+   "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
+  },
+  {
+   "u": "cul-anmugar-caftan-festival-taroudant.html",
+   "date": "14 دجنبر 2026",
+   "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
+  },
+  {
    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
    "date": "14 دجنبر 2026",
    "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
-  },
-  {
-   "u": "eco-parliament-car-rental-tender-december.html",
-   "date": "14 دجنبر 2026",
-   "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
-  },
-  {
-   "u": "sport-regragui-rennes-december.html",
-   "date": "14 دجنبر 2026",
-   "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-casablanca-water-reservoir-15k-households.html",
+   "au": "202",
+   "img": "https://mawja7.com/images/704abcf052.jpg",
+   "title": "خزان جديد يحسّن الماء الشروب لأزيد من 15 ألف أسرة بالبيضاء"
+  },
+  {
+   "cls": "c-culture",
+   "u": "cul-anmugar-caftan-festival-taroudant.html",
+   "au": "201",
+   "img": "https://mawja7.com/images/a4b3230c23.jpg",
+   "title": "مهرجان «أنموگار» يحتفي بالقفطان المغربي بتارودانت"
+  },
   {
    "cls": "c-economy",
    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
@@ -735,20 +749,6 @@
    "au": "178",
    "img": "https://mawja7.com/azilal-health-caravan-2026.jpg",
    "title": "قوافل صحية بأزيلال تصل 1411 مستفيدا"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-morocco-inspectors-marpol-annex-vi.html",
-   "au": "177",
-   "img": "https://mawja7.com/emsa-marpol-training.jpg",
-   "title": "تدريب دولي لمفتشين مغاربة على انبعاثات السفن"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tangier-school-land-shortage-academy.html",
-   "au": "176",
-   "img": "https://mawja7.com/tangier-academy-council-2026.jpg",
-   "title": "ندرة العقار تعرقل بناء مدارس جديدة بطنجة"
   }
  ],
  "hero": {
@@ -756,6 +756,18 @@
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/images/704abcf052.jpg",
+    "u": "eco-casablanca-water-reservoir-15k-households.html",
+    "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/images/a4b3230c23.jpg",
+    "u": "cul-anmugar-caftan-festival-taroudant.html",
+    "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/images/8759b85527.jpg",
     "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
     "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
@@ -765,18 +777,6 @@
     "img": "https://mawja7.com/images/53ce225ba8.jpg",
     "u": "eco-parliament-car-rental-tender-december.html",
     "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/ff0bfeadf3.jpg",
-    "u": "sport-regragui-rennes-december.html",
-    "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/535ff5dff5.jpg",
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
-    "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
    }
   ]
  }

@@ -21,7 +21,10 @@ of leaving a blank on the page.
 import glob
 import json
 import os
+import html
 import re
+
+import alts
 import subprocess
 import sys
 
@@ -85,6 +88,12 @@ def newest_first(order, arts, cl):
                                         -cl.get(u, {}).get('n', 0), pos[u]))
 
 
+def card_img(u, a):
+    """A story's card image, carrying the story's own alt text."""
+    return '<img src="%s" alt="%s" loading="lazy">' % (
+        a['img'], html.escape(alts.alt_for(u) or a['title'], quote=True))
+
+
 def item(cls, u, arts, row, kind):
     """One homepage card or row, filled from the row registry and the article page."""
     a = arts[u]
@@ -92,7 +101,7 @@ def item(cls, u, arts, row, kind):
     return {'type': kind, 'u': u,
             'wrap': kind == 'row',
             'cls': base + (' th' if kind == 'row' else ' '),
-            'img': row.get('img') or ('<img src="%s" alt="" loading="lazy">' % a['img']),
+            'img': row.get('img') or card_img(u, a),
             'label': row.get('k') or row.get('chip') or a['chip'],
             'k': row.get('k') or row.get('chip') or a['chip'],
             'title': a['title'],
@@ -107,7 +116,7 @@ def row_of(u, reg, arts):
         if key.split('|', 1)[1] == u:
             return r
     a = arts[u]
-    return {'img': '<img src="%s" alt="" loading="lazy">' % a['img'],
+    return {'img': card_img(u, a),
             'dek': a['dek'], 'k': a['chip'], 'cls': 'c-society th'}
 
 

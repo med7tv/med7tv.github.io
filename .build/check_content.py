@@ -371,6 +371,22 @@ def check_sources(problems):
                             f'{len(want)} in its data file')
 
 
+def check_alts(problems):
+    """Every picture a card, row or audio row shows must carry alt text: a story image
+    with an empty alt tells a screen reader nothing. The only exception is the decorative
+    voice-search placeholder, which has no content of its own."""
+    import glob, os
+    for f in sorted(glob.glob('*.html')):
+        s = open(f, encoding='utf8').read()
+        for m in re.finditer(r'<img[^>]*>', s):
+            tag = m.group(0)
+            if 'alt=' in tag and re.search(r'alt="[^"]+"', tag):
+                continue
+            if 'id="svi"' in tag:
+                continue
+            problems.append(f'alt: {f}: picture with no alt text: {tag[:70]}')
+
+
 def main():
     page = None
     if '--page' in sys.argv:
@@ -392,6 +408,7 @@ def main():
     check_hygiene(problems, warnings, page)
     check_fit(problems)
     check_sources(problems)
+    check_alts(problems)
     if warnings:
         print(f'{len(warnings)} older page(s) short of the shape rules, not blocking:')
         for w in warnings[:12]:

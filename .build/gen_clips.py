@@ -10,7 +10,10 @@ Usage:
     python3 gen_clips.py check   # report what would change, change nothing
     python3 gen_clips.py write   # rewrite the manifests, the audio rows, radio.js
 """
-import re, json, os, glob, sys
+import html, json, os, glob, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import alts  # noqa: E402
 
 SITE = os.environ.get('MED7_SITE', '.') + '/'
 REG = os.environ.get('MED7_CLIPS', '.build/clips.json')
@@ -64,7 +67,11 @@ man_txt = '{' + ','.join(f'"{n}":{parts[n]}' for n in sorted(parts)) + '}'
 
 
 def row_html(r):
-    im = f'<img{r["imgstyle"]} src="{r["img"]}" alt="" loading="lazy">' if r['img'] else ''
+    # The alt is the sentence the story wrote about its own picture: a screen reader
+    # gets the photograph described, never an empty string.
+    alt = alts.alt_for(r['u']) or r['t']
+    im = (f'<img{r["imgstyle"]} src="{r["img"]}" alt="{html.escape(alt, quote=True)}" loading="lazy">'
+          if r['img'] else '')
     return (f'<div class="ar-row" data-i="{r["n"] - 1}">{im}'
             f'<div class="ar-t"><a href="{r["u"]}">{r["t"]}</a></div>'
             '<button type="button" class="ar-p" aria-label="استمع">&#9654;</button></div>')
