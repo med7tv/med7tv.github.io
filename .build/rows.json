@@ -59,9 +59,10 @@
   },
   "economy.html": {
    "groups": [
-    47
+    48
    ],
    "order": [
+    "eco-royal-message-industry-day-fez.html",
     "eco-casablanca-water-reservoir-15k-households.html",
     "eco-interior-circular-3365-unbuilt-land-tax.html",
     "eco-parliament-car-rental-tender-december.html",
@@ -303,9 +304,10 @@
   },
   "tech.html": {
    "groups": [
-    6
+    7
    ],
    "order": [
+    "tech-oncf-cybersecurity-tender-17m.html",
     "tech-meta-apps-outage-december-14.html",
     "tech-meta-whatsapp-ai-assistants-ban.html",
     "tech-ride-hailing-regulation-2030.html",
@@ -2256,6 +2258,22 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "economy.html|eco-royal-message-industry-day-fez.html": {
+   "u": "eco-royal-message-industry-day-fez.html",
+   "dek": "في رسالة إلى الدورة الرابعة لليوم الوطني للصناعة بفاس، أشار الملك محمد السادس إلى تصدر المغرب مؤشر التصنيع الإفريقي لسنة 2025 الصادر عن البنك الإفريقي للتنمية.",
+   "img": "<img src=\"https://mawja7.com/images/5341473da2.jpg\" alt=\"وزير الصناعة يقرأ الرسالة الملكية من منصة، وخلفه شاشة حمراء كبيرة تحمل نص الرسالة وشعار المملكة وعلم المغرب\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "tech.html|tech-oncf-cybersecurity-tender-17m.html": {
+   "u": "tech-oncf-cybersecurity-tender-17m.html",
+   "dek": "طلب عروض دولي لإعادة هيكلة منظومة الأمن المعلوماتي، مع فتح الأظرفة في 27 يناير 2027 بالرباط، وثلاثة أشطر تشمل الحسابات ذات الامتيازات وحماية البريد وبوابة التصفح الآمنة.",
+   "img": "<img src=\"https://mawja7.com/images/1308f787c2.jpg\" alt=\"قطار البراق السريع متوقف في محطة طنجة المدينة، وإلى جانبه رصيف ولوحات إرشادية للمكتب الوطني للسكك الحديدية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }

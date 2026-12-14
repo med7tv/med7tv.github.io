@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-casablanca-water-reservoir-15k-households.html",
+     "u": "eco-royal-message-industry-day-fez.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/images/5341473da2.jpg\" alt=\"وزير الصناعة يقرأ الرسالة الملكية من منصة، وخلفه شاشة حمراء كبيرة تحمل نص الرسالة وشعار المملكة وعلم المغرب\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "الملك: المنتجات المصنعة تمثل نحو 87 في المائة من صادرات السلع الوطنية",
+     "date": "14 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-casablanca-water-reservoir-15k-households.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/images/704abcf052.jpg\" alt=\"عامل بزي أزرق يفتح غطاء قناة للماء في شارع بالدار البيضاء، وخلفه صومعة مسجد الحسن الثاني ونخيل\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب",
      "date": "14 دجنبر 2026",
-     "dek": ""
+     "dek": "الشركة الجهوية متعددة الخدمات الدار البيضاء-سطات تقول إن تشغيل خزان «المجاطية أولاد طالب» بكلفة 54 مليون درهم أنهى ضعف الضغط في المكانسة الشمالية وشارع طاح بعين الشق."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "دورية لوزير الداخلية تحمل الرقم 3365 وتاريخ 5 مارس 2026 تحدد أسعار الرسم بين 15 و30 درهما للمتر المربع في المناطق المجهزة، وتُلزم الجماعات بإعداد خرائط وبطاقات تقنية لكل حي أو دوار قبل تحديد الأسعار."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-parliament-car-rental-tender-december.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/images/53ce225ba8.jpg\" alt=\"واجهة مبنى البرلمان بالرباط بأعمدة حجرية ونوافذ، وأعلام مغربية أمامه\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم",
      "date": "14 دجنبر 2026",
-     "dek": "دفتر التحملات يشمل حافلات صغيرة من 17 مقعدا وسيارات فاخرة لاستقبال الشخصيات ومركبات من ستة مقاعد، مع الوقود ورسوم الطرق السيارة وأجور السائقين."
+     "dek": ""
     },
     {
      "type": "card",
@@ -182,18 +194,6 @@
      "k": "اقتصاد",
      "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر",
      "date": "14 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-crypto-half-value-slide.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/images/df8c077036.jpg\" alt=\"قطع نقدية ذهبية تحمل شعار بيتكوين مصفوفة على سطح لامع، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها",
-     "date": "13 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -510,6 +510,18 @@
    "items": [
     {
      "type": "big",
+     "u": "tech-oncf-cybersecurity-tender-17m.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/images/1308f787c2.jpg\" alt=\"قطار البراق السريع متوقف في محطة طنجة المدينة، وإلى جانبه رصيف ولوحات إرشادية للمكتب الوطني للسكك الحديدية\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "المكتب الوطني للسكك الحديدية يخصص أزيد من 17 مليون درهم لأمنه المعلوماتي",
+     "date": "14 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "tech-meta-apps-outage-december-14.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -519,24 +531,22 @@
      "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين",
      "date": "14 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tech-meta-whatsapp-ai-assistants-ban.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/images/c6bc28e4a7.jpg\" alt=\"يد تمسك هاتفا بشاشة فارغة، صورة توضيحية لا تخص تطبيقا بعينه\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "ميتا تمنع مساعدات الذكاء الاصطناعي الخارجية من استخدام واتساب ابتداء من 14 دجنبر",
-     "date": "13 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
   {
+   "u": "tech-oncf-cybersecurity-tender-17m.html",
+   "date": "14 دجنبر 2026",
+   "title": "المكتب الوطني للسكك الحديدية يخصص أزيد من 17 مليون درهم لأمنه المعلوماتي"
+  },
+  {
+   "u": "eco-royal-message-industry-day-fez.html",
+   "date": "14 دجنبر 2026",
+   "title": "الملك: المنتجات المصنعة تمثل نحو 87 في المائة من صادرات السلع الوطنية"
+  },
+  {
    "u": "eco-casablanca-water-reservoir-15k-households.html",
    "date": "14 دجنبر 2026",
    "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
@@ -545,36 +555,40 @@
    "u": "cul-anmugar-caftan-festival-taroudant.html",
    "date": "14 دجنبر 2026",
    "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
-  },
-  {
-   "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
-   "date": "14 دجنبر 2026",
-   "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
-  },
-  {
-   "u": "eco-parliament-car-rental-tender-december.html",
-   "date": "14 دجنبر 2026",
-   "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
   }
  ],
  "ticker": [
   {
+   "u": "tech-oncf-cybersecurity-tender-17m.html",
+   "date": "14 دجنبر 2026",
+   "title": "المكتب الوطني للسكك الحديدية يخصص أزيد من 17 مليون درهم لأمنه المعلوماتي"
+  },
+  {
+   "u": "eco-royal-message-industry-day-fez.html",
+   "date": "14 دجنبر 2026",
+   "title": "الملك: المنتجات المصنعة تمثل نحو 87 في المائة من صادرات السلع الوطنية"
+  },
+  {
    "u": "eco-casablanca-water-reservoir-15k-households.html",
    "date": "14 دجنبر 2026",
    "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
-  },
-  {
-   "u": "cul-anmugar-caftan-festival-taroudant.html",
-   "date": "14 دجنبر 2026",
-   "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
-  },
-  {
-   "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
-   "date": "14 دجنبر 2026",
-   "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tech",
+   "u": "tech-oncf-cybersecurity-tender-17m.html",
+   "au": "204",
+   "img": "https://mawja7.com/images/1308f787c2.jpg",
+   "title": "17 مليون درهم لأمن المكتب الوطني للسكك الحديدية المعلوماتي"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-royal-message-industry-day-fez.html",
+   "au": "203",
+   "img": "https://mawja7.com/images/5341473da2.jpg",
+   "title": "الملك: 87 في المائة من الصادرات منتجات مصنعة"
+  },
   {
    "cls": "c-economy",
    "u": "eco-casablanca-water-reservoir-15k-households.html",
@@ -735,27 +749,25 @@
    "au": "180",
    "img": "https://mawja7.com/frmf-assembly-2026.jpg",
    "title": "لقجع يعاد انتخابه رئيسا لجامعة الكرة"
-  },
-  {
-   "cls": "c-society",
-   "u": "society-tinhir-cooperatives-ile-saint-denis.html",
-   "au": "179",
-   "img": "https://mawja7.com/tinghir-cooperatives-paris-2026.jpg",
-   "title": "تعاونيات تنغير تعرض منتوجاتها بضواحي باريس"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-azilal-medical-caravans-1411.html",
-   "au": "178",
-   "img": "https://mawja7.com/azilal-health-caravan-2026.jpg",
-   "title": "قوافل صحية بأزيلال تصل 1411 مستفيدا"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/images/1308f787c2.jpg",
+    "u": "tech-oncf-cybersecurity-tender-17m.html",
+    "title": "المكتب الوطني للسكك الحديدية يخصص أزيد من 17 مليون درهم لأمنه المعلوماتي"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/images/5341473da2.jpg",
+    "u": "eco-royal-message-industry-day-fez.html",
+    "title": "الملك: المنتجات المصنعة تمثل نحو 87 في المائة من صادرات السلع الوطنية"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/images/704abcf052.jpg",
     "u": "eco-casablanca-water-reservoir-15k-households.html",
     "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
@@ -765,18 +777,6 @@
     "img": "https://mawja7.com/images/a4b3230c23.jpg",
     "u": "cul-anmugar-caftan-festival-taroudant.html",
     "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/8759b85527.jpg",
-    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
-    "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/53ce225ba8.jpg",
-    "u": "eco-parliament-car-rental-tender-december.html",
-    "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
    }
   ]
  }
