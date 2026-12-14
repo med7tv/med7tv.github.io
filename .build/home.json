@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-royal-message-industry-day-fez.html",
+     "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/images/db813da2cb.jpg\" alt=\"سنابل قمح ذهبية ناضجة في حقل، تحت سماء زرقاء صافية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "توقعات بارتفاع محصول القمح إلى 7.5 ملايين طن وتغطية نحو ثلاثة أرباع الاستهلاك الوطني",
+     "date": "14 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-royal-message-industry-day-fez.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/images/5341473da2.jpg\" alt=\"وزير الصناعة يقرأ الرسالة الملكية من منصة، وخلفه شاشة حمراء كبيرة تحمل نص الرسالة وشعار المملكة وعلم المغرب\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الملك: المنتجات المصنعة تمثل نحو 87 في المائة من صادرات السلع الوطنية",
      "date": "14 دجنبر 2026",
-     "dek": ""
+     "dek": "في رسالة إلى الدورة الرابعة لليوم الوطني للصناعة بفاس، أشار الملك محمد السادس إلى تصدر المغرب مؤشر التصنيع الإفريقي لسنة 2025 الصادر عن البنك الإفريقي للتنمية."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "الشركة الجهوية متعددة الخدمات الدار البيضاء-سطات تقول إن تشغيل خزان «المجاطية أولاد طالب» بكلفة 54 مليون درهم أنهى ضعف الضغط في المكانسة الشمالية وشارع طاح بعين الشق."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/images/8759b85527.jpg\" alt=\"واجهة مقر جماعة بركان خلف سياج حديدي، مع علم مغربي فوق المبنى\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة",
      "date": "14 دجنبر 2026",
-     "dek": "دورية لوزير الداخلية تحمل الرقم 3365 وتاريخ 5 مارس 2026 تحدد أسعار الرسم بين 15 و30 درهما للمتر المربع في المناطق المجهزة، وتُلزم الجماعات بإعداد خرائط وبطاقات تقنية لكل حي أو دوار قبل تحديد الأسعار."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم",
-     "date": "14 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-cement-price-rise-december.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/cement-price-2026.jpg\" alt=\"مالج يحمل مسحوق إسمنت فوق حجر بناء إسمنتي\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر",
      "date": "14 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
+   "date": "14 دجنبر 2026",
+   "title": "توقعات بارتفاع محصول القمح إلى 7.5 ملايين طن وتغطية نحو ثلاثة أرباع الاستهلاك الوطني"
+  },
+  {
    "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
    "date": "14 دجنبر 2026",
    "title": "عطل في خدمات مايكروسوفت يلغي 287 رحلة لإنديغو ويؤثر على أزيد من 51 ألف مسافر"
@@ -550,15 +555,15 @@
    "u": "eco-royal-message-industry-day-fez.html",
    "date": "14 دجنبر 2026",
    "title": "الملك: المنتجات المصنعة تمثل نحو 87 في المائة من صادرات السلع الوطنية"
-  },
-  {
-   "u": "eco-casablanca-water-reservoir-15k-households.html",
-   "date": "14 دجنبر 2026",
-   "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
   }
  ],
  "ticker": [
   {
+   "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
+   "date": "14 دجنبر 2026",
+   "title": "توقعات بارتفاع محصول القمح إلى 7.5 ملايين طن وتغطية نحو ثلاثة أرباع الاستهلاك الوطني"
+  },
+  {
    "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
    "date": "14 دجنبر 2026",
    "title": "عطل في خدمات مايكروسوفت يلغي 287 رحلة لإنديغو ويؤثر على أزيد من 51 ألف مسافر"
@@ -567,14 +572,16 @@
    "u": "tech-oncf-cybersecurity-tender-17m.html",
    "date": "14 دجنبر 2026",
    "title": "المكتب الوطني للسكك الحديدية يخصص أزيد من 17 مليون درهم لأمنه المعلوماتي"
-  },
-  {
-   "u": "eco-royal-message-industry-day-fez.html",
-   "date": "14 دجنبر 2026",
-   "title": "الملك: المنتجات المصنعة تمثل نحو 87 في المائة من صادرات السلع الوطنية"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
+   "au": "206",
+   "img": "https://mawja7.com/images/db813da2cb.jpg",
+   "title": "توقعات بمحصول قمح يغطي ثلاثة أرباع الاستهلاك"
+  },
   {
    "cls": "c-tech",
    "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
@@ -742,20 +749,19 @@
    "au": "182",
    "img": "https://mawja7.com/images/0b86a34926t.jpg",
    "title": "مطالب بتقنين النقل عبر التطبيقات قبل 2030"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-euro-digital-bam-2026.html",
-   "au": "181",
-   "img": "https://mawja7.com/ecb-frankfurt-2026.jpg",
-   "title": "بنك المغرب يوضح أثر اليورو الرقمي على الدرهم"
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/images/db813da2cb.jpg",
+    "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
+    "title": "توقعات بارتفاع محصول القمح إلى 7.5 ملايين طن وتغطية نحو ثلاثة أرباع الاستهلاك الوطني"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/images/42371e20ec.jpg",
     "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
     "title": "عطل في خدمات مايكروسوفت يلغي 287 رحلة لإنديغو ويؤثر على أزيد من 51 ألف مسافر"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/images/5341473da2.jpg",
     "u": "eco-royal-message-industry-day-fez.html",
     "title": "الملك: المنتجات المصنعة تمثل نحو 87 في المائة من صادرات السلع الوطنية"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/704abcf052.jpg",
-    "u": "eco-casablanca-water-reservoir-15k-households.html",
-    "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب"
    }
   ]
  }
