@@ -59,9 +59,10 @@
   },
   "economy.html": {
    "groups": [
-    49
+    50
    ],
    "order": [
+    "eco-lekjaa-oral-questions-support-pensions.html",
     "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
     "eco-royal-message-industry-day-fez.html",
     "eco-casablanca-water-reservoir-15k-households.html",
@@ -2289,6 +2290,14 @@
    "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
    "dek": "التقرير الشهري لوزارة الزراعة الأمريكية يتوقع تراجع واردات المغرب من القمح بنحو 44 في المائة خلال الموسم التسويقي 2026-2027.",
    "img": "<img src=\"https://mawja7.com/images/db813da2cb.jpg\" alt=\"سنابل قمح ذهبية ناضجة في حقل، تحت سماء زرقاء صافية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-lekjaa-oral-questions-support-pensions.html": {
+   "u": "eco-lekjaa-oral-questions-support-pensions.html",
+   "dek": "وزير الاقتصاد والمالية أعلن في جلسة الأسئلة الشفوية بمجلس النواب أن رفع المعاشات سيهم 557 ألف مستفيد سنة 2027، وأن معاشات الأرامل سترتفع من 50 إلى 100 في المائة.",
+   "img": "<img src=\"https://mawja7.com/images/2b5cf01b03.jpg\" alt=\"وزير الاقتصاد والمالية فوزي لقجع يتحدث أمام منصة في قاعة برلمانية بمقاعد حمراء، وأمامه ميكروفون\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
