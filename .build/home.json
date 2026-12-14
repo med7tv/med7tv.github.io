@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-lekjaa-oral-questions-support-pensions.html",
+     "u": "eco-tax-expenditures-report-2024-2025.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/images/1f889cfdcc.jpg\" alt=\"أوراق نقدية مغربية من فئتي 200 و100 و50 درهما وقطع نقدية موضوعة على سطح داكن\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025",
+     "date": "14 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-lekjaa-oral-questions-support-pensions.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/images/2b5cf01b03.jpg\" alt=\"وزير الاقتصاد والمالية فوزي لقجع يتحدث أمام منصة في قاعة برلمانية بمقاعد حمراء، وأمامه ميكروفون\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "لقجع: 19.4 مليار درهم لدعم غاز البوتان والسكر والدقيق ورفع الحد الأدنى للمعاشات إلى 1700 درهم",
      "date": "14 دجنبر 2026",
-     "dek": ""
+     "dek": "وزير الاقتصاد والمالية أعلن في جلسة الأسئلة الشفوية بمجلس النواب أن رفع المعاشات سيهم 557 ألف مستفيد سنة 2027، وأن معاشات الأرامل سترتفع من 50 إلى 100 في المائة."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "التقرير الشهري لوزارة الزراعة الأمريكية يتوقع تراجع واردات المغرب من القمح بنحو 44 في المائة خلال الموسم التسويقي 2026-2027."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-royal-message-industry-day-fez.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/images/5341473da2.jpg\" alt=\"وزير الصناعة يقرأ الرسالة الملكية من منصة، وخلفه شاشة حمراء كبيرة تحمل نص الرسالة وشعار المملكة وعلم المغرب\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الملك: المنتجات المصنعة تمثل نحو 87 في المائة من صادرات السلع الوطنية",
      "date": "14 دجنبر 2026",
-     "dek": "في رسالة إلى الدورة الرابعة لليوم الوطني للصناعة بفاس، أشار الملك محمد السادس إلى تصدر المغرب مؤشر التصنيع الإفريقي لسنة 2025 الصادر عن البنك الإفريقي للتنمية."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الدار البيضاء: خزان جديد يحسّن تزويد أزيد من 15 ألف أسرة بالماء الشروب",
-     "date": "14 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/images/8759b85527.jpg\" alt=\"واجهة مقر جماعة بركان خلف سياج حديدي، مع علم مغربي فوق المبنى\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة",
      "date": "14 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-tax-expenditures-report-2024-2025.html",
+   "date": "14 دجنبر 2026",
+   "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025"
+  },
+  {
    "u": "eco-lekjaa-oral-questions-support-pensions.html",
    "date": "14 دجنبر 2026",
    "title": "لقجع: 19.4 مليار درهم لدعم غاز البوتان والسكر والدقيق ورفع الحد الأدنى للمعاشات إلى 1700 درهم"
@@ -550,15 +555,15 @@
    "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
    "date": "14 دجنبر 2026",
    "title": "عطل في خدمات مايكروسوفت يلغي 287 رحلة لإنديغو ويؤثر على أزيد من 51 ألف مسافر"
-  },
-  {
-   "u": "tech-oncf-cybersecurity-tender-17m.html",
-   "date": "14 دجنبر 2026",
-   "title": "المكتب الوطني للسكك الحديدية يخصص أزيد من 17 مليون درهم لأمنه المعلوماتي"
   }
  ],
  "ticker": [
   {
+   "u": "eco-tax-expenditures-report-2024-2025.html",
+   "date": "14 دجنبر 2026",
+   "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025"
+  },
+  {
    "u": "eco-lekjaa-oral-questions-support-pensions.html",
    "date": "14 دجنبر 2026",
    "title": "لقجع: 19.4 مليار درهم لدعم غاز البوتان والسكر والدقيق ورفع الحد الأدنى للمعاشات إلى 1700 درهم"
@@ -567,14 +572,16 @@
    "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
    "date": "14 دجنبر 2026",
    "title": "توقعات بارتفاع محصول القمح إلى 7.5 ملايين طن وتغطية نحو ثلاثة أرباع الاستهلاك الوطني"
-  },
-  {
-   "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
-   "date": "14 دجنبر 2026",
-   "title": "عطل في خدمات مايكروسوفت يلغي 287 رحلة لإنديغو ويؤثر على أزيد من 51 ألف مسافر"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-tax-expenditures-report-2024-2025.html",
+   "au": "208",
+   "img": "https://mawja7.com/images/1f889cfdcc.jpg",
+   "title": "النفقات الجبائية 32 مليار درهم سنة 2025"
+  },
   {
    "cls": "c-economy",
    "u": "eco-lekjaa-oral-questions-support-pensions.html",
@@ -742,13 +749,6 @@
    "au": "184",
    "img": "https://mawja7.com/images/78f5227afbt.jpg",
    "title": "مازي يغلق عند أدنى مستوى له هذه السنة"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-french-greens-melenchon-2027.html",
-   "au": "183",
-   "img": "https://mawja7.com/images/769671060ct.jpg",
-   "title": "الخضر الفرنسيون يدعمون ميلانشون في 2027"
   }
  ],
  "hero": {
@@ -756,6 +756,12 @@
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/images/1f889cfdcc.jpg",
+    "u": "eco-tax-expenditures-report-2024-2025.html",
+    "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/images/2b5cf01b03.jpg",
     "u": "eco-lekjaa-oral-questions-support-pensions.html",
     "title": "لقجع: 19.4 مليار درهم لدعم غاز البوتان والسكر والدقيق ورفع الحد الأدنى للمعاشات إلى 1700 درهم"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/images/42371e20ec.jpg",
     "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
     "title": "عطل في خدمات مايكروسوفت يلغي 287 رحلة لإنديغو ويؤثر على أزيد من 51 ألف مسافر"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/1308f787c2.jpg",
-    "u": "tech-oncf-cybersecurity-tender-17m.html",
-    "title": "المكتب الوطني للسكك الحديدية يخصص أزيد من 17 مليون درهم لأمنه المعلوماتي"
    }
   ]
  }
