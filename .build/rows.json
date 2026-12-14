@@ -296,9 +296,10 @@
   },
   "tech.html": {
    "groups": [
-    5
+    6
    ],
    "order": [
+    "tech-meta-apps-outage-december-14.html",
     "tech-meta-whatsapp-ai-assistants-ban.html",
     "tech-ride-hailing-regulation-2030.html",
     "tech-euro-digital-bam-2026.html",
@@ -2184,6 +2185,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "tech.html|tech-meta-apps-outage-december-14.html": {
+   "u": "tech-meta-apps-outage-december-14.html",
+   "dek": "ميتا تقول إنها على علم بالصعوبات وتعمل على إعادة الأمور إلى طبيعتها، دون الكشف عن السبب.",
+   "img": "<img src=\"https://images.pexels.com/photos/12876449/pexels-photo-12876449.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"يدان تضعان هاتفا على قماش داكن، صورة توضيحية لا تخص تطبيقا بعينه\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }
