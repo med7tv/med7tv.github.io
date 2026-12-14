@@ -2,290 +2,290 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "health-saudi-cardiac-mission-tangier-december.html",
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
+   },
+   {
+    "u": "eco-parliament-car-rental-tender-december.html",
+    "n": "2",
+    "k": "اقتصاد",
+    "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
+   },
+   {
+    "u": "sport-regragui-rennes-december.html",
+    "n": "3",
+    "k": "رياضة",
+    "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
+   },
+   {
+    "u": "health-saudi-cardiac-mission-tangier-december.html",
+    "n": "4",
     "k": "صحة",
     "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
    },
    {
     "u": "tech-meta-apps-outage-december-14.html",
-    "n": "2",
+    "n": "5",
     "k": "علوم وتكنولوجيا",
     "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
-   },
-   {
-    "u": "world-gansu-earthquake-39-dead.html",
-    "n": "3",
-    "k": "حول العالم",
-    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
-   },
-   {
-    "u": "eco-cement-price-rise-december.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
-   },
-   {
-    "u": "world-somali-airlines-resume-35-years.html",
-    "n": "5",
-    "k": "حول العالم",
-    "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما"
    }
   ],
   "politics.html": [
    {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
+   },
+   {
+    "u": "eco-parliament-car-rental-tender-december.html",
+    "n": "2",
+    "k": "اقتصاد",
+    "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
+   },
+   {
+    "u": "sport-regragui-rennes-december.html",
+    "n": "3",
+    "k": "رياضة",
+    "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
+   },
+   {
+    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "n": "4",
     "k": "طنجة",
     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
    },
    {
     "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "2",
+    "n": "5",
     "k": "صحة",
     "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
-   },
-   {
-    "u": "tech-meta-apps-outage-december-14.html",
-    "n": "3",
-    "k": "علوم وتكنولوجيا",
-    "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
-   },
-   {
-    "u": "world-gansu-earthquake-39-dead.html",
-    "n": "4",
-    "k": "حول العالم",
-    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
-   },
-   {
-    "u": "eco-cement-price-rise-december.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
    }
   ],
   "economy.html": [
    {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "u": "sport-regragui-rennes-december.html",
     "n": "1",
+    "k": "رياضة",
+    "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
+   },
+   {
+    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "n": "2",
     "k": "طنجة",
     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
    },
    {
     "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
    },
    {
     "u": "tech-meta-apps-outage-december-14.html",
-    "n": "3",
+    "n": "4",
     "k": "علوم وتكنولوجيا",
     "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
    },
    {
     "u": "world-gansu-earthquake-39-dead.html",
-    "n": "4",
-    "k": "حول العالم",
-    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
-   },
-   {
-    "u": "world-somali-airlines-resume-35-years.html",
     "n": "5",
     "k": "حول العالم",
-    "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما"
+    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
    }
   ],
   "sports.html": [
    {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
+   },
+   {
+    "u": "eco-parliament-car-rental-tender-december.html",
+    "n": "2",
+    "k": "اقتصاد",
+    "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
+   },
+   {
+    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "n": "3",
     "k": "طنجة",
     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
    },
    {
     "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "2",
+    "n": "4",
     "k": "صحة",
     "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
    },
    {
     "u": "tech-meta-apps-outage-december-14.html",
-    "n": "3",
+    "n": "5",
     "k": "علوم وتكنولوجيا",
     "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
-   },
-   {
-    "u": "world-gansu-earthquake-39-dead.html",
-    "n": "4",
-    "k": "حول العالم",
-    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
-   },
-   {
-    "u": "eco-cement-price-rise-december.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
    }
   ],
   "culture.html": [
    {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
+   },
+   {
+    "u": "eco-parliament-car-rental-tender-december.html",
+    "n": "2",
+    "k": "اقتصاد",
+    "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
+   },
+   {
+    "u": "sport-regragui-rennes-december.html",
+    "n": "3",
+    "k": "رياضة",
+    "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
+   },
+   {
+    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "n": "4",
     "k": "طنجة",
     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
    },
    {
     "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "2",
+    "n": "5",
     "k": "صحة",
     "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
-   },
-   {
-    "u": "tech-meta-apps-outage-december-14.html",
-    "n": "3",
-    "k": "علوم وتكنولوجيا",
-    "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
-   },
-   {
-    "u": "world-gansu-earthquake-39-dead.html",
-    "n": "4",
-    "k": "حول العالم",
-    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
-   },
-   {
-    "u": "eco-cement-price-rise-december.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
    }
   ],
   "world.html": [
    {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
+   },
+   {
+    "u": "eco-parliament-car-rental-tender-december.html",
+    "n": "2",
+    "k": "اقتصاد",
+    "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
+   },
+   {
+    "u": "sport-regragui-rennes-december.html",
+    "n": "3",
+    "k": "رياضة",
+    "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
+   },
+   {
+    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "n": "4",
     "k": "طنجة",
     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
    },
    {
     "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "2",
+    "n": "5",
     "k": "صحة",
     "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
-   },
-   {
-    "u": "tech-meta-apps-outage-december-14.html",
-    "n": "3",
-    "k": "علوم وتكنولوجيا",
-    "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
-   },
-   {
-    "u": "eco-cement-price-rise-december.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
-   },
-   {
-    "u": "eco-crypto-half-value-slide.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها"
    }
   ],
   "society.html": [
    {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
+   },
+   {
+    "u": "eco-parliament-car-rental-tender-december.html",
+    "n": "2",
+    "k": "اقتصاد",
+    "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
+   },
+   {
+    "u": "sport-regragui-rennes-december.html",
+    "n": "3",
+    "k": "رياضة",
+    "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
+   },
+   {
+    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "n": "4",
     "k": "طنجة",
     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
    },
    {
     "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "2",
+    "n": "5",
     "k": "صحة",
     "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
-   },
-   {
-    "u": "tech-meta-apps-outage-december-14.html",
-    "n": "3",
-    "k": "علوم وتكنولوجيا",
-    "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
-   },
-   {
-    "u": "world-gansu-earthquake-39-dead.html",
-    "n": "4",
-    "k": "حول العالم",
-    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
-   },
-   {
-    "u": "eco-cement-price-rise-december.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
    }
   ],
   "health.html": [
    {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
+   },
+   {
+    "u": "eco-parliament-car-rental-tender-december.html",
+    "n": "2",
+    "k": "اقتصاد",
+    "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
+   },
+   {
+    "u": "sport-regragui-rennes-december.html",
+    "n": "3",
+    "k": "رياضة",
+    "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
+   },
+   {
+    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "n": "4",
     "k": "طنجة",
     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
    },
    {
     "u": "tech-meta-apps-outage-december-14.html",
-    "n": "2",
+    "n": "5",
     "k": "علوم وتكنولوجيا",
     "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
-   },
-   {
-    "u": "world-gansu-earthquake-39-dead.html",
-    "n": "3",
-    "k": "حول العالم",
-    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
-   },
-   {
-    "u": "eco-cement-price-rise-december.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
-   },
-   {
-    "u": "world-somali-airlines-resume-35-years.html",
-    "n": "5",
-    "k": "حول العالم",
-    "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما"
    }
   ],
   "tech.html": [
    {
-    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
+   },
+   {
+    "u": "eco-parliament-car-rental-tender-december.html",
+    "n": "2",
+    "k": "اقتصاد",
+    "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
+   },
+   {
+    "u": "sport-regragui-rennes-december.html",
+    "n": "3",
+    "k": "رياضة",
+    "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
+   },
+   {
+    "u": "tan-tanger-med-car-smuggling-verdict.html",
+    "n": "4",
     "k": "طنجة",
     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
    },
    {
     "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "n": "2",
+    "n": "5",
     "k": "صحة",
     "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
-   },
-   {
-    "u": "world-gansu-earthquake-39-dead.html",
-    "n": "3",
-    "k": "حول العالم",
-    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
-   },
-   {
-    "u": "eco-cement-price-rise-december.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر"
-   },
-   {
-    "u": "world-somali-airlines-resume-35-years.html",
-    "n": "5",
-    "k": "حول العالم",
-    "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما"
    }
   ]
  }

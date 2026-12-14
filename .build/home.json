@@ -138,61 +138,61 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-cement-price-rise-december.html",
+     "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/cement-price-2026.jpg\" alt=\"مالج يحمل مسحوق إسمنت فوق حجر بناء إسمنتي\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/images/8759b85527.jpg\" alt=\"واجهة مقر جماعة بركان خلف سياج حديدي، مع علم مغربي فوق المبنى\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
-     "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر",
+     "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة",
      "date": "14 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "eco-crypto-half-value-slide.html",
+     "u": "eco-parliament-car-rental-tender-december.html",
      "wrap": true,
      "cls": "c-economy th",
+     "img": "<img src=\"https://mawja7.com/images/53ce225ba8.jpg\" alt=\"واجهة مبنى البرلمان بالرباط بأعمدة حجرية ونوافذ، وأعلام مغربية أمامه\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم",
+     "date": "14 دجنبر 2026",
+     "dek": "دفتر التحملات يشمل حافلات صغيرة من 17 مقعدا وسيارات فاخرة لاستقبال الشخصيات ومركبات من ستة مقاعد، مع الوقود ورسوم الطرق السيارة وأجور السائقين."
+    },
+    {
+     "type": "row",
+     "u": "eco-cement-price-rise-december.html",
+     "wrap": true,
+     "cls": "c-economy th",
+     "img": "<img src=\"https://mawja7.com/cement-price-2026.jpg\" alt=\"مالج يحمل مسحوق إسمنت فوق حجر بناء إسمنتي\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "زيادة مرتقبة بـ3 دراهم في كيس الإسمنت ابتداء من 16 دجنبر",
+     "date": "14 دجنبر 2026",
+     "dek": "فاعلون في قطاع البناء يقولون إن الزيادة تعادل 60 درهما للطن، وينفون ما تردد عن زيادات تصل إلى 20 درهما للكيس."
+    },
+    {
+     "type": "card",
+     "u": "eco-crypto-half-value-slide.html",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://images.pexels.com/photos/5980585/pexels-photo-5980585.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"قطع نقدية ذهبية تحمل شعار بيتكوين مصفوفة على سطح لامع، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "العملات المشفرة تفقد أكثر من نصف قيمتها في أطول موجة هبوط بتاريخها",
      "date": "13 دجنبر 2026",
-     "dek": "بيتكوين عند نحو 48 ألف دولار بعد تراجعها دون 50 ألفا، وإيثريوم وريبل تخسران 70 و78 في المائة من قممهما."
-    },
-    {
-     "type": "row",
-     "u": "eco-casablanca-bourse-red-week-december.html",
-     "wrap": true,
-     "cls": "c-economy th",
-     "img": "<img src=\"https://images.pexels.com/photos/37787973/pexels-photo-37787973.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"منظر لمدينة الدار البيضاء عند الغروب فوق سطوح المباني، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "بورصة الدار البيضاء تغلق أسبوعا أحمر ومازي عند أدنى مستوى هذه السنة",
-     "date": "13 دجنبر 2026",
-     "dek": "المؤشر الرئيسي خسر 3,29 في المائة خلال الأسبوع ليستقر عند 16.185,95 نقطة، وتراجع 56 قيمة من أصل 67."
-    },
-    {
-     "type": "card",
-     "u": "eco-morocco-inspectors-marpol-annex-vi.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/emsa-marpol-training.jpg\" alt=\"مشاركون في تدريب لبرنامج SAFEMED التابع للوكالة الأوروبية للسلامة البحرية أمام شعار الوكالة\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "مفتشون مغاربة في تدريب دولي على قواعد خفض انبعاثات السفن بتركيا",
-     "date": "13 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "card",
-     "u": "eco-uk-goods-exports-morocco-october.html",
+     "u": "eco-casablanca-bourse-red-week-december.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/uk-trade-port-2026.jpg\" alt=\"رافعة حاويات فوق سفينة في ميناء\" loading=\"lazy\">",
+     "img": "<img src=\"https://images.pexels.com/photos/37787973/pexels-photo-37787973.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center\" alt=\"منظر لمدينة الدار البيضاء عند الغروب فوق سطوح المباني، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
-     "title": "صادرات بريطانيا من السلع إلى المغرب تقفز إلى 220 مليون جنيه في أكتوبر",
+     "title": "بورصة الدار البيضاء تغلق أسبوعا أحمر ومازي عند أدنى مستوى هذه السنة",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -204,15 +204,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-frmf-lekjaa-reelected.html",
+     "u": "sport-regragui-rennes-december.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/images/ff0bfeadf3.jpg\" alt=\"صورة قريبة للمدرب وليد الركراكي بقميص أسود، وخلفه جمهور باللونين الأحمر والأخضر\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي",
+     "date": "14 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-frmf-lekjaa-reelected.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/frmf-assembly-2026.jpg\" alt=\"فوزي لقجع يتحدث خلف منصة الجمع العام الانتخابي، وإلى جانبه علم المغرب وصورة الملك محمد السادس\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "لقجع يعاد انتخابه على رأس جامعة الكرة لولاية جديدة",
      "date": "13 دجنبر 2026",
-     "dek": ""
+     "dek": "الجمع العام الانتخابي انعقد السبت بالمعمورة، وصادق بالإجماع على التقريرين الأدبي والمالي وعلى تحيين أنظمة الجامعة."
     },
     {
      "type": "row",
@@ -227,27 +239,15 @@
      "dek": "مهاجم راسينغ سانتاندير المغربي، 21 عاما، يواصل التهديف في أول موسم له بالدوري الإسباني."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-khbabez-glory-title-arnhem.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://images.pexels.com/photos/14856113/pexels-photo-14856113.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=top\" alt=\"حلبة ملاكمة فارغة داخل قاعة رياضية مضاءة، صورة توضيحية وليست لقاعة غيلر دوم\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "خبابز يستعيد لقب «غلوري» للوزن نصف الثقيل بقرار منقسم على توشاسي",
      "date": "12 دجنبر 2026",
-     "dek": "المقاتل المغربي يفوز على مواطنه محمد توشاسي بعد خمس جولات في «غلوري كوليزيون 10» بقاعة غيلر دوم بأرنهام الهولندية"
-    },
-    {
-     "type": "card",
-     "u": "sport-womens-world-cup-2027-draw-morocco.html",
-     "wrap": false,
-     "cls": "c-sport ",
-     "img": "<img src=\"https://images.pexels.com/photos/14397814/pexels-photo-14397814.jpeg?auto=compress&cs=tinysrgb&w=800\" alt=\"مدرجات ملعب فارغة بمقاعد برتقالية\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "مونديال السيدات 2027: المغرب في المجموعة الثانية إلى جانب إنجلترا وكولومبيا والدنمارك",
-     "date": "11 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,44 +537,65 @@
  ],
  "tline": [
   {
+   "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+   "date": "14 دجنبر 2026",
+   "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
+  },
+  {
+   "u": "eco-parliament-car-rental-tender-december.html",
+   "date": "14 دجنبر 2026",
+   "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
+  },
+  {
+   "u": "sport-regragui-rennes-december.html",
+   "date": "14 دجنبر 2026",
+   "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
+  },
+  {
    "u": "tan-tanger-med-car-smuggling-verdict.html",
    "date": "14 دجنبر 2026",
    "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
-  },
-  {
-   "u": "health-saudi-cardiac-mission-tangier-december.html",
-   "date": "14 دجنبر 2026",
-   "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
-  },
-  {
-   "u": "tech-meta-apps-outage-december-14.html",
-   "date": "14 دجنبر 2026",
-   "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
-  },
-  {
-   "u": "world-gansu-earthquake-39-dead.html",
-   "date": "14 دجنبر 2026",
-   "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
   }
  ],
  "ticker": [
   {
-   "u": "tan-tanger-med-car-smuggling-verdict.html",
+   "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
    "date": "14 دجنبر 2026",
-   "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
+   "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
   },
   {
-   "u": "health-saudi-cardiac-mission-tangier-december.html",
+   "u": "eco-parliament-car-rental-tender-december.html",
    "date": "14 دجنبر 2026",
-   "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
+   "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
   },
   {
-   "u": "tech-meta-apps-outage-december-14.html",
+   "u": "sport-regragui-rennes-december.html",
    "date": "14 دجنبر 2026",
-   "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
+   "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+   "au": "200",
+   "img": "https://mawja7.com/images/8759b85527.jpg",
+   "title": "تسعيرة الرسم على الأراضي غير المبنية حسب مستوى التجهيز"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-parliament-car-rental-tender-december.html",
+   "au": "199",
+   "img": "https://mawja7.com/images/53ce225ba8.jpg",
+   "title": "النواب يطلقون صفقة كراء سيارات بنحو ثلاثة ملايين درهم"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-regragui-rennes-december.html",
+   "au": "198",
+   "img": "https://mawja7.com/images/ff0bfeadf3.jpg",
+   "title": "الركراكي مدربا جديدا لستاد رين"
+  },
   {
    "cls": "c-tangier",
    "u": "tan-tanger-med-car-smuggling-verdict.html",
@@ -728,55 +749,34 @@
    "au": "176",
    "img": "https://mawja7.com/tangier-academy-council-2026.jpg",
    "title": "ندرة العقار تعرقل بناء مدارس جديدة بطنجة"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-uk-goods-exports-morocco-october.html",
-   "au": "175",
-   "img": "https://mawja7.com/uk-trade-port-2026.jpg",
-   "title": "صادرات بريطانيا إلى المغرب تقفز إلى 220 مليون جنيه"
-  },
-  {
-   "cls": "c-culture",
-   "u": "cul-tamazight-legal-thesis-fes.html",
-   "au": "174",
-   "img": "https://mawja7.com/thesis-tamazight-fes-2026.jpg",
-   "title": "دكتوراه كاملة بالأمازيغية وحرف تيفيناغ بجامعة فاس"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-belgium-de-wever-government-resignation.html",
-   "au": "173",
-   "img": "https://mawja7.com/de-wever-palais-2026.jpg",
-   "title": "استقالة حكومة دي ويفر وبلجيكا في تصريف الأعمال"
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/images/8759b85527.jpg",
+    "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "title": "الداخلية تُلزم الجماعات بتسعير الرسم على الأراضي غير المبنية حسب مستوى تجهيز كل منطقة"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/images/53ce225ba8.jpg",
+    "u": "eco-parliament-car-rental-tender-december.html",
+    "title": "مجلس النواب يطلق صفقة لكراء سيارات وحافلات بنحو 300 مليون سنتيم"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/images/ff0bfeadf3.jpg",
+    "u": "sport-regragui-rennes-december.html",
+    "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/images/535ff5dff5.jpg",
     "u": "tan-tanger-med-car-smuggling-verdict.html",
     "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/c9649f18b9.jpg",
-    "u": "health-saudi-cardiac-mission-tangier-december.html",
-    "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة"
-   },
-   {
-    "on": false,
-    "img": "https://images.pexels.com/photos/12876449/pexels-photo-12876449.jpeg?auto=compress&cs=tinysrgb&w=1200&h=620&fit=crop&crop=center",
-    "u": "tech-meta-apps-outage-december-14.html",
-    "title": "أعطال في واتساب وإنستغرام وفيسبوك تطال آلاف المستخدمين"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/gansu-earthquake-2026.jpg",
-    "u": "world-gansu-earthquake-39-dead.html",
-    "title": "زلزال بقوة 5.8 درجات في غانسو الصينية يخلف 61 قتيلا و121 مصابا"
    }
   ]
  }

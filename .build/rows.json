@@ -59,9 +59,11 @@
   },
   "economy.html": {
    "groups": [
-    44
+    46
    ],
    "order": [
+    "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "eco-parliament-car-rental-tender-december.html",
     "eco-cement-price-rise-december.html",
     "eco-crypto-half-value-slide.html",
     "eco-casablanca-bourse-red-week-december.html",
@@ -112,10 +114,11 @@
   },
   "sports.html": {
    "groups": [
-    5,
+    6,
     15
    ],
    "order": [
+    "sport-regragui-rennes-december.html",
     "sport-frmf-lekjaa-reelected.html",
     "sport-zabiri-third-top-scorer-la-liga.html",
     "sport-khbabez-glory-title-arnhem.html",
@@ -2211,6 +2214,30 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "sports.html|sport-regragui-rennes-december.html": {
+   "u": "sport-regragui-rennes-december.html",
+   "dek": "النادي أعلن في بلاغ رسمي يوم الاثنين 14 دجنبر تعيين المدرب المغربي خلفا للمدرب المؤقت سيباستيان تامبوريت، على أن يتولى مهامه في اليوم نفسه.",
+   "img": "<img src=\"https://mawja7.com/images/ff0bfeadf3.jpg\" alt=\"صورة قريبة للمدرب وليد الركراكي بقميص أسود، وخلفه جمهور باللونين الأحمر والأخضر\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "economy.html|eco-parliament-car-rental-tender-december.html": {
+   "u": "eco-parliament-car-rental-tender-december.html",
+   "dek": "دفتر التحملات يشمل حافلات صغيرة من 17 مقعدا وسيارات فاخرة لاستقبال الشخصيات ومركبات من ستة مقاعد، مع الوقود ورسوم الطرق السيارة وأجور السائقين.",
+   "img": "<img src=\"https://mawja7.com/images/53ce225ba8.jpg\" alt=\"واجهة مبنى البرلمان بالرباط بأعمدة حجرية ونوافذ، وأعلام مغربية أمامه\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-interior-circular-3365-unbuilt-land-tax.html": {
+   "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+   "dek": "دورية لوزير الداخلية تحمل الرقم 3365 وتاريخ 5 مارس 2026 تحدد أسعار الرسم بين 15 و30 درهما للمتر المربع في المناطق المجهزة، وتُلزم الجماعات بإعداد خرائط وبطاقات تقنية لكل حي أو دوار قبل تحديد الأسعار.",
+   "img": "<img src=\"https://mawja7.com/images/8759b85527.jpg\" alt=\"واجهة مقر جماعة بركان خلف سياج حديدي، مع علم مغربي فوق المبنى\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
