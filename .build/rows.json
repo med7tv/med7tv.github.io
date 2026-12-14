@@ -304,9 +304,10 @@
   },
   "tech.html": {
    "groups": [
-    7
+    8
    ],
    "order": [
+    "tech-microsoft-outage-indigo-flight-cancellations.html",
     "tech-oncf-cybersecurity-tender-17m.html",
     "tech-meta-apps-outage-december-14.html",
     "tech-meta-whatsapp-ai-assistants-ban.html",
@@ -2271,6 +2272,14 @@
    "u": "tech-oncf-cybersecurity-tender-17m.html",
    "dek": "طلب عروض دولي لإعادة هيكلة منظومة الأمن المعلوماتي، مع فتح الأظرفة في 27 يناير 2027 بالرباط، وثلاثة أشطر تشمل الحسابات ذات الامتيازات وحماية البريد وبوابة التصفح الآمنة.",
    "img": "<img src=\"https://mawja7.com/images/1308f787c2.jpg\" alt=\"قطار البراق السريع متوقف في محطة طنجة المدينة، وإلى جانبه رصيف ولوحات إرشادية للمكتب الوطني للسكك الحديدية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-microsoft-outage-indigo-flight-cancellations.html": {
+   "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
+   "dek": "الشركة الهندية أرجعته إلى انقطاع في خدمة أزور ستوريج، وقالت وزارة الطيران المدني إن الرحلات الملغاة شكلت نحو 12 في المائة من رحلات اليوم.",
+   "img": "<img src=\"https://mawja7.com/images/42371e20ec.jpg\" alt=\"طائرة إنديغو بيضاء وزرقاء أثناء الطيران في سماء صافية، مع خفض عجلات الهبوط\" loading=\"lazy\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
