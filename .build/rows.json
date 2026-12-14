@@ -173,9 +173,10 @@
   },
   "world.html": {
    "groups": [
-    34
+    35
    ],
    "order": [
+    "world-gansu-earthquake-39-dead.html",
     "world-somali-airlines-resume-35-years.html",
     "world-gibraltar-picardo-leaves-office.html",
     "world-pope-leo-new-cardinals-february.html",
@@ -2175,6 +2176,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "world.html|world-gansu-earthquake-39-dead.html": {
+   "u": "world-gansu-earthquake-39-dead.html",
+   "dek": "الزلزال ضرب محافظة هوينينغ الجبلية في وقت مبكر الاثنين، والسلطات المحلية فعلت إجراءات الطوارئ.",
+   "img": "<img src=\"https://mawja7.com/gansu-earthquake-2026.jpg\" alt=\"عناصر الإنقاذ الصينية في صف واحد أمام شاحنات إطفاء على أرض مغطاة بالثلوج ليلا\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
   }
  }
 }
