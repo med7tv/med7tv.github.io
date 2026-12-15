@@ -390,15 +390,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-higher-education-strike-december-15-16.html",
+     "u": "soc-weather-rain-returns-north-thursday.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/storm-north-morocco-2026.jpg\" alt=\"سماء داكنة ملبدة بغيوم العاصفة فوق تلة، وأمامها ظلال ثلاثة أشخاص يقفون على القمة\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس",
+     "date": "15 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-higher-education-strike-december-15-16.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/images/1c9f27b828.jpg\" alt=\"مبنى رئاسة جامعة محمد الخامس بالرباط بوجهة زجاجية، وعلم المغرب أمامه\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر",
      "date": "15 دجنبر 2026",
-     "dek": ""
+     "dek": "إضراب لمدة 48 ساعة يشمل مؤسسات التعليم العالي والأحياء الجامعية، مع وقفة احتجاجية واعتصام مفتوح بالرباط، على خلفية تعثر الحوار القطاعي."
     },
     {
      "type": "row",
@@ -413,16 +425,16 @@
      "dek": "النيران أتت على مطعم بالكامل وامتدت إلى محلات مجاورة وسيارة، دون أن تتضح الأسباب بعد."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "society-tinhir-cooperatives-ile-saint-denis.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/tinghir-cooperatives-paris-2026.jpg\" alt=\"رواق تعاونية للمنتوجات المجالية داخل المعرض المقام بضواحي باريس\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس",
      "date": "13 دجنبر 2026",
-     "dek": "ثلاث تعاونيات قدمت منتجات الورد العطري والأزياء الأمازيغية والحلويات في إيل سان دوني."
+     "dek": ""
     },
     {
      "type": "card",
@@ -433,18 +445,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "المعهد الوطني للجيوفيزياء يوضح أسباب هزة إغيل بالحوز",
-     "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-moroccan-phd-honoured-denmark.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/images/816dfe8017.jpg\" alt=\"قاعة مكتبة قديمة برفوف كتب وطاولات دراسة فارغة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "باحث مغربي ينال الدكتوراه بجامعة وجدة ويُحتفي به في الدنمارك",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "soc-weather-rain-returns-north-thursday.html",
+   "date": "15 دجنبر 2026",
+   "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس"
+  },
+  {
    "u": "eco-customs-parcels-circular.html",
    "date": "15 دجنبر 2026",
    "title": "الجمارك تعيد ترتيب قواعد مرور الطرود: تصريح مفصل لمشتريات الإنترنت وإعفاء الهدايا حتى 1250 درهما"
@@ -550,15 +555,15 @@
    "u": "health-king-warns-health-sector.html",
    "date": "15 دجنبر 2026",
    "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»"
-  },
-  {
-   "u": "soc-higher-education-strike-december-15-16.html",
-   "date": "15 دجنبر 2026",
-   "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
   }
  ],
  "ticker": [
   {
+   "u": "soc-weather-rain-returns-north-thursday.html",
+   "date": "15 دجنبر 2026",
+   "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس"
+  },
+  {
    "u": "eco-customs-parcels-circular.html",
    "date": "15 دجنبر 2026",
    "title": "الجمارك تعيد ترتيب قواعد مرور الطرود: تصريح مفصل لمشتريات الإنترنت وإعفاء الهدايا حتى 1250 درهما"
@@ -567,14 +572,16 @@
    "u": "eco-morocco-germany-kfw-501-million.html",
    "date": "15 دجنبر 2026",
    "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي"
-  },
-  {
-   "u": "health-king-warns-health-sector.html",
-   "date": "15 دجنبر 2026",
-   "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-weather-rain-returns-north-thursday.html",
+   "au": "215",
+   "img": "https://mawja7.com/storm-north-morocco-2026.jpg",
+   "title": "الأمطار تعود إلى شمال المغرب ابتداء من الخميس"
+  },
   {
    "cls": "c-economy",
    "u": "eco-customs-parcels-circular.html",
@@ -742,20 +749,19 @@
    "au": "191",
    "img": "https://mawja7.com/images/df8c077036t.jpg",
    "title": "العملات المشفرة تفقد نصف قيمتها"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-gibraltar-picardo-leaves-office.html",
-   "au": "190",
-   "img": "https://mawja7.com/images/87b007d68a.jpg",
-   "title": "بيكاردو يغادر حكومة جبل طارق في 17 دجنبر"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/storm-north-morocco-2026.jpg",
+    "u": "soc-weather-rain-returns-north-thursday.html",
+    "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/customs-parcels-2026.jpg",
     "u": "eco-customs-parcels-circular.html",
     "title": "الجمارك تعيد ترتيب قواعد مرور الطرود: تصريح مفصل لمشتريات الإنترنت وإعفاء الهدايا حتى 1250 درهما"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/king-health-council-2026.jpg",
     "u": "health-king-warns-health-sector.html",
     "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/1c9f27b828.jpg",
-    "u": "soc-higher-education-strike-december-15-16.html",
-    "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
    }
   ]
  }
