@@ -11,6 +11,9 @@ Checks, all against the files in this directory:
   credit    the attribution rides on the picture, never under it, and only for a large
             outlet; a local paper or a local site is never named. Pages in
             .build/legacy_credit.json predate the rule and are left alone
+  review    every item dated 14 Dec 2026 or later records who looked at its picture and
+            when: "imagereview": "clean · <who> · <YYYY-MM-DD>". Older items predate the
+            rule and are not backfilled
 Run it before uploading anything: python3 .build/check_content.py [--page NEWFILE]
 Contamination is always fatal. Shape problems (missing summary box, fewer than two key
 points) are fatal for the page named with --page and reported as warnings for older pages.
@@ -396,6 +399,27 @@ def check_alts(problems):
             problems.append(f'alt: {f}: picture with no alt text: {tag[:70]}')
 
 
+def check_imagereview(problems):
+    """Every item published since the rule carries who looked at its picture, and when.
+
+    Drissi's rule (14 Dec 2026): the pixels are checked before the picture goes up. The item
+    file records the review as "clean · <who looked> · <YYYY-MM-DD>". Items dated before that
+    day are left alone: nobody reviewed their pictures, and a record written for them now
+    would be a fiction. The rule lives in article_schema.imagereview_problems.
+    """
+    if schema is None:
+        problems.append('imagereview: article_schema did not import, cannot check the reviews')
+        return
+    for f in sorted(glob.glob('.build/articles/*.json')):
+        try:
+            d = json.load(open(f, encoding='utf8'))
+        except Exception as exc:                       # noqa: BLE001
+            problems.append(f'imagereview: {f} is not readable JSON ({exc})')
+            continue
+        for problem in schema.imagereview_problems(d):
+            problems.append(f'{problem} [{f.split("/")[-1]}]')
+
+
 def check_credit(problems):
     """The attribution rides on the picture; no caption under it, and no local outlet.
 
@@ -451,6 +475,7 @@ def main():
     check_logo_label(problems)
     check_credit_doubling(problems)
     check_credit(problems)
+    check_imagereview(problems)
     check_byline(problems, warnings)
     check_home(problems)
     check_picks(problems)

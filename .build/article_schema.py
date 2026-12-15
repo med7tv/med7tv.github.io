@@ -18,6 +18,7 @@ import os
 import re
 import sys
 import html
+import datetime
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 
@@ -37,7 +38,53 @@ SECTIONS = {
 
 REQUIRED = ('section', 'title', 'short', 'dek', 'body', 'summary', 'keys',
             'sources', 'image', 'slug', 'alt')
-OPTIONAL = ('fignote', 'date', 'clip', 'byline')
+OPTIONAL = ('fignote', 'date', 'clip', 'byline', 'imagereview')
+
+# Drissi's image rule (14 Dec 2026): every picture is looked at, pixel by pixel, before it
+# goes up, and the item records who looked and when. Items dated before that day predate
+# the rule and are not backfilled with reviews nobody did.
+IMAGE_REVIEW_FROM = (2026, 12, 14)
+IMAGE_REVIEW = re.compile(r'^clean\s*[·•|,]\s*(\S.*?)\s*[·•|,]\s*(\d{4})-(\d{2})-(\d{2})$')
+MONTHS_AR = {'يناير': 1, 'فبراير': 2, 'مارس': 3, 'أبريل': 4, 'ماي': 5, 'يونيو': 6,
+             'يوليوز': 7, 'غشت': 8, 'شتنبر': 9, 'أكتوبر': 10, 'نونبر': 11, 'دجنبر': 12}
+
+
+def item_date(data):
+    """The item's publication day as (y, m, d), from the ISO or the Arabic date line."""
+    raw = (data.get('date') or '').strip()
+    m = re.match(r'^(\d{4})-(\d{1,2})-(\d{1,2})$', raw)
+    if m:
+        return tuple(int(x) for x in m.groups())
+    m = re.match(r'(\d{1,2})\s+(\S+)\s+(\d{4})', raw)
+    if m:
+        return (int(m.group(3)), MONTHS_AR.get(m.group(2), 0), int(m.group(1)))
+    return (0, 0, 0)
+
+
+def imagereview_problems(data):
+    """Why this item's picture review is not recorded, or [] when it is.
+
+    Only items dated on or after IMAGE_REVIEW_FROM are held to it: an older item never had
+    its pixels checked by anyone, and a review written for it now would be a fiction.
+    """
+    if item_date(data) < IMAGE_REVIEW_FROM:
+        return []
+    raw = data.get('imagereview')
+    if not isinstance(raw, str) or not raw.strip():
+        return ['imagereview: missing. Write "clean · <who looked at the pixels> · <YYYY-MM-DD>"']
+    m = IMAGE_REVIEW.match(raw.strip())
+    if not m:
+        return ['imagereview: %r is not "clean · <who looked> · <YYYY-MM-DD>"' % raw.strip()[:60]]
+    who, y, mo, d = m.groups()
+    try:
+        day = datetime.date(int(y), int(mo), int(d))
+    except ValueError:
+        return ['imagereview: %s-%s-%s is not a date' % (y, mo, d)]
+    if day > datetime.date.today():
+        return ['imagereview: %s is in the future' % day.isoformat()]
+    if len(who.strip()) < 3:
+        return ['imagereview: %r does not name who looked' % who]
+    return []
 
 # The only sources a reader is ever told about, and only on the picture itself.
 # Drissi's rule (15 Dec 2026): no credit line under any picture; attribution survives
@@ -259,6 +306,9 @@ def validate(data, site=SITE):
             if isinstance(v, str) and norm(v) and not re.search(r'[A-Za-z]', v):
                 errors.append('image: %s keeps the platform and licence names in Latin, '
                               'exactly as they are written; %r cannot be looked up' % (f, v))
+
+    for problem in imagereview_problems(data):
+        errors.append(problem)
 
     if data.get('date') is not None and not isinstance(data['date'], str):
         errors.append('date: the override is text, as in 12 دجنبر 2026')

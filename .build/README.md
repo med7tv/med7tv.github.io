@@ -92,6 +92,14 @@ and the preflight refuses a page that prints it.
 (`.build/legacy_credit.json` lists the pages that predate the rule) and any overlay that names
 a local outlet. `credit_above.py` retires the old captions on those legacy pages when the day
 comes to do it.
+Every picture is looked at, pixel by pixel, before it goes up. The item records it:
+`"imagereview": "clean · <who looked> · <YYYY-MM-DD>"`. `article_schema.imagereview_problems`
+refuses a file dated 14 Dec 2026 or later whose review is missing, unreadable, undated or in the
+future, and `check_content.py` runs the same check over every item file, so a build cannot pass
+without it. Items dated before that day are not backfilled: nobody reviewed their pictures, and
+a record written for them now would be a fiction. The review is what the reader gets, not a
+formality: the auditor looks at the whole picture and at its corners, at full size, and says so.
+
 The alt attribute carries the description of the picture and is never repeated as visible text.
 Anything a reader needs explaining (that the photograph shows the species and not the animal in
 the story, for instance) goes under the image in a fignote paragraph, not into the credit line.
