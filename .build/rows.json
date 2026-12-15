@@ -273,9 +273,10 @@
   },
   "health.html": {
    "groups": [
-    27
+    28
    ],
    "order": [
+    "health-king-warns-health-sector.html",
     "health-saudi-cardiac-mission-tangier-december.html",
     "health-azilal-medical-caravans-1411.html",
     "health-footballers-mnd-risk-study.html",
@@ -2337,6 +2338,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "health.html|health-king-warns-health-sector.html": {
+   "u": "health-king-warns-health-sector.html",
+   "dek": "بلاغ للديوان الملكي عقب المجلس الوزاري ليوم الاثنين 14 دجنبر يشير إلى ضعف غير مبرر في البنيات الصحية ونقص الخدمات في باقي الجهات، ويستثني الرباط من الوضع العام.",
+   "img": "<img src=\"https://mawja7.com/king-health-council-2026.jpg\" alt=\"الملك محمد السادس جالسا إلى مكتب، وخلفه ولي العهد\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }

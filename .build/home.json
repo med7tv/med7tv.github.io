@@ -456,27 +456,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-saudi-cardiac-mission-tangier-december.html",
+     "u": "health-king-warns-health-sector.html",
      "wrap": false,
      "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/king-health-council-2026.jpg\" alt=\"الملك محمد السادس جالسا إلى مكتب، وخلفه ولي العهد\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»",
+     "date": "15 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-saudi-cardiac-mission-tangier-december.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/images/c9649f18b9.jpg\" alt=\"جراحان بقفازات وقبعات عملية أثناء تدخل جراحي، وخلفهما لافتة تحمل شعار المملكة العربية السعودية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة",
      "date": "14 دجنبر 2026",
-     "dek": ""
+     "dek": "25 متطوعا من مركز الملك سلمان للإغاثة يعملون بالمركز الاستشفائي الجامعي محمد السادس إلى غاية 19 دجنبر، مع تكوين أطر مغربية."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-azilal-medical-caravans-1411.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/azilal-health-caravan-2026.jpg\" alt=\"أطر طبية وتمريضية أمام المركز الصحي القروي المستوى الثاني بأفورر في إقليم أزيلال خلال قافلة صحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا",
      "date": "13 دجنبر 2026",
-     "dek": "عشر جماعات ترابية شملتها القوافل بين 4 و12 دجنبر، في إطار عملية «رعاية» والاستعداد لموجة البرد."
+     "dek": ""
     },
     {
      "type": "card",
@@ -487,18 +499,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "دراسة: لاعبو كرة القدم المحترفون يواجهون ضعف خطر الوفاة بمرض العصبون الحركي",
-     "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-moroccan-ai-brain-tumor-mri-research.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/images/02ef1fb2b3.jpg\" alt=\"مجسم للدماغ بلون فاتح موضوع على طبق أزرق، صورة توضيحية لموضوع الدماغ وليست صورة مريض ولا صورة أشعة\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "أبحاث مغربية تختبر الذكاء الاصطناعي في قراءة صور الرنين المغناطيسي وتصنيف أورام الدماغ",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "health-king-warns-health-sector.html",
+   "date": "15 دجنبر 2026",
+   "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»"
+  },
+  {
    "u": "soc-higher-education-strike-december-15-16.html",
    "date": "15 دجنبر 2026",
    "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
@@ -550,15 +555,15 @@
    "u": "eco-marrakech-public-transport-court-of-accounts.html",
    "date": "14 دجنبر 2026",
    "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش"
-  },
-  {
-   "u": "eco-tax-expenditures-report-2024-2025.html",
-   "date": "14 دجنبر 2026",
-   "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025"
   }
  ],
  "ticker": [
   {
+   "u": "health-king-warns-health-sector.html",
+   "date": "15 دجنبر 2026",
+   "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»"
+  },
+  {
    "u": "soc-higher-education-strike-december-15-16.html",
    "date": "15 دجنبر 2026",
    "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
@@ -567,14 +572,16 @@
    "u": "tech-court-of-accounts-5g-report.html",
    "date": "14 دجنبر 2026",
    "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته"
-  },
-  {
-   "u": "eco-marrakech-public-transport-court-of-accounts.html",
-   "date": "14 دجنبر 2026",
-   "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش"
   }
  ],
  "stories": [
+  {
+   "cls": "c-health",
+   "u": "health-king-warns-health-sector.html",
+   "au": "212",
+   "img": "https://mawja7.com/king-health-council-2026.jpg",
+   "title": "الملك ينبه وزير الصحة إلى وضع «لا يمكن أن يستمر»"
+  },
   {
    "cls": "c-society",
    "u": "soc-higher-education-strike-december-15-16.html",
@@ -742,20 +749,19 @@
    "au": "188",
    "img": "https://mawja7.com/images/31d91c4b15.jpg",
    "title": "رحيل لي ماجورز عن 87 عاما"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-meta-whatsapp-ai-assistants-ban.html",
-   "au": "187",
-   "img": "https://mawja7.com/images/c6bc28e4a7t.jpg",
-   "title": "ميتا تمنع المساعدات الخارجية من واتساب"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/king-health-council-2026.jpg",
+    "u": "health-king-warns-health-sector.html",
+    "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/images/1c9f27b828.jpg",
     "u": "soc-higher-education-strike-december-15-16.html",
     "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/images/591a1ad6d2.jpg",
     "u": "eco-marrakech-public-transport-court-of-accounts.html",
     "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/1f889cfdcc.jpg",
-    "u": "eco-tax-expenditures-report-2024-2025.html",
-    "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025"
    }
   ]
  }
