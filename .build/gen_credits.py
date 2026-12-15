@@ -73,6 +73,15 @@ def page(rows):
                lambda m: m.group(1) + 'https://mawja7.com/credits.html' + m.group(2), s, count=1)
     s = re.sub(r'(<meta property="og:url" content=")[^"]*(">)',
                lambda m: m.group(1) + 'https://mawja7.com/credits.html' + m.group(2), s, count=1)
+    # the template is about.html, so every social field has to be given this page's own
+    # words: a card that says «عن موجة 7» on the credits page is the wrong page's title
+    desc = 'حقوق الصور المنشورة على موجة 7: المصور والرخصة والمصدر'
+    for attr in ('property="og:title"', 'name="twitter:title"'):
+        s = re.sub(r'(<meta %s content=")[^"]*(">)' % re.escape(attr),
+                   lambda m: m.group(1) + title + m.group(2), s, count=1)
+    for attr in ('property="og:description"', 'name="twitter:description"'):
+        s = re.sub(r'(<meta %s content=")[^"]*(">)' % re.escape(attr),
+                   lambda m: m.group(1) + desc + m.group(2), s, count=1)
     body = ('<div class="wrap"><nav class="bc"><a href="index.html">الرئيسية</a> &#8250; '
             'حقوق الصور</nav><h1>حقوق الصور</h1>'
             '<p class="sub">%s</p>'

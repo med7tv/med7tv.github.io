@@ -88,6 +88,11 @@ def build():
     s = s.replace('<meta name="description" content="عن موجة 7">',
                   '<meta name="description" content="كل ما نشر على موجة 7، بالتاريخ والقسم ورقم المقطع الصوتي">')
     s = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="https://mawja7.com/published.html">', s)
+    # the page is built from about.html, which names itself in og:url and in the card text
+    s = re.sub(r'(<meta property="og:url" content=")[^"]*(">)',
+               lambda m: m.group(1) + 'https://mawja7.com/published.html' + m.group(2), s, count=1)
+    s = re.sub(r'(<meta property="og:description" content=")[^"]*(">)',
+               lambda m: m.group(1) + 'كل ما نشر على موجة 7، بالتاريخ والقسم ورقم المقطع الصوتي' + m.group(2), s, count=1)
     open('published.html', 'w', encoding='utf8').write(s)
     print('published.html written:', len(arts), 'articles')
 

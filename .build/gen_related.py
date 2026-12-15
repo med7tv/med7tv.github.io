@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh the «قد يهمك» block on every story page from one file.
+"""Refresh the «قد يهمك» block and the «الأخبار باختصار» panel from one file.
 
 The block used to be written into each page when that page was built, so a story
 published today never appeared in the block of a story published last week: the
@@ -62,8 +62,28 @@ for page, items in out.items():
         print('FAIL %s has only %d story(ies) to fill the block with' % (page, len(items)))
         raise SystemExit(1)
 
-js = 'window.MED7_REL=' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n'
+# The brief panel in the footer is written into every page when the page is built, so it
+# showed the briefs of the day that page was made: 231 pages carried a 3 December panel
+# while the site was publishing on 15 December. related.js is reloaded by every page on
+# every visit, so the panel's items travel with it and one file keeps 265 pages current.
+briefs = []
+for c in sorted((c for c in clips.values() if not c.get('hidden')), key=lambda c: -c['n'])[:16]:
+    briefs.append({'u': c['u'], 'd': c['d'], 't': c['t']})
+
+FILLER = """
+;(function(){var L=window.MED7_BRIEF||[];if(!L.length)return;
+function fill(){var p=document.getElementById('briefp');if(!p)return;
+Array.prototype.slice.call(p.querySelectorAll('a')).forEach(function(a){a.parentNode.removeChild(a)});
+L.forEach(function(it){var a=document.createElement('a');a.href=it.u;
+var s=document.createElement('small');s.textContent=it.d;a.appendChild(s);
+a.appendChild(document.createTextNode(it.t));p.appendChild(a)});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fill);else fill();})();
+"""
+
+js = ('window.MED7_REL=' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n'
+      + 'window.MED7_BRIEF=' + json.dumps(briefs, ensure_ascii=False, separators=(',', ':')) + ';\n'
+      + FILLER)
 open(SITE + 'related.js', 'w', encoding='utf8').write(js)
-print('related.js: %d bytes, %d items over %d sections%s'
-      % (len(js), sum(len(v) for v in out.values()), len(out),
+print('related.js: %d bytes, %d items over %d sections, %d briefs%s'
+      % (len(js), sum(len(v) for v in out.values()), len(out), len(briefs),
          (', %d story page(s) had no clip row and are left out' % missing) if missing else ''))
