@@ -69,8 +69,9 @@ def credit_line(img):
     major = major_outlet(raw)
     if major:
         parts.append(major)
-    elif needs_attribution(lic) and name:
-        # The photographer is owed the credit, not the outlet he filed through.
+    elif lic and name:
+        # A licensed picture with a known source carries its photographer's name
+        # (Drissi, 15 Dec 2026), never the local outlet it was filed through.
         parts.append(name)
     if needs_attribution(lic):
         parts.append(lic if 'licen' in lic.lower() else 'رخصة ' + lic)
@@ -427,6 +428,7 @@ def main(argv):
     p = rd(page)
     print('--- read back')
     print('title               ', d['title'].strip() in p)
+    print('image kind          ', (d['image'].get('kind') or '?'))
     print('credit under image  ', '<figcaption>' in p)
     print('credit on image     ', ('>%s</b>' % credit_line(d['image'])) in p
           if credit_line(d['image']) else 'none owed')

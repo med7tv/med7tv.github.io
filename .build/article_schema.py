@@ -230,6 +230,20 @@ def validate(data, site=SITE):
         if norm(credit) and not major_outlet(credit) and not needs_attribution(lic):
             warnings.append('image: credit %r is not a large outlet, so the page carries no '
                             'attribution at all; drop it from the file' % credit.strip())
+        # Drissi's main rule (15 Dec 2026): the picture is the event itself. An archive
+        # or illustrative picture is only the fallback, and it says so under the image.
+        # The file must say which it is, so the build cannot skip the decision.
+        kind = img.get('kind')
+        if kind not in ('event', 'illustrative'):
+            errors.append('image: kind is "event" (the picture is the event itself) or '
+                          '"illustrative" (an archive or stock fallback); got %r' % kind)
+        note = data.get('fignote') if isinstance(data.get('fignote'), str) else ''
+        if kind == 'illustrative' and 'صورة توضيحية' not in note:
+            errors.append('image: an illustrative picture carries the «صورة توضيحية» line '
+                          'under it; add it to fignote, or use a picture of the event')
+        if kind == 'event' and 'صورة توضيحية' in note:
+            errors.append('image: the picture is marked as the event itself, so the '
+                          '«صورة توضيحية» line cannot stand under it')
         if isinstance(img.get('url'), str) and not re.match(r'^https?://', img['url']):
             errors.append('image: url is not http(s)')
         if img.get('crop') is not None and img.get('crop') not in ('top', 'center', 'bottom'):

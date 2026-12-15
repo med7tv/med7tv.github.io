@@ -67,16 +67,28 @@ runs; anything not committed here is temporary.
 
 ## The photograph block
 
-No credit line under a picture, and none above it. The attribution rides on the picture
-itself, in a small overlay at the corner opposite the section badge, and only two things earn
-one: a photograph from a large outlet (Reuters, AP, AFP, Al Jazeera, CNN, the BBC, Getty and
-the like, listed in `article_schema.MAJOR_OUTLETS`) and a licence that requires attribution
-(CC BY, CC BY-SA). Local papers and local sites get no mention at all, so `credit_line()`
-drops them: the data file may still carry the name, and the build prints a warning when it
-does. The overlay reads «تصوير: Reuters» or «تصوير: <photographer>، رخصة CC BY-SA 4.0» and is
-emitted by `figure_html()`, never typed by hand. `check_content.py` fails any page that puts a
-credit back under the picture (`.build/legacy_credit.json` lists the pages that predate the
-rule), and any overlay that names a local outlet.
+The picture is the event itself. `image.kind` says which it is: `event` when the photograph
+shows what the story reports, `illustrative` when it is an archive or stock fallback, which is
+allowed only when no event picture exists. An illustrative picture carries the «صورة توضيحية…»
+line under it and the validator refuses the file without it; an event picture refuses the line.
+The build cannot judge a photograph, so the field makes the decision explicit on every item
+instead of letting it be skipped.
+
+No credit line under a picture, and none above it. The attribution rides on the picture itself,
+in a small overlay at the corner opposite the section badge, and three things earn one: a
+photograph from a large outlet (Reuters, AP, AFP, Al Jazeera, CNN, the BBC, Getty and the like,
+listed in `article_schema.MAJOR_OUTLETS`), which prints the outlet's own name; a licensed
+picture with a known source, which prints the photographer's name; and a licence that requires
+attribution (CC BY, CC BY-SA), which prints the photographer and the licence. Local papers and
+local sites get no mention at all, so `credit_line()` drops them: the data file may still carry
+the name, and the build prints a warning when it does. The overlay reads «تصوير: Reuters» or
+«تصوير: Ollie Craig» or «تصوير: <photographer>، رخصة CC BY-SA 4.0», and is emitted by
+`figure_html()`, never typed by hand. Its style is inline as well as in `style.css`, so a
+returning reader holding an older stylesheet still sees the credit on the picture.
+`check_content.py` fails any page that puts a credit back under the picture
+(`.build/legacy_credit.json` lists the pages that predate the rule) and any overlay that names
+a local outlet. `credit_above.py` retires the old captions on those legacy pages when the day
+comes to do it.
 The alt attribute carries the description of the picture and is never repeated as visible text.
 Anything a reader needs explaining (that the photograph shows the species and not the animal in
 the story, for instance) goes under the image in a fignote paragraph, not into the credit line.
@@ -86,8 +98,9 @@ Platform and licence names stay in Latin, exactly as written: «Pexels»، «Pex
 («تصوير:»، «رخصة»). A reader may want to look the licence up, and a transliterated name cannot be
 searched for, so the validator refuses a credit or licence with no Latin letters in it.
 
-«رخصة» is dropped when the licence name already carries the word: «تصوير: Ollie Craig، Pexels،
-Pexels License», but «رخصة CC BY-SA 4.0».
+A licence that asks for nothing (Pexels License) leaves the photographer's name alone on the
+picture: «تصوير: Ollie Craig». A licence that requires attribution keeps its own name after the
+photographer: «تصوير: Jane Doe، رخصة CC BY-SA 4.0».
 
 `image.crop` says which part of a Pexels photograph the card keeps: `top` (the default),
 `center` or `bottom`. A subject low in the frame needs `center`, or the card shows the sky
