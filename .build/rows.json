@@ -230,10 +230,11 @@
   },
   "society.html": {
    "groups": [
-    8,
+    9,
     27
    ],
    "order": [
+    "soc-weather-rain-returns-north-thursday.html",
     "soc-higher-education-strike-december-15-16.html",
     "soc-lemris-fire-berkane.html",
     "society-tinhir-cooperatives-ile-saint-denis.html",
@@ -2364,6 +2365,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|soc-weather-rain-returns-north-thursday.html": {
+   "u": "soc-weather-rain-returns-north-thursday.html",
+   "dek": "مديرية الأرصاد تتوقع أمطارا وزخات معتدلة بطنجة واللكوس والريف والسايس والسهول الأطلسية، وثلوجا بقمم الأطلس ورياحا قوية أحيانا، مع تركيز التأثيرات يومي الخميس والجمعة.",
+   "img": "<img src=\"https://mawja7.com/storm-north-morocco-2026.jpg\" alt=\"سماء داكنة ملبدة بغيوم العاصفة فوق تلة، وأمامها ظلال ثلاثة أشخاص يقفون على القمة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
