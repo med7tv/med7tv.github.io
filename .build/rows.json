@@ -59,9 +59,10 @@
   },
   "economy.html": {
    "groups": [
-    52
+    53
    ],
    "order": [
+    "eco-morocco-germany-kfw-501-million.html",
     "eco-marrakech-public-transport-court-of-accounts.html",
     "eco-tax-expenditures-report-2024-2025.html",
     "eco-lekjaa-oral-questions-support-pensions.html",
@@ -2346,6 +2347,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "economy.html|eco-morocco-germany-kfw-501-million.html": {
+   "u": "eco-morocco-germany-kfw-501-million.html",
+   "dek": "توقيع بمقر وزارة الاقتصاد والمالية بين الوزير فوزي لقجع وعضوة مجلس إدارة بنك التنمية الألماني، يشمل أربعة مجالات ذات أولوية وطنية.",
+   "img": "<img src=\"https://mawja7.com/ouad-rmel-dam-2026.jpg\" alt=\"سد مائي شمال المغرب، بحيرة مياه محاطة بمرتفعات وتلال جرداء\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
