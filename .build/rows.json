@@ -228,10 +228,11 @@
   },
   "society.html": {
    "groups": [
-    7,
+    8,
     27
    ],
    "order": [
+    "soc-higher-education-strike-december-15-16.html",
     "soc-lemris-fire-berkane.html",
     "society-tinhir-cooperatives-ile-saint-denis.html",
     "soc-ighil-al-haouz-earthquake-explained.html",
@@ -2328,6 +2329,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "society.html|soc-higher-education-strike-december-15-16.html": {
+   "u": "soc-higher-education-strike-december-15-16.html",
+   "dek": "إضراب لمدة 48 ساعة يشمل مؤسسات التعليم العالي والأحياء الجامعية، مع وقفة احتجاجية واعتصام مفتوح بالرباط، على خلفية تعثر الحوار القطاعي.",
+   "img": "<img src=\"https://mawja7.com/images/1c9f27b828.jpg\" alt=\"مبنى رئاسة جامعة محمد الخامس بالرباط بوجهة زجاجية، وعلم المغرب أمامه\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

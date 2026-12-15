@@ -1186,5 +1186,11 @@
   "file": "99a3297013",
   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/School_Bab_Boudir_Taza_Nov25_A7CR_09227.jpg/1280px-School_Bab_Boudir_Taza_Nov25_A7CR_09227.jpg",
   "thumb_bytes": 19444
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/UM5_Presidence.jpg/1280px-UM5_Presidence.jpg": {
+  "bytes": 161861,
+  "file": "1c9f27b828",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/UM5_Presidence.jpg/1280px-UM5_Presidence.jpg",
+  "thumb_bytes": 17198
  }
 }

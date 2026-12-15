@@ -65,6 +65,14 @@ def convert(inner):
     if 'تصوير:' in text:
         head, rest = text.split('تصوير:', 1)
         note, rest = head.strip(' .،'), rest.strip()
+    elif re.match(r'^\s*(صورة|الصورة)\s*:', text):
+        # «صورة: <what the picture shows>. <photographer>، …»: the sentence is the note
+        body = re.sub(r'^\s*(صورة|الصورة)\s*:\s*', '', text)
+        if '. ' in body:
+            note, rest = body.split('. ', 1)
+            note, rest = note.strip(), rest.strip()
+        else:
+            note, rest = '', body
     elif text.startswith('صورة توضيحية'):
         note, rest = text, ''
     inside = CAP.sub('', inner, count=1)

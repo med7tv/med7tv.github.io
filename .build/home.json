@@ -390,15 +390,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-lemris-fire-berkane.html",
+     "u": "soc-higher-education-strike-december-15-16.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/images/1c9f27b828.jpg\" alt=\"مبنى رئاسة جامعة محمد الخامس بالرباط بوجهة زجاجية، وعلم المغرب أمامه\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر",
+     "date": "15 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-lemris-fire-berkane.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/images/b4bf30c785.jpg\" alt=\"هيكل مطعم متفحم تتصاعد منه سحب الدخان مع خراطيم إطفاء ممددة على الأرض\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "حريق يلتهم مطاعم بقرية لمريس في إقليم بركان",
      "date": "13 دجنبر 2026",
-     "dek": ""
+     "dek": "النيران أتت على مطعم بالكامل وامتدت إلى محلات مجاورة وسيارة، دون أن تتضح الأسباب بعد."
     },
     {
      "type": "row",
@@ -413,16 +425,16 @@
      "dek": "ثلاث تعاونيات قدمت منتجات الورد العطري والأزياء الأمازيغية والحلويات في إيل سان دوني."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-ighil-al-haouz-earthquake-explained.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/images/3465524125.jpg\" alt=\"سفوح صخرية جافة في جبال الأطلس تحت سماء بغيوم، بلا مبان ولا أشخاص، صورة توضيحية لطبيعة المنطقة\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "المعهد الوطني للجيوفيزياء يوضح أسباب هزة إغيل بالحوز",
      "date": "13 دجنبر 2026",
-     "dek": "هزة بقوة 3.4 درجات صبيحة الخميس 10 دجنبر شعر بها السكان بشكل خفيف، ومدير المعهد يربطها بالنشاط الزلزالي المستمر منذ شتنبر 2023."
+     "dek": ""
     },
     {
      "type": "card",
@@ -434,18 +446,6 @@
      "k": "مجتمع",
      "title": "باحث مغربي ينال الدكتوراه بجامعة وجدة ويُحتفي به في الدنمارك",
      "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-ifrane-snow-clearance-plan.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/images/4873cee933.jpg\" alt=\"مجرى مائي وثلوج خفيفة بين أشجار إفران في فصل الشتاء، صورة توضيحية وليست من الأيام الأخيرة\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "إفران تعبّئ 17 آلية لإزالة الثلوج عن 10 محاور طرقية",
-     "date": "12 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "soc-higher-education-strike-december-15-16.html",
+   "date": "15 دجنبر 2026",
+   "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
+  },
+  {
    "u": "tech-court-of-accounts-5g-report.html",
    "date": "14 دجنبر 2026",
    "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته"
@@ -550,15 +555,15 @@
    "u": "eco-tax-expenditures-report-2024-2025.html",
    "date": "14 دجنبر 2026",
    "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025"
-  },
-  {
-   "u": "eco-lekjaa-oral-questions-support-pensions.html",
-   "date": "14 دجنبر 2026",
-   "title": "لقجع: 19.4 مليار درهم لدعم غاز البوتان والسكر والدقيق ورفع الحد الأدنى للمعاشات إلى 1700 درهم"
   }
  ],
  "ticker": [
   {
+   "u": "soc-higher-education-strike-december-15-16.html",
+   "date": "15 دجنبر 2026",
+   "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
+  },
+  {
    "u": "tech-court-of-accounts-5g-report.html",
    "date": "14 دجنبر 2026",
    "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته"
@@ -567,14 +572,16 @@
    "u": "eco-marrakech-public-transport-court-of-accounts.html",
    "date": "14 دجنبر 2026",
    "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش"
-  },
-  {
-   "u": "eco-tax-expenditures-report-2024-2025.html",
-   "date": "14 دجنبر 2026",
-   "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-higher-education-strike-december-15-16.html",
+   "au": "211",
+   "img": "https://mawja7.com/images/1c9f27b828.jpg",
+   "title": "النقابة الوطنية للقطاع، المنضوية تحت لواء الكونفدرالية الديمقراطية للشغل، تنظم وقفة أمام وزارة الاقتصاد والمالية واعتصاماً ومبيتاً ليلياً أمام وزارة التعليم العالي بالرباط، للمطالبة بإخراج النظام الأساسي."
+  },
   {
    "cls": "c-tech",
    "u": "tech-court-of-accounts-5g-report.html",
@@ -742,20 +749,19 @@
    "au": "187",
    "img": "https://mawja7.com/images/c6bc28e4a7t.jpg",
    "title": "ميتا تمنع المساعدات الخارجية من واتساب"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-iran-gas-largest-trade-center.html",
-   "au": "186",
-   "img": "https://mawja7.com/images/51383fa66e.jpg",
-   "title": "إيران تقطع الغاز عن أكبر مركز تجاري في البلاد"
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/images/1c9f27b828.jpg",
+    "u": "soc-higher-education-strike-december-15-16.html",
+    "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/images/1bd33ae555.jpg",
     "u": "tech-court-of-accounts-5g-report.html",
     "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/images/1f889cfdcc.jpg",
     "u": "eco-tax-expenditures-report-2024-2025.html",
     "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/2b5cf01b03.jpg",
-    "u": "eco-lekjaa-oral-questions-support-pensions.html",
-    "title": "لقجع: 19.4 مليار درهم لدعم غاز البوتان والسكر والدقيق ورفع الحد الأدنى للمعاشات إلى 1700 درهم"
    }
   ]
  }
