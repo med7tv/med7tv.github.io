@@ -13,6 +13,8 @@ describe that same set, so a page in one and not the other is a defect.
 import re, os, sys, json, glob
 
 ART = re.compile(r'^(tan|pol|eco|sport|cul|world|health|soc|tech|live)-')
+UTIL = {'index.html', 'about.html', 'audio.html', 'brief.html', 'credits.html', 'published.html',
+        'radio.html', 'search.html', 'video.html'}
 MONTHS = {'يناير': 1, 'فبراير': 2, 'مارس': 3, 'أبريل': 4, 'ماي': 5, 'يونيو': 6, 'يوليوز': 7,
           'غشت': 8, 'شتنبر': 9, 'أكتوبر': 10, 'نونبر': 11, 'دجنبر': 12}
 
@@ -22,10 +24,22 @@ def adate(s):
     return (int(m.group(3)), MONTHS.get(m.group(2), 0), int(m.group(1))) if m else (0, 0, 0)
 
 
+def is_article(f):
+    """A story is a page that carries the publication line, whatever its file name looks like.
+
+    The old test was the section prefix (cul-, soc-, ...), which silently dropped every story
+    slugged with the long section name (culture-..., society-..., tangier-...). The page itself
+    is the truth: if it says when it was published, it is a published story.
+    """
+    if f in UTIL:
+        return False
+    return '\u0646\u064f\u0634\u0631:' in open(f, encoding='utf8').read()
+
+
 def articles():
     out = []
     for f in sorted(glob.glob('*.html')):
-        if not ART.match(f):
+        if not is_article(f):
             continue
         s = open(f, encoding='utf8').read()
         d = re.search(r'<b>نُشر:</b>\s*([^<·]*)', s)
@@ -46,7 +60,8 @@ def clips():
 
 def sitemap_urls():
     s = open('sitemap.xml', encoding='utf8').read()
-    return set(re.findall(r'<loc>https://mawja7\.com/([^<]+)</loc>', s))
+    # the home page is listed as the bare domain, so the capture allows an empty path
+    return set(re.findall(r'<loc>https://mawja7\.com/([^<]*)</loc>', s))
 
 
 def build():
@@ -81,7 +96,7 @@ def check():
     arts = {a['u'] for a in articles()}
     sm = sitemap_urls()
     missing_in_sitemap = sorted(arts - sm)
-    missing_on_site = sorted(u for u in sm - arts if ART.match(u))
+    missing_on_site = sorted(u for u in sm - arts if u.endswith('.html') and not os.path.exists(u))
     other = sorted(u for u in sm - arts if not ART.match(u))
     if missing_in_sitemap:
         print('FAIL published but not in sitemap:', missing_in_sitemap[:8])
@@ -90,7 +105,18 @@ def check():
     if missing_in_sitemap or missing_on_site:
         print('the article pages are the truth; sitemap.xml has drifted')
         return 1
-    print('sitemap agrees with the %d article pages (%d other URLs listed)' % (len(arts), len(other)))
+    unlisted = []
+    for f in sorted(glob.glob('*.html')):
+        if f in arts or 'noindex' in open(f, encoding='utf8').read(4000):
+            continue
+        key = '' if f == 'index.html' else f
+        if key not in sm:
+            unlisted.append(f)
+    if unlisted:
+        print('FAIL page a reader can reach and a search engine cannot:', unlisted[:8])
+        print('add these to sitemap.xml')
+        return 1
+    print('sitemap agrees with the %d article pages (%d other URLs listed), and lists every page a reader can reach' % (len(arts), len(other)))
     return 0
 
 
