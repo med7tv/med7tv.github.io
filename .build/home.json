@@ -108,6 +108,18 @@
     },
     {
      "type": "card",
+     "u": "pol-bayt-mal-al-quds-oic-coordination.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/images/ccaaaabd2e.jpg\" alt=\"وكالة بيت مال القدس تدعو إلى تنسيق برامج التعاون الإسلامي الموجهة لدعم القدس\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "وكالة بيت مال القدس تدعو إلى تنسيق برامج التعاون الإسلامي الموجهة لدعم القدس",
+     "date": "11 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-atlantic-dialogues-15th-edition-rabat.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -115,18 +127,6 @@
      "label": "سياسة",
      "k": "سياسة",
      "title": "انطلاق الدورة الخامسة عشرة من «الحوارات الأطلسية» بالرباط بمشاركة أكثر من 450 شخصا من 67 دولة",
-     "date": "10 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-government-council-commercial-code-email.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/images/1037d12afc.jpg\" alt=\"حاسوب محمول مفتوح على مكتب أبيض\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "مجلس الحكومة يصادق على جعل البريد الإلكتروني بيانا إلزاميا في السجل التجاري",
      "date": "10 دجنبر 2026",
      "dek": ""
     }
@@ -306,14 +306,14 @@
     },
     {
      "type": "card",
-     "u": "cul-casa-fashion-show-unforgettable-may-2027.html",
+     "u": "cul-cinema-law-compliance-deadline-three-years.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/images/82d55322f7.jpg\" alt=\"أضواء مسرح بنفسجية على خشبة فارغة\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/images/414b1b559c.jpg\" alt=\"السينما: الحكومة تصادق على تمديد أجل ملاءمة المهنيين مع القانون الجديد إلى ثلاث سنوات\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
-     "title": "لارا فابيان وفلوران بانيي وغارو في المغرب: موعدان موسيقيان في ماي 2027",
-     "date": "11 دجنبر 2026",
+     "title": "السينما: الحكومة تصادق على تمديد أجل ملاءمة المهنيين مع القانون الجديد إلى ثلاث سنوات",
+     "date": "12 دجنبر 2026",
      "dek": ""
     }
    ]

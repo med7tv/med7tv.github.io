@@ -2,7 +2,7 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    27
+    28
    ],
    "order": [
     "tan-tanger-med-car-smuggling-verdict.html",
@@ -10,6 +10,7 @@
     "tan-cereal-planting-rain-tangier-farmers.html",
     "tan-fst-tanger-water-survey-devices.html",
     "tan-bus-depot-centre-tender.html",
+    "tan-bab-taza-spring-closure.html",
     "tan-concrete-trucks-controls.html",
     "tan-ksar-el-kebir-library-idris-dahhak.html",
     "tan-club-med-yasmina-renovation-cabo-negro.html",
@@ -38,17 +39,19 @@
   },
   "politics.html": {
    "groups": [
-    12
+    14
    ],
    "order": [
     "pol-french-greens-melenchon-2027.html",
     "pol-omdh-youth-parliament-2026.html",
     "pol-king-congratulates-eisenkot-alquds.html",
+    "pol-bayt-mal-al-quds-oic-coordination.html",
     "pol-atlantic-dialogues-15th-edition-rabat.html",
     "pol-government-council-commercial-code-email.html",
     "pol-morocco-portugal-joint-declaration-2027.html",
     "pol-military-pension-1700.html",
     "pol-finance-final-vote.html",
+    "pol-gaza-rafah-deploy.html",
     "pol-finance-second-reading.html",
     "pol-minurso.html",
     "pol-gaza-force.html",
@@ -59,7 +62,7 @@
   },
   "economy.html": {
    "groups": [
-    54
+    56
    ],
    "order": [
     "eco-customs-parcels-circular.html",
@@ -79,6 +82,7 @@
     "eco-uk-goods-exports-morocco-october.html",
     "eco-unbuilt-land-tax-increase-cap.html",
     "eco-investment-commission-12th-session.html",
+    "eco-morocco-guest-of-honour-mali-investment-forum.html",
     "eco-aok-missour-onshore-review.html",
     "eco-pelagic-fishing-pause-december.html",
     "eco-cni-24-billion-projects-december.html",
@@ -107,6 +111,7 @@
     "eco-dams-farmers.html",
     "eco-tourism-french-bookings.html",
     "eco-forex-reserves.html",
+    "eco-dams-fill.html",
     "eco-oecd-global-growth.html",
     "eco-boujmil-wind-farm.html",
     "eco-dirham-dollar.html",
@@ -123,13 +128,14 @@
   "sports.html": {
    "groups": [
     6,
-    15
+    16
    ],
    "order": [
     "sport-regragui-rennes-december.html",
     "sport-frmf-lekjaa-reelected.html",
     "sport-zabiri-third-top-scorer-la-liga.html",
     "sport-khbabez-glory-title-arnhem.html",
+    "sport-botola-r10-kawkab-tetouan.html",
     "sport-womens-world-cup-2027-draw-morocco.html",
     "sport-futsal-fifa-ranking-fifth.html",
     "sport-regragui-rennes-coach.html",
@@ -154,13 +160,14 @@
   "culture.html": {
    "groups": [
     4,
-    19
+    20
    ],
    "order": [
     "cul-anmugar-caftan-festival-taroudant.html",
     "cul-lee-majors-dies-87.html",
     "cul-tamazight-legal-thesis-fes.html",
     "cul-taghmaoui-mummy-4-casting.html",
+    "cul-cinema-law-compliance-deadline-three-years.html",
     "cul-casa-fashion-show-unforgettable-may-2027.html",
     "culture-tanger-performing-arts-festival-22.html",
     "culture-prix-versailles-stade-rabat-2026.html",
@@ -186,7 +193,7 @@
   },
   "world.html": {
    "groups": [
-    35
+    36
    ],
    "order": [
     "world-gansu-earthquake-39-dead.html",
@@ -196,6 +203,7 @@
     "world-iran-gas-largest-trade-center.html",
     "world-belgium-de-wever-government-resignation.html",
     "world-serbia-prva-iskra-explosions.html",
+    "world-trump-putin-ukraine-holiday-ceasefires.html",
     "world-israel-knesset-eisenkot-government.html",
     "world-oldest-person-ethel-caterham-dies.html",
     "world-afcon-2027-three-opening-ceremonies.html",
@@ -231,7 +239,7 @@
   "society.html": {
    "groups": [
     9,
-    27
+    28
    ],
    "order": [
     "soc-weather-rain-returns-north-thursday.html",
@@ -243,6 +251,7 @@
     "soc-ifrane-snow-clearance-plan.html",
     "soc-education-council-decade-report.html",
     "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
+    "soc-education-social-dialogue-500-dh.html",
     "soc-narsa-plates-deadline-2026.html",
     "soc-preschool-fmps-bilan-2026.html",
     "soc-housing-new-family-patterns-benmoussa.html",
@@ -276,7 +285,7 @@
   },
   "health.html": {
    "groups": [
-    28
+    29
    ],
    "order": [
     "health-king-warns-health-sector.html",
@@ -286,6 +295,7 @@
     "health-moroccan-ai-brain-tumor-mri-research.html",
     "health-tanger-hospital-workplace-stress-study.html",
     "health-agadir-spoiled-meat-seizure.html",
+    "health-high-cost-drugs-distribution-inquiry.html",
     "health-dental-education-symposium-casablanca.html",
     "health-ouarzazate-leishmaniasis-emergency-plan.html",
     "health-amo-cour-des-comptes-11-6-million.html",
@@ -313,7 +323,7 @@
   },
   "tech.html": {
    "groups": [
-    9
+    10
    ],
    "order": [
     "tech-court-of-accounts-5g-report.html",
@@ -324,6 +334,7 @@
     "tech-ride-hailing-regulation-2030.html",
     "tech-euro-digital-bam-2026.html",
     "tech-patent-applications-per-100-articles-morocco.html",
+    "tech-youtube-likeness-detection-all-users.html",
     "tech-adopt-ai.html",
     "tech-ai-courts.html"
    ],
@@ -2373,6 +2384,94 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "culture.html|cul-cinema-law-compliance-deadline-three-years.html": {
+   "u": "cul-cinema-law-compliance-deadline-three-years.html",
+   "dek": "صادق مجلس الحكومة على مشروع قانون رقم 059.26 يقضي بتمديد الأجل الممنوح لمنشآت الإنتاج والتوزيع السينمائي ولمستغلي قاعات الفرجات للامتثال للقانون الجديد للصناعة السينمائية من سنة واحدة إلى ثلاث سنوات.",
+   "img": "<img src=\"https://mawja7.com/images/414b1b559c.jpg\" alt=\"السينما: الحكومة تصادق على تمديد أجل ملاءمة المهنيين مع القانون الجديد إلى ثلاث سنوات\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
+  },
+  "economy.html|eco-dams-fill.html": {
+   "u": "eco-dams-fill.html",
+   "dek": "الحقينة تناهز 11,14 مليار متر مكعب إلى حدود الاثنين، بارتفاع 110,4 في المائة عن الفترة نفسها من 2025.",
+   "img": "<img src=\"https://mawja7.com/images/e66660d21d.jpg\" alt=\"نسبة ملء السدود تبلغ 65,43 في المائة، أزيد من ضعف مستواها قبل سنة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-guest-of-honour-mali-investment-forum.html": {
+   "u": "eco-morocco-guest-of-honour-mali-investment-forum.html",
+   "dek": "افتتحت بباماكو أشغال المنتدى الدولي للاستثمار في مالي «مالي كورا» بمشاركة المغرب ضيف شرف، بوفد يقوده الوزير المنتدب المكلف بالتجارة الخارجية عمر حجيرة، ويعرض المنتدى أكثر من 200 مشروع استثماري ويجمع 1500 مشارك.",
+   "img": "<img src=\"https://mawja7.com/images/28ef9bba40t.jpg\" alt=\"المغرب ضيف شرف المنتدى الدولي للاستثمار في مالي\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "health.html|health-high-cost-drugs-distribution-inquiry.html": {
+   "u": "health-high-cost-drugs-distribution-inquiry.html",
+   "dek": "طالبت كونفدرالية نقابات صيادلة المغرب وزارة الصحة بفتح تحقيق في مسالك توزيع وصرف الأدوية مرتفعة الثمن، بعد شكايات من حصر توزيع بعضها في 43 صيدلية ومصحات خاصة.",
+   "img": "<img src=\"https://mawja7.com/images/8551690324.jpg\" alt=\"أدوية مرتفعة الثمن: صيادلة المغرب يطالبون بتحقيق في مسالك التوزيع\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "politics.html|pol-bayt-mal-al-quds-oic-coordination.html": {
+   "u": "pol-bayt-mal-al-quds-oic-coordination.html",
+   "dek": "الوكالة تدعو إلى تعزيز التنسيق بين برامج ومبادرات منظومة التعاون الإسلامي الموجهة لدعم القدس وأهلها ومؤسساتها، في الجلسة الختامية للاجتماع التنسيقي العاشر بجدة.",
+   "img": "<img src=\"https://mawja7.com/images/ccaaaabd2e.jpg\" alt=\"وكالة بيت مال القدس تدعو إلى تنسيق برامج التعاون الإسلامي الموجهة لدعم القدس\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-gaza-rafah-deploy.html": {
+   "u": "pol-gaza-rafah-deploy.html",
+   "dek": "الوحدة الأولى من القوة، التي يشارك فيها المغرب، تبدأ الانتشار في رفح جنوب قطاع غزة، على أن يصل العدد إلى 500 فرد خلال 60 يوما.",
+   "img": "<img src=\"https://mawja7.com/images/b32c13e8c7.jpg\" alt=\"قوة الاستقرار الدولية تبدأ انتشارها في رفح بمشاركة مغربية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "society.html|soc-education-social-dialogue-500-dh.html": {
+   "u": "soc-education-social-dialogue-500-dh.html",
+   "dek": "أعلنت وزارة التربية الوطنية مخرجات اللجنة العليا للحوار الاجتماعي القطاعي: زيادة 500 درهم شهريا لفائدة أطر التعليم الأولي، وتعويض تكميلي بـ500 درهم لفئات من أطر التدريس، ومنحة 5000 درهم سنويا للعمل بالمناطق الصعبة، ابتداء من فاتح يناير 2027.",
+   "img": "<img src=\"https://mawja7.com/images/03e4b945ee.jpg\" alt=\"التعليم: زيادة وتعويض بـ500 درهم شهريا لفئات من الأطر ابتداء من يناير\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "sports.html|sport-botola-r10-kawkab-tetouan.html": {
+   "u": "sport-botola-r10-kawkab-tetouan.html",
+   "dek": "الكوكب المراكشي يفوز على المغرب التطواني بهدف دون رد في افتتاح الدورة العاشرة، ويرفع رصيده إلى 19 نقطة في صدارة مؤقتة بانتظار مباراة المكناسي والرجاء.",
+   "img": "<img src=\"https://mawja7.com/images/1bf9f1be8f.jpg\" alt=\"البطولة: الكوكب المراكشي يعتلي الصدارة مؤقتا بفوزه على المغرب التطواني\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "tangier.html|tan-bab-taza-spring-closure.html": {
+   "u": "tan-bab-taza-spring-closure.html",
+   "dek": "قررت جماعة باب تازة بإقليم شفشاون منع استغلال مياه منبع «الماء البارد» واعتبارها غير صالحة للشرب، بعد تحاليل مختبرية رصدت بكتيريا القولونيات والإشريكية القولونية.",
+   "img": "<img src=\"https://mawja7.com/images/c89c929e21.jpg\" alt=\"شفشاون: إغلاق منبع «الماء البارد» بباب تازة بعد تحاليل أثبتت تلوثا ميكروبيا\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
+  },
+  "tech.html|tech-youtube-likeness-detection-all-users.html": {
+   "u": "tech-youtube-likeness-detection-all-users.html",
+   "dek": "وسّع يوتيوب أداة كشف تشابه الوجه لتشمل كل من يملك حسابا على المنصة، بعد أن كانت متاحة لأصحاب القنوات المنخرطين في برنامج الشراكة فقط، وصارت الآن متاحة داخل تطبيق يوتيوب على أندرويد وآي أو إس، حسب ما أوردته تقارير تقنية.",
+   "img": "<img src=\"https://mawja7.com/images/8d9ff57e61.jpg\" alt=\"يوتيوب يوسع كشف تشابه الوجه ليشمل كل المستخدمين داخل التطبيق\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "world.html|world-trump-putin-ukraine-holiday-ceasefires.html": {
+   "u": "world-trump-putin-ukraine-holiday-ceasefires.html",
+   "dek": "أعلن ترامب أن بوتين وافق على هدنتين مؤقتتين في أوكرانيا خلال الأعياد، وعلى ترتيبات لتبادل 3404 أسرى، بينما قال زيلينسكي إن أوكرانيا تدعم الاقتراح دون تأكيد الاتفاق.",
+   "img": "<img src=\"https://mawja7.com/images/9a3df9bc94t.jpg\" alt=\"ترامب: بوتين وافق على هدنتين في أوكرانيا خلال الأعياد وتبادل 3404 أسرى\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
   }
  }
 }
