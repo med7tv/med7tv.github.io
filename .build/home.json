@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-marrakech-public-transport-court-of-accounts.html",
+     "u": "eco-morocco-germany-kfw-501-million.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/ouad-rmel-dam-2026.jpg\" alt=\"سد مائي شمال المغرب، بحيرة مياه محاطة بمرتفعات وتلال جرداء\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي",
+     "date": "15 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-marrakech-public-transport-court-of-accounts.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/images/591a1ad6d2.jpg\" alt=\"ساحة جامع الفنا بمراكش ليلا، بأكشاك الطعام والمارة والمارة والدراجات النارية المتوقفة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش",
      "date": "14 دجنبر 2026",
-     "dek": ""
+     "dek": "المجلس الأعلى للحسابات، في تقريره السنوي 2025-2026، يسجل ارتفاع حظيرة المركبات بالعمالة من 234 ألف وحدة سنة 2019 إلى 323 ألفا سنة 2024، وبقاء تصميم التهيئة العمرانية لسنة 1995."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "في التقرير حول النفقات الجبائية الصادر مع مشروع قانون المالية لسنة 2026: الضريبة على القيمة المضافة تمثل نحو نصف التكلفة، وأغلب التدابير الاستثنائية اتُخذ قبل سنة 2020."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-lekjaa-oral-questions-support-pensions.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/images/2b5cf01b03.jpg\" alt=\"وزير الاقتصاد والمالية فوزي لقجع يتحدث أمام منصة في قاعة برلمانية بمقاعد حمراء، وأمامه ميكروفون\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "لقجع: 19.4 مليار درهم لدعم غاز البوتان والسكر والدقيق ورفع الحد الأدنى للمعاشات إلى 1700 درهم",
      "date": "14 دجنبر 2026",
-     "dek": "وزير الاقتصاد والمالية أعلن في جلسة الأسئلة الشفوية بمجلس النواب أن رفع المعاشات سيهم 557 ألف مستفيد سنة 2027، وأن معاشات الأرامل سترتفع من 50 إلى 100 في المائة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "توقعات بارتفاع محصول القمح إلى 7.5 ملايين طن وتغطية نحو ثلاثة أرباع الاستهلاك الوطني",
-     "date": "14 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-royal-message-industry-day-fez.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/images/5341473da2.jpg\" alt=\"وزير الصناعة يقرأ الرسالة الملكية من منصة، وخلفه شاشة حمراء كبيرة تحمل نص الرسالة وشعار المملكة وعلم المغرب\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الملك: المنتجات المصنعة تمثل نحو 87 في المائة من صادرات السلع الوطنية",
      "date": "14 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-morocco-germany-kfw-501-million.html",
+   "date": "15 دجنبر 2026",
+   "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي"
+  },
+  {
    "u": "health-king-warns-health-sector.html",
    "date": "15 دجنبر 2026",
    "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»"
@@ -550,15 +555,15 @@
    "u": "tech-court-of-accounts-5g-report.html",
    "date": "14 دجنبر 2026",
    "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته"
-  },
-  {
-   "u": "eco-marrakech-public-transport-court-of-accounts.html",
-   "date": "14 دجنبر 2026",
-   "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش"
   }
  ],
  "ticker": [
   {
+   "u": "eco-morocco-germany-kfw-501-million.html",
+   "date": "15 دجنبر 2026",
+   "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي"
+  },
+  {
    "u": "health-king-warns-health-sector.html",
    "date": "15 دجنبر 2026",
    "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»"
@@ -567,14 +572,16 @@
    "u": "soc-higher-education-strike-december-15-16.html",
    "date": "15 دجنبر 2026",
    "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
-  },
-  {
-   "u": "tech-court-of-accounts-5g-report.html",
-   "date": "14 دجنبر 2026",
-   "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-morocco-germany-kfw-501-million.html",
+   "au": "213",
+   "img": "https://mawja7.com/ouad-rmel-dam-2026.jpg",
+   "title": "501 مليون أورو من ألمانيا لدعم أربعة قطاعات"
+  },
   {
    "cls": "c-health",
    "u": "health-king-warns-health-sector.html",
@@ -742,20 +749,19 @@
    "au": "189",
    "img": "https://mawja7.com/images/33d2707a4b.jpg",
    "title": "البابا يعين سبعة كرادلة جدد في فبراير"
-  },
-  {
-   "cls": "c-culture",
-   "u": "cul-lee-majors-dies-87.html",
-   "au": "188",
-   "img": "https://mawja7.com/images/31d91c4b15.jpg",
-   "title": "رحيل لي ماجورز عن 87 عاما"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/ouad-rmel-dam-2026.jpg",
+    "u": "eco-morocco-germany-kfw-501-million.html",
+    "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/king-health-council-2026.jpg",
     "u": "health-king-warns-health-sector.html",
     "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/images/1bd33ae555.jpg",
     "u": "tech-court-of-accounts-5g-report.html",
     "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/591a1ad6d2.jpg",
-    "u": "eco-marrakech-public-transport-court-of-accounts.html",
-    "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش"
    }
   ]
  }
