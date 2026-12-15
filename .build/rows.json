@@ -59,9 +59,10 @@
   },
   "economy.html": {
    "groups": [
-    53
+    54
    ],
    "order": [
+    "eco-customs-parcels-circular.html",
     "eco-morocco-germany-kfw-501-million.html",
     "eco-marrakech-public-transport-court-of-accounts.html",
     "eco-tax-expenditures-report-2024-2025.html",
@@ -2352,6 +2353,14 @@
    "u": "eco-morocco-germany-kfw-501-million.html",
    "dek": "توقيع بمقر وزارة الاقتصاد والمالية بين الوزير فوزي لقجع وعضوة مجلس إدارة بنك التنمية الألماني، يشمل أربعة مجالات ذات أولوية وطنية.",
    "img": "<img src=\"https://mawja7.com/ouad-rmel-dam-2026.jpg\" alt=\"سد مائي شمال المغرب، بحيرة مياه محاطة بمرتفعات وتلال جرداء\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-customs-parcels-circular.html": {
+   "u": "eco-customs-parcels-circular.html",
+   "dek": "دورية جديدة لإدارة الجمارك والضرائب غير المباشرة تقسم الواردات إلى أربعة أصناف وتقلص آجال المعالجة، مع قواعد جديدة لإرجاع الشحنات والتخلي عنها.",
+   "img": "<img src=\"https://mawja7.com/customs-parcels-2026.jpg\" alt=\"شخص يحمل بين يديه كومة من علب كرتونية مغلفة وكيسا ورقيا، بخلفية داكنة\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
