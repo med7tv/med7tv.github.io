@@ -111,3 +111,39 @@ var sc=document.createElement("script");sc.src="radio.js";sc.onload=function(){l
 btn.onclick=function(){if(au&&!au.paused){au.pause();setPlay(false);return}start()};
 window.MED7_RADIO_PLAY=start;window.MED7_RADIO_LIST=function(){return window.MED7_RADIO||[]};
 })();
+
+/* «قد يهمك»: the block is rewritten from related.js so a story published today shows
+   up in the block of stories published earlier. The static cards stay as the fallback. */
+(function () {
+  var map = { 'c-tangier': 'tangier.html', 'c-politics': 'politics.html', 'c-economy': 'economy.html',
+    'c-sports': 'sports.html', 'c-culture': 'culture.html', 'c-world': 'world.html',
+    'c-society': 'society.html', 'c-health': 'health.html', 'c-tech': 'tech.html' };
+  function fill() {
+    var rel = document.querySelector('.rel .g3');
+    if (!rel) return;
+    var ph = document.querySelector('.ph');
+    if (!ph) return;
+    var sec = '', i;
+    for (i = 0; i < ph.classList.length; i++) { if (map[ph.classList[i]]) { sec = map[ph.classList[i]]; break; } }
+    if (!sec) return;
+    var list = (window.MED7_REL || {})[sec];
+    if (!list || !list.length) return;
+    var me = location.pathname.split('/').pop(), out = [], seen = {}, it;
+    for (i = 0; i < list.length && out.length < 3; i++) {
+      it = list[i];
+      if (!it || !it.u || it.u === me || seen[it.u]) continue;
+      seen[it.u] = 1; out.push(it);
+    }
+    if (!out.length) return;
+    rel.innerHTML = out.map(function (it) {
+      return '<a class="card" href="' + it.u + '"><div class="ph ' + it.cls + '">' + it.img +
+        '<span>' + it.k + '</span></div><span class="k">' + it.k + '</span><h3>' + it.t +
+        '</h3><small>' + it.d + '</small></a>';
+    }).join('');
+  }
+  if (window.MED7_REL) { fill(); return; }
+  var sc = document.createElement('script');
+  sc.src = 'related.js?v=' + Math.floor(Date.now() / 3600000);
+  sc.onload = fill;
+  document.head.appendChild(sc);
+})();
