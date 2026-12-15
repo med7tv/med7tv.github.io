@@ -85,6 +85,9 @@ the name, and the build prints a warning when it does. The overlay reads «تص�
 «تصوير: Ollie Craig» or «تصوير: <photographer>، رخصة CC BY-SA 4.0», and is emitted by
 `figure_html()`, never typed by hand. Its style is inline as well as in `style.css`, so a
 returning reader holding an older stylesheet still sees the credit on the picture.
+A line carries either a major outlet's name or a photographer with a licence, never both: a
+wire or major outlet's copy is not CC-licensed, so the validator refuses a file that claims it
+and the preflight refuses a page that prints it.
 `check_content.py` fails any page that puts a credit back under the picture
 (`.build/legacy_credit.json` lists the pages that predate the rule) and any overlay that names
 a local outlet. `credit_above.py` retires the old captions on those legacy pages when the day

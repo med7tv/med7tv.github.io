@@ -225,6 +225,12 @@ def validate(data, site=SITE):
         # Credit lines are off by default; only a licence that requires attribution keeps one.
         if re.search(r'CC[\s-]?BY', lic, re.I) and (not isinstance(img.get('credit'), str) or not norm(img.get('credit'))):
             errors.append('image: licence %r requires attribution in credit' % lic)
+        # A large outlet's copy is not CC-licensed. One line cannot carry both, so the
+        # file is refused rather than the page printing a licence nobody granted.
+        if major_outlet(credit) and needs_attribution(lic):
+            errors.append('image: credit %r is a large outlet and licence %r needs attribution; '
+                          'a wire or major outlet\'s copy is not CC-licensed, so one of the two '
+                          'is wrong' % (credit.strip(), lic))
         # A local paper or a local site is dropped from the page: no name, no link.
         # The build warns rather than failing, so a busy hour never stops on a credit.
         if norm(credit) and not major_outlet(credit) and not needs_attribution(lic):

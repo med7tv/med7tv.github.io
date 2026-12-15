@@ -38,7 +38,12 @@ def split_caption(t):
         if re.search(r'رخصة|licen|^cc[\s-]?by', low):
             lic = re.sub(r'^رخصة\s*', '', p)
         elif low.startswith(('عبر ', 'via ')):
-            continue
+            # «عبر Pexels» names the platform, which is the licence: the photographer's
+            # name is what the reader is owed, and it is still in the caption.
+            platform = p.split(None, 1)[1].strip(' .')
+            lic = 'Pexels License' if 'pexels' in platform.lower() else platform
+        elif low.strip(' .') in ('pexels', 'wikimedia commons', 'flickr', 'unsplash'):
+            lic = 'Pexels License' if 'pexels' in low else p.strip(' .')
         else:
             keep.append(p)
     return ' / '.join(keep), lic

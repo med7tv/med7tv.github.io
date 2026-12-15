@@ -68,8 +68,10 @@ def credit_line(img):
     parts = []
     major = major_outlet(raw)
     if major:
-        parts.append(major)
-    elif lic and name:
+        # A wire or major outlet's copy is not CC-licensed: the outlet's name stands
+        # alone, never beside a licence it does not carry.
+        return 'تصوير: ' + major
+    if lic and name:
         # A licensed picture with a known source carries its photographer's name
         # (Drissi, 15 Dec 2026), never the local outlet it was filed through.
         parts.append(name)

@@ -19,6 +19,11 @@ import json
 import re, sys, os, glob
 from collections import defaultdict
 
+try:
+    import article_schema as schema   # the outlet list, so a page is judged by the same rule
+except Exception:                     # noqa: BLE001
+    schema = None
+
 SECTIONS = ['tangier.html', 'politics.html', 'economy.html', 'sports.html', 'culture.html',
             'world.html', 'society.html', 'health.html', 'tech.html']
 MONTHS = {'يناير': 1, 'فبراير': 2, 'مارس': 3, 'أبريل': 4, 'ماي': 5, 'يونيو': 6, 'يوليوز': 7,
@@ -417,6 +422,9 @@ def check_credit(problems):
             t = txt(m.group(1))
             if not t.startswith('تصوير: '):
                 problems.append(f'credit: {f}: overlay on the picture does not read «تصوير: …»: {t[:50]}')
+            if schema is not None and schema.major_outlet(t) and re.search(r'رخصة\s*CC', t, re.I):
+                problems.append(f'credit: {f}: names {schema.major_outlet(t)} and a CC licence in '
+                                f'one line; a major outlet\'s copy is not CC-licensed')
             low = t.lower()
             for name in local:
                 if len(name) <= 5 and name.isascii():
