@@ -269,34 +269,33 @@ def validate(data, site=SITE):
             errors.append('image: url missing')
         lic = img.get('licence') if isinstance(img.get('licence'), str) else ''
         credit = img.get('credit') if isinstance(img.get('credit'), str) else ''
-        # Credit lines are off by default; only a licence that requires attribution keeps one.
-        if re.search(r'CC[\s-]?BY', lic, re.I) and (not isinstance(img.get('credit'), str) or not norm(img.get('credit'))):
-            errors.append('image: licence %r requires attribution in credit' % lic)
-        # A large outlet's copy is not CC-licensed. One line cannot carry both, so the
-        # file is refused rather than the page printing a licence nobody granted.
-        if major_outlet(credit) and needs_attribution(lic):
-            errors.append('image: credit %r is a large outlet and licence %r needs attribution; '
-                          'a wire or major outlet\'s copy is not CC-licensed, so one of the two '
-                          'is wrong' % (credit.strip(), lic))
         # A local paper or a local site is dropped from the page: no name, no link.
         # The build warns rather than failing, so a busy hour never stops on a credit.
         if norm(credit) and not major_outlet(credit) and not needs_attribution(lic):
             warnings.append('image: credit %r is not a large outlet, so the page carries no '
                             'attribution at all; drop it from the file' % credit.strip())
-        # Drissi's main rule (15 Dec 2026): the picture is the event itself. An archive
-        # or illustrative picture is only the fallback, and it says so under the image.
-        # The file must say which it is, so the build cannot skip the decision.
+        # Drissi's main rule (15 Dec 2026): the picture is the event itself. An archive or
+        # illustrative picture is only the fallback. The file says which it is, so the build
+        # cannot skip the decision, but nothing prints it to the reader.
         kind = img.get('kind')
         if kind not in ('event', 'illustrative'):
             errors.append('image: kind is "event" (the picture is the event itself) or '
                           '"illustrative" (an archive or stock fallback); got %r' % kind)
         note = data.get('fignote') if isinstance(data.get('fignote'), str) else ''
-        if kind == 'illustrative' and 'صورة توضيحية' not in note:
-            errors.append('image: an illustrative picture carries the «صورة توضيحية» line '
-                          'under it; add it to fignote, or use a picture of the event')
-        if kind == 'event' and 'صورة توضيحية' in note:
-            errors.append('image: the picture is marked as the event itself, so the '
-                          '«صورة توضيحية» line cannot stand under it')
+        # Drissi, 15 Dec 2026 (voice 142158674): no label on the picture and none under it.
+        if 'صورة توضيحية' in note:
+            errors.append('image: the «صورة توضيحية» line is retired; a picture carries no '
+                          'label. Take it out of fignote')
+        # Drissi, 15 Dec 2026: nothing prints on the picture, so a licence that requires
+        # attribution is satisfied on the credits page instead (credits.html). That page is
+        # built from this data, so a picture under such a licence must carry the photographer
+        # and the licence here, and a source URL to point at.
+        if needs_attribution(lic):
+            if not norm(credit):
+                errors.append('image: licence %r requires attribution; name the photographer in '
+                              'credit so the credits page can carry it' % lic)
+            if not norm(img.get('url')):
+                errors.append('image: a licensed picture needs its url for the credits page')
         if isinstance(img.get('url'), str) and not re.match(r'^https?://', img['url']):
             errors.append('image: url is not http(s)')
         if img.get('crop') is not None and img.get('crop') not in ('top', 'center', 'bottom'):

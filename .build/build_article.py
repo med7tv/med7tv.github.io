@@ -51,50 +51,19 @@ needs_attribution = schema.needs_attribution
 
 
 def credit_line(img):
-    """The attribution that rides ON the picture, or '' when nothing is owed.
+    """Nothing. Drissi's rule (15 Dec 2026, voice 142158674): a picture carries no credit.
 
-    No credit line under the image any more, and no credit at all for a local paper
-    or a local site. Two cases keep a word: a photograph from a large outlet, and a
-    licence that requires attribution. Platform and licence names stay in Latin
-    exactly as the data file writes them: a reader may want to look one up, and a
-    transliterated name cannot be searched.
+    The source is not printed on the picture, under it or beside it: only our own mark and
+    the section label stay. A licence that legally requires attribution therefore cannot be
+    used at all unless there is no alternative, and that is refused in the validator, not
+    papered over here. The function stays because reimage.py and credit_above.py call it.
     """
-    raw = (img.get('credit') or '').strip()
-    lic = (img.get('licence') or '').strip()
-    if not raw:
-        return ''
-    name, src = (raw.rsplit('/', 1) if '/' in raw else [raw, ''])
-    name, src = name.strip(), src.strip()
-    parts = []
-    major = major_outlet(raw)
-    if major:
-        # A wire or major outlet's copy is not CC-licensed: the outlet's name stands
-        # alone, never beside a licence it does not carry.
-        return 'تصوير: ' + major
-    if lic and name:
-        # A licensed picture with a known source carries its photographer's name
-        # (Drissi, 15 Dec 2026), never the local outlet it was filed through.
-        parts.append(name)
-    if needs_attribution(lic):
-        parts.append(lic if 'licen' in lic.lower() else 'رخصة ' + lic)
-    if not parts:
-        return ''
-    return 'تصوير: ' + '، '.join(parts)
-
-
-CRED_STYLE = ('position:absolute;bottom:8px;left:8px;z-index:2;max-width:58%;padding:1px 7px;'
-              'background:rgba(13,23,39,.62);color:#fff;font-size:11px;font-weight:400;'
-              'line-height:1.45;border-radius:2px')
+    return ''
 
 
 def cred_html(text):
-    """The attribution as it rides on the picture, or '' when nothing is owed.
-
-    The style is inline as well as in style.css on purpose: a returning reader whose
-    browser still holds the previous stylesheet must see the credit on the image, not
-    a bare line of bold text across it.
-    """
-    return '<b class="cred" style="%s">%s</b>' % (CRED_STYLE, text) if text else ''
+    """Nothing: no overlay on the picture any more."""
+    return ''
 
 
 def thumb(url, w=400, h=207, crop='top'):
@@ -317,6 +286,29 @@ def add_sitemap(d, day):
     wr('sitemap.xml', '\n'.join(lines))
 
 
+def add_credit(d):
+    """Record this item's picture in the credits registry: photographer, licence, source.
+
+    The picture itself carries nothing (Drissi, 15 Dec 2026), so this registry and the page
+    built from it are where a licence that asks for attribution is honoured.
+    """
+    img = d['image']
+    url = (img.get('url') or '').strip()
+    name = url.rsplit('/', 1)[-1]
+    if not name:
+        return
+    path = SITE + '.build/credits.json'
+    credits = json.load(open(path, encoding='utf8')) if os.path.exists(path) else {}
+    who, lic = '', ''
+    raw = (img.get('credit') or '').strip()
+    if raw:
+        parts = [x.strip() for x in raw.split('/')]
+        who = parts[0]
+    lic = (img.get('licence') or '').strip()
+    credits[name] = {'file': name, 'photographer': who, 'licence': lic, 'source': url}
+    json.dump(credits, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+
+
 def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
     """The article figure, built in one place so reimage.py cannot drift from it.
 
@@ -413,8 +405,11 @@ def main(argv):
     add_index_entry(d, date_ar)
     add_sitemap(d, day)
 
+    add_credit(d)
+
     for cmd in (['.build/gen_clips.py', 'write'], ['.build/gen_fresh.py'],
-                ['.build/gen_brief.py'], ['.build/publish_list.py']):
+                ['.build/gen_brief.py'], ['.build/publish_list.py'],
+                ['.build/gen_credits.py']):
         rc = subprocess.run([sys.executable, SITE + cmd[0]] + cmd[1:]).returncode
         print('%-24s exit %d' % (cmd[0], rc))
         if rc != 0:

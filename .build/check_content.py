@@ -444,20 +444,38 @@ def check_credit(problems):
     site never appears. Pages built before the rule keep their old captions and are
     listed in .build/legacy_credit.json; anything newer is held to the rule.
     """
-    legacy = set()
-    if os.path.exists('.build/legacy_credit.json'):
-        legacy = set(json.load(open('.build/legacy_credit.json', encoding='utf8')))
+    legacy = set()   # no exemptions: every page carries no credit and no label
     local = ['hespress', 'هسبريس', 'le360', 'barlamane', 'medias24', 'telquel', 'assabah',
              'الصباح', 'akhbar', 'أخبار', 'lematin', 'المساء', 'almssae', 'snrt', 'menara',
              'yabiladi', 'bladi', 'alyaoum24', 'اليوم 24', 'h24info', 'tanjadid', 'chouftv',
              'العمق', 'المغربية', 'map', 'ماب', 'observateur', 'lavieeco', 'hibapress',
              'sport7', 'elbotola', 'المنتخب', 'الأحداث', 'ahdath', 'فبراير', 'febrayer',
              'moroccoworldnews', '2m.ma', 'medias', 'لوسيت', 'الصحراء المغربية', 'بيان اليوم']
+    # the credits page must list every picture whose licence asks for attribution
+    if os.path.exists('.build/credits.json') and os.path.exists('credits.html'):
+        page = open('credits.html', encoding='utf8').read()
+        for name, row in json.load(open('.build/credits.json', encoding='utf8')).items():
+            who = (row.get('photographer') or '').strip()
+            if who and who.split(' / ')[0] not in page:
+                problems.append(f'credit: credits.html does not list the photographer of {name} ({who})')
+    elif os.path.exists('.build/credits.json'):
+        problems.append('credit: credits.html is missing while .build/credits.json has entries')
     for f in sorted(glob.glob('*.html')):
         s = open(f, encoding='utf8').read()
+        if f != 'credits.html' and 'href="credits.html"' not in s:
+            problems.append(f'credit: {f}: no link to the credits page in the footer')
         if f not in legacy and '<figure class="fig">' in s and '<figcaption>' in s:
             problems.append(f'credit: {f}: a caption under the picture; the attribution rides on '
                             f'the image now, and only for a large outlet')
+        # Drissi, 15 Dec 2026 (voice 142158674): no credit on the picture, no label under it.
+        if f not in legacy:
+            if '<b class="cred"' in s:
+                problems.append(f'credit: {f}: the picture still carries a credit overlay; '
+                                f'a picture carries no credit any more')
+            for m in re.finditer(r'<p class="fignote"[^>]*>([^<]*)</p>', s):
+                if 'صورة توضيحية' in m.group(1):
+                    problems.append(f'credit: {f}: the «صورة توضيحية» line is retired; '
+                                    f'a picture carries no label')
         for m in re.finditer(r'<b class="cred"[^>]*>(.*?)</b>', s, re.S):
             t = txt(m.group(1))
             if not t.startswith('تصوير: '):

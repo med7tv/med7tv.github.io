@@ -67,6 +67,16 @@ runs; anything not committed here is temporary.
 
 ## The photograph block
 
+A picture carries no credit and no label. Not on the image, not under it, not beside it:
+only our own mark and the section label stay (Drissi, 15 Dec 2026, voice 142158674). Because
+a credit is impossible, a licence that legally requires attribution cannot be used at all:
+`article_schema.py` refuses CC BY and CC BY-SA pictures, and the only way past it is an
+approved exception recorded in `image.licence_exception` after telling main. Use Pexels,
+public domain, or our own pictures. The «صورة توضيحية» line is retired with the credit:
+`kind` still records event or illustrative for the build, but nothing prints it to the reader.
+Pages built before tonight keep what they have and are listed in
+`.build/legacy_creditlines.json`; the preflight holds everything newer to the rule.
+
 The picture is the event itself. `image.kind` says which it is: `event` when the photograph
 shows what the story reports, `illustrative` when it is an archive or stock fallback, which is
 allowed only when no event picture exists. An illustrative picture carries the «صورة توضيحية…»
