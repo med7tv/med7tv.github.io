@@ -182,3 +182,8 @@ body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
 
 /* فيديو: القسم يفتح حين يُنشر أول فيديو. لا رابط قسم فارغ في القائمة حتى ذلك الحين. */
 .nav a[href="video.html"],.dp a[href="video.html"],.ft a[href="video.html"]{display:none}
+
+/* The credit rides on the picture (Drissi, 15 Dec 2026): a small overlay, never a
+   caption under the image. The section badge sits at the flex start, which in this
+   right-to-left page is the right edge, so the credit takes the left corner. */
+.ph .cred{position:absolute;bottom:8px;left:8px;z-index:2;max-width:58%;padding:1px 7px;background:rgba(13,23,39,.62);color:#fff;font-size:11px;font-weight:400;line-height:1.45;border-radius:2px}

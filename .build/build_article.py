@@ -45,32 +45,53 @@ def ar_from_iso(s):
     return ar_date(datetime.date(y, m, d))
 
 
-def credit_line(img):
-    """تصوير: <photographer>، <source>، رخصة <licence> — short, above the image.
+# The credit rule lives in article_schema.py, beside the validator that reads it.
+major_outlet = schema.major_outlet
+needs_attribution = schema.needs_attribution
 
-    Platform and licence names stay in Latin exactly as the data file writes them.
-    A reader may want to look one up, and a transliterated name cannot be searched,
-    so nothing here translates them.
+
+def credit_line(img):
+    """The attribution that rides ON the picture, or '' when nothing is owed.
+
+    No credit line under the image any more, and no credit at all for a local paper
+    or a local site. Two cases keep a word: a photograph from a large outlet, and a
+    licence that requires attribution. Platform and licence names stay in Latin
+    exactly as the data file writes them: a reader may want to look one up, and a
+    transliterated name cannot be searched.
     """
     raw = (img.get('credit') or '').strip()
+    lic = (img.get('licence') or '').strip()
     if not raw:
-        # No credit line: event and official photos run bare.
-        # Only a licence that requires attribution (CC BY, CC BY-SA) fills this in.
         return ''
-    name, src = (raw.rsplit('/', 1) + [''])[:2] if '/' in raw else (raw, '')
-    lic = img['licence'].strip()
-    if not lic:
-        # Outlet name only, in the same small caption type: no «تصوير:» lead.
-        return name.strip()
-    parts = ['تصوير: ' + name.strip()]
-    lic = img['licence'].strip()
-    # «Pexels» + «Pexels License» says the platform twice; the licence name carries it
-    if src.strip() and src.strip().lower() not in lic.lower():
-        parts.append(src.strip())
-    # «رخصة Pexels License» says it twice; CC names do not carry the word, so they keep it
-    if lic:
+    name, src = (raw.rsplit('/', 1) if '/' in raw else [raw, ''])
+    name, src = name.strip(), src.strip()
+    parts = []
+    major = major_outlet(raw)
+    if major:
+        parts.append(major)
+    elif needs_attribution(lic) and name:
+        # The photographer is owed the credit, not the outlet he filed through.
+        parts.append(name)
+    if needs_attribution(lic):
         parts.append(lic if 'licen' in lic.lower() else 'رخصة ' + lic)
-    return '، '.join(parts)
+    if not parts:
+        return ''
+    return 'تصوير: ' + '، '.join(parts)
+
+
+CRED_STYLE = ('position:absolute;bottom:8px;left:8px;z-index:2;max-width:58%;padding:1px 7px;'
+              'background:rgba(13,23,39,.62);color:#fff;font-size:11px;font-weight:400;'
+              'line-height:1.45;border-radius:2px')
+
+
+def cred_html(text):
+    """The attribution as it rides on the picture, or '' when nothing is owed.
+
+    The style is inline as well as in style.css on purpose: a returning reader whose
+    browser still holds the previous stylesheet must see the credit on the image, not
+    a bare line of bold text across it.
+    """
+    return '<b class="cred" style="%s">%s</b>' % (CRED_STYLE, text) if text else ''
 
 
 def thumb(url, w=400, h=207, crop='top'):
@@ -313,10 +334,13 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
     if d.get('maxw'):
         cap = 'max-width:%dpx;margin:0 auto' % int(d['maxw'])
         ph_style = ph_style[:-1] + ';' + cap + '"' if ph_style else ' style="%s"' % cap
-    return ('<figure class="fig">%s'
-            '<div class="ph %s big"%s><img src="%s" alt="%s" loading="lazy"%s><span%s>%s</span></div>%s</figure>'
-            % ('<figcaption>%s</figcaption>' % credit if credit else '', sec_cls, ph_style, img,
-               alt if alt is not None else d.get('alt', ''), img_style, bstyle,
+    # The credit is an overlay on the picture, never a caption under it: <b> and not
+    # <span>, because every span inside .ph wears the section badge.
+    cred = cred_html(credit)
+    return ('<figure class="fig">'
+            '<div class="ph %s big"%s><img src="%s" alt="%s" loading="lazy"%s>%s<span%s>%s</span></div>%s</figure>'
+            % (sec_cls, ph_style, img,
+               alt if alt is not None else d.get('alt', ''), img_style, cred, bstyle,
                sec_name if sec_name is not None else d['section'],
                FIGNOTE % d['fignote'] if d.get('fignote') else ''))
 
@@ -367,6 +391,15 @@ def main(argv):
 
     page = build_page(d, date_ar, next_row, rel_rows)
     print('article  ', page, '| date', date_ar, '| next', next_row['u'])
+    # The attribution rides on the picture or is absent: never a caption under it.
+    built = rd(page)
+    assert '<figcaption>' not in built, 'the figure still carries a caption under the picture'
+    _cred = credit_line(d['image'])
+    if _cred:
+        assert '<b class="cred"' in built and ('>%s</b>' % _cred) in built, \
+            'the overlay on the picture does not match credit_line(): %r' % _cred
+    else:
+        assert '<b class="cred"' not in built, 'a credit overlay on a picture that earns none'
 
     if clip_path:
         names, k = write_audio(n, clip_path)
@@ -394,8 +427,10 @@ def main(argv):
     p = rd(page)
     print('--- read back')
     print('title               ', d['title'].strip() in p)
-    print('credit above image  ', p.index('<figcaption>') < p.index('<img') if '<figcaption>' in p else 'no credit line')
-    print('credit              ', credit_line(d['image']))
+    print('credit under image  ', '<figcaption>' in p)
+    print('credit on image     ', ('>%s</b>' % credit_line(d['image'])) in p
+          if credit_line(d['image']) else 'none owed')
+    print('credit              ', credit_line(d['image']) or 'none')
     print('last body para kept ', d['body'][-1][:40] in p)
     print('sources             ', sum(p.count(s['url']) for s in d['sources']), 'of', len(d['sources']))
     print('reading minutes     ', re.search(r'دقائق القراءة: (\d+)', p).group(1))

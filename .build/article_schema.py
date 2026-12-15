@@ -39,6 +39,51 @@ REQUIRED = ('section', 'title', 'short', 'dek', 'body', 'summary', 'keys',
             'sources', 'image', 'slug', 'alt')
 OPTIONAL = ('fignote', 'date', 'clip', 'byline')
 
+# The only sources a reader is ever told about, and only on the picture itself.
+# Drissi's rule (15 Dec 2026): no credit line under any picture; attribution survives
+# for a large outlet alone. Local papers and local sites get no mention at all.
+MAJOR_OUTLETS = [
+    ('reuters', 'Reuters'), ('associated press', 'AP'), ('ap images', 'AP'),
+    ('agence france-presse', 'AFP'), ('agence france presse', 'AFP'), ('afp', 'AFP'),
+    ('ap', 'AP'),
+    ('al jazeera', 'Al Jazeera'), ('cnn', 'CNN'), ('bbc', 'BBC'),
+    ('new york times', 'The New York Times'), ('washington post', 'The Washington Post'),
+    ('guardian', 'The Guardian'), ('euronews', 'Euronews'), ('sky news', 'Sky News'),
+    ('france 24', 'France 24'), ('france24', 'France 24'), ('le monde', 'Le Monde'),
+    ('el país', 'El País'), ('el pais', 'El País'), ('bloomberg', 'Bloomberg'),
+    ('getty images', 'Getty Images'), ('getty', 'Getty Images'),
+    ('shutterstock', 'Shutterstock'), ('financial times', 'Financial Times'),
+    ('the telegraph', 'The Telegraph'), ('telegraph', 'The Telegraph'),
+    ('los angeles times', 'Los Angeles Times'), ('usa today', 'USA Today'),
+    ('nbc news', 'NBC News'), ('cbs news', 'CBS News'), ('abc news', 'ABC News'),
+    ('npr', 'NPR'), ('politico', 'Politico'), ('axios', 'Axios'), ('forbes', 'Forbes'),
+    ('the times', 'The Times'), ('the atlantic', 'The Atlantic'), ('time magazine', 'TIME'),
+    ('xinhua', 'Xinhua'), ('tass', 'TASS'), ('dpa', 'DPA'), ('efe', 'EFE'),
+    ('ansa', 'ANSA'), ('anadolu', 'Anadolu Agency'), ('le figaro', 'Le Figaro'),
+    ('der spiegel', 'Der Spiegel'), ('the economist', 'The Economist'),
+]
+
+
+def major_outlet(raw):
+    """The canonical name of a large outlet named in the credit, or '' for none.
+
+    Short aliases (AP, AFP, CNN) count only as whole words, so a local name that
+    happens to contain those letters is not read as a wire service.
+    """
+    low = (raw or '').lower()
+    for alias, canon in MAJOR_OUTLETS:
+        if len(alias) <= 4:
+            if re.search(r'(?<![a-z])' + re.escape(alias) + r'(?![a-z])', low):
+                return canon
+        elif alias in low:
+            return canon
+    return ''
+
+
+def needs_attribution(lic):
+    """A licence whose terms require naming the author: CC BY, CC BY-SA."""
+    return bool(re.search(r'CC[\s-]?BY', lic or '', re.I))
+
 # pages that are not articles, so they hold no article fields
 LIST_PAGES = ('index.html', 'audio.html', 'radio.html', 'search.html', 'published.html')
 
@@ -176,9 +221,15 @@ def validate(data, site=SITE):
         if not isinstance(img.get('url'), str) or not norm(img.get('url')):
             errors.append('image: url missing')
         lic = img.get('licence') if isinstance(img.get('licence'), str) else ''
+        credit = img.get('credit') if isinstance(img.get('credit'), str) else ''
         # Credit lines are off by default; only a licence that requires attribution keeps one.
         if re.search(r'CC[\s-]?BY', lic, re.I) and (not isinstance(img.get('credit'), str) or not norm(img.get('credit'))):
             errors.append('image: licence %r requires attribution in credit' % lic)
+        # A local paper or a local site is dropped from the page: no name, no link.
+        # The build warns rather than failing, so a busy hour never stops on a credit.
+        if norm(credit) and not major_outlet(credit) and not needs_attribution(lic):
+            warnings.append('image: credit %r is not a large outlet, so the page carries no '
+                            'attribution at all; drop it from the file' % credit.strip())
         if isinstance(img.get('url'), str) and not re.match(r'^https?://', img['url']):
             errors.append('image: url is not http(s)')
         if img.get('crop') is not None and img.get('crop') not in ('top', 'center', 'bottom'):

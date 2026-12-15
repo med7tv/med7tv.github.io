@@ -8,10 +8,14 @@ Checks, all against the files in this directory:
   shape     every article has a summary box, at least two key points, and a description
   images    no photograph appears on two articles: one file, one story. Fatal for the page
             under test, reported for older pages until their pictures are replaced
+  credit    the attribution rides on the picture, never under it, and only for a large
+            outlet; a local paper or a local site is never named. Pages in
+            .build/legacy_credit.json predate the rule and are left alone
 Run it before uploading anything: python3 .build/check_content.py [--page NEWFILE]
 Contamination is always fatal. Shape problems (missing summary box, fewer than two key
 points) are fatal for the page named with --page and reported as warnings for older pages.
 """
+import json
 import re, sys, os, glob
 from collections import defaultdict
 
@@ -387,6 +391,43 @@ def check_alts(problems):
             problems.append(f'alt: {f}: picture with no alt text: {tag[:70]}')
 
 
+def check_credit(problems):
+    """The attribution rides on the picture; no caption under it, and no local outlet.
+
+    Drissi's rule (15 Dec 2026): no credit line under any picture, and none above it.
+    A large outlet may be named in the overlay on the image; a local paper or a local
+    site never appears. Pages built before the rule keep their old captions and are
+    listed in .build/legacy_credit.json; anything newer is held to the rule.
+    """
+    legacy = set()
+    if os.path.exists('.build/legacy_credit.json'):
+        legacy = set(json.load(open('.build/legacy_credit.json', encoding='utf8')))
+    local = ['hespress', 'هسبريس', 'le360', 'barlamane', 'medias24', 'telquel', 'assabah',
+             'الصباح', 'akhbar', 'أخبار', 'lematin', 'المساء', 'almssae', 'snrt', 'menara',
+             'yabiladi', 'bladi', 'alyaoum24', 'اليوم 24', 'h24info', 'tanjadid', 'chouftv',
+             'العمق', 'المغربية', 'map', 'ماب', 'observateur', 'lavieeco', 'hibapress',
+             'sport7', 'elbotola', 'المنتخب', 'الأحداث', 'ahdath', 'فبراير', 'febrayer',
+             'moroccoworldnews', '2m.ma', 'medias', 'لوسيت', 'الصحراء المغربية', 'بيان اليوم']
+    for f in sorted(glob.glob('*.html')):
+        s = open(f, encoding='utf8').read()
+        if f not in legacy and '<figure class="fig">' in s and '<figcaption>' in s:
+            problems.append(f'credit: {f}: a caption under the picture; the attribution rides on '
+                            f'the image now, and only for a large outlet')
+        for m in re.finditer(r'<b class="cred"[^>]*>(.*?)</b>', s, re.S):
+            t = txt(m.group(1))
+            if not t.startswith('تصوير: '):
+                problems.append(f'credit: {f}: overlay on the picture does not read «تصوير: …»: {t[:50]}')
+            low = t.lower()
+            for name in local:
+                if len(name) <= 5 and name.isascii():
+                    hit = re.search(r'(?<![a-z])' + re.escape(name) + r'(?![a-z])', low)
+                else:
+                    hit = name in low
+                if hit:
+                    problems.append(f'credit: {f}: names a local outlet on the picture: {name}')
+                    break
+
+
 def main():
     page = None
     if '--page' in sys.argv:
@@ -401,6 +442,7 @@ def main():
     check_rows_registry(problems)
     check_logo_label(problems)
     check_credit_doubling(problems)
+    check_credit(problems)
     check_byline(problems, warnings)
     check_home(problems)
     check_picks(problems)

@@ -67,7 +67,16 @@ runs; anything not committed here is temporary.
 
 ## The photograph block
 
-Above the image, the credit and nothing else: «تصوير: <photographer>، <source>، رخصة <licence>».
+No credit line under a picture, and none above it. The attribution rides on the picture
+itself, in a small overlay at the corner opposite the section badge, and only two things earn
+one: a photograph from a large outlet (Reuters, AP, AFP, Al Jazeera, CNN, the BBC, Getty and
+the like, listed in `article_schema.MAJOR_OUTLETS`) and a licence that requires attribution
+(CC BY, CC BY-SA). Local papers and local sites get no mention at all, so `credit_line()`
+drops them: the data file may still carry the name, and the build prints a warning when it
+does. The overlay reads «تصوير: Reuters» or «تصوير: <photographer>، رخصة CC BY-SA 4.0» and is
+emitted by `figure_html()`, never typed by hand. `check_content.py` fails any page that puts a
+credit back under the picture (`.build/legacy_credit.json` lists the pages that predate the
+rule), and any overlay that names a local outlet.
 The alt attribute carries the description of the picture and is never repeated as visible text.
 Anything a reader needs explaining (that the photograph shows the species and not the animal in
 the story, for instance) goes under the image in a fignote paragraph, not into the credit line.
