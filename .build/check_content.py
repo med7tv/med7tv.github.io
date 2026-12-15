@@ -11,6 +11,7 @@ Checks, all against the files in this directory:
   credit    the attribution rides on the picture, never under it, and only for a large
             outlet; a local paper or a local site is never named. Pages in
             .build/legacy_credit.json predate the rule and are left alone
+  picture   no picture slot is empty: every .ph block on every page holds a photograph
   review    every item dated 14 Dec 2026 or later records who looked at its picture and
             when: "imagereview": "clean · <who> · <YYYY-MM-DD>". Older items predate the
             rule and are not backfilled
@@ -399,6 +400,21 @@ def check_alts(problems):
             problems.append(f'alt: {f}: picture with no alt text: {tag[:70]}')
 
 
+def check_picture_slots(problems):
+    """No article without a picture: every picture slot on every page holds one.
+
+    Drissi's rule (15 Dec 2026): an article is never published without a picture, and a card
+    without one is the same hole seen from another page. A `.ph` block with no <img> renders
+    as an empty box, which is how three cards for one story stayed blank for days.
+    """
+    for f in sorted(glob.glob('*.html')):
+        s = open(f, encoding='utf8').read()
+        for m in re.finditer(r'<div class="ph[^"]*"[^>]*>(.*?)</div>', s, re.S):
+            img = re.search(r'<img[^>]*src="([^"]*)"', m.group(1))
+            if not img or not img.group(1).strip() or img.group(1).startswith('data:'):
+                problems.append(f'picture: {f}: a picture slot holds no picture')
+
+
 def check_imagereview(problems):
     """Every item published since the rule carries who looked at its picture, and when.
 
@@ -476,6 +492,7 @@ def main():
     check_credit_doubling(problems)
     check_credit(problems)
     check_imagereview(problems)
+    check_picture_slots(problems)
     check_byline(problems, warnings)
     check_home(problems)
     check_picks(problems)
