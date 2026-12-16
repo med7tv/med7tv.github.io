@@ -31,9 +31,24 @@ def status(path):
     url = BASE + path + '?a=' + hashlib.md5(path.encode()).hexdigest()[:6]
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
-            return path, r.status, len(r.read(2048))
+            # the whole size, from the header: a truncated part still answers 200, so the
+            # status is not the check, the length is (audit, 16 Dec)
+            n = r.headers.get('Content-Length')
+            if n is None:
+                n = len(r.read())
+            else:
+                r.read(2048)
+            return path, r.status, int(n)
     except Exception as e:
         return path, getattr(e, 'code', 0), 0
+
+
+TRUNC = 180000  # the uploader's silent truncation lands at exactly this many bytes
+
+
+def truncated_part(size):
+    """True when an audio part is the truncation size, whatever its HTTP status says."""
+    return int(size or 0) == TRUNC
 
 
 def main():
@@ -69,9 +84,10 @@ def main():
     need = sorted(set(need))
     with ThreadPoolExecutor(12) as ex:
         ares = list(ex.map(status, need))
-    abad = [r for r in ares if r[1] != 200 or r[2] < 100]
+    abad = [r for r in ares if r[1] != 200 or r[2] < 100 or truncated_part(r[2])]
     for path, code, size in abad:
-        problems.append('audio %s: %s, %d bytes' % (path, code or 'no answer', size))
+        why = 'TRUNCATED at the uploader limit' if truncated_part(size) else (code or 'no answer')
+        problems.append('audio %s: %s, %d bytes' % (path, why, size))
     print('audio: %d parts, %d serving data, %d bad | clips %d, manifest %d'
           % (len(need), len(need) - len(abad), len(abad), len(clips), len(parts)))
 

@@ -157,6 +157,10 @@ def build_page(d, date_ar, next_row, rel_rows):
         s = s2
 
     rep(r'<title>.*?</title>', lambda m: '<title>%s | موجة 7</title>' % title, 'title')
+    # the sticky bar: the template is another article, so its bar carried that article's
+    # headline on every new page. The bar shows THIS page's headline (audit, 16 Dec).
+    rep(r'(<div class="stick" id="stick"><div class="wrap"><span>).*?(</span>)',
+        lambda m: m.group(1) + title + m.group(2), 'sticky bar')
     for pat, val, what in (
             (r'<meta name="description" content="[^"]*">',
              '<meta name="description" content="%s">' % dek, 'description'),
