@@ -275,7 +275,11 @@ def add_section_row(d):
     sec['groups'][0] += 1
     reg['rows']['%s|%s' % (sec_page, page)] = {
         'u': page, 'dek': d['dek'].strip(),
-        'img': '<img src="%s" alt="%s" loading="lazy">' % (thumb(d['image']['url'], 400, 207, d['image'].get('crop') or 'top'), d['alt'].strip()),
+        # Drissi's rule for the King's picture (16 Dec): shown whole, never cropped, so a
+        # card of a "fit": "full" story asks the browser to contain it instead of covering.
+        'img': '<img src="%s" alt="%s" loading="lazy"%s>' % (
+            thumb(d['image']['url'], 400, 207, d['image'].get('crop') or 'top'), d['alt'].strip(),
+            ' style="object-fit:contain"' if d.get('fit') == 'full' else ''),
         'chip': d['section'], 'k': d['section'], 'cls': sec_cls + ' th'}
     json.dump(reg, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 

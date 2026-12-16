@@ -73,7 +73,10 @@ def articles():
                   'title': re.sub(r'<[^>]+>', '', t.group(1)).strip() if t else u,
                   'chip': c.group(1).strip() if c else '',
                   'dek': dk.group(1).strip() if dk else '',
-                  'img': og.group(1).strip() if og else ''}
+                  'img': og.group(1).strip() if og else '',
+                  # a story whose figure is shown whole (fit: full) must not be cover-cropped
+                  # anywhere else either: the hero and the cards carry the same rule.
+                  'whole': 'object-fit:contain' in s}
     return out
 
 
@@ -242,7 +245,8 @@ def main():
             u = all_order[i]
             a = arts[u]
             img = a['img'] or old['img']
-            layers.append({'on': i == 0, 'img': img, 'u': u, 'title': a['title']})
+            layers.append({'on': i == 0, 'img': img, 'u': u, 'title': a['title'],
+                           'whole': a.get('whole', False)})
         if layers != home['hero']['layers']:
             changes.append('hero: lead now %s (%s)' % (layers[0]['u'], arts[layers[0]['u']]['date']))
             home['hero']['layers'] = layers

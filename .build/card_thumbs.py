@@ -17,6 +17,9 @@ from PIL import Image
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 HOST = 'https://mawja7.com/'
 SIZES = {'t': (400, 207), 'b': (800, 415)}
+# never cropped: a story whose data file sets "fit": "full" (the King's official photo,
+# an infographic) keeps its whole frame everywhere, so it gets no card variant at all.
+WHOLE = {'king-official-portrait-2026.jpg'}
 
 made = 0
 switched = 0
@@ -28,6 +31,8 @@ def variant(url, kind):
         return url
     rel = url[len(HOST):].split('?')[0]
     if not rel.lower().endswith('.jpg') or rel.endswith('t.jpg') or rel.endswith('b.jpg'):
+        return url
+    if rel in WHOLE:
         return url
     return HOST + re.sub(r'\.jpg$', kind + '.jpg', rel)
 

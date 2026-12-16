@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-king-seoul-private-visit-2026.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/king-official-portrait-2026.jpg\" alt=\"الصورة الرسمية لصاحب الجلالة الملك محمد السادس جالسا على كرسي أمام علم المغرب\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "الملك محمد السادس يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-pensions-bills-finance-committee-approval.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -117,18 +129,6 @@
      "title": "الملك يهنئ آيزنكوت ويدعو إلى وقف الإجراءات التي تغير تركيبة القدس الشرقية",
      "date": "12 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-bayt-mal-al-quds-oic-coordination.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/images/ccaaaabd2et.jpg\" alt=\"وكالة بيت مال القدس تدعو إلى تنسيق برامج التعاون الإسلامي الموجهة لدعم القدس\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "وكالة بيت مال القدس تدعو إلى تنسيق برامج التعاون الإسلامي الموجهة لدعم القدس",
-     "date": "11 دجنبر 2026",
-     "dek": ""
     }
    ]
   },
@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-customs-parcels-circular.html",
+     "u": "eco-oncf-51-million-passengers-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/boraq-tanger-ville-2026t.jpg\" alt=\"قطار البراق التابع للمكتب الوطني للسكك الحديدية واقفا على رصيف محطة طنجة المدينة عند المغرب تحت سماء صافية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-customs-parcels-circular.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/customs-parcels-2026t.jpg\" alt=\"شخص يحمل بين يديه كومة من علب كرتونية مغلفة وكيسا ورقيا، بخلفية داكنة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الجمارك تعيد ترتيب قواعد مرور الطرود: تصريح مفصل لمشتريات الإنترنت وإعفاء الهدايا حتى 1250 درهما",
      "date": "15 دجنبر 2026",
-     "dek": ""
+     "dek": "دورية جديدة لإدارة الجمارك والضرائب غير المباشرة تقسم الواردات إلى أربعة أصناف وتقلص آجال المعالجة، مع قواعد جديدة لإرجاع الشحنات والتخلي عنها."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "توقيع بمقر وزارة الاقتصاد والمالية بين الوزير فوزي لقجع وعضوة مجلس إدارة بنك التنمية الألماني، يشمل أربعة مجالات ذات أولوية وطنية."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-marrakech-public-transport-court-of-accounts.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/images/591a1ad6d2t.jpg\" alt=\"ساحة جامع الفنا بمراكش ليلا، بأكشاك الطعام والمارة والمارة والدراجات النارية المتوقفة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش",
      "date": "14 دجنبر 2026",
-     "dek": "المجلس الأعلى للحسابات، في تقريره السنوي 2025-2026، يسجل ارتفاع حظيرة المركبات بالعمالة من 234 ألف وحدة سنة 2019 إلى 323 ألفا سنة 2024، وبقاء تصميم التهيئة العمرانية لسنة 1995."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025",
-     "date": "14 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-lekjaa-oral-questions-support-pensions.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/images/2b5cf01b03t.jpg\" alt=\"وزير الاقتصاد والمالية فوزي لقجع يتحدث أمام منصة في قاعة برلمانية بمقاعد حمراء، وأمامه ميكروفون\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "لقجع: 19.4 مليار درهم لدعم غاز البوتان والسكر والدقيق ورفع الحد الأدنى للمعاشات إلى 1700 درهم",
      "date": "14 دجنبر 2026",
      "dek": ""
     }
@@ -459,7 +459,7 @@
      "u": "health-health-groups-meeting-mobilisation.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026b.jpg\" alt=\"واجهة المركز الاستشفائي مولاي يوسف بالرباط عند المغرب، مبنى أبيض بواجهة زخرفية وعلم المغرب فوق السطح\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg\" alt=\"واجهة المركز الاستشفائي مولاي يوسف بالرباط عند المغرب، مبنى أبيض بواجهة زخرفية وعلم المغرب فوق السطح\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
@@ -537,6 +537,16 @@
  ],
  "tline": [
   {
+   "u": "pol-king-seoul-private-visit-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "الملك محمد السادس يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية"
+  },
+  {
+   "u": "eco-oncf-51-million-passengers-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا"
+  },
+  {
    "u": "health-health-groups-meeting-mobilisation.html",
    "date": "16 دجنبر 2026",
    "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد"
@@ -545,41 +555,45 @@
    "u": "culture-tanger-festival-22-figures.html",
    "date": "16 دجنبر 2026",
    "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام"
-  },
-  {
-   "u": "tech-dgssi-ai-secure-use-guide.html",
-   "date": "16 دجنبر 2026",
-   "title": "المديرية العامة لأمن الأنظمة المعلوماتية تنشر دليلا للاستخدام الآمن للذكاء الاصطناعي"
-  },
-  {
-   "u": "pol-pensions-bills-finance-committee-approval.html",
-   "date": "16 دجنبر 2026",
-   "title": "لجنة المالية بمجلس المستشارين تصادق بالإجماع على ثلاثة مشاريع قوانين لرفع المعاشات"
   }
  ],
  "ticker": [
   {
+   "u": "pol-king-seoul-private-visit-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "الملك محمد السادس يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية"
+  },
+  {
+   "u": "eco-oncf-51-million-passengers-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا"
+  },
+  {
    "u": "health-health-groups-meeting-mobilisation.html",
    "date": "16 دجنبر 2026",
    "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد"
-  },
-  {
-   "u": "culture-tanger-festival-22-figures.html",
-   "date": "16 دجنبر 2026",
-   "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام"
-  },
-  {
-   "u": "tech-dgssi-ai-secure-use-guide.html",
-   "date": "16 دجنبر 2026",
-   "title": "المديرية العامة لأمن الأنظمة المعلوماتية تنشر دليلا للاستخدام الآمن للذكاء الاصطناعي"
   }
  ],
  "stories": [
   {
+   "cls": "c-politics",
+   "u": "pol-king-seoul-private-visit-2026.html",
+   "au": "223",
+   "img": "https://mawja7.com/king-official-portrait-2026.jpg",
+   "title": "جلالة الملك يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-oncf-51-million-passengers-2026.html",
+   "au": "222",
+   "img": "https://mawja7.com/boraq-tanger-ville-2026t.jpg",
+   "title": "51 مليون مسافر على قطارات المكتب الوطني للسكك الحديدية في أحد عشر شهرا"
+  },
+  {
    "cls": "c-health",
    "u": "health-health-groups-meeting-mobilisation.html",
    "au": "221",
-   "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026.jpg",
+   "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg",
    "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي"
   },
   {
@@ -735,48 +749,38 @@
    "au": "199",
    "img": "https://mawja7.com/images/53ce225ba8t.jpg",
    "title": "النواب يطلقون صفقة كراء سيارات بنحو ثلاثة ملايين درهم"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-regragui-rennes-december.html",
-   "au": "198",
-   "img": "https://mawja7.com/images/ff0bfeadf3t.jpg",
-   "title": "الركراكي مدربا جديدا لستاد رين"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-tanger-med-car-smuggling-verdict.html",
-   "au": "197",
-   "img": "https://mawja7.com/images/535ff5dff5t.jpg",
-   "title": "غرامة بأكثر من 83 مليون درهم في ملف تهريب سيارات بطنجة"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-politics",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/king-official-portrait-2026.jpg",
+    "u": "pol-king-seoul-private-visit-2026.html",
+    "title": "الملك محمد السادس يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية",
+    "whole": true
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/boraq-tanger-ville-2026.jpg",
+    "u": "eco-oncf-51-million-passengers-2026.html",
+    "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا",
+    "whole": false
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026.jpg",
     "u": "health-health-groups-meeting-mobilisation.html",
-    "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد"
+    "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
+    "whole": false
    },
    {
     "on": false,
     "img": "https://mawja7.com/tangier-festival-2026-figures.jpg",
     "u": "culture-tanger-festival-22-figures.html",
-    "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/data-centre-2026.jpg",
-    "u": "tech-dgssi-ai-secure-use-guide.html",
-    "title": "المديرية العامة لأمن الأنظمة المعلوماتية تنشر دليلا للاستخدام الآمن للذكاء الاصطناعي"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/parliament-rabat-2026.jpg",
-    "u": "pol-pensions-bills-finance-committee-approval.html",
-    "title": "لجنة المالية بمجلس المستشارين تصادق بالإجماع على ثلاثة مشاريع قوانين لرفع المعاشات"
+    "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام",
+    "whole": true
    }
   ]
  }

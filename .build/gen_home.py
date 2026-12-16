@@ -94,9 +94,12 @@ def hero_html(hero, tline):
         need = [k for k in ('u', 'title', 'img') if not it.get(k)]
         if need:
             return None, ['hero %s: %s' % (it.get('u'), ','.join(need))]
-        layers.append('<div class="hlayer%s" style="background-image:linear-gradient(#0009,#000c),url(%s)">'
+        # a whole-frame picture (the King's official photo) is never cropped, even here
+        fit = (';background-size:contain;background-repeat:no-repeat;background-color:#0D1727'
+               if it.get('whole') else '')
+        layers.append('<div class="hlayer%s" style="background-image:linear-gradient(#0009,#000c),url(%s)%s">'
                       '<div class="wrap hc"><a href="%s"><h1>%s</h1></a></div></div>'
-                      % (' on' if it.get('on') else '', it['img'], it['u'], it['title']))
+                      % (' on' if it.get('on') else '', it['img'], fit, it['u'], it['title']))
     if not layers:
         return None, ['hero has no layers']
     return ('<section class="%s" id="hero">' % hero['cls']) + ''.join(layers) + \
