@@ -64,9 +64,10 @@
   },
   "economy.html": {
    "groups": [
-    59
+    60
    ],
    "order": [
+    "eco-bkam-inflation-targeting-delay-2028.html",
     "eco-mauritania-livestock-export-morocco-2026.html",
     "eco-morocco-kuwait-nine-agreements-2026.html",
     "eco-oncf-51-million-passengers-2026.html",
@@ -2616,6 +2617,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "economy.html|eco-bkam-inflation-targeting-delay-2028.html": {
+   "u": "eco-bkam-inflation-targeting-delay-2028.html",
+   "dek": "والي البنك عبد اللطيف الجواهري قال إن الورش جاهز بما في ذلك إعداد كتاب أبيض، لكن التفعيل أُجل سنة إضافية لإشراك الحكومة الجديدة وتعقد الظرفية الدولية، مع الإبقاء على نظام الصرف الحالي.",
+   "img": "<img src=\"https://mawja7.com/bkam-rabat-2026.jpg\" alt=\"واجهة مبنى بنك المغرب بالرباط بزخارف ونقوش كتابية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
