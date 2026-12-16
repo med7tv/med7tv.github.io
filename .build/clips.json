@@ -1512,20 +1512,20 @@
   "hidden": false
  },
  {
-  "n": 175,
-  "u": "eco-uk-goods-exports-morocco-october.html",
-  "t": "صادرات بريطانيا إلى المغرب تقفز إلى 220 مليون جنيه",
-  "d": "13 دجنبر 2026",
-  "img": "https://mawja7.com/uk-trade-port-2026t.jpg",
-  "imgstyle": "",
-  "hidden": false
- },
- {
   "n": 174,
   "u": "cul-tamazight-legal-thesis-fes.html",
   "t": "دكتوراه كاملة بالأمازيغية وحرف تيفيناغ بجامعة فاس",
   "d": "13 دجنبر 2026",
   "img": "https://mawja7.com/thesis-tamazight-fes-2026t.jpg",
+  "imgstyle": "",
+  "hidden": false
+ },
+ {
+  "n": 175,
+  "u": "eco-uk-goods-exports-morocco-october.html",
+  "t": "صادرات بريطانيا إلى المغرب تقفز إلى 220 مليون جنيه",
+  "d": "13 دجنبر 2026",
+  "img": "https://mawja7.com/uk-trade-port-2026t.jpg",
   "imgstyle": "",
   "hidden": false
  },
@@ -2012,6 +2012,24 @@
   "t": "سؤال برلماني عن رفض تسجيل أطفال التوحد بالمدارس",
   "d": "16 دجنبر 2026",
   "img": "https://mawja7.com/parliament-rabat-2026t.jpg",
+  "imgstyle": "",
+  "hidden": false
+ },
+ {
+  "n": 231,
+  "u": "world-bitcoin-2026-halves-crypto-losses.html",
+  "t": "بيتكوين تنهي 2026 بنحو نصف قيمتها",
+  "d": "16 دجنبر 2026",
+  "img": "https://mawja7.com/bitcoin-coin-2026t.jpg",
+  "imgstyle": "",
+  "hidden": false
+ },
+ {
+  "n": 232,
+  "u": "health-health-groups-meeting-mobilisation.html",
+  "t": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي",
+  "d": "16 دجنبر 2026",
+  "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg",
   "imgstyle": "",
   "hidden": false
  }

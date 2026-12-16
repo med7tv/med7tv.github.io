@@ -324,6 +324,18 @@
    "items": [
     {
      "type": "big",
+     "u": "world-bitcoin-2026-halves-crypto-losses.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://mawja7.com/bitcoin-coin-2026t.jpg\" alt=\"قطعة نقدية معدنية تحمل شعار بيتكوين موضوعة على سطح خشبي\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-gansu-earthquake-39-dead.html",
      "wrap": false,
      "cls": "c-world ",
@@ -367,18 +379,6 @@
      "label": "حول العالم",
      "k": "حول العالم",
      "title": "البابا ليو الرابع عشر يعين سبعة كرادلة جدد في 22 فبراير",
-     "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-iran-gas-largest-trade-center.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/images/51383fa66et.jpg\" alt=\"فنيو شركة الغاز يفحصون عدادا خارج مبنى في طهران، ضمن إجراءات ضبط الاستهلاك\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "إيران تقطع الغاز عن أكبر مركز تجاري في البلاد مع تفاقم أزمة الطاقة",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -456,27 +456,27 @@
    "items": [
     {
      "type": "big",
-     "u": "health-leishmaniasis-errachidia-written-question.html",
+     "u": "health-health-groups-meeting-mobilisation.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/errachidia-oasis-2026t.jpg\" alt=\"سهل ترابي أحمر تعبره بساتين كثيفة في محيط الرشيدية، وتلة منخفضة على الأفق، تحت سماء ضبابية شاحبة في الصباح\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية",
-     "date": "16 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "row",
-     "u": "health-health-groups-meeting-mobilisation.html",
-     "wrap": true,
-     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg\" alt=\"واجهة المركز الاستشفائي مولاي يوسف بالرباط عند المغرب، مبنى أبيض بواجهة زخرفية وعلم المغرب فوق السطح\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
      "date": "16 دجنبر 2026",
-     "dek": "وزير الصحة يونس بجيجو ترأس الاجتماع السادس لمؤتمر المجموعات الصحية الترابية ووكالات الصحة، وحضره المديرون الستة المعينون حديثا إلى جانب المديرين الجهويين والمفتش العام."
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-leishmaniasis-errachidia-written-question.html",
+     "wrap": true,
+     "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/errachidia-oasis-2026t.jpg\" alt=\"سهل ترابي أحمر تعبره بساتين كثيفة في محيط الرشيدية، وتلة منخفضة على الأفق، تحت سماء ضبابية شاحبة في الصباح\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية",
+     "date": "16 دجنبر 2026",
+     "dek": "النائب محمد كراوي يسأل عن التدابير الاستعجالية والإحصائيات المحدثة والأدوية والأطر الطبية بالمناطق المتضررة، والوزارة لم تجب بعد."
     },
     {
      "type": "card",
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "world-bitcoin-2026-halves-crypto-losses.html",
+   "date": "16 دجنبر 2026",
+   "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار"
+  },
+  {
    "u": "society-autism-children-school-registration-question-2026.html",
    "date": "16 دجنبر 2026",
    "title": "سؤال كتابي إلى وزير التربية عن رفض تسجيل أطفال التوحد بالمؤسسات التعليمية"
@@ -550,15 +555,15 @@
    "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
    "date": "16 دجنبر 2026",
    "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة"
-  },
-  {
-   "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل"
   }
  ],
  "ticker": [
   {
+   "u": "world-bitcoin-2026-halves-crypto-losses.html",
+   "date": "16 دجنبر 2026",
+   "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار"
+  },
+  {
    "u": "society-autism-children-school-registration-question-2026.html",
    "date": "16 دجنبر 2026",
    "title": "سؤال كتابي إلى وزير التربية عن رفض تسجيل أطفال التوحد بالمؤسسات التعليمية"
@@ -567,14 +572,16 @@
    "u": "eco-mauritania-livestock-export-morocco-2026.html",
    "date": "16 دجنبر 2026",
    "title": "مربو المواشي بموريتانيا يعلنون استعدادهم للتصدير إلى المغرب في حال اتفاق حكومي"
-  },
-  {
-   "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة"
   }
  ],
  "stories": [
+  {
+   "cls": "c-world",
+   "u": "world-bitcoin-2026-halves-crypto-losses.html",
+   "au": "231",
+   "img": "https://mawja7.com/bitcoin-coin-2026t.jpg",
+   "title": "بيتكوين تنهي 2026 بنحو نصف قيمتها"
+  },
   {
    "cls": "c-society",
    "u": "society-autism-children-school-registration-question-2026.html",
@@ -637,6 +644,13 @@
    "au": "222",
    "img": "https://mawja7.com/boraq-tanger-ville-2026t.jpg",
    "title": "51 مليون مسافر على قطارات المكتب الوطني للسكك الحديدية في أحد عشر شهرا"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-health-groups-meeting-mobilisation.html",
+   "au": "221",
+   "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg",
+   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي"
   },
   {
    "cls": "c-culture",
@@ -735,27 +749,23 @@
    "au": "207",
    "img": "https://mawja7.com/images/2b5cf01b03t.jpg",
    "title": "19.4 مليار درهم للدعم و1700 درهم حد أدنى للمعاشات"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
-   "au": "206",
-   "img": "https://mawja7.com/images/db813da2cb.jpg",
-   "title": "توقعات بمحصول قمح يغطي ثلاثة أرباع الاستهلاك"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
-   "au": "205",
-   "img": "https://mawja7.com/images/42371e20ect.jpg",
-   "title": "عطل مايكروسوفت يلغي 287 رحلة لإنديغو في الهند"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-world",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/bitcoin-coin-2026.jpg",
+    "u": "world-bitcoin-2026-halves-crypto-losses.html",
+    "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار",
+    "whole": false,
+    "ar": "",
+    "k": "حول العالم",
+    "d": "16 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/parliament-rabat-2026.jpg",
     "u": "society-autism-children-school-registration-question-2026.html",
     "title": "سؤال كتابي إلى وزير التربية عن رفض تسجيل أطفال التوحد بالمؤسسات التعليمية",
@@ -782,16 +792,6 @@
     "whole": false,
     "ar": "",
     "k": "ثقافة وفن",
-    "d": "16 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/school-taounate-2026.jpg",
-    "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
-    "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "16 دجنبر 2026"
    }
   ]
