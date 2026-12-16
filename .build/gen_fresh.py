@@ -88,10 +88,22 @@ def newest_first(order, arts, cl):
                                         -cl.get(u, {}).get('n', 0), pos[u]))
 
 
+def card_thumb(url, kind='t'):
+    """A card asks for the 400px variant that sits beside the full file (image pass 2)."""
+    host = 'https://mawja7.com/'
+    if not url.startswith(host):
+        return url
+    rel = url[len(host):].split('?')[0]
+    if not rel.lower().endswith('.jpg'):
+        return url
+    cand = host + re.sub(r'\.jpg$', kind + '.jpg', rel)
+    return cand if os.path.exists(SITE + cand[len(host):]) else url
+
+
 def card_img(u, a):
     """A story's card image, carrying the story's own alt text."""
     return '<img src="%s" alt="%s" loading="lazy">' % (
-        a['img'], html.escape(alts.alt_for(u) or a['title'], quote=True))
+        card_thumb(a['img']), html.escape(alts.alt_for(u) or a['title'], quote=True))
 
 
 def item(cls, u, arts, row, kind):
