@@ -39,9 +39,10 @@
   },
   "politics.html": {
    "groups": [
-    15
+    16
    ],
    "order": [
+    "pol-king-seoul-private-visit-2026.html",
     "pol-pensions-bills-finance-committee-approval.html",
     "pol-french-greens-melenchon-2027.html",
     "pol-omdh-youth-parliament-2026.html",
@@ -63,9 +64,10 @@
   },
   "economy.html": {
    "groups": [
-    56
+    57
    ],
    "order": [
+    "eco-oncf-51-million-passengers-2026.html",
     "eco-customs-parcels-circular.html",
     "eco-morocco-germany-kfw-501-million.html",
     "eco-marrakech-public-transport-court-of-accounts.html",
@@ -2526,6 +2528,22 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "economy.html|eco-oncf-51-million-passengers-2026.html": {
+   "u": "eco-oncf-51-million-passengers-2026.html",
+   "dek": "رقم معاملات نشاط نقل المسافرين بلغ 2,7 مليار درهم حتى نهاية نونبر، والمكتب يتوقع 56,3 مليون مسافر عند متم السنة، مع تقدم أشغال الخط فائق السرعة بين القنيطرة ومراكش إلى 50 في المائة.",
+   "img": "<img src=\"https://mawja7.com/boraq-tanger-ville-2026t.jpg\" alt=\"قطار البراق التابع للمكتب الوطني للسكك الحديدية واقفا على رصيف محطة طنجة المدينة عند المغرب تحت سماء صافية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "politics.html|pol-king-seoul-private-visit-2026.html": {
+   "u": "pol-king-seoul-private-visit-2026.html",
+   "dek": "جلالة الملك غادر مطار الرباط–سلا مساء الثلاثاء على متن الطائرة الملكية متوجها إلى العاصمة الكورية الجنوبية، في زيارة تحمل أبعادا دبلوماسية واقتصادية بين الرباط وسيول.",
+   "img": "<img src=\"https://mawja7.com/king-official-portrait-2026.jpg\" alt=\"الصورة الرسمية لصاحب الجلالة الملك محمد السادس جالسا على كرسي أمام علم المغرب\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }
