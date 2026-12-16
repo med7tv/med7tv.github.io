@@ -350,9 +350,11 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
     # on a photo whose watermark sits at the edge that is cropping the mark.
     ph_style = img_style = ''
     if d.get('fit') == 'full':
-        img_style = ' style="object-fit:contain"'
-        if d.get('aspect'):
-            ph_style = ' style="aspect-ratio:%s;min-height:0"' % d['aspect']
+        # A whole-frame picture sits in the flow instead of being stretched over a fixed
+        # panel: the panel then takes exactly the picture's height, so nothing is cropped
+        # and no letterbox band is painted under it (story 223, the King's portrait).
+        img_style = ' style="position:static;width:100%;height:auto;display:block"'
+        ph_style = ' style="min-height:0;padding:0;display:block"'
     # maxw: a photograph smaller than the column is shown at its own width, centred,
     # never blown up to fill the panel: "maxw": 570 in the data file.
     if d.get('maxw'):

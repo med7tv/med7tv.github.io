@@ -95,14 +95,22 @@ def hero_html(hero, tline):
         if need:
             return None, ['hero %s: %s' % (it.get('u'), ','.join(need))]
         # a whole-frame picture (the King's official photo) is never cropped, even here
-        fit = (';background-size:contain;background-repeat:no-repeat;background-color:#0D1727'
-               if it.get('whole') else '')
-        layers.append('<div class="hlayer%s" style="background-image:linear-gradient(#0009,#000c),url(%s)%s">'
+        if it.get('whole'):
+            ar = it.get('ar') or '3/4'
+            layers.append('<div class="hlayer%s" style="position:relative;inset:auto;width:100%%;'
+                          'aspect-ratio:%s;height:auto;background-color:#0D1727;'
+                          'background-image:linear-gradient(#0000 38%%,#000e 92%%),url(%s);'
+                          'background-size:contain;background-repeat:no-repeat;background-position:center">'
+                          '<div class="wrap hc"><a href="%s"><h1 style="text-shadow:0 1px 12px #000c">%s</h1></a></div></div>'
+                          % (' on' if it.get('on') else '', ar, it['img'], it['u'], it['title']))
+            continue
+        layers.append('<div class="hlayer%s" style="background-image:linear-gradient(#0009,#000c),url(%s)">'
                       '<div class="wrap hc"><a href="%s"><h1>%s</h1></a></div></div>'
-                      % (' on' if it.get('on') else '', it['img'], fit, it['u'], it['title']))
+                      % (' on' if it.get('on') else '', it['img'], it['u'], it['title']))
     if not layers:
         return None, ['hero has no layers']
-    return ('<section class="%s" id="hero">' % hero['cls']) + ''.join(layers) + \
+    hero_style = ' style="min-height:0"' if hero['layers'] and hero['layers'][0].get('whole') else ''
+    return ('<section class="%s" id="hero"%s>' % (hero['cls'], hero_style)) + ''.join(layers) + \
            '<div class="wrap hc htline"><div class="tline">' + tline + '</div></div></section>', []
 
 

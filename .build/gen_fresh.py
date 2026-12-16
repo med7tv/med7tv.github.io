@@ -53,6 +53,19 @@ def wr(f, s):
     open(SITE + f, 'w', encoding='utf8').write(s)
 
 
+
+def whole_aspect(u):
+    """The aspect ratio a whole-frame picture wants, from its own data file."""
+    p = SITE + '.build/articles/' + u.replace('.html', '.json')
+    if not os.path.exists(p):
+        return ''
+    try:
+        d = json.load(open(p, encoding='utf8'))
+    except ValueError:
+        return ''
+    return d.get('aspect', '') if d.get('fit') == 'full' else ''
+
+
 def articles():
     """Every published article, read from its own page."""
     out = {}
@@ -76,7 +89,9 @@ def articles():
                   'img': og.group(1).strip() if og else '',
                   # a story whose figure is shown whole (fit: full) must not be cover-cropped
                   # anywhere else either: the hero and the cards carry the same rule.
-                  'whole': 'object-fit:contain' in s}
+                  'whole': ('object-fit:contain' in s
+                            or 'position:static;width:100%;height:auto' in s),
+                  'ar': whole_aspect(u)}
     return out
 
 
@@ -246,7 +261,7 @@ def main():
             a = arts[u]
             img = a['img'] or old['img']
             layers.append({'on': i == 0, 'img': img, 'u': u, 'title': a['title'],
-                           'whole': a.get('whole', False)})
+                           'whole': a.get('whole', False), 'ar': a.get('ar', '')})
         if layers != home['hero']['layers']:
             changes.append('hero: lead now %s (%s)' % (layers[0]['u'], arts[layers[0]['u']]['date']))
             home['hero']['layers'] = layers
