@@ -390,15 +390,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-tinghir-taxi-insult-prosecution.html",
+     "u": "society-ouahbi-family-code-children-internet-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/ouahbi-tv-still-2026.jpg\" alt=\"وزير العدل عبد اللطيف وهبي متحدثا أمام مذياعين في برنامج تلفزي\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-tinghir-taxi-insult-prosecution.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/tinghir-oasis-2026t.jpg\" alt=\"مدينة تنغير من الأعلى: بيوت بلون ترابي وسط واحة كثيفة من النخيل، وخلفها سلسلة جبال جرداء تحت سماء زرقاء تمتد عليها سحابة رقيقة\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة",
      "date": "16 دجنبر 2026",
-     "dek": ""
+     "dek": "شريط فيديو تداوله مستعملو منصات التواصل يوثق احتجاج سيدة رفقة ابنها على تعرضها للإهانة داخل سيارة أجرة، والمصالح المختصة تستمع إليها في محضر رسمي وتواصل التحريات لتحديد هوية باقي المعنيين."
     },
     {
      "type": "row",
@@ -413,16 +425,16 @@
      "dek": "مديرية الأرصاد تتوقع أمطارا وزخات معتدلة بطنجة واللكوس والريف والسايس والسهول الأطلسية، وثلوجا بقمم الأطلس ورياحا قوية أحيانا، مع تركيز التأثيرات يومي الخميس والجمعة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-higher-education-strike-december-15-16.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/images/1c9f27b828t.jpg\" alt=\"مبنى رئاسة جامعة محمد الخامس بالرباط بوجهة زجاجية، وعلم المغرب أمامه\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر",
      "date": "15 دجنبر 2026",
-     "dek": "إضراب لمدة 48 ساعة يشمل مؤسسات التعليم العالي والأحياء الجامعية، مع وقفة احتجاجية واعتصام مفتوح بالرباط، على خلفية تعثر الحوار القطاعي."
+     "dek": ""
     },
     {
      "type": "card",
@@ -433,18 +445,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "حريق يلتهم مطاعم بقرية لمريس في إقليم بركان",
-     "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "society-tinhir-cooperatives-ile-saint-denis.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/tinghir-cooperatives-paris-2026t.jpg\" alt=\"رواق تعاونية للمنتوجات المجالية داخل المعرض المقام بضواحي باريس\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "society-ouahbi-family-code-children-internet-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت"
+  },
+  {
    "u": "pol-king-seoul-private-visit-2026.html",
    "date": "16 دجنبر 2026",
    "title": "الملك محمد السادس يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية"
@@ -550,15 +555,15 @@
    "u": "health-health-groups-meeting-mobilisation.html",
    "date": "16 دجنبر 2026",
    "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد"
-  },
-  {
-   "u": "culture-tanger-festival-22-figures.html",
-   "date": "16 دجنبر 2026",
-   "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام"
   }
  ],
  "ticker": [
   {
+   "u": "society-ouahbi-family-code-children-internet-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت"
+  },
+  {
    "u": "pol-king-seoul-private-visit-2026.html",
    "date": "16 دجنبر 2026",
    "title": "الملك محمد السادس يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية"
@@ -567,14 +572,16 @@
    "u": "eco-oncf-51-million-passengers-2026.html",
    "date": "16 دجنبر 2026",
    "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا"
-  },
-  {
-   "u": "health-health-groups-meeting-mobilisation.html",
-   "date": "16 دجنبر 2026",
-   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "society-ouahbi-family-code-children-internet-2026.html",
+   "au": "224",
+   "img": "https://mawja7.com/ouahbi-tv-still-2026.jpg",
+   "title": "وهبي: مدونة الأسرة جاهزة ومشروع قانون لتنظيم إنترنت الأطفال"
+  },
   {
    "cls": "c-politics",
    "u": "pol-king-seoul-private-visit-2026.html",
@@ -742,45 +749,50 @@
    "au": "200",
    "img": "https://mawja7.com/images/8759b85527t.jpg",
    "title": "تسعيرة الرسم على الأراضي غير المبنية حسب مستوى التجهيز"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-parliament-car-rental-tender-december.html",
-   "au": "199",
-   "img": "https://mawja7.com/images/53ce225ba8t.jpg",
-   "title": "النواب يطلقون صفقة كراء سيارات بنحو ثلاثة ملايين درهم"
   }
  ],
  "hero": {
-  "cls": "hero c-politics",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/ouahbi-tv-still-2026.jpg",
+    "u": "society-ouahbi-family-code-children-internet-2026.html",
+    "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "16 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/king-official-portrait-2026.jpg",
     "u": "pol-king-seoul-private-visit-2026.html",
     "title": "الملك محمد السادس يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية",
-    "whole": true
+    "whole": true,
+    "ar": "181/256",
+    "k": "سياسة",
+    "d": "16 دجنبر 2026"
    },
    {
     "on": false,
     "img": "https://mawja7.com/boraq-tanger-ville-2026.jpg",
     "u": "eco-oncf-51-million-passengers-2026.html",
     "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا",
-    "whole": false
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "16 دجنبر 2026"
    },
    {
     "on": false,
     "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026.jpg",
     "u": "health-health-groups-meeting-mobilisation.html",
     "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
-    "whole": false
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/tangier-festival-2026-figures.jpg",
-    "u": "culture-tanger-festival-22-figures.html",
-    "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام",
-    "whole": true
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "16 دجنبر 2026"
    }
   ]
  }
