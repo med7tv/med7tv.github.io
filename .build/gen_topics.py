@@ -94,6 +94,28 @@ if missing:
     print('FAIL: no story at all for %s' % ', '.join(missing))
     sys.exit(1)
 
+# The ring pool behind each circle: the section's newest stories, in the same order and
+# from the same scan as the circle itself, so the picture, the link and the viewer can
+# never disagree. Written once by hand until 16 Dec, which is why the circles looked
+# alive while the stories behind them were days old (Drissi, 16 Dec).
+pools = {}
+for x in stories:
+    pools.setdefault(x['section'], []).append(x)
+for sec in pools:
+    pools[sec].sort(key=lambda x: (x['date'], clips.get(x['page'], 0), rank.get(x['page'], 0)), reverse=True)
+    pools[sec] = pools[sec][:3]
+
+
+def card_img(url):
+    """The viewer's picture: the card thumbnail, as the block carried before."""
+    rel = url.replace(HOST, '')
+    return HOST + re.sub(r'\.jpg$', 't.jpg', rel) if rel.lower().endswith('.jpg') else url
+
+
+rings = [{'s': sec, 'a': [{'u': x['page'], 't': x['h'], 'i': card_img(x['img'])} for x in pools[sec]]}
+         for sec in SECTIONS if sec in pools]
+ring_js = '<script id="ringdata">window.MED7_RINGS=' + json.dumps(rings, ensure_ascii=False) + '</script>'
+
 block = ''.join(
     '<button type="button" class="tc" data-img="%s" data-h="%s" data-href="%s">'
     '<i style="background-image:url(%s)"></i><span>%s</span></button>'
@@ -106,14 +128,24 @@ m = re.search(r'(<div class="tcs" id="tcs">)(.*?)(</div>)', cur, re.S)
 if not m:
     print('FAIL: index.html has no <div class="tcs" id="tcs"> block')
     sys.exit(1)
+r = re.search(r'(<script id="ringdata">)(.*?)(</script>)', cur, re.S)
+if not r:
+    print('FAIL: index.html has no <script id="ringdata"> block')
+    sys.exit(1)
 if MODE == 'check':
-    print('strip is %s' % ('current' if m.group(2) == block else 'STALE'))
-    sys.exit(0 if m.group(2) == block else 1)
+    strip_ok = m.group(2) == block
+    ring_ok = r.group(2) == ring_js[len('<script id="ringdata">'):-len('</script>')]
+    print('strip is %s, rings are %s' % ('current' if strip_ok else 'STALE', 'current' if ring_ok else 'STALE'))
+    sys.exit(0 if (strip_ok and ring_ok) else 1)
 
-if m.group(2) != block:
-    open(SITE + 'index.html', 'w', encoding='utf8').write(cur[:m.start(2)] + block + cur[m.end(2):])
-    print('strip rewritten: %d circles' % len(SECTIONS))
+out = cur[:m.start(2)] + block + cur[m.end(2):]
+m = re.search(r'(<div class="tcs" id="tcs">)(.*?)(</div>)', out, re.S)
+r = re.search(r'(<script id="ringdata">)(.*?)(</script>)', out, re.S)
+out = out[:r.start(2)] + ring_js[len('<script id="ringdata">'):-len('</script>')] + out[r.end(2):]
+if out != cur:
+    open(SITE + 'index.html', 'w', encoding='utf8').write(out)
+    print('rewritten: %d circles, %d ring pools' % (len(SECTIONS), len(rings)))
 else:
-    print('strip already current: %d circles' % len(SECTIONS))
+    print('already current: %d circles, %d ring pools' % (len(SECTIONS), len(rings)))
 for s in SECTIONS:
     print('  %-12s %s  %s' % (s, newest[s][1]['date'], newest[s][1]['page']))

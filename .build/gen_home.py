@@ -126,11 +126,16 @@ def hero_html(hero, tline):
     # headline strip must stack, or they sit side by side and print over each other.
     hero_style = (' style="min-height:0;flex-direction:column;align-items:stretch"'
                   if hero['layers'] and hero['layers'][0].get('whole') else '')
-    # Main, 16 Dec 15:53: the strip inside the hero repeated the same four headlines that
-    # the layers already carry, and at 390px it printed as a navy block under the picture.
-    # The hero is the layers (and, for a whole-frame story, the caption) and nothing else.
-    return ('<section class="%s" id="hero"%s>' % (hero['cls'], hero_style)) + ''.join(layers) + \
-           ''.join(captions) + '</section>', []
+    out = ('<section class="%s" id="hero"%s>' % (hero['cls'], hero_style)) + ''.join(layers) + \
+          ''.join(captions) + '</section>'
+    # Main, 16 Dec 23:37 (Drissi, by voice): the slider's stories belong in a list under the
+    # picture, the story on screen in blue. The 15:53 removal was right that the strip
+    # inside the hero printed as a navy block at 390; it is a section of its own now, on the
+    # page's own background, so it cannot cover the picture. Built from the same registry
+    # entries as the layers, so the list and the slider can never disagree.
+    if tline:
+        out += ('<section class="wrap hcline"><div class="tline" id="tline">%s</div></section>' % tline)
+    return out, []
 
 
 def main():
@@ -196,6 +201,11 @@ def main():
         else:
             i = out.find('<section class="hero')
             j = out.find('</section>', i) + len('</section>')
+            # the headline list that follows the hero is rebuilt with it, or a second one
+            # would appear on the next run
+            k = out.find('<section class="wrap hcline">', j)
+            if k >= 0 and not out[j:k].strip():
+                j = out.find('</section>', k) + len('</section>')
             if i < 0:
                 problems.append('hero section not found')
             else:
