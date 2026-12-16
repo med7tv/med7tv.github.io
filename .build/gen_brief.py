@@ -87,6 +87,13 @@ def build():
             return 1
         print('brief.html is current: %d brief(s)' % len(cards))
         return 0
+    # the build stamp changes every minute, so it must not by itself make the file look
+    # changed: a renewal that leaves the briefs alone leaves the page alone
+    cur = open(SITE + 'brief.html', encoding='utf8').read() if os.path.exists(SITE + 'brief.html') else ''
+    strip = lambda t: re.sub(r'<!-- brief build [^>]*-->', '', t)
+    if cur and strip(cur) == strip(s):
+        print('brief.html unchanged:', len(cards), 'brief(s)')
+        return 0
     open(SITE + 'brief.html', 'w', encoding='utf8').write(s)
     print('brief.html written:', len(cards), 'brief(s)')
     return 0

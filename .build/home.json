@@ -456,27 +456,27 @@
    "items": [
     {
      "type": "big",
-     "u": "health-health-groups-meeting-mobilisation.html",
+     "u": "health-leishmaniasis-errachidia-written-question.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg\" alt=\"واجهة المركز الاستشفائي مولاي يوسف بالرباط عند المغرب، مبنى أبيض بواجهة زخرفية وعلم المغرب فوق السطح\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
-     "date": "16 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "row",
-     "u": "health-leishmaniasis-errachidia-written-question.html",
-     "wrap": true,
-     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/errachidia-oasis-2026t.jpg\" alt=\"سهل ترابي أحمر تعبره بساتين كثيفة في محيط الرشيدية، وتلة منخفضة على الأفق، تحت سماء ضبابية شاحبة في الصباح\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية",
      "date": "16 دجنبر 2026",
-     "dek": "النائب محمد كراوي يسأل عن التدابير الاستعجالية والإحصائيات المحدثة والأدوية والأطر الطبية بالمناطق المتضررة، والوزارة لم تجب بعد."
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-health-groups-meeting-mobilisation.html",
+     "wrap": true,
+     "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg\" alt=\"واجهة المركز الاستشفائي مولاي يوسف بالرباط عند المغرب، مبنى أبيض بواجهة زخرفية وعلم المغرب فوق السطح\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
+     "date": "16 دجنبر 2026",
+     "dek": "وزير الصحة يونس بجيجو ترأس الاجتماع السادس لمؤتمر المجموعات الصحية الترابية ووكالات الصحة، وحضره المديرون الستة المعينون حديثا إلى جانب المديرين الجهويين والمفتش العام."
     },
     {
      "type": "card",
@@ -639,13 +639,6 @@
    "title": "51 مليون مسافر على قطارات المكتب الوطني للسكك الحديدية في أحد عشر شهرا"
   },
   {
-   "cls": "c-health",
-   "u": "health-health-groups-meeting-mobilisation.html",
-   "au": "221",
-   "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg",
-   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي"
-  },
-  {
    "cls": "c-culture",
    "u": "culture-tanger-festival-22-figures.html",
    "au": "220",
@@ -749,6 +742,13 @@
    "au": "206",
    "img": "https://mawja7.com/images/db813da2cb.jpg",
    "title": "توقعات بمحصول قمح يغطي ثلاثة أرباع الاستهلاك"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
+   "au": "205",
+   "img": "https://mawja7.com/images/42371e20ect.jpg",
+   "title": "عطل مايكروسوفت يلغي 287 رحلة لإنديغو في الهند"
   }
  ],
  "hero": {
