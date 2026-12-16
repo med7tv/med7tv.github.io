@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-mauritania-livestock-export-morocco-2026.html",
+     "u": "eco-bkam-inflation-targeting-delay-2028.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/bkam-rabat-2026.jpg\" alt=\"واجهة مبنى بنك المغرب بالرباط بزخارف ونقوش كتابية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-mauritania-livestock-export-morocco-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/mauritania-livestock-market-2026.jpg\" alt=\"أغنام وماعز في سوق للمواشي في نواكشوط بموريتانيا\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مربو المواشي بموريتانيا يعلنون استعدادهم للتصدير إلى المغرب في حال اتفاق حكومي",
      "date": "16 دجنبر 2026",
-     "dek": ""
+     "dek": "مصدّرون ومستوردون يتحدثون عن قرب جغرافي وأسعار مناسبة قبل أقل من خمسة أشهر من عيد الأضحى، والمكتب الوطني للسلامة الصحية يذكّر بشروط المراقبة البيطرية عند الاستيراد."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "بوريطة ووزير الخارجية الكويتي الشيخ جراح جابر الأحمد الصباح وقعا نصوصا تشمل التعاون الاقتصادي والفني والسياحة والثقافة والصناعة والتشغيل وحماية المستهلك."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-oncf-51-million-passengers-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/boraq-tanger-ville-2026t.jpg\" alt=\"قطار البراق التابع للمكتب الوطني للسكك الحديدية واقفا على رصيف محطة طنجة المدينة عند المغرب تحت سماء صافية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا",
      "date": "16 دجنبر 2026",
-     "dek": "رقم معاملات نشاط نقل المسافرين بلغ 2,7 مليار درهم حتى نهاية نونبر، والمكتب يتوقع 56,3 مليون مسافر عند متم السنة، مع تقدم أشغال الخط فائق السرعة بين القنيطرة ومراكش إلى 50 في المائة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الجمارك تعيد ترتيب قواعد مرور الطرود: تصريح مفصل لمشتريات الإنترنت وإعفاء الهدايا حتى 1250 درهما",
-     "date": "15 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-morocco-germany-kfw-501-million.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/ouad-rmel-dam-2026t.jpg\" alt=\"سد مائي شمال المغرب، بحيرة مياه محاطة بمرتفعات وتلال جرداء\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي",
      "date": "15 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,16 @@
  ],
  "tline": [
   {
+   "u": "eco-bkam-inflation-targeting-delay-2028.html",
+   "date": "16 دجنبر 2026",
+   "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028"
+  },
+  {
+   "u": "health-health-groups-meeting-mobilisation.html",
+   "date": "16 دجنبر 2026",
+   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد"
+  },
+  {
    "u": "world-bitcoin-2026-halves-crypto-losses.html",
    "date": "16 دجنبر 2026",
    "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار"
@@ -545,36 +555,40 @@
    "u": "society-autism-children-school-registration-question-2026.html",
    "date": "16 دجنبر 2026",
    "title": "سؤال كتابي إلى وزير التربية عن رفض تسجيل أطفال التوحد بالمؤسسات التعليمية"
-  },
-  {
-   "u": "eco-mauritania-livestock-export-morocco-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "مربو المواشي بموريتانيا يعلنون استعدادهم للتصدير إلى المغرب في حال اتفاق حكومي"
-  },
-  {
-   "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة"
   }
  ],
  "ticker": [
   {
+   "u": "eco-bkam-inflation-targeting-delay-2028.html",
+   "date": "16 دجنبر 2026",
+   "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028"
+  },
+  {
+   "u": "health-health-groups-meeting-mobilisation.html",
+   "date": "16 دجنبر 2026",
+   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد"
+  },
+  {
    "u": "world-bitcoin-2026-halves-crypto-losses.html",
    "date": "16 دجنبر 2026",
    "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار"
-  },
-  {
-   "u": "society-autism-children-school-registration-question-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "سؤال كتابي إلى وزير التربية عن رفض تسجيل أطفال التوحد بالمؤسسات التعليمية"
-  },
-  {
-   "u": "eco-mauritania-livestock-export-morocco-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "مربو المواشي بموريتانيا يعلنون استعدادهم للتصدير إلى المغرب في حال اتفاق حكومي"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-bkam-inflation-targeting-delay-2028.html",
+   "au": "233",
+   "img": "https://mawja7.com/bkam-rabat-2026.jpg",
+   "title": "بنك المغرب يؤجل استهداف التضخم إلى 2028"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-health-groups-meeting-mobilisation.html",
+   "au": "232",
+   "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg",
+   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي"
+  },
   {
    "cls": "c-world",
    "u": "world-bitcoin-2026-halves-crypto-losses.html",
@@ -644,13 +658,6 @@
    "au": "222",
    "img": "https://mawja7.com/boraq-tanger-ville-2026t.jpg",
    "title": "51 مليون مسافر على قطارات المكتب الوطني للسكك الحديدية في أحد عشر شهرا"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-health-groups-meeting-mobilisation.html",
-   "au": "221",
-   "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg",
-   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي"
   },
   {
    "cls": "c-culture",
@@ -742,20 +749,33 @@
    "au": "208",
    "img": "https://mawja7.com/images/1f889cfdcct.jpg",
    "title": "النفقات الجبائية 32 مليار درهم سنة 2025"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-lekjaa-oral-questions-support-pensions.html",
-   "au": "207",
-   "img": "https://mawja7.com/images/2b5cf01b03t.jpg",
-   "title": "19.4 مليار درهم للدعم و1700 درهم حد أدنى للمعاشات"
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/bkam-rabat-2026.jpg",
+    "u": "eco-bkam-inflation-targeting-delay-2028.html",
+    "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "16 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026.jpg",
+    "u": "health-health-groups-meeting-mobilisation.html",
+    "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "16 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/bitcoin-coin-2026.jpg",
     "u": "world-bitcoin-2026-halves-crypto-losses.html",
     "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار",
@@ -772,26 +792,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "16 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/mauritania-livestock-market-2026.jpg",
-    "u": "eco-mauritania-livestock-export-morocco-2026.html",
-    "title": "مربو المواشي بموريتانيا يعلنون استعدادهم للتصدير إلى المغرب في حال اتفاق حكومي",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "16 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/tangier-medina-2026.jpg",
-    "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
-    "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة",
-    "whole": false,
-    "ar": "",
-    "k": "ثقافة وفن",
     "d": "16 دجنبر 2026"
    }
   ]
