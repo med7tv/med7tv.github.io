@@ -288,9 +288,10 @@
   },
   "health.html": {
    "groups": [
-    30
+    31
    ],
    "order": [
+    "health-health-groups-meeting-mobilisation.html",
     "health-leishmaniasis-errachidia-written-question.html",
     "health-king-warns-health-sector.html",
     "health-saudi-cardiac-mission-tangier-december.html",
@@ -2517,6 +2518,14 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "health.html|health-health-groups-meeting-mobilisation.html": {
+   "u": "health-health-groups-meeting-mobilisation.html",
+   "dek": "وزير الصحة يونس بجيجو ترأس الاجتماع السادس لمؤتمر المجموعات الصحية الترابية ووكالات الصحة، وحضره المديرون الستة المعينون حديثا إلى جانب المديرين الجهويين والمفتش العام.",
+   "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg\" alt=\"واجهة المركز الاستشفائي مولاي يوسف بالرباط عند المغرب، مبنى أبيض بواجهة زخرفية وعلم المغرب فوق السطح\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
