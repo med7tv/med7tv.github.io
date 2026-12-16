@@ -164,10 +164,11 @@
   },
   "culture.html": {
    "groups": [
-    5,
+    6,
     20
    ],
    "order": [
+    "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
     "culture-tanger-festival-22-figures.html",
     "cul-anmugar-caftan-festival-taroudant.html",
     "cul-lee-majors-dies-87.html",
@@ -2580,6 +2581,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "culture.html|culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html": {
+   "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
+   "dek": "توفيت الثلاثاء 15 دجنبر بطنجة عن نحو 86 سنة، وهي من أبرز وجوه صون التراث اليهودي بالمدينة، وكانت من الفاعلين في تحويل كنيس «الصياغ» إلى متحف «بيت يهودا» الذي افتتح سنة 2022.",
+   "img": "<img src=\"https://mawja7.com/tangier-medina-2026.jpg\" alt=\"أقواس وقنطرة في المدينة العتيقة بطنجة، صورة للمدينة وليست للراحلة\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }
