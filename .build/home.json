@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-morocco-kuwait-nine-agreements-2026.html",
+     "u": "eco-mauritania-livestock-export-morocco-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/mauritania-livestock-market-2026.jpg\" alt=\"أغنام وماعز في سوق للمواشي في نواكشوط بموريتانيا\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "مربو المواشي بموريتانيا يعلنون استعدادهم للتصدير إلى المغرب في حال اتفاق حكومي",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-morocco-kuwait-nine-agreements-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/kw-signing-rabat-2026.jpg\" alt=\"ناصر بوريطة ووزير الخارجية الكويتي يوقعان اتفاقيات أمام شاشة تحمل علمي البلدين وعنوان الدورة العاشرة للجنة العليا المشتركة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب والكويت يوقعان تسع اتفاقيات وبرامج تنفيذية في ختام اللجنة العليا المشتركة بالرباط",
      "date": "16 دجنبر 2026",
-     "dek": ""
+     "dek": "بوريطة ووزير الخارجية الكويتي الشيخ جراح جابر الأحمد الصباح وقعا نصوصا تشمل التعاون الاقتصادي والفني والسياحة والثقافة والصناعة والتشغيل وحماية المستهلك."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "رقم معاملات نشاط نقل المسافرين بلغ 2,7 مليار درهم حتى نهاية نونبر، والمكتب يتوقع 56,3 مليون مسافر عند متم السنة، مع تقدم أشغال الخط فائق السرعة بين القنيطرة ومراكش إلى 50 في المائة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-customs-parcels-circular.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/customs-parcels-2026t.jpg\" alt=\"شخص يحمل بين يديه كومة من علب كرتونية مغلفة وكيسا ورقيا، بخلفية داكنة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الجمارك تعيد ترتيب قواعد مرور الطرود: تصريح مفصل لمشتريات الإنترنت وإعفاء الهدايا حتى 1250 درهما",
      "date": "15 دجنبر 2026",
-     "dek": "دورية جديدة لإدارة الجمارك والضرائب غير المباشرة تقسم الواردات إلى أربعة أصناف وتقلص آجال المعالجة، مع قواعد جديدة لإرجاع الشحنات والتخلي عنها."
+     "dek": ""
     },
     {
      "type": "card",
@@ -182,18 +194,6 @@
      "k": "اقتصاد",
      "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي",
      "date": "15 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-marrakech-public-transport-court-of-accounts.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/images/591a1ad6d2t.jpg\" alt=\"ساحة جامع الفنا بمراكش ليلا، بأكشاك الطعام والمارة والمارة والدراجات النارية المتوقفة\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش",
-     "date": "14 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-mauritania-livestock-export-morocco-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "مربو المواشي بموريتانيا يعلنون استعدادهم للتصدير إلى المغرب في حال اتفاق حكومي"
+  },
+  {
    "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
    "date": "16 دجنبر 2026",
    "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة"
@@ -550,15 +555,15 @@
    "u": "eco-morocco-kuwait-nine-agreements-2026.html",
    "date": "16 دجنبر 2026",
    "title": "المغرب والكويت يوقعان تسع اتفاقيات وبرامج تنفيذية في ختام اللجنة العليا المشتركة بالرباط"
-  },
-  {
-   "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا"
   }
  ],
  "ticker": [
   {
+   "u": "eco-mauritania-livestock-export-morocco-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "مربو المواشي بموريتانيا يعلنون استعدادهم للتصدير إلى المغرب في حال اتفاق حكومي"
+  },
+  {
    "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
    "date": "16 دجنبر 2026",
    "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة"
@@ -567,14 +572,16 @@
    "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
    "date": "16 دجنبر 2026",
    "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل"
-  },
-  {
-   "u": "eco-morocco-kuwait-nine-agreements-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "المغرب والكويت يوقعان تسع اتفاقيات وبرامج تنفيذية في ختام اللجنة العليا المشتركة بالرباط"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-mauritania-livestock-export-morocco-2026.html",
+   "au": "229",
+   "img": "https://mawja7.com/mauritania-livestock-market-2026.jpg",
+   "title": "موريتانيا مستعدة لتصدير المواشي إلى المغرب بشرط اتفاق حكومي"
+  },
   {
    "cls": "c-culture",
    "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
@@ -742,20 +749,23 @@
    "au": "205",
    "img": "https://mawja7.com/images/42371e20ect.jpg",
    "title": "عطل مايكروسوفت يلغي 287 رحلة لإنديغو في الهند"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-oncf-cybersecurity-tender-17m.html",
-   "au": "204",
-   "img": "https://mawja7.com/images/1308f787c2t.jpg",
-   "title": "17 مليون درهم لأمن المكتب الوطني للسكك الحديدية المعلوماتي"
   }
  ],
  "hero": {
-  "cls": "hero c-culture",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/mauritania-livestock-market-2026.jpg",
+    "u": "eco-mauritania-livestock-export-morocco-2026.html",
+    "title": "مربو المواشي بموريتانيا يعلنون استعدادهم للتصدير إلى المغرب في حال اتفاق حكومي",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "16 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/tangier-medina-2026.jpg",
     "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
     "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة",
@@ -782,16 +792,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "16 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/fifa-council-doha-2030-2026.jpg",
-    "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
-    "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا",
-    "whole": false,
-    "ar": "",
-    "k": "رياضة",
     "d": "16 دجنبر 2026"
    }
   ]
