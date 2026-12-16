@@ -456,27 +456,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-king-warns-health-sector.html",
+     "u": "health-leishmaniasis-errachidia-written-question.html",
      "wrap": false,
      "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/errachidia-oasis-2026.jpg\" alt=\"سهل ترابي أحمر تعبره بساتين كثيفة في محيط الرشيدية، وتلة منخفضة على الأفق، تحت سماء ضبابية شاحبة في الصباح\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-king-warns-health-sector.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/king-health-council-2026.jpg\" alt=\"الملك محمد السادس جالسا إلى مكتب، وخلفه ولي العهد\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»",
      "date": "15 دجنبر 2026",
-     "dek": ""
+     "dek": "بلاغ للديوان الملكي عقب المجلس الوزاري ليوم الاثنين 14 دجنبر يشير إلى ضعف غير مبرر في البنيات الصحية ونقص الخدمات في باقي الجهات، ويستثني الرباط من الوضع العام."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-saudi-cardiac-mission-tangier-december.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/images/c9649f18b9.jpg\" alt=\"جراحان بقفازات وقبعات عملية أثناء تدخل جراحي، وخلفهما لافتة تحمل شعار المملكة العربية السعودية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة",
      "date": "14 دجنبر 2026",
-     "dek": "25 متطوعا من مركز الملك سلمان للإغاثة يعملون بالمركز الاستشفائي الجامعي محمد السادس إلى غاية 19 دجنبر، مع تكوين أطر مغربية."
+     "dek": ""
     },
     {
      "type": "card",
@@ -487,18 +499,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "قوافل طبية بأزيلال تقدّم خدماتها لأزيد من 1400 شخص وتواكب 378 حاملا",
-     "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-footballers-mnd-risk-study.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/images/eff5f87810.jpg\" alt=\"مدرجات ملعب فارغة بمقاعد خضراء من زاوية عالية، بلا لاعبين ولا جمهور، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "دراسة: لاعبو كرة القدم المحترفون يواجهون ضعف خطر الوفاة بمرض العصبون الحركي",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "health-leishmaniasis-errachidia-written-question.html",
+   "date": "16 دجنبر 2026",
+   "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية"
+  },
+  {
    "u": "soc-tinghir-taxi-insult-prosecution.html",
    "date": "16 دجنبر 2026",
    "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة"
@@ -550,15 +555,15 @@
    "u": "eco-customs-parcels-circular.html",
    "date": "15 دجنبر 2026",
    "title": "الجمارك تعيد ترتيب قواعد مرور الطرود: تصريح مفصل لمشتريات الإنترنت وإعفاء الهدايا حتى 1250 درهما"
-  },
-  {
-   "u": "eco-morocco-germany-kfw-501-million.html",
-   "date": "15 دجنبر 2026",
-   "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي"
   }
  ],
  "ticker": [
   {
+   "u": "health-leishmaniasis-errachidia-written-question.html",
+   "date": "16 دجنبر 2026",
+   "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية"
+  },
+  {
    "u": "soc-tinghir-taxi-insult-prosecution.html",
    "date": "16 دجنبر 2026",
    "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة"
@@ -567,14 +572,16 @@
    "u": "soc-weather-rain-returns-north-thursday.html",
    "date": "15 دجنبر 2026",
    "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس"
-  },
-  {
-   "u": "eco-customs-parcels-circular.html",
-   "date": "15 دجنبر 2026",
-   "title": "الجمارك تعيد ترتيب قواعد مرور الطرود: تصريح مفصل لمشتريات الإنترنت وإعفاء الهدايا حتى 1250 درهما"
   }
  ],
  "stories": [
+  {
+   "cls": "c-health",
+   "u": "health-leishmaniasis-errachidia-written-question.html",
+   "au": "217",
+   "img": "https://mawja7.com/errachidia-oasis-2026.jpg",
+   "title": "سؤال كتابي عن تفشي الليشمانيا بالرشيدية"
+  },
   {
    "cls": "c-society",
    "u": "soc-tinghir-taxi-insult-prosecution.html",
@@ -742,20 +749,19 @@
    "au": "193",
    "img": "https://mawja7.com/cement-price-2026.jpg",
    "title": "زيادة مرتقبة في سعر كيس الإسمنت"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-somali-airlines-resume-35-years.html",
-   "au": "192",
-   "img": "https://mawja7.com/somali-airlines-2026-2.jpg",
-   "title": "الخطوط الصومالية تعود بعد 35 عاما"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/errachidia-oasis-2026.jpg",
+    "u": "health-leishmaniasis-errachidia-written-question.html",
+    "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/tinghir-oasis-2026.jpg",
     "u": "soc-tinghir-taxi-insult-prosecution.html",
     "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/customs-parcels-2026.jpg",
     "u": "eco-customs-parcels-circular.html",
     "title": "الجمارك تعيد ترتيب قواعد مرور الطرود: تصريح مفصل لمشتريات الإنترنت وإعفاء الهدايا حتى 1250 درهما"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/ouad-rmel-dam-2026.jpg",
-    "u": "eco-morocco-germany-kfw-501-million.html",
-    "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي"
    }
   ]
  }
