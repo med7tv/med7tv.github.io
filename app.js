@@ -30,6 +30,9 @@ out.innerHTML=res.map(function(a){return '<a class="row" href="'+a.u+'"><div><sp
 }
 
 (function(){var t=document.querySelector(".tt");if(!t)return;var w=document.createElement("div");w.className="tickw";t.parentNode.insertBefore(w,t);w.appendChild(t);
+/* phones: the band is a swipeable strip of whole items, so it is neither duplicated
+   nor animated. Duplicating there put the same three headlines in the reader's swipe. */
+if(window.matchMedia&&matchMedia("(max-width:820px)").matches)return;
 var n0=[].slice.call(t.querySelectorAll("a")).length;
 t.innerHTML=t.innerHTML+t.innerHTML;t.classList.add("mv");
 var copy=[].slice.call(t.querySelectorAll("a"));
