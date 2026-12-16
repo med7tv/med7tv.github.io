@@ -258,27 +258,39 @@
    "items": [
     {
      "type": "big",
-     "u": "cul-anmugar-caftan-festival-taroudant.html",
+     "u": "culture-tanger-festival-22-figures.html",
      "wrap": false,
      "cls": "c-culture ",
+     "img": "<img src=\"https://mawja7.com/tangier-festival-2026-figures.jpg\" alt=\"إنفوغرافيك داكن الخلفية بعنوان «طنجة المشهدية 2026 بالأرقام» يعرض أعداد المشاركين والدول والجلسات العلمية والعروض والماستر كلاس\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "cul-anmugar-caftan-festival-taroudant.html",
+     "wrap": true,
+     "cls": "c-culture th",
      "img": "<img src=\"https://mawja7.com/images/a4b3230c23.jpg\" alt=\"مصممة أزياء بمنديل رمادي ونظارة تقف في رواق معرض وتشير إلى قفطان أبيض مطروز على مجسم، وخلفها قفاطين معلقة وزخرفة جبسية ملونة\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي",
      "date": "14 دجنبر 2026",
-     "dek": ""
+     "dek": "المعرض، الذي امتد من 10 إلى 13 دجنبر، احتفى بالقفطان المغربي بعد عام من إدراجه في قائمة التراث الثقافي غير المادي للإنسانية، وتناول مسألة التقليد ونسب الزي إلى ثقافات أخرى."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "cul-lee-majors-dies-87.html",
-     "wrap": true,
-     "cls": "c-culture th",
+     "wrap": false,
+     "cls": "c-culture ",
      "img": "<img src=\"https://mawja7.com/images/31d91c4b15.jpg\" alt=\"صورة رسمية بالأبيض والأسود للممثل لي ماجورز من سنة 1972\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "رحيل لي ماجورز بطل «رجل الستة ملايين دولار» عن 87 عاما",
      "date": "13 دجنبر 2026",
-     "dek": "أعلنت زوجته وفاته السبت، ودعت الأسرة إلى التبرع لصالح أبحاث مرض الذئبة بدل إرسال الزهور."
+     "dek": ""
     },
     {
      "type": "card",
@@ -301,18 +313,6 @@
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "سعيد التغماوي يكشف كواليس إقصائه من «المومياء 4»",
-     "date": "12 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "cul-cinema-law-compliance-deadline-three-years.html",
-     "wrap": false,
-     "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/images/414b1b559c.jpg\" alt=\"السينما: الحكومة تصادق على تمديد أجل ملاءمة المهنيين مع القانون الجديد إلى ثلاث سنوات\" loading=\"lazy\">",
-     "label": "ثقافة وفن",
-     "k": "ثقافة وفن",
-     "title": "السينما: الحكومة تصادق على تمديد أجل ملاءمة المهنيين مع القانون الجديد إلى ثلاث سنوات",
      "date": "12 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "culture-tanger-festival-22-figures.html",
+   "date": "16 دجنبر 2026",
+   "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام"
+  },
+  {
    "u": "tech-dgssi-ai-secure-use-guide.html",
    "date": "16 دجنبر 2026",
    "title": "المديرية العامة لأمن الأنظمة المعلوماتية تنشر دليلا للاستخدام الآمن للذكاء الاصطناعي"
@@ -550,15 +555,15 @@
    "u": "health-leishmaniasis-errachidia-written-question.html",
    "date": "16 دجنبر 2026",
    "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية"
-  },
-  {
-   "u": "soc-tinghir-taxi-insult-prosecution.html",
-   "date": "16 دجنبر 2026",
-   "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة"
   }
  ],
  "ticker": [
   {
+   "u": "culture-tanger-festival-22-figures.html",
+   "date": "16 دجنبر 2026",
+   "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام"
+  },
+  {
    "u": "tech-dgssi-ai-secure-use-guide.html",
    "date": "16 دجنبر 2026",
    "title": "المديرية العامة لأمن الأنظمة المعلوماتية تنشر دليلا للاستخدام الآمن للذكاء الاصطناعي"
@@ -567,14 +572,16 @@
    "u": "pol-pensions-bills-finance-committee-approval.html",
    "date": "16 دجنبر 2026",
    "title": "لجنة المالية بمجلس المستشارين تصادق بالإجماع على ثلاثة مشاريع قوانين لرفع المعاشات"
-  },
-  {
-   "u": "health-leishmaniasis-errachidia-written-question.html",
-   "date": "16 دجنبر 2026",
-   "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية"
   }
  ],
  "stories": [
+  {
+   "cls": "c-culture",
+   "u": "culture-tanger-festival-22-figures.html",
+   "au": "220",
+   "img": "https://mawja7.com/tangier-festival-2026-figures.jpg",
+   "title": "حصيلة الدورة الثانية والعشرين بالأرقام"
+  },
   {
    "cls": "c-tech",
    "u": "tech-dgssi-ai-secure-use-guide.html",
@@ -742,20 +749,19 @@
    "au": "196",
    "img": "https://mawja7.com/images/c9649f18b9.jpg",
    "title": "بعثة سعودية تجري عمليات قلب لأطفال بطنجة"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-meta-apps-outage-december-14.html",
-   "au": "195",
-   "img": "https://mawja7.com/images/c4e6eb3da1t.jpg",
-   "title": "أعطال في تطبيقات ميتا تطال آلاف المستخدمين"
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-culture",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/tangier-festival-2026-figures.jpg",
+    "u": "culture-tanger-festival-22-figures.html",
+    "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/data-centre-2026.jpg",
     "u": "tech-dgssi-ai-secure-use-guide.html",
     "title": "المديرية العامة لأمن الأنظمة المعلوماتية تنشر دليلا للاستخدام الآمن للذكاء الاصطناعي"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/errachidia-oasis-2026.jpg",
     "u": "health-leishmaniasis-errachidia-written-question.html",
     "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/tinghir-oasis-2026.jpg",
-    "u": "soc-tinghir-taxi-insult-prosecution.html",
-    "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة"
    }
   ]
  }
