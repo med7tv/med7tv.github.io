@@ -246,10 +246,11 @@
   },
   "society.html": {
    "groups": [
-    12,
+    13,
     28
    ],
    "order": [
+    "society-autism-children-school-registration-question-2026.html",
     "society-taounate-teacher-pupils-photos-warning-2026.html",
     "society-ouahbi-family-code-children-internet-2026.html",
     "soc-tinghir-taxi-insult-prosecution.html",
@@ -2598,6 +2599,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|society-autism-children-school-registration-question-2026.html": {
+   "u": "society-autism-children-school-registration-question-2026.html",
+   "dek": "النائب محمد الغراس طالب، حسب ما أوردته «العمق المغربي»، بتدابير عملية تضمن حق الأطفال في وضعية التوحد وفرط الحركة في التسجيل والاستقبال والإدماج، ووضع حد لربط قبولهم بشروط لا تتوفر في عدد من المؤسسات.",
+   "img": "<img src=\"https://mawja7.com/parliament-rabat-2026t.jpg\" alt=\"واجهة مبنى البرلمان بالرباط خلف سياج حديدي وأشجار\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
