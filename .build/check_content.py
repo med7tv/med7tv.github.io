@@ -197,13 +197,15 @@ def check_byline(problems, warnings):
 
     Two forms are allowed: «بقلم: هيئة تحرير موجة 7» for a story with no city anchor,
     and «... - <place>» when the story happens somewhere. A Tangier-section page must
-    carry طنجة; any other page that carries a place is named for review, because only
-    the story can say whether the city is right.
+    carry طنجة. A place on any other page is not flagged: Drissi settled it on 16 Dec
+    2026 - a place name is correct whenever the source names that city, any city, not
+    only Tangier. The script cannot read the source, so it does not second-guess the
+    place; that judgement stays with whoever writes the item.
     """
     ok = re.compile(r'^بقلم: هيئة تحرير موجة 7( - [^<\d]{2,25})?$')
     # a signed opinion piece names its author instead of the editorial board
     opinion = re.compile(r'^نص رأي: [^<>\d]{3,60}$')
-    malformed, missing_tangier, placed = [], [], []
+    malformed, missing_tangier = [], []
     for f in sorted(glob.glob('*.html')):
         s = open(f, encoding='utf8').read()
         if '<main class="wrap artw">' not in s:
@@ -218,17 +220,15 @@ def check_byline(problems, warnings):
         tangier = 'class="ph c-tangier big"' in s
         if tangier and ' - طنجة' not in by:
             missing_tangier.append(f)
-        elif not tangier and ' - ' in by and not opinion.match(by):
-            placed.append((f, by.split(' - ')[-1]))
+        # a place on a page outside the Tangier section is left alone (Drissi, 16 Dec
+        # 2026): the source names the city, and only the writer can check that.
     if malformed:
         problems.append(f'byline: {len(malformed)} page(s) with a malformed byline, '
                         f'e.g. {", ".join(malformed[:3])}')
     if missing_tangier:
         problems.append(f'byline: {len(missing_tangier)} Tangier page(s) with no طنجة tag, '
                         f'e.g. {", ".join(missing_tangier[:3])}')
-    if placed:
-        warnings.append(f'byline: {len(placed)} page(s) outside the Tangier section carry a place '
-                        f'({placed[0][1]}), e.g. {placed[0][0]}')
+
 
 
 # --- render hygiene: the classes of bug that must never reach the live site ---------------
