@@ -390,15 +390,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-weather-rain-returns-north-thursday.html",
+     "u": "soc-tinghir-taxi-insult-prosecution.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/tinghir-oasis-2026.jpg\" alt=\"مدينة تنغير من الأعلى: بيوت بلون ترابي وسط واحة كثيفة من النخيل، وخلفها سلسلة جبال جرداء تحت سماء زرقاء تمتد عليها سحابة رقيقة\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-weather-rain-returns-north-thursday.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/storm-north-morocco-2026.jpg\" alt=\"سماء داكنة ملبدة بغيوم العاصفة فوق تلة، وأمامها ظلال ثلاثة أشخاص يقفون على القمة\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس",
      "date": "15 دجنبر 2026",
-     "dek": ""
+     "dek": "مديرية الأرصاد تتوقع أمطارا وزخات معتدلة بطنجة واللكوس والريف والسايس والسهول الأطلسية، وثلوجا بقمم الأطلس ورياحا قوية أحيانا، مع تركيز التأثيرات يومي الخميس والجمعة."
     },
     {
      "type": "row",
@@ -413,16 +425,16 @@
      "dek": "إضراب لمدة 48 ساعة يشمل مؤسسات التعليم العالي والأحياء الجامعية، مع وقفة احتجاجية واعتصام مفتوح بالرباط، على خلفية تعثر الحوار القطاعي."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-lemris-fire-berkane.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/images/b4bf30c785.jpg\" alt=\"هيكل مطعم متفحم تتصاعد منه سحب الدخان مع خراطيم إطفاء ممددة على الأرض\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "حريق يلتهم مطاعم بقرية لمريس في إقليم بركان",
      "date": "13 دجنبر 2026",
-     "dek": "النيران أتت على مطعم بالكامل وامتدت إلى محلات مجاورة وسيارة، دون أن تتضح الأسباب بعد."
+     "dek": ""
     },
     {
      "type": "card",
@@ -433,18 +445,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "تعاونيات من تنغير تعرّف بمنتوجاتها المجالية في أيام ثقافية بضواحي باريس",
-     "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-ighil-al-haouz-earthquake-explained.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/images/3465524125.jpg\" alt=\"سفوح صخرية جافة في جبال الأطلس تحت سماء بغيوم، بلا مبان ولا أشخاص، صورة توضيحية لطبيعة المنطقة\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "المعهد الوطني للجيوفيزياء يوضح أسباب هزة إغيل بالحوز",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "soc-tinghir-taxi-insult-prosecution.html",
+   "date": "16 دجنبر 2026",
+   "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة"
+  },
+  {
    "u": "soc-weather-rain-returns-north-thursday.html",
    "date": "15 دجنبر 2026",
    "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس"
@@ -550,15 +555,15 @@
    "u": "eco-morocco-germany-kfw-501-million.html",
    "date": "15 دجنبر 2026",
    "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي"
-  },
-  {
-   "u": "health-king-warns-health-sector.html",
-   "date": "15 دجنبر 2026",
-   "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»"
   }
  ],
  "ticker": [
   {
+   "u": "soc-tinghir-taxi-insult-prosecution.html",
+   "date": "16 دجنبر 2026",
+   "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة"
+  },
+  {
    "u": "soc-weather-rain-returns-north-thursday.html",
    "date": "15 دجنبر 2026",
    "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس"
@@ -567,14 +572,16 @@
    "u": "eco-customs-parcels-circular.html",
    "date": "15 دجنبر 2026",
    "title": "الجمارك تعيد ترتيب قواعد مرور الطرود: تصريح مفصل لمشتريات الإنترنت وإعفاء الهدايا حتى 1250 درهما"
-  },
-  {
-   "u": "eco-morocco-germany-kfw-501-million.html",
-   "date": "15 دجنبر 2026",
-   "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-tinghir-taxi-insult-prosecution.html",
+   "au": "216",
+   "img": "https://mawja7.com/tinghir-oasis-2026.jpg",
+   "title": "بحث قضائي في إهانة سيدة وابنها داخل سيارة أجرة بتنغير"
+  },
   {
    "cls": "c-society",
    "u": "soc-weather-rain-returns-north-thursday.html",
@@ -742,13 +749,6 @@
    "au": "192",
    "img": "https://mawja7.com/somali-airlines-2026-2.jpg",
    "title": "الخطوط الصومالية تعود بعد 35 عاما"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-crypto-half-value-slide.html",
-   "au": "191",
-   "img": "https://mawja7.com/images/df8c077036t.jpg",
-   "title": "العملات المشفرة تفقد نصف قيمتها"
   }
  ],
  "hero": {
@@ -756,6 +756,12 @@
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/tinghir-oasis-2026.jpg",
+    "u": "soc-tinghir-taxi-insult-prosecution.html",
+    "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/storm-north-morocco-2026.jpg",
     "u": "soc-weather-rain-returns-north-thursday.html",
     "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/ouad-rmel-dam-2026.jpg",
     "u": "eco-morocco-germany-kfw-501-million.html",
     "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/king-health-council-2026.jpg",
-    "u": "health-king-warns-health-sector.html",
-    "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»"
    }
   ]
  }
