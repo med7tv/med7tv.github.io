@@ -286,9 +286,10 @@
   },
   "health.html": {
    "groups": [
-    29
+    30
    ],
    "order": [
+    "health-leishmaniasis-errachidia-written-question.html",
     "health-king-warns-health-sector.html",
     "health-saudi-cardiac-mission-tangier-december.html",
     "health-azilal-medical-caravans-1411.html",
@@ -2481,6 +2482,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "health.html|health-leishmaniasis-errachidia-written-question.html": {
+   "u": "health-leishmaniasis-errachidia-written-question.html",
+   "dek": "النائب محمد كراوي يسأل عن التدابير الاستعجالية والإحصائيات المحدثة والأدوية والأطر الطبية بالمناطق المتضررة، والوزارة لم تجب بعد.",
+   "img": "<img src=\"https://mawja7.com/errachidia-oasis-2026.jpg\" alt=\"سهل ترابي أحمر تعبره بساتين كثيفة في محيط الرشيدية، وتلة منخفضة على الأفق، تحت سماء ضبابية شاحبة في الصباح\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
