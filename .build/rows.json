@@ -64,9 +64,10 @@
   },
   "economy.html": {
    "groups": [
-    58
+    59
    ],
    "order": [
+    "eco-mauritania-livestock-export-morocco-2026.html",
     "eco-morocco-kuwait-nine-agreements-2026.html",
     "eco-oncf-51-million-passengers-2026.html",
     "eco-customs-parcels-circular.html",
@@ -2589,6 +2590,14 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "economy.html|eco-mauritania-livestock-export-morocco-2026.html": {
+   "u": "eco-mauritania-livestock-export-morocco-2026.html",
+   "dek": "مصدّرون ومستوردون يتحدثون عن قرب جغرافي وأسعار مناسبة قبل أقل من خمسة أشهر من عيد الأضحى، والمكتب الوطني للسلامة الصحية يذكّر بشروط المراقبة البيطرية عند الاستيراد.",
+   "img": "<img src=\"https://mawja7.com/mauritania-livestock-market-2026.jpg\" alt=\"أغنام وماعز في سوق للمواشي في نواكشوط بموريتانيا\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
