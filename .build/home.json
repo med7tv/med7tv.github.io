@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-pensions-bills-finance-committee-approval.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/parliament-rabat-2026.jpg\" alt=\"واجهة مبنى البرلمان بالرباط وأعلام المغرب مرفوعة على ساريات أمامه، خلف بوابة حديدية، تحت سماء زرقاء صافية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "لجنة المالية بمجلس المستشارين تصادق بالإجماع على ثلاثة مشاريع قوانين لرفع المعاشات",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-french-greens-melenchon-2027.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -116,18 +128,6 @@
      "k": "سياسة",
      "title": "وكالة بيت مال القدس تدعو إلى تنسيق برامج التعاون الإسلامي الموجهة لدعم القدس",
      "date": "11 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-atlantic-dialogues-15th-edition-rabat.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/images/1e95b1f4a4.jpg\" alt=\"ساحل صخري على المحيط الأطلسي بأمواج متلاطمة\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "انطلاق الدورة الخامسة عشرة من «الحوارات الأطلسية» بالرباط بمشاركة أكثر من 450 شخصا من 67 دولة",
-     "date": "10 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "pol-pensions-bills-finance-committee-approval.html",
+   "date": "16 دجنبر 2026",
+   "title": "لجنة المالية بمجلس المستشارين تصادق بالإجماع على ثلاثة مشاريع قوانين لرفع المعاشات"
+  },
+  {
    "u": "health-leishmaniasis-errachidia-written-question.html",
    "date": "16 دجنبر 2026",
    "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية"
@@ -550,15 +555,15 @@
    "u": "soc-weather-rain-returns-north-thursday.html",
    "date": "15 دجنبر 2026",
    "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس"
-  },
-  {
-   "u": "eco-customs-parcels-circular.html",
-   "date": "15 دجنبر 2026",
-   "title": "الجمارك تعيد ترتيب قواعد مرور الطرود: تصريح مفصل لمشتريات الإنترنت وإعفاء الهدايا حتى 1250 درهما"
   }
  ],
  "ticker": [
   {
+   "u": "pol-pensions-bills-finance-committee-approval.html",
+   "date": "16 دجنبر 2026",
+   "title": "لجنة المالية بمجلس المستشارين تصادق بالإجماع على ثلاثة مشاريع قوانين لرفع المعاشات"
+  },
+  {
    "u": "health-leishmaniasis-errachidia-written-question.html",
    "date": "16 دجنبر 2026",
    "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية"
@@ -567,14 +572,16 @@
    "u": "soc-tinghir-taxi-insult-prosecution.html",
    "date": "16 دجنبر 2026",
    "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة"
-  },
-  {
-   "u": "soc-weather-rain-returns-north-thursday.html",
-   "date": "15 دجنبر 2026",
-   "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس"
   }
  ],
  "stories": [
+  {
+   "cls": "c-politics",
+   "u": "pol-pensions-bills-finance-committee-approval.html",
+   "au": "218",
+   "img": "https://mawja7.com/parliament-rabat-2026.jpg",
+   "title": "لجنة المالية تصادق على مشاريع رفع المعاشات"
+  },
   {
    "cls": "c-health",
    "u": "health-leishmaniasis-errachidia-written-question.html",
@@ -742,20 +749,19 @@
    "au": "194",
    "img": "https://mawja7.com/gansu-earthquake-2026.jpg",
    "title": "61 قتيلا و121 مصابا في زلزال غانسو"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-cement-price-rise-december.html",
-   "au": "193",
-   "img": "https://mawja7.com/cement-price-2026.jpg",
-   "title": "زيادة مرتقبة في سعر كيس الإسمنت"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-politics",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/parliament-rabat-2026.jpg",
+    "u": "pol-pensions-bills-finance-committee-approval.html",
+    "title": "لجنة المالية بمجلس المستشارين تصادق بالإجماع على ثلاثة مشاريع قوانين لرفع المعاشات"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/errachidia-oasis-2026.jpg",
     "u": "health-leishmaniasis-errachidia-written-question.html",
     "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/storm-north-morocco-2026.jpg",
     "u": "soc-weather-rain-returns-north-thursday.html",
     "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/customs-parcels-2026.jpg",
-    "u": "eco-customs-parcels-circular.html",
-    "title": "الجمارك تعيد ترتيب قواعد مرور الطرود: تصريح مفصل لمشتريات الإنترنت وإعفاء الهدايا حتى 1250 درهما"
    }
   ]
  }
