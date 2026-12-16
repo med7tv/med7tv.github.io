@@ -510,6 +510,18 @@
    "items": [
     {
      "type": "big",
+     "u": "tech-dgssi-ai-secure-use-guide.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/data-centre-2026.jpg\" alt=\"ممر داخل مركز بيانات: صفوف من خزائن الخوادم السوداء على اليمين، وعربة تحمل شاشة أمام جدار شبكي أبيض، وأرضية مصقولة\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "الوكالة الوطنية لأمن الأنظمة المعلوماتية تنشر دليلا للاستخدام الآمن للذكاء الاصطناعي",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "tech-court-of-accounts-5g-report.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -519,24 +531,17 @@
      "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته",
      "date": "14 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/images/42371e20ec.jpg\" alt=\"طائرة إنديغو بيضاء وزرقاء أثناء الطيران في سماء صافية، مع خفض عجلات الهبوط\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "عطل في خدمات مايكروسوفت يلغي 287 رحلة لإنديغو ويؤثر على أزيد من 51 ألف مسافر",
-     "date": "14 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
   {
+   "u": "tech-dgssi-ai-secure-use-guide.html",
+   "date": "16 دجنبر 2026",
+   "title": "الوكالة الوطنية لأمن الأنظمة المعلوماتية تنشر دليلا للاستخدام الآمن للذكاء الاصطناعي"
+  },
+  {
    "u": "pol-pensions-bills-finance-committee-approval.html",
    "date": "16 دجنبر 2026",
    "title": "لجنة المالية بمجلس المستشارين تصادق بالإجماع على ثلاثة مشاريع قوانين لرفع المعاشات"
@@ -550,15 +555,15 @@
    "u": "soc-tinghir-taxi-insult-prosecution.html",
    "date": "16 دجنبر 2026",
    "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة"
-  },
-  {
-   "u": "soc-weather-rain-returns-north-thursday.html",
-   "date": "15 دجنبر 2026",
-   "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس"
   }
  ],
  "ticker": [
   {
+   "u": "tech-dgssi-ai-secure-use-guide.html",
+   "date": "16 دجنبر 2026",
+   "title": "الوكالة الوطنية لأمن الأنظمة المعلوماتية تنشر دليلا للاستخدام الآمن للذكاء الاصطناعي"
+  },
+  {
    "u": "pol-pensions-bills-finance-committee-approval.html",
    "date": "16 دجنبر 2026",
    "title": "لجنة المالية بمجلس المستشارين تصادق بالإجماع على ثلاثة مشاريع قوانين لرفع المعاشات"
@@ -567,14 +572,16 @@
    "u": "health-leishmaniasis-errachidia-written-question.html",
    "date": "16 دجنبر 2026",
    "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية"
-  },
-  {
-   "u": "soc-tinghir-taxi-insult-prosecution.html",
-   "date": "16 دجنبر 2026",
-   "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tech",
+   "u": "tech-dgssi-ai-secure-use-guide.html",
+   "au": "219",
+   "img": "https://mawja7.com/data-centre-2026.jpg",
+   "title": "دليل وطني للاستخدام الآمن للذكاء الاصطناعي"
+  },
   {
    "cls": "c-politics",
    "u": "pol-pensions-bills-finance-committee-approval.html",
@@ -742,20 +749,19 @@
    "au": "195",
    "img": "https://mawja7.com/images/c4e6eb3da1t.jpg",
    "title": "أعطال في تطبيقات ميتا تطال آلاف المستخدمين"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-gansu-earthquake-39-dead.html",
-   "au": "194",
-   "img": "https://mawja7.com/gansu-earthquake-2026.jpg",
-   "title": "61 قتيلا و121 مصابا في زلزال غانسو"
   }
  ],
  "hero": {
-  "cls": "hero c-politics",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/data-centre-2026.jpg",
+    "u": "tech-dgssi-ai-secure-use-guide.html",
+    "title": "الوكالة الوطنية لأمن الأنظمة المعلوماتية تنشر دليلا للاستخدام الآمن للذكاء الاصطناعي"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/parliament-rabat-2026.jpg",
     "u": "pol-pensions-bills-finance-committee-approval.html",
     "title": "لجنة المالية بمجلس المستشارين تصادق بالإجماع على ثلاثة مشاريع قوانين لرفع المعاشات"
@@ -771,12 +777,6 @@
     "img": "https://mawja7.com/tinghir-oasis-2026.jpg",
     "u": "soc-tinghir-taxi-insult-prosecution.html",
     "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/storm-north-morocco-2026.jpg",
-    "u": "soc-weather-rain-returns-north-thursday.html",
-    "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس"
    }
   ]
  }
