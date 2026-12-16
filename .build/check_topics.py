@@ -79,6 +79,15 @@ for img, h, href, thumb, label in circles:
         bad.append('circle %s: data-h is not the page headline' % href)
     if x['img'] and img and html.unescape(img) != x['img'] and not img.startswith(x['img']):
         bad.append('circle %s: data-img is not the page picture' % href)
+    # the round box is 72px: it may only ever load the small square variant
+    rel = thumb.replace('https://mawja7.com/', '')
+    if not rel.endswith('-c.jpg'):
+        bad.append('circle %s: the thumbnail is not the -c.jpg variant (%s)' % (href, rel))
+    elif not os.path.isfile(SITE + rel):
+        bad.append('circle %s: the thumbnail %s does not exist' % (href, rel))
+    elif os.path.getsize(SITE + rel) > 60 * 1024:
+        bad.append('circle %s: the thumbnail is %d KB, over the 60 KB limit'
+                   % (href, os.path.getsize(SITE + rel) // 1024))
 
 if bad:
     print('FAIL: the homepage circles are not the newest stories (%d problem(s))' % len(bad))

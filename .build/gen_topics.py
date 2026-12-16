@@ -46,11 +46,30 @@ def story(page):
             'img': fig.group(1) if fig else ''}
 
 
+CIRCLE_PX = 160        # the box is 72px round; 160 keeps it crisp on a 2x screen
+HOST = 'https://mawja7.com/'
+
+
 def thumb(url):
-    """The round thumbnail: our own <name>t.jpg when it exists, else the picture itself."""
-    rel = url.replace('https://mawja7.com/', '')
-    t = re.sub(r'\.jpg$', 't.jpg', rel)
-    return 'https://mawja7.com/' + t if os.path.isfile(SITE + t) else url
+    """The circle's own picture: <name>-c.jpg, a 160px square, made here when it is missing.
+
+    Not the card t.jpg (400x207): a round avatar wants a square crop, and a t.jpg for the
+    King's portrait would make every card crop a picture Drissi's rule keeps whole. On
+    16 Dec three circles were loading 246 KB, 247 KB and 88 KB originals into a 72px box.
+    """
+    rel = url.replace(HOST, '')
+    if not rel.lower().endswith('.jpg'):
+        return url
+    out = re.sub(r'\.jpg$', '-c.jpg', rel)
+    if not os.path.isfile(SITE + out) and os.path.isfile(SITE + rel):
+        from PIL import Image
+        im = Image.open(SITE + rel).convert('RGB')
+        w, h = im.size
+        side = min(w, h)
+        left, top = (w - side) // 2, (h - side) // 2
+        im = im.crop((left, top, left + side, top + side)).resize((CIRCLE_PX, CIRCLE_PX), Image.LANCZOS)
+        im.save(SITE + out, 'JPEG', quality=78, optimize=True, progressive=True)
+    return HOST + out
 
 
 pages = [f for f in sorted(os.listdir(SITE)) if f.endswith('.html') and f not in LIST_PAGES]
