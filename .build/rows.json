@@ -201,9 +201,10 @@
   },
   "world.html": {
    "groups": [
-    36
+    37
    ],
    "order": [
+    "world-bitcoin-2026-halves-crypto-losses.html",
     "world-gansu-earthquake-39-dead.html",
     "world-somali-airlines-resume-35-years.html",
     "world-gibraltar-picardo-leaves-office.html",
@@ -300,8 +301,8 @@
     31
    ],
    "order": [
-    "health-leishmaniasis-errachidia-written-question.html",
     "health-health-groups-meeting-mobilisation.html",
+    "health-leishmaniasis-errachidia-written-question.html",
     "health-king-warns-health-sector.html",
     "health-saudi-cardiac-mission-tangier-december.html",
     "health-azilal-medical-caravans-1411.html",
@@ -2607,6 +2608,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "world.html|world-bitcoin-2026-halves-crypto-losses.html": {
+   "u": "world-bitcoin-2026-halves-crypto-losses.html",
+   "dek": "العملة المشفرة الأولى تراجعت إلى نحو 43 ألف دولار بعدما استهلت السنة عند 87 ألفا و647 دولارا، في ظل رفع أسعار الفائدة وقوة الدولار وتراجع شهية المخاطرة.",
+   "img": "<img src=\"https://mawja7.com/bitcoin-coin-2026t.jpg\" alt=\"قطعة نقدية معدنية تحمل شعار بيتكوين موضوعة على سطح خشبي\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
   }
  }
 }
