@@ -91,7 +91,7 @@ def replace_region(page, start_marker, end_marker, new_inner):
 def hero_html(hero, tline):
     layers = []
     captions = []
-    for it in hero['layers']:
+    for idx, it in enumerate(hero['layers']):
         need = [k for k in ('u', 'title', 'img') if not it.get(k)]
         if need:
             return None, ['hero %s: %s' % (it.get('u'), ','.join(need))]
@@ -101,7 +101,7 @@ def hero_html(hero, tline):
             # over it. The section label, headline and date sit below it on the site's navy,
             # in the normal reading order, for every whole-frame hero from now on.
             ar = it.get('ar') or '3/4'
-            if not it.get('on'):
+            if idx != 0:
                 layers.append('<div class="hlayer" style="position:absolute;inset:0;'
                               'background-image:url(%s);background-size:contain;'
                               'background-repeat:no-repeat;background-position:center"></div>' % it['img'])
@@ -110,7 +110,7 @@ def hero_html(hero, tline):
                           'aspect-ratio:%s;height:auto;background-color:#0D1727;'
                           'background-image:url(%s);background-size:contain;'
                           'background-repeat:no-repeat;background-position:center"></div>'
-                          % (' on' if it.get('on') else '', ar, it['img']))
+                          % (' on' if idx == 0 else '', ar, it['img']))
             captions.append('<div class="wrap" style="background:#0D1727;color:#fff;'
                             'padding:16px 16px 10px"><span class="k">%s</span>'
                             '<a href="%s"><h1 style="margin:6px 0 8px">%s</h1></a>'
@@ -126,9 +126,11 @@ def hero_html(hero, tline):
     # headline strip must stack, or they sit side by side and print over each other.
     hero_style = (' style="min-height:0;flex-direction:column;align-items:stretch"'
                   if hero['layers'] and hero['layers'][0].get('whole') else '')
+    # Main, 16 Dec 15:53: the strip inside the hero repeated the same four headlines that
+    # the layers already carry, and at 390px it printed as a navy block under the picture.
+    # The hero is the layers (and, for a whole-frame story, the caption) and nothing else.
     return ('<section class="%s" id="hero"%s>' % (hero['cls'], hero_style)) + ''.join(layers) + \
-           ''.join(captions) + \
-           '<div class="wrap hc htline"><div class="tline">' + tline + '</div></div></section>', []
+           ''.join(captions) + '</section>', []
 
 
 def main():
@@ -157,7 +159,7 @@ def main():
             continue
         out = out[:sec_start] + html + out[sec_end:]
     # ---- strips: the four-line ticker, the three-line ticker, and the story cards
-    for key, span in (('tline', False), ('ticker', True)):
+    for key, span in (('ticker', True),):
         if key in reg:
             parts = []
             for it in reg[key]:
