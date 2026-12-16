@@ -258,27 +258,39 @@
    "items": [
     {
      "type": "big",
-     "u": "culture-tanger-festival-22-figures.html",
+     "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/tangier-festival-2026-figurest.jpg\" alt=\"إنفوغرافيك داكن الخلفية بعنوان «طنجة المشهدية 2026 بالأرقام» يعرض أعداد المشاركين والدول والجلسات العلمية والعروض والماستر كلاس\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/tangier-medina-2026.jpg\" alt=\"أقواس وقنطرة في المدينة العتيقة بطنجة، صورة للمدينة وليست للراحلة\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
-     "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام",
+     "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة",
      "date": "16 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "cul-anmugar-caftan-festival-taroudant.html",
+     "u": "culture-tanger-festival-22-figures.html",
      "wrap": true,
      "cls": "c-culture th",
+     "img": "<img src=\"https://mawja7.com/tangier-festival-2026-figurest.jpg\" alt=\"إنفوغرافيك داكن الخلفية بعنوان «طنجة المشهدية 2026 بالأرقام» يعرض أعداد المشاركين والدول والجلسات العلمية والعروض والماستر كلاس\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام",
+     "date": "16 دجنبر 2026",
+     "dek": "أكثر من 250 مشاركا من 20 دولة و3 مواقع للعروض و60 ورقة علمية في 12 جلسة، في إنفوغرافيك أصدره المهرجان عن دورته التي جرت من 10 إلى 13 دجنبر."
+    },
+    {
+     "type": "card",
+     "u": "cul-anmugar-caftan-festival-taroudant.html",
+     "wrap": false,
+     "cls": "c-culture ",
      "img": "<img src=\"https://mawja7.com/images/a4b3230c23t.jpg\" alt=\"مصممة أزياء بمنديل رمادي ونظارة تقف في رواق معرض وتشير إلى قفطان أبيض مطروز على مجسم، وخلفها قفاطين معلقة وزخرفة جبسية ملونة\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي",
      "date": "14 دجنبر 2026",
-     "dek": "المعرض، الذي امتد من 10 إلى 13 دجنبر، احتفى بالقفطان المغربي بعد عام من إدراجه في قائمة التراث الثقافي غير المادي للإنسانية، وتناول مسألة التقليد ونسب الزي إلى ثقافات أخرى."
+     "dek": ""
     },
     {
      "type": "card",
@@ -302,18 +314,6 @@
      "k": "ثقافة وفن",
      "title": "أطروحة دكتوراه محررة بالكامل بالأمازيغية وحرف تيفيناغ تناقش بجامعة فاس",
      "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "cul-taghmaoui-mummy-4-casting.html",
-     "wrap": false,
-     "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/images/e9b9215835t.jpg\" alt=\"ثلاثة أجهزة عرض سينمائية قديمة في قاعة بأضواء برتقالية، أمامها مقعدان\" loading=\"lazy\">",
-     "label": "ثقافة وفن",
-     "k": "ثقافة وفن",
-     "title": "سعيد التغماوي يكشف كواليس إقصائه من «المومياء 4»",
-     "date": "12 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة"
+  },
+  {
    "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
    "date": "16 دجنبر 2026",
    "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل"
@@ -550,15 +555,15 @@
    "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
    "date": "16 دجنبر 2026",
    "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا"
-  },
-  {
-   "u": "society-ouahbi-family-code-children-internet-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت"
   }
  ],
  "ticker": [
   {
+   "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة"
+  },
+  {
    "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
    "date": "16 دجنبر 2026",
    "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل"
@@ -567,14 +572,16 @@
    "u": "eco-morocco-kuwait-nine-agreements-2026.html",
    "date": "16 دجنبر 2026",
    "title": "المغرب والكويت يوقعان تسع اتفاقيات وبرامج تنفيذية في ختام اللجنة العليا المشتركة بالرباط"
-  },
-  {
-   "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا"
   }
  ],
  "stories": [
+  {
+   "cls": "c-culture",
+   "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
+   "au": "228",
+   "img": "https://mawja7.com/tangier-medina-2026.jpg",
+   "title": "رحيل صونيا الكوهن طوليدانو حارسة الذاكرة اليهودية بطنجة"
+  },
   {
    "cls": "c-society",
    "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
@@ -742,20 +749,23 @@
    "au": "204",
    "img": "https://mawja7.com/images/1308f787c2t.jpg",
    "title": "17 مليون درهم لأمن المكتب الوطني للسكك الحديدية المعلوماتي"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-royal-message-industry-day-fez.html",
-   "au": "203",
-   "img": "https://mawja7.com/images/5341473da2t.jpg",
-   "title": "الملك: 87 في المائة من الصادرات منتجات مصنعة"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-culture",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/tangier-medina-2026.jpg",
+    "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
+    "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة",
+    "whole": false,
+    "ar": "",
+    "k": "ثقافة وفن",
+    "d": "16 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/school-taounate-2026.jpg",
     "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
     "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل",
@@ -782,16 +792,6 @@
     "whole": false,
     "ar": "",
     "k": "رياضة",
-    "d": "16 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/ouahbi-tv-still-2026.jpg",
-    "u": "society-ouahbi-family-code-children-internet-2026.html",
-    "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "16 دجنبر 2026"
    }
   ]
