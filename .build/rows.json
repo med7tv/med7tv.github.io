@@ -64,9 +64,10 @@
   },
   "economy.html": {
    "groups": [
-    57
+    58
    ],
    "order": [
+    "eco-morocco-kuwait-nine-agreements-2026.html",
     "eco-oncf-51-million-passengers-2026.html",
     "eco-customs-parcels-circular.html",
     "eco-morocco-germany-kfw-501-million.html",
@@ -243,10 +244,11 @@
   },
   "society.html": {
    "groups": [
-    11,
+    12,
     28
    ],
    "order": [
+    "society-taounate-teacher-pupils-photos-warning-2026.html",
     "society-ouahbi-family-code-children-internet-2026.html",
     "soc-tinghir-taxi-insult-prosecution.html",
     "soc-weather-rain-returns-north-thursday.html",
@@ -2562,6 +2564,22 @@
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "economy.html|eco-morocco-kuwait-nine-agreements-2026.html": {
+   "u": "eco-morocco-kuwait-nine-agreements-2026.html",
+   "dek": "بوريطة ووزير الخارجية الكويتي الشيخ جراح جابر الأحمد الصباح وقعا نصوصا تشمل التعاون الاقتصادي والفني والسياحة والثقافة والصناعة والتشغيل وحماية المستهلك.",
+   "img": "<img src=\"https://mawja7.com/kw-signing-rabat-2026.jpg\" alt=\"ناصر بوريطة ووزير الخارجية الكويتي يوقعان اتفاقيات أمام شاشة تحمل علمي البلدين وعنوان الدورة العاشرة للجنة العليا المشتركة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "society.html|society-taounate-teacher-pupils-photos-warning-2026.html": {
+   "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
+   "dek": "المديرية الإقليمية للتربية أصدرت بلاغا توضيحيا قالت فيه إن المعني نشر صورا ومقاطع فيديو لمتعلمين واستعمل صورا أخرى في طلب مساعدات دون موافقات مسبقة، وإنه قدم اعتذارا بعد الإنذار.",
+   "img": "<img src=\"https://mawja7.com/school-taounate-2026.jpg\" alt=\"بناية مدرسة قروية وسورها الملون في المغرب، بصورة لا تظهر فيها وجوه التلاميذ\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
