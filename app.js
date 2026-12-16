@@ -147,3 +147,25 @@ window.MED7_RADIO_PLAY=start;window.MED7_RADIO_LIST=function(){return window.MED
   sc.onload = fill;
   document.head.appendChild(sc);
 })();
+
+/* PWA: install the app, and keep the pages the reader opened available offline.
+   The tags are injected here so every page carries them without editing 280 files;
+   index.html also carries them statically for browsers that read the head first. */
+(function(){
+  try{
+    if(!document.querySelector('link[rel=manifest]')){
+      var l=document.createElement('link');l.rel='manifest';l.href='/manifest.webmanifest';document.head.appendChild(l);
+    }
+    if(!document.querySelector('link[rel=apple-touch-icon]')){
+      var a=document.createElement('link');a.rel='apple-touch-icon';a.href='/apple-touch-icon.png';document.head.appendChild(a);
+    }
+    if(!document.querySelector('meta[name=theme-color]')){
+      var m=document.createElement('meta');m.name='theme-color';m.content='#1543BB';document.head.appendChild(m);
+    }
+    if('serviceWorker' in navigator){
+      window.addEventListener('load',function(){
+        navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(function(){});
+      });
+    }
+  }catch(e){}
+})();
