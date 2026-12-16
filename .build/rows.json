@@ -242,10 +242,11 @@
   },
   "society.html": {
    "groups": [
-    10,
+    11,
     28
    ],
    "order": [
+    "society-ouahbi-family-code-children-internet-2026.html",
     "soc-tinghir-taxi-insult-prosecution.html",
     "soc-weather-rain-returns-north-thursday.html",
     "soc-higher-education-strike-december-15-16.html",
@@ -2544,6 +2545,14 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "society.html|society-ouahbi-family-code-children-internet-2026.html": {
+   "u": "society-ouahbi-family-code-children-internet-2026.html",
+   "dek": "وزير العدل قال إن مراجعة مدونة الأسرة حسمت عددا من القضايا بالتشاور مع المجلس العلمي الأعلى وإن ملفات أخرى تنتظر توجيهات الملك، وكشف عن مشروع يخضع من هم دون السادسة عشرة للإشراف الأسري في استعمال الشبكة.",
+   "img": "<img src=\"https://mawja7.com/ouahbi-tv-still-2026.jpg\" alt=\"وزير العدل عبد اللطيف وهبي متحدثا أمام مذياعين في برنامج تلفزي\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
