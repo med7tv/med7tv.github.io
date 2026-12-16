@@ -51,6 +51,7 @@ PRE_PUBLISH_CHECKS = [
     '.build/check_content.py',
     '.build/check_audio_map.py',
     '.build/check_rules.py',
+    '.build/check_topics.py',
     '.build/check_safe.py',
     '.build/check_structured.py',
     '.build/check_links.py',
