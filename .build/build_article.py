@@ -305,7 +305,10 @@ def add_credit(d):
         parts = [x.strip() for x in raw.split('/')]
         who = parts[0]
     lic = (img.get('licence') or '').strip()
-    credits[name] = {'file': name, 'photographer': who, 'licence': lic, 'source': url}
+    # the source a reader can check is the file's own page when the data file names one;
+    # our own host is the last resort, since a self-link attributes nothing
+    src = (img.get('source') or '').strip() or url
+    credits[name] = {'file': name, 'photographer': who, 'licence': lic, 'source': src}
     json.dump(credits, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
 
