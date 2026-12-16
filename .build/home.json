@@ -204,15 +204,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-regragui-rennes-december.html",
+     "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/fifa-council-doha-2030-2026.jpg\" alt=\"جاني إنفانتينو يتحدث خلال الاجتماع الثامن والثلاثين لمجلس الفيفا في الدوحة إلى جانب الشيخ سلمان بن إبراهيم آل خليفة ومسؤول آخر\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-regragui-rennes-december.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/images/ff0bfeadf3t.jpg\" alt=\"صورة قريبة للمدرب وليد الركراكي بقميص أسود، وخلفه جمهور باللونين الأحمر والأخضر\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي",
      "date": "14 دجنبر 2026",
-     "dek": ""
+     "dek": "النادي أعلن في بلاغ رسمي يوم الاثنين 14 دجنبر تعيين المدرب المغربي خلفا للمدرب المؤقت سيباستيان تامبوريت، على أن يتولى مهامه في اليوم نفسه."
     },
     {
      "type": "row",
@@ -227,27 +239,15 @@
      "dek": "الجمع العام الانتخابي انعقد السبت بالمعمورة، وصادق بالإجماع على التقريرين الأدبي والمالي وعلى تحيين أنظمة الجامعة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-zabiri-third-top-scorer-la-liga.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/zabiri-racing-2026t.jpg\" alt=\"ياسر زابيري بقميص راسينغ سانتاندير\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا وهدف واحد يفصله عن مبابي",
      "date": "13 دجنبر 2026",
-     "dek": "مهاجم راسينغ سانتاندير المغربي، 21 عاما، يواصل التهديف في أول موسم له بالدوري الإسباني."
-    },
-    {
-     "type": "card",
-     "u": "sport-khbabez-glory-title-arnhem.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/images/228b84da5dt.jpg\" alt=\"حلبة ملاكمة فارغة داخل قاعة رياضية مضاءة، صورة توضيحية وليست لقاعة غيلر دوم\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "خبابز يستعيد لقب «غلوري» للوزن نصف الثقيل بقرار منقسم على توشاسي",
-     "date": "12 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا"
+  },
+  {
    "u": "society-ouahbi-family-code-children-internet-2026.html",
    "date": "16 دجنبر 2026",
    "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت"
@@ -550,15 +555,15 @@
    "u": "eco-oncf-51-million-passengers-2026.html",
    "date": "16 دجنبر 2026",
    "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا"
-  },
-  {
-   "u": "health-health-groups-meeting-mobilisation.html",
-   "date": "16 دجنبر 2026",
-   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد"
   }
  ],
  "ticker": [
   {
+   "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا"
+  },
+  {
    "u": "society-ouahbi-family-code-children-internet-2026.html",
    "date": "16 دجنبر 2026",
    "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت"
@@ -567,14 +572,16 @@
    "u": "pol-king-seoul-private-visit-2026.html",
    "date": "16 دجنبر 2026",
    "title": "الملك محمد السادس يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية"
-  },
-  {
-   "u": "eco-oncf-51-million-passengers-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا"
   }
  ],
  "stories": [
+  {
+   "cls": "c-sports",
+   "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
+   "au": "225",
+   "img": "https://mawja7.com/fifa-council-doha-2030-2026.jpg",
+   "title": "الفيفا يقر توزيع مقاعد مونديال 2030 وتأهل المغرب التلقائي"
+  },
   {
    "cls": "c-society",
    "u": "society-ouahbi-family-code-children-internet-2026.html",
@@ -742,20 +749,23 @@
    "au": "201",
    "img": "https://mawja7.com/images/a4b3230c23t.jpg",
    "title": "مهرجان «أنموگار» يحتفي بالقفطان المغربي بتارودانت"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
-   "au": "200",
-   "img": "https://mawja7.com/images/8759b85527t.jpg",
-   "title": "تسعيرة الرسم على الأراضي غير المبنية حسب مستوى التجهيز"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-sports",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/fifa-council-doha-2030-2026.jpg",
+    "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
+    "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا",
+    "whole": false,
+    "ar": "",
+    "k": "رياضة",
+    "d": "16 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/ouahbi-tv-still-2026.jpg",
     "u": "society-ouahbi-family-code-children-internet-2026.html",
     "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت",
@@ -782,16 +792,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "16 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026.jpg",
-    "u": "health-health-groups-meeting-mobilisation.html",
-    "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
-    "whole": false,
-    "ar": "",
-    "k": "صحة",
     "d": "16 دجنبر 2026"
    }
   ]
