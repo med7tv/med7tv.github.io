@@ -130,10 +130,11 @@
   },
   "sports.html": {
    "groups": [
-    6,
+    7,
     16
    ],
    "order": [
+    "sport-fifa-council-2030-world-cup-slots-2026.html",
     "sport-regragui-rennes-december.html",
     "sport-frmf-lekjaa-reelected.html",
     "sport-zabiri-third-top-scorer-la-liga.html",
@@ -2553,6 +2554,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "sports.html|sport-fifa-council-2030-world-cup-slots-2026.html": {
+   "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
+   "dek": "مجلس الاتحاد الدولي لكرة القدم صادق في الدوحة على توزيع مقاعد نسخة 2030، بتأهل تلقائي للبلدان الستة المستضيفة و46 مقعدا مباشرا وثمانية مقاعد في الملحق.",
+   "img": "<img src=\"https://mawja7.com/fifa-council-doha-2030-2026.jpg\" alt=\"جاني إنفانتينو يتحدث خلال الاجتماع الثامن والثلاثين لمجلس الفيفا في الدوحة إلى جانب الشيخ سلمان بن إبراهيم آل خليفة ومسؤول آخر\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }
