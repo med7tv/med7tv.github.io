@@ -160,10 +160,11 @@
   },
   "culture.html": {
    "groups": [
-    4,
+    5,
     20
    ],
    "order": [
+    "culture-tanger-festival-22-figures.html",
     "cul-anmugar-caftan-festival-taroudant.html",
     "cul-lee-majors-dies-87.html",
     "cul-tamazight-legal-thesis-fes.html",
@@ -2508,6 +2509,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "culture.html|culture-tanger-festival-22-figures.html": {
+   "u": "culture-tanger-festival-22-figures.html",
+   "dek": "أكثر من 250 مشاركا من 20 دولة و3 مواقع للعروض و60 ورقة علمية في 12 جلسة، في إنفوغرافيك أصدره المهرجان عن دورته التي جرت من 10 إلى 13 دجنبر.",
+   "img": "<img src=\"https://mawja7.com/tangier-festival-2026-figures.jpg\" alt=\"إنفوغرافيك داكن الخلفية بعنوان «طنجة المشهدية 2026 بالأرقام» يعرض أعداد المشاركين والدول والجلسات العلمية والعروض والماستر كلاس\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }
