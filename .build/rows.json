@@ -238,10 +238,11 @@
   },
   "society.html": {
    "groups": [
-    9,
+    10,
     28
    ],
    "order": [
+    "soc-tinghir-taxi-insult-prosecution.html",
     "soc-weather-rain-returns-north-thursday.html",
     "soc-higher-education-strike-december-15-16.html",
     "soc-lemris-fire-berkane.html",
@@ -2472,6 +2473,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "society.html|soc-tinghir-taxi-insult-prosecution.html": {
+   "u": "soc-tinghir-taxi-insult-prosecution.html",
+   "dek": "شريط فيديو تداوله مستعملو منصات التواصل يوثق احتجاج سيدة رفقة ابنها على تعرضها للإهانة داخل سيارة أجرة، والمصالح المختصة تستمع إليها في محضر رسمي وتواصل التحريات لتحديد هوية باقي المعنيين.",
+   "img": "<img src=\"https://mawja7.com/tinghir-oasis-2026.jpg\" alt=\"مدينة تنغير من الأعلى: بيوت بلون ترابي وسط واحة كثيفة من النخيل، وخلفها سلسلة جبال جرداء تحت سماء زرقاء تمتد عليها سحابة رقيقة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
