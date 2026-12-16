@@ -8,7 +8,7 @@
      long;
    - a version bump drops the previous caches on activate.
    Only same-origin GETs are touched. Nothing is cached that the reader did not open. */
-const VERSION = 'mawja7-v1';
+const VERSION = 'mawja7-v2';
 const SHELL = ['/', '/index.html', '/style.css', '/app.js', '/logo-600.png', '/favicon.svg', '/offline.html'];
 
 self.addEventListener('install', function (e) {
@@ -32,8 +32,10 @@ self.addEventListener('fetch', function (e) {
   if (req.mode === 'navigate') {
     e.respondWith(
       fetch(req).then(function (res) {
-        const copy = res.clone();
-        caches.open(VERSION).then(function (c) { c.put(req, copy); });
+        if (res && res.ok) {           // a 404 or an error page is never the offline copy
+          const copy = res.clone();
+          caches.open(VERSION).then(function (c) { c.put(req, copy); });
+        }
         return res;
       }).catch(function () {
         return caches.match(req).then(function (hit) {
