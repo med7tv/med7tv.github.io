@@ -79,7 +79,10 @@ def build():
                   '<h1 class="sh">بالمختصر</h1><!-- brief build %s -->' % stamp, 1)
     if CHECK:
         cur = open(SITE + 'brief.html', encoding='utf8').read() if os.path.exists(SITE + 'brief.html') else ''
-        if cur != s:
+        # the build stamp is the minute of the build, so it can never match a file written in
+        # an earlier minute: the check compares everything else
+        strip = lambda t: re.sub(r'<!-- brief build [^>]*-->', '', t)
+        if strip(cur) != strip(s):
             print('STALE brief.html is not built from the newest briefs')
             return 1
         print('brief.html is current: %d brief(s)' % len(cards))

@@ -57,6 +57,15 @@ if bare:
     print('FAIL %d page(s) carry the related block without app.js, so it can never refresh: %s'
           % (len(bare), ', '.join(bare[:5])))
     raise SystemExit(1)
+barebrief = []
+for p in sorted(glob.glob(SITE + '*.html')):
+    s = open(p, encoding='utf8').read()
+    if 'id="briefp"' in s and 'app.js' not in s:
+        barebrief.append(os.path.basename(p))
+if barebrief:
+    print('FAIL %d page(s) carry the brief panel without app.js, so it can never refresh: %s'
+          % (len(barebrief), ', '.join(barebrief[:5])))
+    raise SystemExit(1)
 for page, items in out.items():
     if len(items) < 3:
         print('FAIL %s has only %d story(ies) to fill the block with' % (page, len(items)))
