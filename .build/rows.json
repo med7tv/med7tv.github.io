@@ -39,9 +39,10 @@
   },
   "politics.html": {
    "groups": [
-    14
+    15
    ],
    "order": [
+    "pol-pensions-bills-finance-committee-approval.html",
     "pol-french-greens-melenchon-2027.html",
     "pol-omdh-youth-parliament-2026.html",
     "pol-king-congratulates-eisenkot-alquds.html",
@@ -2490,6 +2491,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "politics.html|pol-pensions-bills-finance-committee-approval.html": {
+   "u": "pol-pensions-bills-finance-committee-approval.html",
+   "dek": "الحد الأدنى للمعاش يرتفع إلى 1700 درهم في أفق 3000 درهم بحلول 2031، ونصيب الأرامل إلى 100 في المائة، بغلاف مالي يناهز 10,6 مليارات درهم.",
+   "img": "<img src=\"https://mawja7.com/parliament-rabat-2026.jpg\" alt=\"واجهة مبنى البرلمان بالرباط وأعلام المغرب مرفوعة على ساريات أمامه، خلف بوابة حديدية، تحت سماء زرقاء صافية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }
