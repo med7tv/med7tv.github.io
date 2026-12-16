@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-oncf-51-million-passengers-2026.html",
+     "u": "eco-morocco-kuwait-nine-agreements-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/kw-signing-rabat-2026.jpg\" alt=\"ناصر بوريطة ووزير الخارجية الكويتي يوقعان اتفاقيات أمام شاشة تحمل علمي البلدين وعنوان الدورة العاشرة للجنة العليا المشتركة\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "المغرب والكويت يوقعان تسع اتفاقيات وبرامج تنفيذية في ختام اللجنة العليا المشتركة بالرباط",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-oncf-51-million-passengers-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/boraq-tanger-ville-2026t.jpg\" alt=\"قطار البراق التابع للمكتب الوطني للسكك الحديدية واقفا على رصيف محطة طنجة المدينة عند المغرب تحت سماء صافية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا",
      "date": "16 دجنبر 2026",
-     "dek": ""
+     "dek": "رقم معاملات نشاط نقل المسافرين بلغ 2,7 مليار درهم حتى نهاية نونبر، والمكتب يتوقع 56,3 مليون مسافر عند متم السنة، مع تقدم أشغال الخط فائق السرعة بين القنيطرة ومراكش إلى 50 في المائة."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "دورية جديدة لإدارة الجمارك والضرائب غير المباشرة تقسم الواردات إلى أربعة أصناف وتقلص آجال المعالجة، مع قواعد جديدة لإرجاع الشحنات والتخلي عنها."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-morocco-germany-kfw-501-million.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/ouad-rmel-dam-2026t.jpg\" alt=\"سد مائي شمال المغرب، بحيرة مياه محاطة بمرتفعات وتلال جرداء\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب وألمانيا يوقعان اتفاقيات تمويل بـ501 مليون أورو لدعم الإدماج المالي للنساء والأمن المائي والعمل المناخي",
      "date": "15 دجنبر 2026",
-     "dek": "توقيع بمقر وزارة الاقتصاد والمالية بين الوزير فوزي لقجع وعضوة مجلس إدارة بنك التنمية الألماني، يشمل أربعة مجالات ذات أولوية وطنية."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "تقرير: حافلات النقل العمومي لا تمثل سوى 6.1 في المائة من التنقلات اليومية بمراكش",
-     "date": "14 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-tax-expenditures-report-2024-2025.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/images/1f889cfdcct.jpg\" alt=\"أوراق نقدية مغربية من فئتي 200 و100 و50 درهما وقطع نقدية موضوعة على سطح داكن\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "تقرير رسمي: النفقات الجبائية بلغت 31.5 مليار درهم سنة 2024 و32 مليارا سنة 2025",
      "date": "14 دجنبر 2026",
      "dek": ""
     }
@@ -390,15 +390,27 @@
    "items": [
     {
      "type": "big",
-     "u": "society-ouahbi-family-code-children-internet-2026.html",
+     "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/school-taounate-2026.jpg\" alt=\"بناية مدرسة قروية وسورها الملون في المغرب، بصورة لا تظهر فيها وجوه التلاميذ\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "society-ouahbi-family-code-children-internet-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/ouahbi-tv-still-2026.jpg\" alt=\"وزير العدل عبد اللطيف وهبي متحدثا أمام مذياعين في برنامج تلفزي\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت",
      "date": "16 دجنبر 2026",
-     "dek": ""
+     "dek": "وزير العدل قال إن مراجعة مدونة الأسرة حسمت عددا من القضايا بالتشاور مع المجلس العلمي الأعلى وإن ملفات أخرى تنتظر توجيهات الملك، وكشف عن مشروع يخضع من هم دون السادسة عشرة للإشراف الأسري في استعمال الشبكة."
     },
     {
      "type": "row",
@@ -413,16 +425,16 @@
      "dek": "شريط فيديو تداوله مستعملو منصات التواصل يوثق احتجاج سيدة رفقة ابنها على تعرضها للإهانة داخل سيارة أجرة، والمصالح المختصة تستمع إليها في محضر رسمي وتواصل التحريات لتحديد هوية باقي المعنيين."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-weather-rain-returns-north-thursday.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/storm-north-morocco-2026t.jpg\" alt=\"سماء داكنة ملبدة بغيوم العاصفة فوق تلة، وأمامها ظلال ثلاثة أشخاص يقفون على القمة\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الأرصاد: منخفض جوي يعيد الأمطار إلى شمال المغرب ابتداء من الخميس",
      "date": "15 دجنبر 2026",
-     "dek": "مديرية الأرصاد تتوقع أمطارا وزخات معتدلة بطنجة واللكوس والريف والسايس والسهول الأطلسية، وثلوجا بقمم الأطلس ورياحا قوية أحيانا، مع تركيز التأثيرات يومي الخميس والجمعة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -434,18 +446,6 @@
      "k": "مجتمع",
      "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر",
      "date": "15 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-lemris-fire-berkane.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/images/b4bf30c785t.jpg\" alt=\"هيكل مطعم متفحم تتصاعد منه سحب الدخان مع خراطيم إطفاء ممددة على الأرض\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "حريق يلتهم مطاعم بقرية لمريس في إقليم بركان",
-     "date": "13 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,16 @@
  ],
  "tline": [
   {
+   "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل"
+  },
+  {
+   "u": "eco-morocco-kuwait-nine-agreements-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "المغرب والكويت يوقعان تسع اتفاقيات وبرامج تنفيذية في ختام اللجنة العليا المشتركة بالرباط"
+  },
+  {
    "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
    "date": "16 دجنبر 2026",
    "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا"
@@ -545,36 +555,40 @@
    "u": "society-ouahbi-family-code-children-internet-2026.html",
    "date": "16 دجنبر 2026",
    "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت"
-  },
-  {
-   "u": "pol-king-seoul-private-visit-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "الملك محمد السادس يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية"
-  },
-  {
-   "u": "eco-oncf-51-million-passengers-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا"
   }
  ],
  "ticker": [
   {
+   "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل"
+  },
+  {
+   "u": "eco-morocco-kuwait-nine-agreements-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "المغرب والكويت يوقعان تسع اتفاقيات وبرامج تنفيذية في ختام اللجنة العليا المشتركة بالرباط"
+  },
+  {
    "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
    "date": "16 دجنبر 2026",
    "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا"
-  },
-  {
-   "u": "society-ouahbi-family-code-children-internet-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت"
-  },
-  {
-   "u": "pol-king-seoul-private-visit-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "الملك محمد السادس يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
+   "au": "227",
+   "img": "https://mawja7.com/school-taounate-2026.jpg",
+   "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-morocco-kuwait-nine-agreements-2026.html",
+   "au": "226",
+   "img": "https://mawja7.com/kw-signing-rabat-2026.jpg",
+   "title": "تسع اتفاقيات مغربية-كويتية موقعة بالرباط"
+  },
   {
    "cls": "c-sports",
    "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
@@ -735,27 +749,33 @@
    "au": "203",
    "img": "https://mawja7.com/images/5341473da2t.jpg",
    "title": "الملك: 87 في المائة من الصادرات منتجات مصنعة"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-casablanca-water-reservoir-15k-households.html",
-   "au": "202",
-   "img": "https://mawja7.com/images/704abcf052t.jpg",
-   "title": "خزان جديد يحسّن الماء الشروب لأزيد من 15 ألف أسرة بالبيضاء"
-  },
-  {
-   "cls": "c-culture",
-   "u": "cul-anmugar-caftan-festival-taroudant.html",
-   "au": "201",
-   "img": "https://mawja7.com/images/a4b3230c23t.jpg",
-   "title": "مهرجان «أنموگار» يحتفي بالقفطان المغربي بتارودانت"
   }
  ],
  "hero": {
-  "cls": "hero c-sports",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/school-taounate-2026.jpg",
+    "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
+    "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "16 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/kw-signing-rabat-2026.jpg",
+    "u": "eco-morocco-kuwait-nine-agreements-2026.html",
+    "title": "المغرب والكويت يوقعان تسع اتفاقيات وبرامج تنفيذية في ختام اللجنة العليا المشتركة بالرباط",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "16 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/fifa-council-doha-2030-2026.jpg",
     "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
     "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا",
@@ -772,26 +792,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "16 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/king-official-portrait-2026.jpg",
-    "u": "pol-king-seoul-private-visit-2026.html",
-    "title": "الملك محمد السادس يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية",
-    "whole": true,
-    "ar": "181/256",
-    "k": "سياسة",
-    "d": "16 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/boraq-tanger-ville-2026.jpg",
-    "u": "eco-oncf-51-million-passengers-2026.html",
-    "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "16 دجنبر 2026"
    }
   ]
