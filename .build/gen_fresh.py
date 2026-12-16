@@ -261,7 +261,8 @@ def main():
             a = arts[u]
             img = a['img'] or old['img']
             layers.append({'on': i == 0, 'img': img, 'u': u, 'title': a['title'],
-                           'whole': a.get('whole', False), 'ar': a.get('ar', '')})
+                           'whole': a.get('whole', False), 'ar': a.get('ar', ''),
+                           'k': a.get('chip', ''), 'd': a.get('date', '')})
         if layers != home['hero']['layers']:
             changes.append('hero: lead now %s (%s)' % (layers[0]['u'], arts[layers[0]['u']]['date']))
             home['hero']['layers'] = layers

@@ -90,19 +90,27 @@ def replace_region(page, start_marker, end_marker, new_inner):
 
 def hero_html(hero, tline):
     layers = []
+    captions = []
     for it in hero['layers']:
         need = [k for k in ('u', 'title', 'img') if not it.get(k)]
         if need:
             return None, ['hero %s: %s' % (it.get('u'), ','.join(need))]
         # a whole-frame picture (the King's official photo) is never cropped, even here
         if it.get('whole'):
+            # Main, 16 Dec: a whole-frame picture is the hero on its own, clean, with no text
+            # over it. The section label, headline and date sit below it on the site's navy,
+            # in the normal reading order, for every whole-frame hero from now on.
             ar = it.get('ar') or '3/4'
             layers.append('<div class="hlayer%s" style="position:relative;inset:auto;width:100%%;'
                           'aspect-ratio:%s;height:auto;background-color:#0D1727;'
-                          'background-image:linear-gradient(#0000 38%%,#000e 92%%),url(%s);'
-                          'background-size:contain;background-repeat:no-repeat;background-position:center">'
-                          '<div class="wrap hc"><a href="%s"><h1 style="text-shadow:0 1px 12px #000c">%s</h1></a></div></div>'
-                          % (' on' if it.get('on') else '', ar, it['img'], it['u'], it['title']))
+                          'background-image:url(%s);background-size:contain;'
+                          'background-repeat:no-repeat;background-position:center"></div>'
+                          % (' on' if it.get('on') else '', ar, it['img']))
+            captions.append('<div class="wrap" style="background:#0D1727;color:#fff;'
+                            'padding:16px 16px 10px"><span class="k">%s</span>'
+                            '<a href="%s"><h1 style="margin:6px 0 8px">%s</h1></a>'
+                            '<small style="color:#ffffffb0">%s</small></div>'
+                            % (it.get('k', ''), it['u'], it['title'], it.get('d', '')))
             continue
         layers.append('<div class="hlayer%s" style="background-image:linear-gradient(#0009,#000c),url(%s)">'
                       '<div class="wrap hc"><a href="%s"><h1>%s</h1></a></div></div>'
@@ -111,6 +119,7 @@ def hero_html(hero, tline):
         return None, ['hero has no layers']
     hero_style = ' style="min-height:0"' if hero['layers'] and hero['layers'][0].get('whole') else ''
     return ('<section class="%s" id="hero"%s>' % (hero['cls'], hero_style)) + ''.join(layers) + \
+           ''.join(captions) + \
            '<div class="wrap hc htline"><div class="tline">' + tline + '</div></div></section>', []
 
 
