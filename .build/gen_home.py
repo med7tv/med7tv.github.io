@@ -101,6 +101,11 @@ def hero_html(hero, tline):
             # over it. The section label, headline and date sit below it on the site's navy,
             # in the normal reading order, for every whole-frame hero from now on.
             ar = it.get('ar') or '3/4'
+            if not it.get('on'):
+                layers.append('<div class="hlayer" style="position:absolute;inset:0;'
+                              'background-image:url(%s);background-size:contain;'
+                              'background-repeat:no-repeat;background-position:center"></div>' % it['img'])
+                continue
             layers.append('<div class="hlayer%s" style="position:relative;inset:auto;width:100%%;'
                           'aspect-ratio:%s;height:auto;background-color:#0D1727;'
                           'background-image:url(%s);background-size:contain;'
@@ -117,7 +122,10 @@ def hero_html(hero, tline):
                       % (' on' if it.get('on') else '', it['img'], it['u'], it['title']))
     if not layers:
         return None, ['hero has no layers']
-    hero_style = ' style="min-height:0"' if hero['layers'] and hero['layers'][0].get('whole') else ''
+    # .hero is display:flex (a row). For a whole-frame hero the picture, the caption and the
+    # headline strip must stack, or they sit side by side and print over each other.
+    hero_style = (' style="min-height:0;flex-direction:column;align-items:stretch"'
+                  if hero['layers'] and hero['layers'][0].get('whole') else '')
     return ('<section class="%s" id="hero"%s>' % (hero['cls'], hero_style)) + ''.join(layers) + \
            ''.join(captions) + \
            '<div class="wrap hc htline"><div class="tline">' + tline + '</div></div></section>', []
