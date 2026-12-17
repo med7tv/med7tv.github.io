@@ -354,9 +354,10 @@
   },
   "tech.html": {
    "groups": [
-    11
+    12
    ],
    "order": [
+    "tech-ump-dla-1-pristine-galaxy-2026.html",
     "tech-dgssi-ai-secure-use-guide.html",
     "tech-court-of-accounts-5g-report.html",
     "tech-microsoft-outage-indigo-flight-cancellations.html",
