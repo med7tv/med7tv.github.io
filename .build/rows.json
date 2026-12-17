@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    28
+    29
    ],
    "order": [
+    "tan-chinese-firms-construction-tangier-2026.html",
     "tan-tanger-med-car-smuggling-verdict.html",
     "tangier-school-land-shortage-academy.html",
     "tan-cereal-planting-rain-tangier-farmers.html",
@@ -2659,4 +2660,4 @@
   },
   "society.html|soc-social-support-agency-500k-2026.html": {
    "u": "soc-social-support-agency-500k-2026.html",
-   "dek": "مخطط العمل 2027-2031 يعتمد على برامج التشغيل والتكوين القائمة لدى أنابيك ومكتب 
+   "dek": "مخطط العمل 2027-2031 يعتمد على برامج التشغيل وال�
