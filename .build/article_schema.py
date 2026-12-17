@@ -36,8 +36,11 @@ SECTIONS = {
     'علوم وتكنولوجيا': ('tech.html', 'c-tech'),
 }
 
+# Drissi, 17 Dec 2026: a story with no usable picture runs without one rather than with an
+# unrelated picture, so the picture and its alt text are required together only when the
+# story carries a picture.
 REQUIRED = ('section', 'title', 'short', 'dek', 'body', 'summary', 'keys',
-            'sources', 'image', 'slug', 'alt')
+            'sources', 'slug')
 OPTIONAL = ('fignote', 'date', 'clip', 'byline', 'imagereview')
 
 # Drissi's image rule (14 Dec 2026): every picture is looked at, pixel by pixel, before it
@@ -190,10 +193,17 @@ def validate(data, site=SITE):
     for k in REQUIRED:
         if k not in data:
             errors.append('%s: missing' % k)
+    pic = data.get('image')
+    if pic is not None:
+        for k in ('image', 'alt'):
+            if k not in data:
+                errors.append('%s: missing' % k)
+    elif norm(data.get('alt') or ''):
+        warnings.append('alt: ignored, this story carries no picture')
     if errors:
         return errors, warnings
 
-    for k in ('section', 'title', 'short', 'dek', 'summary', 'slug', 'alt'):
+    for k in ('section', 'title', 'short', 'dek', 'summary', 'slug'):
         v = data.get(k)
         if not isinstance(v, str) or not norm(v):
             errors.append('%s: empty' % k)
@@ -262,7 +272,9 @@ def validate(data, site=SITE):
                 errors.append('sources %d: date is not YYYY-MM-DD' % n)
 
     img = data.get('image')
-    if not isinstance(img, dict):
+    if img is None:
+        pass
+    elif not isinstance(img, dict):
         errors.append('image: not an object')
     else:
         if not isinstance(img.get('url'), str) or not norm(img.get('url')):
@@ -306,8 +318,9 @@ def validate(data, site=SITE):
                 errors.append('image: %s keeps the platform and licence names in Latin, '
                               'exactly as they are written; %r cannot be looked up' % (f, v))
 
-    for problem in imagereview_problems(data):
-        errors.append(problem)
+    if pic is not None:
+        for problem in imagereview_problems(data):
+            errors.append(problem)
 
     if data.get('date') is not None and not isinstance(data['date'], str):
         errors.append('date: the override is text, as in 12 دجنبر 2026')

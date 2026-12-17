@@ -69,12 +69,18 @@ def link_html(it, with_span):
 def stories_html(items):
     out = []
     for it in items:
-        need = [k for k in ('cls', 'u', 'au', 'img', 'title') if not str(it.get(k) or '')]
+        need = [k for k in ('cls', 'u', 'au', 'title') if not str(it.get(k) or '')]
         if need:
             return None, ['%s: %s' % (it.get('u'), ','.join(need))]
         play = PLAY if str(it['au']) != '0' else ''
-        out.append('<a class="story %s" href="%s" data-au="%s" style="background-image:linear-gradient(#0003,#000b),url(%s)">%s<b>%s</b></a>'
-                   % (it['cls'], it['u'], it['au'], it['img'], play, it['title']))
+        if it.get('img'):
+            out.append('<a class="story %s" href="%s" data-au="%s" style="background-image:linear-gradient(#0003,#000b),url(%s)">%s<b>%s</b></a>'
+                       % (it['cls'], it['u'], it['au'], it['img'], play, it['title']))
+        else:
+            # a story with no picture is a text card: the section label, then the headline,
+            # on the site's navy (Drissi, 17 Dec 2026)
+            out.append('<a class="story %s nopic" href="%s" data-au="%s"><span class="k">%s</span><b>%s</b></a>'
+                       % (it['cls'], it['u'], it['au'], it.get('k') or '', it['title']))
     return ''.join(out), []
 
 

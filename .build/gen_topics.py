@@ -82,7 +82,9 @@ rank = {}
 for i, k in enumerate(order):
     rank[k.split('|')[-1]] = i
 
-stories = [x for x in (story(p) for p in pages) if x and x['section'] in SECTIONS]
+# A circle is a picture, so a story with no picture cannot be one: the newest story that
+# has a picture takes the circle, and a picture-less story never blanks it (17 Dec 2026).
+stories = [x for x in (story(p) for p in pages) if x and x['section'] in SECTIONS and x['img']]
 newest = {}
 for x in stories:
     key = (x['date'], clips.get(x['page'], 0), rank.get(x['page'], 0))

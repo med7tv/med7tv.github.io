@@ -86,7 +86,9 @@ def articles():
                   'title': re.sub(r'<[^>]+>', '', t.group(1)).strip() if t else u,
                   'chip': c.group(1).strip() if c else '',
                   'dek': dk.group(1).strip() if dk else '',
-                  'img': og.group(1).strip() if og else '',
+                  # a story with no picture previews with the site's own icon; that icon
+                  # is not a picture of the story and never fills a picture surface
+                  'img': og.group(1).strip() if og and 'icon-512' not in og.group(1) else '',
                   # a story whose figure is shown whole (fit: full) must not be cover-cropped
                   # anywhere else either: the hero and the cards carry the same rule.
                   'whole': ('object-fit:contain' in s
@@ -254,10 +256,15 @@ def main():
                                             -cl.get(u, {}).get('n', 0), u))
     with_clip = [u for u in all_order if u in cl]
 
+    # the hero, the headline list under it, the circles and the related cards are picture
+    # surfaces: a story with no picture cannot fill one, so they take the newest stories
+    # that have a picture. The ticker, the cards and the rows carry the picture-less story.
+    pictured = [u for u in all_order if arts[u]['img']]
+
     if 'hero' in home:
         layers = []
         for i, old in enumerate(home['hero']['layers']):
-            u = all_order[i]
+            u = pictured[i]
             a = arts[u]
             img = a['img'] or old['img']
             layers.append({'on': i == 0, 'img': img, 'u': u, 'title': a['title'],
@@ -280,8 +287,9 @@ def main():
     for key in ('tline', 'ticker'):
         if key not in home:
             continue
+        order = pictured if key == 'tline' else all_order
         want = [{'u': u, 'date': arts[u]['date'], 'title': arts[u]['title']}
-                for u in all_order[:len(home[key])]]
+                for u in order[:len(home[key])]]
         if want != home[key]:
             changes.append('%s: now starts with %s' % (key, want[0]['u']))
             home[key] = want
@@ -293,7 +301,7 @@ def main():
             a = arts[u]
             want.append({'cls': c['img'] and c.get('cls', '') or c.get('cls', ''),
                          'u': u, 'au': str(c['n']), 'img': c['img'],
-                         'title': c['t']})
+                         'k': arts[u]['chip'], 'title': c['t']})
         # the story card's section class comes from the article's own chip
         cls_by_name = {}
         for p, spec in reg['sections'].items():
