@@ -187,23 +187,6 @@ def more_markup(us, reg, arts):
     return ('<section class="wrap late"><div class="stt sm"><h2>المزيد من الأخبار</h2></div>'
             '<div class="two"><div>%s</div><div>%s</div></div></section>' % (first, second))
 
-def strip_empty_images():
-    """A card for a story published without a photograph must not print <img src="">.
-
-    The block keeps its colour and its section label, which is the card's own design; an
-    empty src is a broken picture in the browser and a FAIL in check_render.
-    """
-    fixed = 0
-    for f in sorted(glob.glob(SITE + '*.html')):
-        t = open(f, encoding='utf8').read()
-        if '<img src=""' not in t:
-            continue
-        new = re.sub(r'<img src=""[^>]*>', '', t)
-        open(f, 'w', encoding='utf8').write(new)
-        fixed += 1
-    return fixed
-
-
 def main():
     reg = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
     home = json.load(open(SITE + '.build/home.json', encoding='utf8'))
@@ -356,10 +339,17 @@ def main():
             continue
         base = (r.get('cls') or '').replace(' th', '').strip()
         label = r.get('k') or r.get('chip') or arts[u]['chip']
-        leads[page] = ('<a class="sfeat" href="%s"><div class="ph %s big">%s<span>%s</span></div>'
-                       '<div><h2>%s</h2><p>%s</p><small>%s</small></div></a>'
-                       % (u, base, r.get('img') or '', label,
-                          arts[u]['title'], r.get('dek') or arts[u]['dek'], arts[u]['date']))
+        if r.get('img'):
+            leads[page] = ('<a class="sfeat" href="%s"><div class="ph %s big">%s<span>%s</span></div>'
+                           '<div><h2>%s</h2><p>%s</p><small>%s</small></div></a>'
+                           % (u, base, r.get('img'), label,
+                              arts[u]['title'], r.get('dek') or arts[u]['dek'], arts[u]['date']))
+        else:
+            # a lead with no picture: the words, the section label above them, a rule that
+            # says it is a card, never an empty picture panel
+            leads[page] = ('<a class="sfeat nopic" href="%s"><div><span class="k">%s</span>'
+                           '<h2>%s</h2><p>%s</p><small>%s</small></div></a>'
+                           % (u, label, arts[u]['title'], r.get('dek') or arts[u]['dek'], arts[u]['date']))
 
 
     # ---- 6. the featured story and «المزيد من الأخبار» follow the newest stories too
@@ -441,9 +431,6 @@ def main():
         if rc != 0:
             print('STOPPED: %s failed' % cmd)
             return 1
-    n = strip_empty_images()
-    if n:
-        print('empty pictures: %d page(s) now show a coloured block instead of <img src="">' % n)
     print('renewed: %d change(s)' % len(changes))
     return 0
 

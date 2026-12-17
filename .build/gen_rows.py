@@ -42,7 +42,7 @@ def row_html(u, r):
     img = r.get('img') or ''
     if not img:
         # no picture: the row is its text, with no empty picture panel beside it
-        return ('<a class="row" href="%s">'
+        return ('<a class="row nopic" href="%s">'
                 '<div><span class="k">%s</span><h3>%s</h3><p>%s</p><small>%s</small></div></a>'
                 % (u, label, title, dek, date)), []
     return ('<a class="row" href="%s"><div class="ph %s">%s<span>%s</span></div>'
