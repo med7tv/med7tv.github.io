@@ -256,10 +256,11 @@
   },
   "society.html": {
    "groups": [
-    18,
+    19,
     28
    ],
    "order": [
+    "soc-eid-livestock-herd-belfkih-2026.html",
     "soc-professional-competency-exams-phones-2026.html",
     "soc-snow-alert-four-provinces-2026.html",
     "society-internet-age-ban-under-12-2026.html",
@@ -2742,6 +2743,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|soc-eid-livestock-herd-belfkih-2026.html": {
+   "u": "soc-eid-livestock-herd-belfkih-2026.html",
+   "dek": "بلفقيه قال إن معطيات القطيع رُفعت رسميا إلى الملك بصفته أمير المؤمنين، وإن القرار في شعيرة عيد الأضحى يعود إليه، وإن الحكومة التزمت بإعادة تكوين القطيع والرفع من الاستيراد.",
+   "img": "",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
