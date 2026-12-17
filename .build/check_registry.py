@@ -29,6 +29,12 @@ for f in sorted(glob.glob(SITE + '*.html')):
     if '<b>نُشر:</b>' in s:
         published.add(os.path.basename(f))
 
+norow = []
+for page, spec in reg['sections'].items():
+    for u in spec['order']:
+        if not reg['rows'].get('%s|%s' % (page, u)):
+            norow.append((page, u))
+
 adrift = sorted(published - inorder)
 ghosts = sorted(u for u in inorder if u not in published)
 
@@ -40,7 +46,12 @@ if ghosts:
     print('FAIL %d section row(s) name a page that does not exist:' % len(ghosts))
     for u in ghosts[:20]:
         print('   ', u)
-if adrift or ghosts:
+if norow:
+    print('FAIL %d story(ies) sit in a section order with no row data, so the lead and the rows'
+          ' cannot be drawn:' % len(norow))
+    for page, u in norow[:20]:
+        print('   %s %s' % (page, u))
+if adrift or ghosts or norow:
     print('the article pages are the truth; .build/rows.json has drifted from them')
     sys.exit(1)
 

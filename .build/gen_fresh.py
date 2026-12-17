@@ -31,6 +31,9 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE) + '/'
 CHECK = '--check' in sys.argv
+# main, 17 Dec: the ticker is the publisher's curated strip for now, so a renewal leaves
+# it alone unless the run asks for it with --ticker
+KEEP_TICKER = '--ticker' not in sys.argv
 
 ART = re.compile(r'^(tan|pol|eco|sport|cul|world|health|soc|tech|live)-')
 MONTHS = {'يناير': 1, 'فبراير': 2, 'مارس': 3, 'أبريل': 4, 'ماي': 5, 'يونيو': 6, 'يوليوز': 7,
@@ -313,7 +316,7 @@ def main():
             home['hero']['cls'] = 'hero ' + sec_cls
 
     for key in ('tline', 'ticker'):
-        if key not in home:
+        if key not in home or KEEP_TICKER:
             continue
         order = pictured if key == 'tline' else all_order
         keep = len(home[key])

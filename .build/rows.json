@@ -2761,6 +2761,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "tech.html|tech-ump-dla-1-pristine-galaxy-2026.html": {
+   "u": "tech-ump-dla-1-pristine-galaxy-2026.html",
+   "dek": "نرى مجرة «UMP-DLA-1» كما كانت قبل نحو 12.6 مليار سنة، حين كان عمر الكون 1.1 مليار سنة، واستدل الفريق على تركيب غازها من ضوء كوازار يقع خلفها.",
+   "img": "<img src=\"https://mawja7.com/icon-512.png\" alt=\"دراسة في «نيتشر»: مجرة خافتة تحتفظ بأنقى غاز بدائي رُصد حتى الآن\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }
