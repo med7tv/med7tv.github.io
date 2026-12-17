@@ -283,10 +283,19 @@ def add_home(d, n, date_ar):
              'img': thumb(d['image']['url'], 400, 207, d['image'].get('crop') or 'top') if d.get('image') else '',
              'title': d['short'].strip()}
     reg['stories'] = [story] + [x for x in reg['stories'] if x['u'] != page][:24]
-    for key, keep in (('tline', 4), ('ticker', 3)):
-        if key in reg:
-            item = {'u': page, 'date': date_ar, 'title': d['title'].strip()}
-            reg[key] = [item] + [x for x in reg[key] if x['u'] != page][:keep - 1]
+    # The ticker is the publisher's curated strip: a publish adds its story where the existing
+    # order puts it and never drops or reorders an entry (main, 17 Dec). Rerunning the same
+    # story replaces its own entry instead of adding a second one.
+    if 'ticker' in reg:
+        item = {'u': page, 'date': date_ar, 'title': d['title'].strip()}
+        rest = [x for x in reg['ticker'] if x['u'] != page]
+        pos = len(rest)
+        if rest and [x['u'] for x in rest] == sorted(x['u'] for x in rest):
+            pos = next((i for i, x in enumerate(rest) if x['u'] > page), len(rest))
+        reg['ticker'] = rest[:pos] + [item] + rest[pos:]
+    if 'tline' in reg:
+        item = {'u': page, 'date': date_ar, 'title': d['title'].strip()}
+        reg['tline'] = [item] + [x for x in reg['tline'] if x['u'] != page][:3]
     json.dump(reg, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
 
