@@ -150,6 +150,18 @@
     },
     {
      "type": "row",
+     "u": "eco-bkam-inflation-targeting-delay-2028.html",
+     "wrap": true,
+     "cls": "c-economy th",
+     "img": "<img src=\"https://mawja7.com/bkam-rabat-2026.jpg\" alt=\"واجهة مبنى بنك المغرب بالرباط بزخارف ونقوش كتابية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028",
+     "date": "16 دجنبر 2026",
+     "dek": "والي البنك عبد اللطيف الجواهري قال إن الورش جاهز بما في ذلك إعداد كتاب أبيض، لكن التفعيل أُجل سنة إضافية لإشراك الحكومة الجديدة وتعقد الظرفية الدولية، مع الإبقاء على نظام الصرف الحالي."
+    },
+    {
+     "type": "row",
      "u": "eco-mauritania-livestock-export-morocco-2026.html",
      "wrap": true,
      "cls": "c-economy th",
@@ -161,16 +173,16 @@
      "dek": "مصدّرون ومستوردون يتحدثون عن قرب جغرافي وأسعار مناسبة قبل أقل من خمسة أشهر من عيد الأضحى، والمكتب الوطني للسلامة الصحية يذكّر بشروط المراقبة البيطرية عند الاستيراد."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-morocco-kuwait-nine-agreements-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/kw-signing-rabat-2026.jpg\" alt=\"ناصر بوريطة ووزير الخارجية الكويتي يوقعان اتفاقيات أمام شاشة تحمل علمي البلدين وعنوان الدورة العاشرة للجنة العليا المشتركة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب والكويت يوقعان تسع اتفاقيات وبرامج تنفيذية في ختام اللجنة العليا المشتركة بالرباط",
      "date": "16 دجنبر 2026",
-     "dek": "بوريطة ووزير الخارجية الكويتي الشيخ جراح جابر الأحمد الصباح وقعا نصوصا تشمل التعاون الاقتصادي والفني والسياحة والثقافة والصناعة والتشغيل وحماية المستهلك."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا",
-     "date": "16 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-bkam-inflation-targeting-delay-2028.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/bkam-rabat-2026.jpg\" alt=\"واجهة مبنى بنك المغرب بالرباط بزخارف ونقوش كتابية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028",
      "date": "16 دجنبر 2026",
      "dek": ""
     }
@@ -547,26 +547,26 @@
    "title": "ديربي الرجاء والوداد: الموعد قائم وترتيبات الجماهير لم تحسم بعد"
   },
   {
-   "u": "health-health-groups-meeting-mobilisation.html",
+   "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
    "date": "16 دجنبر 2026",
-   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد"
+   "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة"
   },
   {
-   "u": "world-bitcoin-2026-halves-crypto-losses.html",
+   "u": "culture-tanger-festival-22-figures.html",
    "date": "16 دجنبر 2026",
-   "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار"
+   "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام"
   }
  ],
  "ticker": [
   {
-   "u": "eco-cour-des-comptes-public-revenues-84.html",
-   "date": "17 دجنبر 2026",
-   "title": "المجلس الأعلى للحسابات: ثلاث مؤسسات عمومية تستحوذ على نحو 84 في المائة من عائدات الميزانية من القطاع العام"
-  },
-  {
    "u": "eco-bam-jawahri-financial-resilience-2026.html",
    "date": "17 دجنبر 2026",
    "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية"
+  },
+  {
+   "u": "eco-cour-des-comptes-public-revenues-84.html",
+   "date": "17 دجنبر 2026",
+   "title": "المجلس الأعلى للحسابات: ثلاث مؤسسات عمومية تستحوذ على نحو 84 في المائة من عائدات الميزانية من القطاع العام"
   },
   {
    "u": "eco-diesel-price-cut-52-centimes-2026.html",
@@ -577,14 +577,6 @@
  "stories": [
   {
    "cls": "c-economy",
-   "u": "eco-cour-des-comptes-public-revenues-84.html",
-   "au": "234",
-   "img": "",
-   "k": "اقتصاد",
-   "title": "84 في المائة من عائدات الميزانية من القطاع العام تأتي من ثلاث مؤسسات"
-  },
-  {
-   "cls": "c-economy",
    "u": "eco-bam-jawahri-financial-resilience-2026.html",
    "au": "233",
    "img": "https://mawja7.com/bam-rabat-facade-2026-c.jpg",
@@ -593,67 +585,27 @@
   },
   {
    "cls": "c-economy",
-   "u": "eco-diesel-price-cut-52-centimes-2026.html",
-   "au": "193",
+   "u": "eco-cour-des-comptes-public-revenues-84.html",
+   "au": "234",
    "img": "",
    "k": "اقتصاد",
-   "title": "الغازوال ينخفض بـ52 سنتيما للتر والأسعار المتداولة تتراجع للشهر الثاني"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-social-support-agency-500k-2026.html",
-   "au": "101",
-   "img": "",
-   "k": "مجتمع",
-   "title": "وكالة الدعم الاجتماعي تستهدف مواكبة 500 ألف مستفيد نحو العمل المهيكل بحلول 2031"
+   "title": "84 في المائة من عائدات الميزانية من القطاع العام تأتي من ثلاث مؤسسات"
   },
   {
    "cls": "c-society",
    "u": "soc-rabat-declaration-disability-2026.html",
    "au": "45",
-   "img": "",
+   "img": "https://mawja7.com/images/d4bc33c070t.jpg",
    "k": "مجتمع",
    "title": "«إعلان الرباط»: التزام إفريقي لتعزيز إدماج الأشخاص في وضعية إعاقة ذهنية"
   },
   {
-   "cls": "c-sports",
-   "u": "sport-raja-wydad-derby-2026.html",
-   "au": "28",
-   "img": "https://mawja7.com/stade-mohamed-v-2026-c.jpg",
-   "k": "رياضة",
-   "title": "ديربي الرجاء والوداد: الموعد قائم وترتيبات الجماهير لم تحسم بعد"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-health-groups-meeting-mobilisation.html",
-   "au": "232",
-   "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg",
-   "k": "صحة",
-   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-bitcoin-2026-halves-crypto-losses.html",
-   "au": "231",
-   "img": "https://mawja7.com/bitcoin-coin-2026t.jpg",
-   "k": "حول العالم",
-   "title": "بيتكوين تنهي 2026 بنحو نصف قيمتها"
-  },
-  {
    "cls": "c-society",
-   "u": "society-autism-children-school-registration-question-2026.html",
-   "au": "230",
-   "img": "https://mawja7.com/parliament-rabat-2026t.jpg",
+   "u": "soc-social-support-agency-500k-2026.html",
+   "au": "101",
+   "img": "https://mawja7.com/images/54a6e55c45t.jpg",
    "k": "مجتمع",
-   "title": "سؤال برلماني عن رفض تسجيل أطفال التوحد بالمدارس"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-mauritania-livestock-export-morocco-2026.html",
-   "au": "229",
-   "img": "https://mawja7.com/mauritania-livestock-market-2026.jpg",
-   "k": "اقتصاد",
-   "title": "موريتانيا مستعدة لتصدير المواشي إلى المغرب بشرط اتفاق حكومي"
+   "title": "وكالة الدعم الاجتماعي تستهدف مواكبة 500 ألف مستفيد نحو العمل المهيكل بحلول 2031"
   },
   {
    "cls": "c-culture",
@@ -664,12 +616,28 @@
    "title": "رحيل صونيا الكوهن طوليدانو حارسة الذاكرة اليهودية بطنجة"
   },
   {
-   "cls": "c-society",
-   "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
-   "au": "227",
-   "img": "https://mawja7.com/school-taounate-2026.jpg",
-   "k": "مجتمع",
-   "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ"
+   "cls": "c-culture",
+   "u": "culture-tanger-festival-22-figures.html",
+   "au": "220",
+   "img": "https://mawja7.com/tangier-festival-2026-figurest.jpg",
+   "k": "ثقافة وفن",
+   "title": "حصيلة الدورة الثانية والعشرين بالأرقام"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-bkam-inflation-targeting-delay-2028.html",
+   "au": "233",
+   "img": "https://mawja7.com/bkam-rabat-2026.jpg",
+   "k": "اقتصاد",
+   "title": "بنك المغرب يؤجل استهداف التضخم إلى 2028"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-mauritania-livestock-export-morocco-2026.html",
+   "au": "229",
+   "img": "https://mawja7.com/mauritania-livestock-market-2026.jpg",
+   "k": "اقتصاد",
+   "title": "موريتانيا مستعدة لتصدير المواشي إلى المغرب بشرط اتفاق حكومي"
   },
   {
    "cls": "c-economy",
@@ -680,20 +648,28 @@
    "title": "تسع اتفاقيات مغربية-كويتية موقعة بالرباط"
   },
   {
-   "cls": "c-sports",
-   "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
-   "au": "225",
-   "img": "https://mawja7.com/fifa-council-doha-2030-2026.jpg",
-   "k": "رياضة",
-   "title": "الفيفا يقر توزيع مقاعد مونديال 2030 وتأهل المغرب التلقائي"
+   "cls": "c-economy",
+   "u": "eco-oncf-51-million-passengers-2026.html",
+   "au": "222",
+   "img": "https://mawja7.com/boraq-tanger-ville-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "51 مليون مسافر على قطارات المكتب الوطني للسكك الحديدية في أحد عشر شهرا"
   },
   {
-   "cls": "c-society",
-   "u": "society-ouahbi-family-code-children-internet-2026.html",
-   "au": "224",
-   "img": "https://mawja7.com/ouahbi-tv-still-2026.jpg",
-   "k": "مجتمع",
-   "title": "وهبي: مدونة الأسرة جاهزة ومشروع قانون لتنظيم إنترنت الأطفال"
+   "cls": "c-health",
+   "u": "health-health-groups-meeting-mobilisation.html",
+   "au": "232",
+   "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg",
+   "k": "صحة",
+   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-leishmaniasis-errachidia-written-question.html",
+   "au": "217",
+   "img": "https://mawja7.com/errachidia-oasis-2026t.jpg",
+   "k": "صحة",
+   "title": "سؤال كتابي عن تفشي الليشمانيا بالرشيدية"
   },
   {
    "cls": "c-politics",
@@ -704,44 +680,12 @@
    "title": "جلالة الملك يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية"
   },
   {
-   "cls": "c-economy",
-   "u": "eco-oncf-51-million-passengers-2026.html",
-   "au": "222",
-   "img": "https://mawja7.com/boraq-tanger-ville-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "51 مليون مسافر على قطارات المكتب الوطني للسكك الحديدية في أحد عشر شهرا"
-  },
-  {
-   "cls": "c-culture",
-   "u": "culture-tanger-festival-22-figures.html",
-   "au": "220",
-   "img": "https://mawja7.com/tangier-festival-2026-figurest.jpg",
-   "k": "ثقافة وفن",
-   "title": "حصيلة الدورة الثانية والعشرين بالأرقام"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-dgssi-ai-secure-use-guide.html",
-   "au": "219",
-   "img": "https://mawja7.com/data-centre-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دليل وطني للاستخدام الآمن للذكاء الاصطناعي"
-  },
-  {
    "cls": "c-politics",
    "u": "pol-pensions-bills-finance-committee-approval.html",
    "au": "218",
    "img": "https://mawja7.com/parliament-rabat-2026t.jpg",
    "k": "سياسة",
    "title": "لجنة المالية تصادق على مشاريع رفع المعاشات"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-leishmaniasis-errachidia-written-question.html",
-   "au": "217",
-   "img": "https://mawja7.com/errachidia-oasis-2026t.jpg",
-   "k": "صحة",
-   "title": "سؤال كتابي عن تفشي الليشمانيا بالرشيدية"
   },
   {
    "cls": "c-society",
@@ -753,11 +697,51 @@
   },
   {
    "cls": "c-society",
-   "u": "soc-weather-rain-returns-north-thursday.html",
-   "au": "215",
-   "img": "https://mawja7.com/storm-north-morocco-2026t.jpg",
+   "u": "society-autism-children-school-registration-question-2026.html",
+   "au": "230",
+   "img": "https://mawja7.com/parliament-rabat-2026t.jpg",
    "k": "مجتمع",
-   "title": "الأمطار تعود إلى شمال المغرب ابتداء من الخميس"
+   "title": "سؤال برلماني عن رفض تسجيل أطفال التوحد بالمدارس"
+  },
+  {
+   "cls": "c-society",
+   "u": "society-ouahbi-family-code-children-internet-2026.html",
+   "au": "224",
+   "img": "https://mawja7.com/ouahbi-tv-still-2026.jpg",
+   "k": "مجتمع",
+   "title": "وهبي: مدونة الأسرة جاهزة ومشروع قانون لتنظيم إنترنت الأطفال"
+  },
+  {
+   "cls": "c-society",
+   "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
+   "au": "227",
+   "img": "https://mawja7.com/school-taounate-2026.jpg",
+   "k": "مجتمع",
+   "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
+   "au": "225",
+   "img": "https://mawja7.com/fifa-council-doha-2030-2026.jpg",
+   "k": "رياضة",
+   "title": "الفيفا يقر توزيع مقاعد مونديال 2030 وتأهل المغرب التلقائي"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-dgssi-ai-secure-use-guide.html",
+   "au": "219",
+   "img": "https://mawja7.com/data-centre-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دليل وطني للاستخدام الآمن للذكاء الاصطناعي"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-bitcoin-2026-halves-crypto-losses.html",
+   "au": "231",
+   "img": "https://mawja7.com/bitcoin-coin-2026t.jpg",
+   "k": "حول العالم",
+   "title": "بيتكوين تنهي 2026 بنحو نصف قيمتها"
   },
   {
    "cls": "c-economy",
@@ -790,6 +774,22 @@
    "img": "https://mawja7.com/images/1c9f27b828t.jpg",
    "k": "مجتمع",
    "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-weather-rain-returns-north-thursday.html",
+   "au": "215",
+   "img": "https://mawja7.com/storm-north-morocco-2026t.jpg",
+   "k": "مجتمع",
+   "title": "الأمطار تعود إلى شمال المغرب ابتداء من الخميس"
+  },
+  {
+   "cls": "c-culture",
+   "u": "cul-anmugar-caftan-festival-taroudant.html",
+   "au": "201",
+   "img": "https://mawja7.com/images/a4b3230c23t.jpg",
+   "k": "ثقافة وفن",
+   "title": "مهرجان «أنموگار» يحتفي بالقفطان المغربي بتارودانت"
   }
  ],
  "hero": {
@@ -817,22 +817,22 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026.jpg",
-    "u": "health-health-groups-meeting-mobilisation.html",
-    "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
+    "img": "https://mawja7.com/tangier-medina-2026.jpg",
+    "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
+    "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة",
     "whole": false,
     "ar": "",
-    "k": "صحة",
+    "k": "ثقافة وفن",
     "d": "16 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/bitcoin-coin-2026.jpg",
-    "u": "world-bitcoin-2026-halves-crypto-losses.html",
-    "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار",
-    "whole": false,
+    "img": "https://mawja7.com/tangier-festival-2026-figures.jpg",
+    "u": "culture-tanger-festival-22-figures.html",
+    "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام",
+    "whole": true,
     "ar": "",
-    "k": "حول العالم",
+    "k": "ثقافة وفن",
     "d": "16 دجنبر 2026"
    }
   ]

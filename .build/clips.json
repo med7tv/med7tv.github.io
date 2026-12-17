@@ -226,10 +226,10 @@
  },
  {
   "n": 28,
-  "u": "sport-raja-wydad-derby-2026.html",
-  "t": "ديربي الرجاء والوداد: الموعد قائم وترتيبات الجماهير لم تحسم بعد",
-  "d": "17 دجنبر 2026",
-  "img": "https://mawja7.com/stade-mohamed-v-2026-c.jpg",
+  "u": "sport-raja-agosto.html",
+  "t": "الرجاء يخسر أمام بريميرو دي أغوستو 1-2",
+  "d": "5 دجنبر 2026",
+  "img": "https://mawja7.com/images/46ed5f8beat.jpg",
   "imgstyle": "",
   "hidden": false
  },
@@ -379,12 +379,20 @@
  },
  {
   "n": 45,
-  "u": "soc-rabat-declaration-disability-2026.html",
-  "t": "«إعلان الرباط»: التزام إفريقي لتعزيز إدماج الأشخاص في وضعية إعاقة ذهنية",
-  "d": "17 دجنبر 2026",
-  "img": "",
+  "u": "soc-disability-survey.html",
+  "t": "بحث وطني: الإعاقة تمس 8.6% من السكان",
+  "d": "7 دجنبر 2026",
+  "img": "https://mawja7.com/images/d4bc33c070t.jpg",
   "imgstyle": "",
-  "hidden": false
+  "hidden": false,
+  "uses": [
+   {
+    "u": "soc-rabat-declaration-disability-2026.html",
+    "t": "«إعلان الرباط»: التزام إفريقي لتعزيز إدماج الأشخاص في وضعية إعاقة ذهنية",
+    "d": "17 دجنبر 2026",
+    "img": ""
+   }
+  ]
  },
  {
   "n": 46,
@@ -874,12 +882,20 @@
  },
  {
   "n": 101,
-  "u": "soc-social-support-agency-500k-2026.html",
-  "t": "وكالة الدعم الاجتماعي تستهدف مواكبة 500 ألف مستفيد نحو العمل المهيكل بحلول 2031",
-  "d": "17 دجنبر 2026",
-  "img": "",
+  "u": "eco-social-support-minimum-600-dh.html",
+  "t": "الجريدة الرسمية: الحد الأدنى للإعانة الجزافية في الدعم الاجتماعي المباشر يرتفع إلى 600 درهم شهريا",
+  "d": "10 دجنبر 2026",
+  "img": "https://mawja7.com/images/54a6e55c45t.jpg",
   "imgstyle": "",
-  "hidden": false
+  "hidden": false,
+  "uses": [
+   {
+    "u": "soc-social-support-agency-500k-2026.html",
+    "t": "وكالة الدعم الاجتماعي تستهدف مواكبة 500 ألف مستفيد نحو العمل المهيكل بحلول 2031",
+    "d": "17 دجنبر 2026",
+    "img": ""
+   }
+  ]
  },
  {
   "n": 102,
@@ -1684,10 +1700,10 @@
  },
  {
   "n": 193,
-  "u": "eco-diesel-price-cut-52-centimes-2026.html",
-  "t": "الغازوال ينخفض بـ52 سنتيما للتر والأسعار المتداولة تتراجع للشهر الثاني",
-  "d": "17 دجنبر 2026",
-  "img": "",
+  "u": "eco-cement-price-rise-december.html",
+  "t": "زيادة مرتقبة في سعر كيس الإسمنت",
+  "d": "14 دجنبر 2026",
+  "img": "https://mawja7.com/cement-price-2026t.jpg",
   "imgstyle": "",
   "hidden": false
  },
@@ -2035,12 +2051,20 @@
  },
  {
   "n": 233,
-  "u": "eco-bam-jawahri-financial-resilience-2026.html",
-  "t": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية",
-  "d": "17 دجنبر 2026",
-  "img": "https://mawja7.com/bam-rabat-facade-2026-c.jpg",
+  "u": "eco-bkam-inflation-targeting-delay-2028.html",
+  "t": "بنك المغرب يؤجل استهداف التضخم إلى 2028",
+  "d": "16 دجنبر 2026",
+  "img": "https://mawja7.com/bkam-rabat-2026.jpg",
   "imgstyle": "",
-  "hidden": false
+  "hidden": false,
+  "uses": [
+   {
+    "u": "eco-bam-jawahri-financial-resilience-2026.html",
+    "t": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية",
+    "d": "17 دجنبر 2026",
+    "img": "https://mawja7.com/bam-rabat-facade-2026-c.jpg"
+   }
+  ]
  },
  {
   "n": 234,

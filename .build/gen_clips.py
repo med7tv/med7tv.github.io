@@ -66,18 +66,32 @@ for n in clips:
 man_txt = '{' + ','.join(f'"{n}":{parts[n]}' for n in sorted(parts)) + '}'
 
 
-def row_html(r):
-    # The alt is the sentence the story wrote about its own picture: a screen reader
-    # gets the photograph described, never an empty string.
-    alt = alts.alt_for(r['u']) or r['t']
-    im = (f'<img{r["imgstyle"]} src="{r["img"]}" alt="{html.escape(alt, quote=True)}" loading="lazy">'
-          if r['img'] else '')
+def row_html(r, use=None):
+    # A clip may back more than one story (main, 17 Dec 2026): the clip keeps its own row,
+    # and every story that uses it gets a row pointing at its own page. The alt is the
+    # sentence the story wrote about its own picture, never an empty string.
+    u = use['u'] if use else r['u']
+    t = use['t'] if use else r['t']
+    img = (use.get('img') if use else r['img']) or ''
+    style = '' if use else r['imgstyle']
+    alt = alts.alt_for(u) or t
+    im = (f'<img{style} src="{img}" alt="{html.escape(alt, quote=True)}" loading="lazy">'
+          if img else '')
     return (f'<div class="ar-row" data-i="{r["n"] - 1}">{im}'
-            f'<div class="ar-t"><a href="{r["u"]}">{r["t"]}</a></div>'
+            f'<div class="ar-t"><a href="{u}">{t}</a></div>'
             '<button type="button" class="ar-p" aria-label="استمع">&#9654;</button></div>')
 
 
-rows = ''.join(row_html(r) for r in sorted(reg.values(), key=lambda x: -x['n']) if not r['hidden'])
+def all_rows():
+    for r in sorted(reg.values(), key=lambda x: -x['n']):
+        if r['hidden']:
+            continue
+        yield row_html(r)
+        for use in (r.get('uses') or []):
+            yield row_html(r, use)
+
+
+rows = ''.join(all_rows())
 radio = [{"n": r['n'], "t": r['t'], "u": r['u'], "d": '' if r['n'] in NODATE else r['d']}
          for r in sorted(reg.values(), key=lambda x: -x['n']) if not r['hidden']]
 

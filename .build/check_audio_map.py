@@ -39,15 +39,14 @@ reg = {r['n']: r for r in json.load(open(SITE + '.build/clips.json', encoding='u
 
 bad = []
 row_clips = [i + 1 for i, _ in rows]
-if len(set(row_clips)) != len(row_clips):
-    bad.append('two rows load the same clip: %s'
-               % sorted({c for c in row_clips if row_clips.count(c) > 1}))
+# A clip may back more than one story: several rows may load the same clip, each pointing at
+# its own page, and the clip keeps one entry in the radio list (main, 17 Dec 2026).
 
 for i, u in rows:
     c = i + 1
     if c not in reg:
         bad.append('row data-i %d loads clip %d, which has no registry entry' % (i, c))
-    elif reg[c]['u'] != u:
+    elif u != reg[c]['u'] and u not in [x['u'] for x in (reg[c].get('uses') or [])]:
         bad.append('clip %d is registered to %s but its row links %s' % (c, reg[c]['u'], u))
     if reg.get(c, {}).get('hidden'):
         bad.append('clip %d is marked hidden but still has a row' % c)
@@ -88,7 +87,7 @@ for f in ('index.html', 'audio.html', 'radio.html'):
                    % (f, len(have), len(clips), sorted(set(clips) - have)[:8], sorted(have - set(clips))[:8]))
 
 radio = [x['n'] for x in json.loads(re.search(r'window\.MED7_RADIO=(\[.*?\]);', rd('radio.js'), re.S).group(1))]
-if radio != sorted(row_clips, reverse=True):
+if radio != sorted(set(row_clips), reverse=True):
     bad.append('radio.js lists %d clips and the page has %d rows, or the order differs'
                % (len(radio), len(row_clips)))
 

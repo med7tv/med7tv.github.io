@@ -98,14 +98,26 @@ def articles():
 
 
 def clips():
-    return {r['u']: r for r in json.load(open(SITE + '.build/clips.json', encoding='utf8'))}
+    """Page -> clip. A clip may back several stories, so every use is its own entry: each
+    story keeps its own play button (main, 17 Dec 2026)."""
+    out = {}
+    for r in json.load(open(SITE + '.build/clips.json', encoding='utf8')):
+        out[r['u']] = r
+        for use in (r.get('uses') or []):
+            out[use['u']] = {'n': r['n'], 'img': use.get('img') or r['img'],
+                             'u': use['u'], 't': use.get('t') or r['t']}
+    return out
 
 
 def newest_first(order, arts, cl):
-    """Sort one section's order newest first. Ties keep the order the publisher chose."""
+    """Sort one section's order newest first. Ties keep the order the publisher chose.
+
+    Whether a story has a clip must never move it on the page (main, 17 Dec 2026): a clip is
+    decoration, and a story that sits at zero audio would otherwise slide off the front page
+    the moment its neighbours got one. The clip number used to be a tiebreak here; it is not.
+    """
     pos = {u: i for i, u in enumerate(order)}
-    return sorted(order, key=lambda u: (tuple(-x for x in arts[u]['dt']),
-                                        -cl.get(u, {}).get('n', 0), pos[u]))
+    return sorted(order, key=lambda u: (tuple(-x for x in arts[u]['dt']), pos[u]))
 
 
 def card_thumb(url, kind='t'):
@@ -260,8 +272,16 @@ def main():
             b['items'] = want
 
     # ---- 3. the whole site, newest first, for the hero, the strips and the picks
+    # newest first; ties follow the order the publisher put the stories up in (published.html),
+    # never the clip number. A story at zero audio must not slide off the front page because
+    # its neighbours have clips (main, 17 Dec 2026).
+    _pub = {}
+    if os.path.exists(SITE + 'published.html'):
+        for _i, _u in enumerate(re.findall(r'class="pubrow".*?href="([^"]+\.html)"',
+                                           rd('published.html'), re.S)):
+            _pub.setdefault(_u, _i)
     all_order = sorted(arts, key=lambda u: (tuple(-x for x in arts[u]['dt']),
-                                            -cl.get(u, {}).get('n', 0), u))
+                                            _pub.get(u, 10 ** 6), u))
     with_clip = [u for u in all_order if u in cl]
 
     # the hero, the headline list under it, the circles and the related cards are picture
