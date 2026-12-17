@@ -313,9 +313,10 @@
   },
   "health.html": {
    "groups": [
-    31
+    32
    ],
    "order": [
+    "health-government-committee-health-sector-2026.html",
     "health-health-groups-meeting-mobilisation.html",
     "health-leishmaniasis-errachidia-written-question.html",
     "health-king-warns-health-sector.html",
@@ -2751,6 +2752,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "health.html|health-government-committee-health-sector-2026.html": {
+   "u": "health-government-committee-health-sector-2026.html",
+   "dek": "اجتماع حكومي برئاسة فاطمة الزهراء المنصوري خُصص لتنزيل التوجيهات الملكية، وحضره وزراء الداخلية والمالية والصحة والتعليم العالي، وأسفر عن قرار تشكيل اللجان.",
+   "img": "",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
