@@ -41,9 +41,10 @@
   },
   "politics.html": {
    "groups": [
-    16
+    17
    ],
    "order": [
+    "pol-organic-law-078-26-districts-six-cities-2026.html",
     "pol-king-seoul-private-visit-2026.html",
     "pol-pensions-bills-finance-committee-approval.html",
     "pol-french-greens-melenchon-2027.html",
@@ -174,10 +175,11 @@
   },
   "culture.html": {
    "groups": [
-    6,
+    7,
     20
    ],
    "order": [
+    "culture-unesco-stamp-70-years-2026.html",
     "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
     "culture-tanger-festival-22-figures.html",
     "cul-anmugar-caftan-festival-taroudant.html",
@@ -313,9 +315,10 @@
   },
   "health.html": {
    "groups": [
-    32
+    33
    ],
    "order": [
+    "health-minister-circular-47-measures-2026.html",
     "health-government-committee-health-sector-2026.html",
     "health-health-groups-meeting-mobilisation.html",
     "health-leishmaniasis-errachidia-written-question.html",
@@ -2768,6 +2771,30 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "health.html|health-minister-circular-47-measures-2026.html": {
+   "u": "health-minister-circular-47-measures-2026.html",
+   "dek": "بجيجو وجّه الدورية إلى الإدارة المركزية ومديري المجموعات الصحية الترابية ووكالتي الدم والأدوية، وتنص على إعادة تشغيل التجهيزات المتوقفة داخل 30 يوما وبرنامج تنفيذ داخل سبعة أيام.",
+   "img": "",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "culture.html|culture-unesco-stamp-70-years-2026.html": {
+   "u": "culture-unesco-stamp-70-years-2026.html",
+   "dek": "حفل الكشف عن الإصدار أقيم بمتحف بريد المغرب بالرباط يوم 17 دجنبر، والذكرى السبعون للانضمام كانت في 7 نونبر 2026.",
+   "img": "",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
+  },
+  "politics.html|pol-organic-law-078-26-districts-six-cities-2026.html": {
+   "u": "pol-organic-law-078-26-districts-six-cities-2026.html",
+   "dek": "مشروع القانون التنظيمي 078.26 صادق عليه المجلس الوزاري يوم 14 دجنبر، ويضيف مكناس والقنيطرة ووجدة وأكادير وتطوان وآسفي إلى المدن الست التي يعمل بها النظام؛ ولم يصبح نافذا بعد.",
+   "img": "",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }
