@@ -8,7 +8,10 @@
      long;
    - a version bump drops the previous caches on activate.
    Only same-origin GETs are touched. Nothing is cached that the reader did not open. */
-const VERSION = 'mawja7-v2';
+/* 17 Dec 2026: v3 drops the v2 cache, so a reader who kept the old style.css and
+   app.js from before the picture-less story gets the current files on the next visit,
+   without touching the 283 pages that still point at v80 and v70. */
+const VERSION = 'mawja7-v3';
 const SHELL = ['/', '/index.html', '/style.css', '/app.js', '/logo-600.png', '/favicon.svg', '/offline.html'];
 
 self.addEventListener('install', function (e) {
