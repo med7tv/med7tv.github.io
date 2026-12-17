@@ -138,13 +138,13 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-cour-des-comptes-public-revenues-84.html",
+     "u": "eco-bam-jawahri-financial-resilience-2026.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"\" alt=\"المجلس الأعلى للحسابات: ثلاث مؤسسات عمومية تستحوذ على نحو 84 في المائة من عائدات الميزانية من القطاع العام\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026.jpg\" alt=\"الواجهة الكاملة لمبنى بنك المغرب بالرباط\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
-     "title": "المجلس الأعلى للحسابات: ثلاث مؤسسات عمومية تستحوذ على نحو 84 في المائة من عائدات الميزانية من القطاع العام",
+     "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية",
      "date": "17 دجنبر 2026",
      "dek": ""
     },
@@ -204,15 +204,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
+     "u": "sport-raja-wydad-derby-2026.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/stade-mohamed-v-2026.jpg\" alt=\"صورة واسعة لمركب محمد الخامس بالدار البيضاء ممتلئا بالجماهير\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "ديربي الرجاء والوداد: الموعد قائم وترتيبات الجماهير لم تحسم بعد",
+     "date": "17 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/fifa-council-doha-2030-2026.jpg\" alt=\"جاني إنفانتينو يتحدث خلال الاجتماع الثامن والثلاثين لمجلس الفيفا في الدوحة إلى جانب الشيخ سلمان بن إبراهيم آل خليفة ومسؤول آخر\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا",
      "date": "16 دجنبر 2026",
-     "dek": ""
+     "dek": "مجلس الاتحاد الدولي لكرة القدم صادق في الدوحة على توزيع مقاعد نسخة 2030، بتأهل تلقائي للبلدان الستة المستضيفة و46 مقعدا مباشرا وثمانية مقاعد في الملحق."
     },
     {
      "type": "row",
@@ -227,26 +239,14 @@
      "dek": "النادي أعلن في بلاغ رسمي يوم الاثنين 14 دجنبر تعيين المدرب المغربي خلفا للمدرب المؤقت سيباستيان تامبوريت، على أن يتولى مهامه في اليوم نفسه."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-frmf-lekjaa-reelected.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/frmf-assembly-2026t.jpg\" alt=\"فوزي لقجع يتحدث خلف منصة الجمع العام الانتخابي، وإلى جانبه علم المغرب وصورة الملك محمد السادس\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "لقجع يعاد انتخابه على رأس جامعة الكرة لولاية جديدة",
-     "date": "13 دجنبر 2026",
-     "dek": "الجمع العام الانتخابي انعقد السبت بالمعمورة، وصادق بالإجماع على التقريرين الأدبي والمالي وعلى تحيين أنظمة الجامعة."
-    },
-    {
-     "type": "card",
-     "u": "sport-zabiri-third-top-scorer-la-liga.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/zabiri-racing-2026t.jpg\" alt=\"ياسر زابيري بقميص راسينغ سانتاندير\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "زابيري ثالث هدافي الليغا بثلاثة عشر هدفا وهدف واحد يفصله عن مبابي",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,16 @@
  ],
  "tline": [
   {
+   "u": "eco-bam-jawahri-financial-resilience-2026.html",
+   "date": "17 دجنبر 2026",
+   "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية"
+  },
+  {
+   "u": "sport-raja-wydad-derby-2026.html",
+   "date": "17 دجنبر 2026",
+   "title": "ديربي الرجاء والوداد: الموعد قائم وترتيبات الجماهير لم تحسم بعد"
+  },
+  {
    "u": "eco-bkam-inflation-targeting-delay-2028.html",
    "date": "16 دجنبر 2026",
    "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028"
@@ -545,16 +555,6 @@
    "u": "health-health-groups-meeting-mobilisation.html",
    "date": "16 دجنبر 2026",
    "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد"
-  },
-  {
-   "u": "world-bitcoin-2026-halves-crypto-losses.html",
-   "date": "16 دجنبر 2026",
-   "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار"
-  },
-  {
-   "u": "society-autism-children-school-registration-question-2026.html",
-   "date": "16 دجنبر 2026",
-   "title": "سؤال كتابي إلى وزير التربية عن رفض تسجيل أطفال التوحد بالمؤسسات التعليمية"
   }
  ],
  "ticker": [
@@ -564,14 +564,14 @@
    "title": "المجلس الأعلى للحسابات: ثلاث مؤسسات عمومية تستحوذ على نحو 84 في المائة من عائدات الميزانية من القطاع العام"
   },
   {
-   "u": "eco-bkam-inflation-targeting-delay-2028.html",
-   "date": "16 دجنبر 2026",
-   "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028"
+   "u": "eco-bam-jawahri-financial-resilience-2026.html",
+   "date": "17 دجنبر 2026",
+   "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية"
   },
   {
-   "u": "health-health-groups-meeting-mobilisation.html",
-   "date": "16 دجنبر 2026",
-   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد"
+   "u": "eco-diesel-price-cut-52-centimes-2026.html",
+   "date": "17 دجنبر 2026",
+   "title": "الغازوال ينخفض بـ52 سنتيما للتر والأسعار المتداولة تتراجع للشهر الثاني"
   }
  ],
  "stories": [
@@ -781,6 +781,26 @@
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/bam-rabat-facade-2026.jpg",
+    "u": "eco-bam-jawahri-financial-resilience-2026.html",
+    "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "17 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/stade-mohamed-v-2026.jpg",
+    "u": "sport-raja-wydad-derby-2026.html",
+    "title": "ديربي الرجاء والوداد: الموعد قائم وترتيبات الجماهير لم تحسم بعد",
+    "whole": false,
+    "ar": "",
+    "k": "رياضة",
+    "d": "17 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/bkam-rabat-2026.jpg",
     "u": "eco-bkam-inflation-targeting-delay-2028.html",
     "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028",
@@ -797,26 +817,6 @@
     "whole": false,
     "ar": "",
     "k": "صحة",
-    "d": "16 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/bitcoin-coin-2026.jpg",
-    "u": "world-bitcoin-2026-halves-crypto-losses.html",
-    "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار",
-    "whole": false,
-    "ar": "",
-    "k": "حول العالم",
-    "d": "16 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/parliament-rabat-2026.jpg",
-    "u": "society-autism-children-school-registration-question-2026.html",
-    "title": "سؤال كتابي إلى وزير التربية عن رفض تسجيل أطفال التوحد بالمؤسسات التعليمية",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "16 دجنبر 2026"
    }
   ]
