@@ -432,6 +432,8 @@ def check_imagereview(problems):
         except Exception as exc:                       # noqa: BLE001
             problems.append(f'imagereview: {f} is not readable JSON ({exc})')
             continue
+        if d.get('image') is None:
+            continue          # a story with no picture has no pixels to review
         for problem in schema.imagereview_problems(d):
             problems.append(f'{problem} [{f.split("/")[-1]}]')
 

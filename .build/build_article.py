@@ -117,7 +117,15 @@ def sized(url, w=1200, h=620, crop='top'):
 
 
 def newest_article():
+    """The page used as the template: the newest one that still carries a figure.
+
+    A picture-less story (allowed since 17 Dec) has no <figure> and no credit overlay, so
+    it cannot be the template the next page is cut from."""
     rows = json.load(open(SITE + '.build/clips.json', encoding='utf8'))
+    for r in sorted(rows, key=lambda r: -r['n']):
+        page = r['u']
+        if os.path.isfile(SITE + page) and '<figure class="fig">' in rd(page):
+            return page
     return max(rows, key=lambda r: r['n'])['u']
 
 
@@ -425,7 +433,9 @@ def main(argv):
             print('warn: clip %d leaves a gap after %d; the player reads parts by number, '
                   'so the gap is harmless, but the numbers no longer run in a row' % (n, top))
     else:
-        n = top + 1
+        # no clip yet: the card carries data-au="0", no listen row is written, and the
+        # story waits for its clip (Drissi, 17 Dec 2026)
+        n = 0
 
     page = build_page(d, date_ar, next_row, rel_rows)
     print('article  ', page, '| date', date_ar, '| next', next_row['u'])
@@ -442,7 +452,7 @@ def main(argv):
     if clip_path:
         names, k = write_audio(n, clip_path)
         print('audio    ', ', '.join(names), '| %d part(s)' % k)
-    add_clip_row(d, n, date_ar)
+        add_clip_row(d, n, date_ar)
     add_home(d, n, date_ar)
     add_section_row(d)
     add_index_entry(d, date_ar)
