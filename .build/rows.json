@@ -252,10 +252,11 @@
   },
   "society.html": {
    "groups": [
-    15,
+    16,
     28
    ],
    "order": [
+    "society-internet-age-ban-under-12-2026.html",
     "soc-social-support-agency-500k-2026.html",
     "soc-rabat-declaration-disability-2026.html",
     "society-autism-children-school-registration-question-2026.html",
@@ -2658,27 +2659,4 @@
   },
   "society.html|soc-social-support-agency-500k-2026.html": {
    "u": "soc-social-support-agency-500k-2026.html",
-   "dek": "مخطط العمل 2027-2031 يعتمد على برامج التشغيل والتكوين القائمة لدى أنابيك ومكتب التكوين المهني والمبادرة الوطنية للتنمية البشرية، مع رفع الحد الأدنى للإعانة الشهرية من 500 إلى 600 درهم.",
-   "img": "",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
-  },
-  "society.html|soc-rabat-declaration-disability-2026.html": {
-   "u": "soc-rabat-declaration-disability-2026.html",
-   "dek": "ممثلو جمعيات من 35 بلدا إفريقيا وقعوا الإعلان على هامش المنتدى الإفريقي للطفولة في وضعية إعاقة ذهنية، الذي احتضنته جامعة محمد السادس متعددة التخصصات التقنية بالرباط.",
-   "img": "",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
-  },
-  "sports.html|sport-raja-wydad-derby-2026.html": {
-   "u": "sport-raja-wydad-derby-2026.html",
-   "dek": "المباراة مقررة الخميس 24 دجنبر بمركب محمد الخامس برسم الجولة 11، ومصدر من العصبة الوطنية يقول إنه لا توجه لتعديل التاريخ، فيما يواصل الرجاء ترتيب بيع التذاكر.",
-   "img": "<img src=\"https://mawja7.com/stade-mohamed-v-2026.jpg\" alt=\"صورة واسعة لمركب محمد الخامس بالدار البيضاء ممتلئا بالجماهير\" loading=\"lazy\">",
-   "chip": "رياضة",
-   "k": "رياضة",
-   "cls": "c-sports th"
-  }
- }
-}
+   "dek": "مخطط العمل 2027-2031 يعتمد على برامج التشغيل والتكوين القائمة لدى أنابيك ومكتب 
