@@ -64,10 +64,12 @@
   },
   "economy.html": {
    "groups": [
-    61
+    63
    ],
    "order": [
     "eco-cour-des-comptes-public-revenues-84.html",
+    "eco-diesel-price-cut-52-centimes-2026.html",
+    "eco-bam-jawahri-financial-resilience-2026.html",
     "eco-bkam-inflation-targeting-delay-2028.html",
     "eco-mauritania-livestock-export-morocco-2026.html",
     "eco-morocco-kuwait-nine-agreements-2026.html",
@@ -134,10 +136,11 @@
   },
   "sports.html": {
    "groups": [
-    7,
+    8,
     16
    ],
    "order": [
+    "sport-raja-wydad-derby-2026.html",
     "sport-fifa-council-2030-world-cup-slots-2026.html",
     "sport-regragui-rennes-december.html",
     "sport-frmf-lekjaa-reelected.html",
@@ -249,10 +252,12 @@
   },
   "society.html": {
    "groups": [
-    13,
+    15,
     28
    ],
    "order": [
+    "soc-rabat-declaration-disability-2026.html",
+    "soc-social-support-agency-500k-2026.html",
     "society-autism-children-school-registration-question-2026.html",
     "society-taounate-teacher-pupils-photos-warning-2026.html",
     "society-ouahbi-family-code-children-internet-2026.html",
@@ -2634,6 +2639,46 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "economy.html|eco-bam-jawahri-financial-resilience-2026.html": {
+   "u": "eco-bam-jawahri-financial-resilience-2026.html",
+   "dek": "والي بنك المغرب افتتح الاجتماع الحادي والعشرين رفيع المستوى حول الاستقرار المالي بالرباط بثلاثة متطلبات: استباق مواطن الهشاشة، وتعزيز قدرة السلطات على التحرك، وتعميق التعاون.",
+   "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026.jpg\" alt=\"الواجهة الكاملة لمبنى بنك المغرب بالرباط\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-diesel-price-cut-52-centimes-2026.html": {
+   "u": "eco-diesel-price-cut-52-centimes-2026.html",
+   "dek": "السعر استقر في حدود 15,20 درهما للتر صباح الأربعاء، والبنزين حافظ على نحو 14,10 دراهم، في تراجع تراكمي يتجاوز 1,7 درهم في نحو شهر ونصف.",
+   "img": "",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "society.html|soc-social-support-agency-500k-2026.html": {
+   "u": "soc-social-support-agency-500k-2026.html",
+   "dek": "مخطط العمل 2027-2031 يعتمد على برامج التشغيل والتكوين القائمة لدى أنابيك ومكتب التكوين المهني والمبادرة الوطنية للتنمية البشرية، مع رفع الحد الأدنى للإعانة الشهرية من 500 إلى 600 درهم.",
+   "img": "",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-rabat-declaration-disability-2026.html": {
+   "u": "soc-rabat-declaration-disability-2026.html",
+   "dek": "ممثلو جمعيات من 35 بلدا إفريقيا وقعوا الإعلان على هامش المنتدى الإفريقي للطفولة في وضعية إعاقة ذهنية، الذي احتضنته جامعة محمد السادس متعددة التخصصات التقنية بالرباط.",
+   "img": "",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "sports.html|sport-raja-wydad-derby-2026.html": {
+   "u": "sport-raja-wydad-derby-2026.html",
+   "dek": "المباراة مقررة الخميس 24 دجنبر بمركب محمد الخامس برسم الجولة 11، ومصدر من العصبة الوطنية يقول إنه لا توجه لتعديل التاريخ، فيما يواصل الرجاء ترتيب بيع التذاكر.",
+   "img": "<img src=\"https://mawja7.com/stade-mohamed-v-2026.jpg\" alt=\"صورة واسعة لمركب محمد الخامس بالدار البيضاء ممتلئا بالجماهير\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }
