@@ -150,18 +150,6 @@
     },
     {
      "type": "row",
-     "u": "eco-bkam-inflation-targeting-delay-2028.html",
-     "wrap": true,
-     "cls": "c-economy th",
-     "img": "<img src=\"https://mawja7.com/bkam-rabat-2026.jpg\" alt=\"واجهة مبنى بنك المغرب بالرباط بزخارف ونقوش كتابية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028",
-     "date": "16 دجنبر 2026",
-     "dek": "والي البنك عبد اللطيف الجواهري قال إن الورش جاهز بما في ذلك إعداد كتاب أبيض، لكن التفعيل أُجل سنة إضافية لإشراك الحكومة الجديدة وتعقد الظرفية الدولية، مع الإبقاء على نظام الصرف الحالي."
-    },
-    {
-     "type": "row",
      "u": "eco-mauritania-livestock-export-morocco-2026.html",
      "wrap": true,
      "cls": "c-economy th",
@@ -173,16 +161,16 @@
      "dek": "مصدّرون ومستوردون يتحدثون عن قرب جغرافي وأسعار مناسبة قبل أقل من خمسة أشهر من عيد الأضحى، والمكتب الوطني للسلامة الصحية يذكّر بشروط المراقبة البيطرية عند الاستيراد."
     },
     {
-     "type": "card",
+     "type": "row",
      "u": "eco-morocco-kuwait-nine-agreements-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/kw-signing-rabat-2026.jpg\" alt=\"ناصر بوريطة ووزير الخارجية الكويتي يوقعان اتفاقيات أمام شاشة تحمل علمي البلدين وعنوان الدورة العاشرة للجنة العليا المشتركة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب والكويت يوقعان تسع اتفاقيات وبرامج تنفيذية في ختام اللجنة العليا المشتركة بالرباط",
      "date": "16 دجنبر 2026",
-     "dek": ""
+     "dek": "بوريطة ووزير الخارجية الكويتي الشيخ جراح جابر الأحمد الصباح وقعا نصوصا تشمل التعاون الاقتصادي والفني والسياحة والثقافة والصناعة والتشغيل وحماية المستهلك."
     },
     {
      "type": "card",
@@ -193,6 +181,18 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا",
+     "date": "16 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "eco-bkam-inflation-targeting-delay-2028.html",
+     "wrap": false,
+     "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/bkam-rabat-2026.jpg\" alt=\"واجهة مبنى بنك المغرب بالرباط بزخارف ونقوش كتابية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028",
      "date": "16 دجنبر 2026",
      "dek": ""
     }
@@ -547,14 +547,14 @@
    "title": "ديربي الرجاء والوداد: الموعد قائم وترتيبات الجماهير لم تحسم بعد"
   },
   {
-   "u": "eco-bkam-inflation-targeting-delay-2028.html",
-   "date": "16 دجنبر 2026",
-   "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028"
-  },
-  {
    "u": "health-health-groups-meeting-mobilisation.html",
    "date": "16 دجنبر 2026",
    "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد"
+  },
+  {
+   "u": "world-bitcoin-2026-halves-crypto-losses.html",
+   "date": "16 دجنبر 2026",
+   "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار"
   }
  ],
  "ticker": [
@@ -585,11 +585,43 @@
   },
   {
    "cls": "c-economy",
-   "u": "eco-bkam-inflation-targeting-delay-2028.html",
+   "u": "eco-bam-jawahri-financial-resilience-2026.html",
    "au": "233",
-   "img": "https://mawja7.com/bkam-rabat-2026.jpg",
+   "img": "https://mawja7.com/bam-rabat-facade-2026-c.jpg",
    "k": "اقتصاد",
-   "title": "بنك المغرب يؤجل استهداف التضخم إلى 2028"
+   "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-diesel-price-cut-52-centimes-2026.html",
+   "au": "193",
+   "img": "",
+   "k": "اقتصاد",
+   "title": "الغازوال ينخفض بـ52 سنتيما للتر والأسعار المتداولة تتراجع للشهر الثاني"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-social-support-agency-500k-2026.html",
+   "au": "101",
+   "img": "",
+   "k": "مجتمع",
+   "title": "وكالة الدعم الاجتماعي تستهدف مواكبة 500 ألف مستفيد نحو العمل المهيكل بحلول 2031"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-rabat-declaration-disability-2026.html",
+   "au": "45",
+   "img": "",
+   "k": "مجتمع",
+   "title": "«إعلان الرباط»: التزام إفريقي لتعزيز إدماج الأشخاص في وضعية إعاقة ذهنية"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-raja-wydad-derby-2026.html",
+   "au": "28",
+   "img": "https://mawja7.com/stade-mohamed-v-2026-c.jpg",
+   "k": "رياضة",
+   "title": "ديربي الرجاء والوداد: الموعد قائم وترتيبات الجماهير لم تحسم بعد"
   },
   {
    "cls": "c-health",
@@ -758,22 +790,6 @@
    "img": "https://mawja7.com/images/1c9f27b828t.jpg",
    "k": "مجتمع",
    "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-court-of-accounts-5g-report.html",
-   "au": "210",
-   "img": "https://mawja7.com/images/1bd33ae555t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "مجلس الحسابات ينتقد غياب خارطة طريق قطاعية للجيل الخامس"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-marrakech-public-transport-court-of-accounts.html",
-   "au": "209",
-   "img": "https://mawja7.com/images/591a1ad6d2t.jpg",
-   "k": "اقتصاد",
-   "title": "الحافلات 6 في المائة من تنقلات مراكش اليومية"
   }
  ],
  "hero": {
@@ -801,22 +817,22 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/bkam-rabat-2026.jpg",
-    "u": "eco-bkam-inflation-targeting-delay-2028.html",
-    "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "16 دجنبر 2026"
-   },
-   {
-    "on": false,
     "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026.jpg",
     "u": "health-health-groups-meeting-mobilisation.html",
     "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
     "whole": false,
     "ar": "",
     "k": "صحة",
+    "d": "16 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/bitcoin-coin-2026.jpg",
+    "u": "world-bitcoin-2026-halves-crypto-losses.html",
+    "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار",
+    "whole": false,
+    "ar": "",
+    "k": "حول العالم",
     "d": "16 دجنبر 2026"
    }
   ]
