@@ -33,6 +33,7 @@ wr = lambda f, s: open(SITE + f, 'w', encoding='utf8').write(s)
 MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز',
           'غشت', 'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
 SRC_TAG = '<span style="word-break:break-all;overflow-wrap:anywhere">%s</span>'
+SITE_ICON = 'https://mawja7.com/icon-512.png'
 FIGNOTE = '<p class="fignote" style="font-size:13px;color:#666;padding:6px 0 0">%s</p>'
 
 
@@ -137,10 +138,11 @@ def build_page(d, date_ar, next_row, rel_rows):
     title = d['title'].strip()
     dek = d['dek'].strip()
     summary = d['summary'].strip()
-    crop = (d['image'].get('crop') or 'top')
-    img = sized(d['image']['url'], 1200, 620, crop)
-    alt = d['alt'].strip()
-    credit = credit_line(d['image'])
+    pic = d.get('image') or {}
+    crop = (pic.get('crop') or 'top')
+    img = sized(pic['url'], 1200, 620, crop) if pic.get('url') else ''
+    alt = (d.get('alt') or '').strip()
+    credit = credit_line(pic) if pic else ''
     minutes = max(1, round(len(' '.join(d['body']).split()) / 100))
     # One readable line per source; the URL is the link behind the name, never printed.
     srcs = '\n    '.join('<p class="srcs" dir="auto">المصدر: '
@@ -168,10 +170,12 @@ def build_page(d, date_ar, next_row, rel_rows):
              '<link rel="canonical" href="https://mawja7.com/%s">' % page, 'canonical'),
             (r'<meta property="og:url" content="[^"]*">',
              '<meta property="og:url" content="https://mawja7.com/%s">' % page, 'og:url'),
+            # a story with no picture previews with the site's own icon, never with the
+            # picture of whichever article the template was copied from
             (r'<meta property="og:image" content="[^"]*">',
-             '<meta property="og:image" content="%s">' % img, 'og:image'),
+             '<meta property="og:image" content="%s">' % (img or SITE_ICON), 'og:image'),
             (r'<meta name="twitter:image" content="[^"]*">',
-             '<meta name="twitter:image" content="%s">' % img, 'twitter:image'),
+             '<meta name="twitter:image" content="%s">' % (img or SITE_ICON), 'twitter:image'),
             (r'<meta name="twitter:title" content="[^"]*">',
              '<meta name="twitter:title" content="%s | موجة 7">' % title, 'twitter:title'),
             (r'<meta property="og:title" content="[^"]*">',
@@ -207,7 +211,9 @@ def build_page(d, date_ar, next_row, rel_rows):
         lambda m: m.group(1) + summary + m.group(2), 'summary box')
     rep(r"<ul class='keys'>.*?</ul>",
         lambda m: "<ul class='keys'>" + ''.join('<li>%s</li>' % k for k in d['keys']) + '</ul>', 'key points')
-    fig = figure_html(d, sec_cls, img, credit, alt, sec_name)
+    # no picture: the figure goes, and nothing takes its place, so the page opens on the
+    # headline, the date and the reading text (Drissi, 17 Dec 2026)
+    fig = figure_html(d, sec_cls, img, credit, alt, sec_name) if pic else ''
     rep(r'<figure class="fig">.*?</figure>', lambda m: fig, 'figure')
     rep(r'<div class="txt">.*?</div>',
         lambda m: '<div class="txt">' + ''.join('<p>%s</p>' % p for p in d['body']) + '</div>', 'body')
@@ -243,12 +249,13 @@ def write_audio(n, clip_path):
 
 
 def add_clip_row(d, n, date_ar):
+    pic = d.get('image') or {}
     path = SITE + '.build/clips.json'
     rows = json.load(open(path, encoding='utf8'))
     assert not [r for r in rows if r['n'] == n], 'clip %d already has a row' % n
     assert not [r for r in rows if r['u'] == d['slug'] + '.html'], 'that article already has a clip'
     rows.append({'n': n, 'u': d['slug'] + '.html', 't': d['short'].strip(), 'd': date_ar,
-                 'img': thumb(d['image']['url'], 400, 207, d['image'].get('crop') or 'top'),
+                 'img': thumb(pic['url'], 400, 207, pic.get('crop') or 'top') if pic.get('url') else '',
                  'imgstyle': '', 'hidden': False})
     json.dump(rows, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
@@ -258,7 +265,8 @@ def add_home(d, n, date_ar):
     reg = json.load(open(path, encoding='utf8'))
     page = d['slug'] + '.html'
     sec_page, sec_cls = schema.SECTIONS[d['section']]
-    story = {'cls': sec_cls, 'u': page, 'au': str(n), 'img': thumb(d['image']['url'], 400, 207, d['image'].get('crop') or 'top'),
+    story = {'cls': sec_cls, 'u': page, 'au': str(n), 'k': d['section'],
+             'img': thumb(d['image']['url'], 400, 207, d['image'].get('crop') or 'top') if d.get('image') else '',
              'title': d['short'].strip()}
     reg['stories'] = [story] + [x for x in reg['stories'] if x['u'] != page][:24]
     for key, keep in (('tline', 4), ('ticker', 3)):
@@ -281,9 +289,9 @@ def add_section_row(d):
         'u': page, 'dek': d['dek'].strip(),
         # Drissi's rule for the King's picture (16 Dec): shown whole, never cropped, so a
         # card of a "fit": "full" story asks the browser to contain it instead of covering.
-        'img': '<img src="%s" alt="%s" loading="lazy"%s>' % (
+        'img': ('<img src="%s" alt="%s" loading="lazy"%s>' % (
             thumb(d['image']['url'], 400, 207, d['image'].get('crop') or 'top'), d['alt'].strip(),
-            ' style="object-fit:contain"' if d.get('fit') == 'full' else ''),
+            ' style="object-fit:contain"' if d.get('fit') == 'full' else '')) if d.get('image') else '',
         'chip': d['section'], 'k': d['section'], 'cls': sec_cls + ' th'}
     json.dump(reg, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
@@ -322,7 +330,7 @@ def add_credit(d):
     The picture itself carries nothing (Drissi, 15 Dec 2026), so this registry and the page
     built from it are where a licence that asks for attribution is honoured.
     """
-    img = d['image']
+    img = d.get('image') or {}
     url = (img.get('url') or '').strip()
     name = url.rsplit('/', 1)[-1]
     if not name:
@@ -424,7 +432,7 @@ def main(argv):
     # The attribution rides on the picture or is absent: never a caption under it.
     built = rd(page)
     assert '<figcaption>' not in built, 'the figure still carries a caption under the picture'
-    _cred = credit_line(d['image'])
+    _cred = credit_line(d['image']) if d.get('image') else ''
     if _cred:
         assert '<b class="cred"' in built and ('>%s</b>' % _cred) in built, \
             'the overlay on the picture does not match credit_line(): %r' % _cred
@@ -463,11 +471,14 @@ def main(argv):
     p = rd(page)
     print('--- read back')
     print('title               ', d['title'].strip() in p)
-    print('image kind          ', (d['image'].get('kind') or '?'))
-    print('credit under image  ', '<figcaption>' in p)
-    print('credit on image     ', ('>%s</b>' % credit_line(d['image'])) in p
-          if credit_line(d['image']) else 'none owed')
-    print('credit              ', credit_line(d['image']) or 'none')
+    if d.get('image'):
+        print('image kind          ', (d['image'].get('kind') or '?'))
+        print('credit under image  ', '<figcaption>' in p)
+        print('credit on image     ', ('>%s</b>' % credit_line(d['image'])) in p
+              if credit_line(d['image']) else 'none owed')
+        print('credit              ', credit_line(d['image']) or 'none')
+    else:
+        print('picture             ', 'none: the page carries no figure and no panel')
     print('last body para kept ', d['body'][-1][:40] in p)
     print('sources             ', sum(p.count(s['url']) for s in d['sources']), 'of', len(d['sources']))
     print('reading minutes     ', re.search(r'دقائق القراءة: (\d+)', p).group(1))
