@@ -236,6 +236,7 @@ NO_SCRIPT = re.compile(r'<(script|style)\b.*?</\1>', re.S | re.I)
 PCT = re.compile(r'%(?:[0-9A-Fa-f]{2})')
 RAWURL = re.compile(r'https?://')
 SRC_BLOCK = re.compile(r'<p class="srcs"[^>]*>(.*?)</p>', re.S)
+OUTBOUND = re.compile(r'<a\b[^>]*?href="(https?://[^"]+)"')
 SRC_LINK = re.compile(r'<a [^>]*>(.*?)</a>', re.S)
 FIGURE = re.compile(r'<figure class="fig">(.*?)</figure>', re.S)
 IMG_SRC = re.compile(r'<img [^>]*src="([^"]*)"')
@@ -308,6 +309,12 @@ def check_hygiene(problems, warnings, page=None):
             i = max(0, m.start() - 25)
             problems.append(f'hygiene: {f}: raw URL printed {body[i:m.start() + 45]!r}')
 
+        if f != 'credits.html':
+            out = OUTBOUND.findall(s)
+            if out:
+                problems.append(f'hygiene: {f}: {len(out)} outbound link(s) to another site, '
+                                f'first {out[0][:60]}')
+
         for block in SRC_BLOCK.findall(s):
             name = txt(block).replace('المصدر:', '').replace('المصادر:', '').strip()
             if not name:
@@ -374,14 +381,19 @@ def check_sources(problems):
         page = d['slug'] + '.html'
         if not os.path.exists(page):
             continue
-        want = [(x['url'].strip(), x['name'].strip()) for x in d.get('sources', [])]
-        got = []
-        for m in SRC_BLOCK.finditer(open(page, encoding='utf8').read()):
-            link = re.search(r'<a href="([^"]*)"[^>]*>(.*?)</a>', m.group(1), re.S)
-            got.append((link.group(1).strip(), txt(link.group(2)).strip()) if link else ('', ''))
+        # The outlet's name in plain text, no link (main, 17 Dec 2026): the reader can
+        # read where a fact came from and is never sent off the page.
+        want = [x['name'].strip() for x in d.get('sources', [])]
+        html = open(page, encoding='utf8').read()
+        got = [txt(m.group(1)).replace('المصدر:', '').replace('المصادر:', '').strip()
+               for m in SRC_BLOCK.finditer(html)]
         if got != want:
             problems.append(f'sources: {page}: {len(got)} source line(s) on the page, '
                             f'{len(want)} in its data file')
+        out = OUTBOUND.findall(html)
+        if out:
+            problems.append(f'sources: {page}: {len(out)} outbound link(s) to another site, '
+                            f'first {out[0][:60]}')
 
 
 def check_alts(problems):

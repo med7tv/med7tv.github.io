@@ -153,9 +153,9 @@ def build_page(d, date_ar, next_row, rel_rows):
     credit = credit_line(pic) if pic else ''
     minutes = max(1, round(len(' '.join(d['body']).split()) / 100))
     # One readable line per source; the URL is the link behind the name, never printed.
-    srcs = '\n    '.join('<p class="srcs" dir="auto">المصدر: '
-                         '<a href="%s" rel="nofollow noopener" target="_blank">%s</a></p>'
-                         % (s['url'], s['name'].strip()) for s in d['sources'])
+    # Plain text only: the reader is never sent off the page (main, 17 Dec 2026).
+    srcs = '\n    '.join('<p class="srcs" dir="auto">المصدر: %s</p>'
+                         % s['name'].strip() for s in d['sources'])
 
     s = rd(newest_article())
     assert page not in s
@@ -388,7 +388,7 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
             % (sec_cls, ph_style, img,
                alt if alt is not None else d.get('alt', ''), img_style, cred, bstyle,
                sec_name if sec_name is not None else d['section'],
-               FIGNOTE % d['fignote'] if d.get('fignote') else ''))
+               ''))
 
 
 def main(argv):
