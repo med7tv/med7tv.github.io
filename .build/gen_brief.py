@@ -48,10 +48,14 @@ def build():
     cards = []
     for c in clips[:LIMIT]:
         name, cls = meta(c['u'])
-        cards.append('<a class="card" href="%s"><div class="ph %s "><img src="%s" alt="%s" loading="lazy">'
-                     '<span>%s</span></div><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
-                     % (c['u'], cls, c['img'], html.escape(alts.alt_for(c['u']) or c['t'], quote=True),
-                        name, name, c['t'], c['d']))
+        if c.get('img'):
+            cards.append('<a class="card" href="%s"><div class="ph %s "><img src="%s" alt="%s" loading="lazy">'
+                         '<span>%s</span></div><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
+                         % (c['u'], cls, c['img'], html.escape(alts.alt_for(c['u']) or c['t'], quote=True),
+                            name, name, c['t'], c['d']))
+        else:
+            cards.append('<a class="card" href="%s"><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
+                         % (c['u'], name, c['t'], c['d']))
     tpl = open(SITE + 'about.html', encoding='utf8').read()
     body = ('<main class="wrap"><h1 class="sh">بالمختصر</h1><div class="txt abt">'
             '<p>أهم الأخبار في سطور، من الأحدث إلى الأقدم: %d مادة.</p></div>'

@@ -58,7 +58,8 @@ for f in sorted(os.listdir(SITE)):
     if not f.endswith('.html') or f in LIST_PAGES:
         continue
     x = facts(f)
-    if x and (x['section'] not in newest or x['date'] > newest[x['section']]['date']):
+    # a story with no picture cannot fill a circle, so it never makes the circle stale
+    if x and x['img'] and (x['section'] not in newest or x['date'] > newest[x['section']]['date']):
         newest[x['section']] = dict(x, page=f)
 
 for img, h, href, thumb, label in circles:

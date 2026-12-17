@@ -41,6 +41,10 @@ for page, cls in SEC.items():
         if not c:
             missing += 1
             continue
+        if not imgs.get(u):
+            # the related cards are pictures with a caption over them; a story with no
+            # picture cannot be one of them
+            continue
         items.append({'u': u, 't': c['t'], 'd': c['d'],
                       'img': imgs.get(u, ''), 'cls': cls, 'k': NAME[cls]})
     out[page] = items
