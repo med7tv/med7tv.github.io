@@ -253,10 +253,11 @@
   },
   "society.html": {
    "groups": [
-    16,
+    17,
     28
    ],
    "order": [
+    "soc-snow-alert-four-provinces-2026.html",
     "society-internet-age-ban-under-12-2026.html",
     "soc-social-support-agency-500k-2026.html",
     "soc-rabat-declaration-disability-2026.html",
@@ -2660,4 +2661,4 @@
   },
   "society.html|soc-social-support-agency-500k-2026.html": {
    "u": "soc-social-support-agency-500k-2026.html",
-   "dek": "مخطط العمل 2027-2031 يعتمد على برامج التشغيل وال�
+   "dek": "مخطط العمل 2027-2031 يع
