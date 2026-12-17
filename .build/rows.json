@@ -66,9 +66,10 @@
   },
   "economy.html": {
    "groups": [
-    64
+    65
    ],
    "order": [
+    "eco-government-council-customs-2030-film-support-2026.html",
     "eco-afdb-morocco-2026-financing-940-million.html",
     "eco-cour-des-comptes-public-revenues-84.html",
     "eco-bam-jawahri-financial-resilience-2026.html",
@@ -2733,6 +2734,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "economy.html|eco-government-council-customs-2030-film-support-2026.html": {
+   "u": "eco-government-council-customs-2030-film-support-2026.html",
+   "dek": "خمسة مشاريع مراسيم صادق عليها المجلس برئاسة فاطمة الزهراء المنصوري، من بينها إعفاء واردات مرتبطة بالمونديال إلى غاية 2032، ورفع الدعم السينمائي من 30 إلى 40 في المائة.",
+   "img": "",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
