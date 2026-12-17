@@ -238,6 +238,12 @@ def build_page(d, date_ar, next_row, rel_rows):
     rep(r'(<div class="g3">).*?(</div></div></div>)', lambda m: m.group(1) + cards + m.group(2),
         'related cards')
     wr(page, s)
+    # lead layout: picture directly under the headline, no standfirst restating the
+    # summary (main, 17 Dec 2026). Applied at the end so every new page inherits it.
+    import lead_layout
+    s2, _ = lead_layout.apply(rd(page))
+    if s2 != rd(page):
+        wr(page, s2)
     return page
 
 

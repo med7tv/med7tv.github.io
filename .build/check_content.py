@@ -325,9 +325,11 @@ def check_hygiene(problems, warnings, page=None):
                     problems.append(f'hygiene: {f}: source link text {len(t)} characters: {t[:60]!r}')
 
         if ART.match(f):
-            # A missing photograph blocks a new page; on older pages it is reported
-            # until the picture is found, so the rest of the site can still publish.
-            sink = problems if (page and f == page) else warnings
+            # A story with no picture is allowed (main, 17 Dec 2026: it is a text card
+            # everywhere and waits for no photograph). So a missing figure is reported,
+            # never blocking. What blocks is a page that declares a picture and has not
+            # got one, below.
+            sink = warnings
             fig = FIGURE.search(s)
             if not fig:
                 sink.append(f'hygiene: {f}: no figure')
