@@ -255,10 +255,11 @@
   },
   "society.html": {
    "groups": [
-    17,
+    18,
     28
    ],
    "order": [
+    "soc-professional-competency-exams-phones-2026.html",
     "soc-snow-alert-four-provinces-2026.html",
     "society-internet-age-ban-under-12-2026.html",
     "soc-social-support-agency-500k-2026.html",
@@ -2661,4 +2662,77 @@
    "k": "اقتصاد",
    "cls": "c-economy th"
   },
-  "society.html|soc-social-support-agency-500k-20
+  "society.html|soc-social-support-agency-500k-2026.html": {
+   "u": "soc-social-support-agency-500k-2026.html",
+   "dek": "مخطط العمل 2027-2031 يعتمد على برامج التشغيل والتكوين القائمة لدى أنابيك ومكتب التكوين المهني والمبادرة الوطنية للتنمية البشرية، مع رفع الحد الأدنى للإعانة الشهرية من 500 إلى 600 درهم.",
+   "img": "",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-rabat-declaration-disability-2026.html": {
+   "u": "soc-rabat-declaration-disability-2026.html",
+   "dek": "ممثلو جمعيات من 35 بلدا إفريقيا وقعوا الإعلان على هامش المنتدى الإفريقي للطفولة في وضعية إعاقة ذهنية، الذي احتضنته جامعة محمد السادس متعددة التخصصات التقنية بالرباط.",
+   "img": "",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "sports.html|sport-raja-wydad-derby-2026.html": {
+   "u": "sport-raja-wydad-derby-2026.html",
+   "dek": "المباراة مقررة الخميس 24 دجنبر بمركب محمد الخامس برسم الجولة 11، ومصدر من العصبة الوطنية يقول إنه لا توجه لتعديل التاريخ، فيما يواصل الرجاء ترتيب بيع التذاكر.",
+   "img": "<img src=\"https://mawja7.com/stade-mohamed-v-2026.jpg\" alt=\"صورة واسعة لمركب محمد الخامس بالدار البيضاء ممتلئا بالجماهير\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "society.html|society-internet-age-ban-under-12-2026.html": {
+   "u": "society-internet-age-ban-under-12-2026.html",
+   "dek": "تصور الحكومة، كما شرحه وزير العدل في «نقطة إلى السطر»، يحدد سن الولوج إلى الشبكة: منع تام تحت 12 سنة، وولوج مراقب بين 12 و16 سنة. النص ما زال في مرحلة التشاور ولم ينشر بعد.",
+   "img": "<img src=\"https://mawja7.com/child-internet-age-2026.jpg\" alt=\"طفل صغير يحمل هاتفا ذكيا بيديه وأحد والديه جالس إلى جانبه\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "tangier.html|tan-chinese-firms-construction-tangier-2026.html": {
+   "u": "tan-chinese-firms-construction-tangier-2026.html",
+   "dek": "منعشون عقاريون يقولون إن شركات صينية بدأت تتكفل بأوراش وتسلمها في الآجال، وإن حضورها يتركز حاليا في المناطق الحرة والصناعية، مع تطلع إلى فتح مجال السكن أمامها.",
+   "img": "",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
+  },
+  "society.html|soc-snow-alert-four-provinces-2026.html": {
+   "u": "soc-snow-alert-four-provinces-2026.html",
+   "dek": "المديرية العامة للأرصاد الجوية تتوقع الثلوج فوق مرتفعات 2000 متر في ميدلت وبني ملال وأزيلال والحوز، من السادسة مساء الخميس إلى السادسة صباح الجمعة.",
+   "img": "",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "economy.html|eco-afdb-morocco-2026-financing-940-million.html": {
+   "u": "eco-afdb-morocco-2026-financing-940-million.html",
+   "dek": "الممثل المقيم للبنك يقول إن الالتزامات تجاوزت 5 مليارات أورو في خمس سنوات، وإن 2026 تكرّس مستوى يقترب من مليار أورو سنويا.",
+   "img": "",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "tangier.html|tan-tangier-airport-rail-final-lots-2026.html": {
+   "u": "tan-tangier-airport-rail-final-lots-2026.html",
+   "dek": "قيم الأشطر الثلاثة صارت معروفة: 397.31 مليون درهم للشركة الصينية، و636.39 مليونا للفرنسية، و1.619 مليار للمغربية، على خط مزدوج مكهرب بطول 22.5 كيلومتر.",
+   "img": "",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
+  },
+  "society.html|soc-professional-competency-exams-phones-2026.html": {
+   "u": "soc-professional-competency-exams-phones-2026.html",
+   "dek": "مذكرة وجهتها الوزارة إلى مديري الأكاديميات والمديريات الإقليمية تقرر مراقبة المترشحين بآلات كشف عند المداخل، ووضع كل هاتف في ظرف يحمل اسم صاحبه ورقم القاعة والامتحان.",
+   "img": "",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  }
+ }
+}
