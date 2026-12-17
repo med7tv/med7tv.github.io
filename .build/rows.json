@@ -64,9 +64,10 @@
   },
   "economy.html": {
    "groups": [
-    60
+    61
    ],
    "order": [
+    "eco-cour-des-comptes-public-revenues-84.html",
     "eco-bkam-inflation-targeting-delay-2028.html",
     "eco-mauritania-livestock-export-morocco-2026.html",
     "eco-morocco-kuwait-nine-agreements-2026.html",
@@ -2622,6 +2623,14 @@
    "u": "eco-bkam-inflation-targeting-delay-2028.html",
    "dek": "والي البنك عبد اللطيف الجواهري قال إن الورش جاهز بما في ذلك إعداد كتاب أبيض، لكن التفعيل أُجل سنة إضافية لإشراك الحكومة الجديدة وتعقد الظرفية الدولية، مع الإبقاء على نظام الصرف الحالي.",
    "img": "<img src=\"https://mawja7.com/bkam-rabat-2026.jpg\" alt=\"واجهة مبنى بنك المغرب بالرباط بزخارف ونقوش كتابية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-cour-des-comptes-public-revenues-84.html": {
+   "u": "eco-cour-des-comptes-public-revenues-84.html",
+   "dek": "التقرير السنوي للمجلس برسم 2025-2026 يسجل ارتفاع هذه العائدات من 9,6 مليارات درهم سنة 2020 إلى 20,6 مليارات درهم سنة 2025، مع تحفظ على ارتباطها بأداء عدد محدود من المؤسسات.",
+   "img": "",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
