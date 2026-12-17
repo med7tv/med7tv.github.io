@@ -73,7 +73,7 @@ def main():
             continue
         # keep the page's container structure: same number of rows per group, in order
         s = open(page, encoding='utf8').read()
-        ms = list(re.finditer(r'<a class="row" href="[^"]+">.*?</a>', s, re.S))
+        ms = list(re.finditer(r'<a class="row(?: nopic)?" href="[^"]+">.*?</a>', s, re.S))
         groups = []
         cur = [ms[0]]
         for a, b in zip(ms, ms[1:]):

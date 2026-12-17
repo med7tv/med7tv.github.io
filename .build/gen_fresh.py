@@ -235,9 +235,17 @@ def main():
             problems.append('%s: block wants %d items, section has %d'
                             % (page, len(b['items']), len(order)))
             continue
+        # the block cards are picture cards, so a story with no picture is passed over and
+        # the block keeps its size (a picture-less story lives in the ticker, the strip,
+        # the section rows and the brief) - 17 Dec 2026
+        pictured = [u for u in order if arts[u]['img']]
+        if len(pictured) < len(b['items']):
+            problems.append('%s: block wants %d pictured items, section has %d'
+                            % (page, len(b['items']), len(pictured)))
+            continue
         want = []
         for i, old in enumerate(b['items']):
-            u = order[i]
+            u = pictured[i]
             r = reg['rows'].get('%s|%s' % (page, u))
             if r is None:
                 problems.append('%s: %s has no row data' % (page, u))
@@ -359,7 +367,9 @@ def main():
     for b in home['blocks']:
         shown |= {it['u'] for it in b['items']}
     shown |= {l['u'] for l in home.get('hero', {}).get('layers', [])}
-    pool = [u for u in all_order if u not in shown]
+    # the featured card and the more-news cards are picture cards too: a story with no
+    # picture never takes one of those slots (17 Dec 2026)
+    pool = [u for u in all_order if u not in shown and arts[u]['img']]
 
     if '<section class="wrap feat">' in page_html and len(pool) >= 3:
         new_feat = featured_markup(pool[0], pool[1:3], reg, arts)
@@ -370,7 +380,7 @@ def main():
 
     if '<section class="wrap late">' in page_html:
         m = re.search(r'<section class="wrap late">.*?</section>', page_html, re.S)
-        want = [u for u in all_order if u not in shown and u != pool[0]][3:13]
+        want = [u for u in pool if u != pool[0]][3:13]
         if len(want) == 10:
             new_more = more_markup(want, reg, arts)
             if m.group(0) != new_more:
@@ -388,7 +398,7 @@ def main():
         stale = list(changes)
         for page, html in leads.items():
             s = rd(page)
-            m = re.search(r'<a class="sfeat" href="[^"]+">.*?</a>', s, re.S)
+            m = re.search(r'<a class="sfeat(?: nopic)?" href="[^"]+">.*?</a>', s, re.S)
             if not m:
                 stale.append('%s: no lead block' % page)
             elif m.group(0) != html:
@@ -414,7 +424,7 @@ def main():
 
     for page, html in leads.items():
         s = rd(page)
-        m = re.search(r'<a class="sfeat" href="[^"]+">.*?</a>', s, re.S)
+        m = re.search(r'<a class="sfeat(?: nopic)?" href="[^"]+">.*?</a>', s, re.S)
         if not m:
             print('FAIL %s: no lead block' % page)
             return 1
