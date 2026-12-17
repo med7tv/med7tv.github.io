@@ -199,10 +199,10 @@ body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
    right-to-left page is the right edge, so the credit takes the left corner. */
 .ph .cred{position:absolute;bottom:8px;left:8px;z-index:2;max-width:58%;padding:1px 7px;background:rgba(13,23,39,.62);color:#fff;font-size:11px;font-weight:400;line-height:1.45;border-radius:2px}
 
-/* On a phone the strip shows one card at a time in a horizontal row. The text card
-   takes a full slide, like a picture card, and sizes to its own words: label,
-   headline, nothing stretched to fill a picture card's height (main, 17 Dec 2026,
-   after the fill rule left a blank band above the label). Picture cards and their
-   wrappers keep their own height at every width. The section rows are untouched:
-   they use .row.nopic, not .story. */
-@media(max-width:520px){.stories>.story.nopic{flex:0 0 100%;align-self:flex-start;height:auto}.stories>.sw:has(>.story.nopic){align-self:flex-start;height:auto}}
+/* On a phone the strip shows one card at a time in a horizontal row, and every slide
+   is the same height. The text card fills its slide like a picture card: the section
+   label sits at the top right and the headline is centred in the space under it, so
+   the slide reads as a card rather than a short card above a hole (main, 17 Dec 2026).
+   Type sizes are the shared ones. Picture cards and their wrappers keep their own
+   height at every width, and the section rows are untouched: they use .row.nopic. */
+@media(max-width:520px){.stories>.story.nopic{flex:0 0 100%;align-self:stretch;justify-content:flex-start;padding-bottom:0}.stories>.story.nopic>b{margin:auto 0}.stories>.sw:has(>.story.nopic){align-self:stretch}.stories>.sw:has(>.story.nopic)>.story{justify-content:flex-start;padding-bottom:0}.stories>.sw:has(>.story.nopic)>.story>b{margin:auto 0}}
