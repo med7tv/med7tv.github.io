@@ -316,8 +316,25 @@ def main():
         if key not in home:
             continue
         order = pictured if key == 'tline' else all_order
-        want = [{'u': u, 'date': arts[u]['date'], 'title': arts[u]['title']}
-                for u in order[:len(home[key])]]
+        keep = len(home[key])
+        chosen = list(order[:keep])
+        if key == 'ticker':
+            # The ticker is the only surface a story with no picture and no clip can reach.
+            # Every story of the newest day has to be visible somewhere on the homepage, so
+            # the band also carries any of them that no other surface shows (main, 17 Dec).
+            newest_day = max((arts[u]['dt'] for u in all_order), default=None)
+            shown = set()
+            for lay in (home.get('hero') or {}).get('layers', []):
+                shown.add(lay.get('u'))
+            for it in (home.get('tline') or []) + (home.get('stories') or []):
+                shown.add(it.get('u'))
+            for b in home.get('blocks', []):
+                for it in b.get('items', []):
+                    shown.add(it.get('u'))
+            for u in all_order:
+                if arts[u]['dt'] == newest_day and u not in shown and u not in chosen:
+                    chosen.append(u)
+        want = [{'u': u, 'date': arts[u]['date'], 'title': arts[u]['title']} for u in chosen]
         if want != home[key]:
             changes.append('%s: now starts with %s' % (key, want[0]['u']))
             home[key] = want
