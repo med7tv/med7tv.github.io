@@ -57,7 +57,9 @@ for i, u in rows:
         bad.append('audio%d.js is only %d bytes (a stub, not a clip)' % (c, os.path.getsize(f)))
 
 for c in clips:
-    if c not in row_clips:
+    if c not in row_clips and not reg.get(c, {}).get('hidden'):
+        # a hidden clip is deliberately off the list, for instance a narration that states a
+        # fact the story has since corrected (main, 17 Dec 2026)
         bad.append('clip %d has files on disk and no row (stranded)' % c)
     if c not in reg:
         bad.append('clip %d has files on disk and no registry entry' % c)
