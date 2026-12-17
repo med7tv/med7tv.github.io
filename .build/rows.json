@@ -65,9 +65,10 @@
   },
   "economy.html": {
    "groups": [
-    63
+    64
    ],
    "order": [
+    "eco-afdb-morocco-2026-financing-940-million.html",
     "eco-cour-des-comptes-public-revenues-84.html",
     "eco-bam-jawahri-financial-resilience-2026.html",
     "eco-diesel-price-cut-52-centimes-2026.html",
@@ -2660,5 +2661,4 @@
    "cls": "c-economy th"
   },
   "society.html|soc-social-support-agency-500k-2026.html": {
-   "u": "soc-social-support-agency-500k-2026.html",
-   "dek": "مخطط العمل 2027-2031 يع
+   "u": "soc-social-support-agency-500k-2
