@@ -19,7 +19,7 @@ HOST = 'https://mawja7.com/'
 SIZES = {'t': (400, 207), 'b': (800, 415)}
 # never cropped: a story whose data file sets "fit": "full" (the King's official photo,
 # an infographic) keeps its whole frame everywhere, so it gets no card variant at all.
-WHOLE = {'king-official-portrait-2026.jpg'}
+WHOLE = {'king-official-portrait-2026.jpg', 'king-council-ministers-districts-2026.jpg'}
 
 made = 0
 switched = 0
