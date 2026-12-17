@@ -205,4 +205,4 @@ body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
    the slide reads as a card rather than a short card above a hole (main, 17 Dec 2026).
    Type sizes are the shared ones. Picture cards and their wrappers keep their own
    height at every width, and the section rows are untouched: they use .row.nopic. */
-@media(max-width:520px){.stories>.story.nopic{flex:0 0 100%;align-self:stretch;justify-content:flex-start;padding-bottom:0}.stories>.story.nopic>b{margin:auto 0}.stories>.sw:has(>.story.nopic){align-self:stretch}.stories>.sw:has(>.story.nopic)>.story{justify-content:flex-start;padding-bottom:0}.stories>.sw:has(>.story.nopic)>.story>b{margin:auto 0}}
+@media(max-width:520px){.stories>.story.nopic{flex:0 0 100%;align-self:stretch;justify-content:flex-start;padding-bottom:0}.stories>.story.nopic>b{margin:auto 0}.stories>.sw:has(>.story.nopic){align-self:stretch}.stories>.sw:has(>.story.nopic)>.story{flex:1 1 auto;height:auto;justify-content:flex-start;padding-bottom:0}.stories>.sw:has(>.story.nopic)>.story>b{margin:auto 0}}
