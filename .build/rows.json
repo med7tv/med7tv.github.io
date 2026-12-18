@@ -65,9 +65,10 @@
   },
   "economy.html": {
    "groups": [
-    69
+    70
    ],
    "order": [
+    "eco-amf-loan-agreement-563-million-2026.html",
     "eco-tanger-med-marsa-maroc-stake-2026.html",
     "eco-tourism-21-8-million-visitors-2027.html",
     "eco-scrap-iron-steel-export-list-2026.html",
@@ -2813,6 +2814,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "economy.html|eco-amf-loan-agreement-563-million-2026.html": {
+   "u": "eco-amf-loan-agreement-563-million-2026.html",
+   "dek": "الاتفاقية وُقعت الجمعة 18 دجنبر بمقر وزارة الاقتصاد والمالية بالرباط، وتوجه لدعم إصلاحات المالية العامة والقطاع المالي ومناخ الاستثمار؛ وبلاغ الوزارة قدّر المبلغ في نحو 567 مليون دولار.",
+   "img": "<img src=\"https://mawja7.com/eco-amf-loan-2026t.jpg\" alt=\"وزير الاقتصاد والمالية فوزي لقجع والمدير العام لصندوق النقد العربي فهد بن محمد التركي يحملان اتفاقية القرض الموقعة بالرباط\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

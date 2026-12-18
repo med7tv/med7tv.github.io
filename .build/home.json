@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
+     "u": "eco-amf-loan-agreement-563-million-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-amf-loan-2026t.jpg\" alt=\"وزير الاقتصاد والمالية فوزي لقجع والمدير العام لصندوق النقد العربي فهد بن محمد التركي يحملان اتفاقية القرض الموقعة بالرباط\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "المغرب وصندوق النقد العربي يوقعان اتفاقية قرض بـ563 مليون دولار لدعم الإصلاحات",
+     "date": "18 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-tanger-med-marsa-maroc-stake-2026t.jpg\" alt=\"قارب قطر في ميناء طنجة المتوسط\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "طنجة المتوسط تعزز سيطرتها على مرسى المغرب وترفع حصتها إلى أكثر من 50 في المائة",
      "date": "18 دجنبر 2026",
-     "dek": ""
+     "dek": "الوكالة الخاصة طنجة المتوسط اقتنت 11 مليونا و9 آلاف و341 سهما من أسهم الدولة في مرسى المغرب، أي أزيد من 15 في المائة من الرأسمال وحقوق التصويت."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "المجلس الإداري للمكتب انعقد أمس برئاسة الوزير جلال شرف، وأعلن أن المغرب استقبل 17.38 مليون سائح إلى متم أكتوبر ومداخيل بـ131.8 مليار درهم."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-scrap-iron-steel-export-list-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-scrap-exports-morocco-2026t.jpg\" alt=\"خردة حديد مضغوطة في ساحة ميناء\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب",
      "date": "18 دجنبر 2026",
-     "dek": "النص التنظيمي C(2026) 9161 المعتمد في 15 دجنبر يراجع التوجه الأولي، ويشترط إجراءات إخطار وموافقة مسبقة على الشحنات الموجهة إلى المغرب."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "روسيا تستورد أزيد من 23 ألف طن من اليوسفي المغربي منذ بداية السنة",
-     "date": "18 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-waste-nonferrous-list-exclusion-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-waste-mooring-tanger-med-2026t.jpg\" alt=\"عمال يربطون سفينة في ميناء طنجة المتوسط\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "المفوضية الأوروبية تتبنى نصا يدرج المغرب في قائمة تصدير خردة الحديد والصلب",
      "date": "18 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-amf-loan-agreement-563-million-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "المغرب وصندوق النقد العربي يوقعان اتفاقية قرض بـ563 مليون دولار لدعم الإصلاحات"
+  },
+  {
    "u": "tech-khadamat-judicial-documents-platform-2026.html",
    "date": "18 دجنبر 2026",
    "title": "النيابة العامة تطلق منصة رقمية لطلب الوثائق القضائية عن بعد"
@@ -550,11 +555,6 @@
    "u": "health-government-committee-health-sector-2026.html",
    "date": "16 دجنبر 2026",
    "title": "رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة وتعلن تشكيل لجنة تقنية وطنية"
-  },
-  {
-   "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "طنجة المتوسط تعزز سيطرتها على مرسى المغرب وترفع حصتها إلى أكثر من 50 في المائة"
   }
  ],
  "ticker": [
@@ -567,6 +567,11 @@
    "u": "culture-unesco-stamp-70-years-2026.html",
    "date": "17 دجنبر 2026",
    "title": "طابع بريدي تذكاري بمناسبة سبعين عاما على انضمام المغرب إلى اليونسكو"
+  },
+  {
+   "u": "eco-amf-loan-agreement-563-million-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "المغرب وصندوق النقد العربي يوقعان اتفاقية قرض بـ563 مليون دولار لدعم الإصلاحات"
   },
   {
    "u": "eco-bam-jawahri-financial-resilience-2026.html",
@@ -871,6 +876,16 @@
    },
    {
     "on": false,
+    "img": "https://mawja7.com/eco-amf-loan-2026.jpg",
+    "u": "eco-amf-loan-agreement-563-million-2026.html",
+    "title": "المغرب وصندوق النقد العربي يوقعان اتفاقية قرض بـ563 مليون دولار لدعم الإصلاحات",
+    "whole": true,
+    "ar": "880/565",
+    "k": "اقتصاد",
+    "d": "18 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/dates-import-spec-2027-2026.jpg",
     "u": "eco-dates-import-spec-2027-2026.html",
     "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027",
@@ -884,16 +899,6 @@
     "img": "https://mawja7.com/eco-mandarins-russia-market-2026.jpg",
     "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
     "title": "روسيا تستورد أزيد من 23 ألف طن من اليوسفي المغربي منذ بداية السنة",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "18 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/eco-scrap-exports-morocco-2026.jpg",
-    "u": "eco-scrap-iron-steel-export-list-2026.html",
-    "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
