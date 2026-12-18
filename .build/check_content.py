@@ -467,6 +467,35 @@ def check_picture_slots(problems):
                 problems.append(f'picture: {f}: a picture slot holds no picture')
 
 
+def check_body_figure(problems, warnings):
+    """Every article page carries a picture in its body, not only in its card.
+
+    Main's rule (18 Dec 2026): the row and the host file agreeing is not enough - a reader who
+    lands on the page must see a photograph under the headline. Three restored stories were
+    live with no figure at all while their cards and files showed one, and nothing caught it.
+    Pages listed in .build/bodyfig_grandfathered.json are the ones that were already live
+    without a figure when the rule was written; each leaves the list as it gets its picture.
+    """
+    try:
+        grand = set(json.load(open('.build/bodyfig_grandfathered.json', encoding='utf8')))
+    except FileNotFoundError:
+        grand = set()
+    for f in sorted(glob.glob('*.html')):
+        s = open(f, encoding='utf8').read()
+        if 'class="dates"' not in s:
+            continue
+        i = s.find('</h1>')
+        body = s[i:] if i > 0 else s
+        m = re.search(r'<figure class="fig">(.*?)</figure>', body, re.S)
+        ok = bool(m and re.search(r'<img[^>]*src="(?!data:)[^"]+"', m.group(1)))
+        if ok:
+            continue
+        if f in grand:
+            warnings.append(f'bodyfig: {f}: no figure in the body (grandfathered, needs its picture)')
+        else:
+            problems.append(f'bodyfig: {f}: no figure in the body - a reader sees the story with no picture')
+
+
 def check_imagereview(problems):
     """Every item published since the rule carries who looked at its picture, and when.
 
@@ -565,6 +594,7 @@ def main():
     check_credit(problems)
     check_imagereview(problems)
     check_picture_slots(problems)
+    check_body_figure(problems, warnings)
     check_byline(problems, warnings)
     check_home(problems)
     check_picks(problems)
