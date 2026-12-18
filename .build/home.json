@@ -168,7 +168,7 @@
      "img": "<img src=\"https://mawja7.com/eco-waste-mooring-tanger-med-2026t.jpg\" alt=\"عمال يربطون سفينة في ميناء طنجة المتوسط\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
-     "title": "المفوضية الأوروبية توصي باستبعاد المغرب من لائحة مصدّري نفايات المعادن غير الحديدية",
+     "title": "المفوضية الأوروبية تتبنى نصا يدرج المغرب في قائمة تصدير خردة الحديد والصلب",
      "date": "18 دجنبر 2026",
      "dek": "وثيقة مؤرخة في 15 دجنبر وتحت مرجع SWD(2026) 367 final تشير إلى نقائص في قدرات المعالجة ومراقبة التلوث، مع موافقة مبدئية على ثلاثة أصناف أخرى من النفايات."
     },
@@ -848,22 +848,22 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/eco-waste-mooring-tanger-med-2026.jpg",
-    "u": "eco-waste-nonferrous-list-exclusion-2026.html",
-    "title": "المفوضية الأوروبية توصي باستبعاد المغرب من لائحة مصدّري نفايات المعادن غير الحديدية",
-    "whole": true,
-    "ar": "1000/1500",
+    "img": "https://mawja7.com/eco-scrap-exports-morocco-2026.jpg",
+    "u": "eco-scrap-iron-steel-export-list-2026.html",
+    "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب",
+    "whole": false,
+    "ar": "",
     "k": "اقتصاد",
     "d": "18 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/soc-drought-al-massira-august-2026.jpg",
-    "u": "soc-drought-third-driest-season-start-2026.html",
-    "title": "وسط المغرب يسجل ثالث أجف بداية موسم مطري خلال ثلاثين سنة",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
+    "img": "https://mawja7.com/eco-waste-mooring-tanger-med-2026.jpg",
+    "u": "eco-waste-nonferrous-list-exclusion-2026.html",
+    "title": "المفوضية الأوروبية تتبنى نصا يدرج المغرب في قائمة تصدير خردة الحديد والصلب",
+    "whole": true,
+    "ar": "1000/1500",
+    "k": "اقتصاد",
     "d": "18 دجنبر 2026"
    }
   ]
