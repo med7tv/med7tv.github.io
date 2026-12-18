@@ -358,9 +358,10 @@
   },
   "tech.html": {
    "groups": [
-    12
+    13
    ],
    "order": [
+    "tech-khadamat-judicial-documents-platform-2026.html",
     "tech-ump-dla-1-pristine-galaxy-2026.html",
     "tech-dgssi-ai-secure-use-guide.html",
     "tech-court-of-accounts-5g-report.html",
@@ -2804,6 +2805,14 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "tech.html|tech-khadamat-judicial-documents-platform-2026.html": {
+   "u": "tech-khadamat-judicial-documents-platform-2026.html",
+   "dek": "منصة «خدمات – KHADAMAT» تتيح للمواطنين داخل المغرب وخارجه وللمحامين طلب الوثائق وتتبعها دون التنقل، وتشمل الشكاية الإلكترونية وطلب المواعيد.",
+   "img": "<img src=\"https://mawja7.com/tech-khadamat-portal-2026t.jpg\" alt=\"الصفحة الرئيسية لبوابة الخدمات الرقمية لرئاسة النيابة العامة\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }

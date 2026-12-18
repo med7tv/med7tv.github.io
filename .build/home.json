@@ -510,6 +510,18 @@
    "items": [
     {
      "type": "big",
+     "u": "tech-khadamat-judicial-documents-platform-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/tech-khadamat-portal-2026t.jpg\" alt=\"الصفحة الرئيسية لبوابة الخدمات الرقمية لرئاسة النيابة العامة\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "النيابة العامة تطلق منصة رقمية لطلب الوثائق القضائية عن بعد",
+     "date": "18 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "tech-dgssi-ai-secure-use-guide.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -519,23 +531,16 @@
      "title": "المديرية العامة لأمن الأنظمة المعلوماتية تنشر دليلا للاستخدام الآمن للذكاء الاصطناعي",
      "date": "16 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tech-court-of-accounts-5g-report.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/images/1bd33ae555t.jpg\" alt=\"صورة قريبة لهوائي اتصالات مثبت على برج معدني، مع وحدات تقنية وأسلاك موصولة به\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "مجلس الحسابات: الجيل الخامس بقي محصورا في الجانب التقني وغياب خارطة طريق قطاعية يحد من مردوديته",
-     "date": "14 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "tech-khadamat-judicial-documents-platform-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "النيابة العامة تطلق منصة رقمية لطلب الوثائق القضائية عن بعد"
+  },
   {
    "u": "cul-caftan-zellige-santiago-arabic-day-2026.html",
    "date": "18 دجنبر 2026",
@@ -550,11 +555,6 @@
    "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
    "date": "18 دجنبر 2026",
    "title": "طنجة المتوسط تعزز سيطرتها على مرسى المغرب وترفع حصتها إلى أكثر من 50 في المائة"
-  },
-  {
-   "u": "eco-tourism-21-8-million-visitors-2027.html",
-   "date": "18 دجنبر 2026",
-   "title": "المكتب الوطني للسياحة يستهدف 21.8 مليون سائح في 2027"
   }
  ],
  "ticker": [
@@ -642,6 +642,11 @@
    "u": "soc-social-support-agency-500k-2026.html",
    "date": "17 دجنبر 2026",
    "title": "وكالة الدعم الاجتماعي تستهدف مواكبة 500 ألف مستفيد نحو العمل المهيكل بحلول 2031"
+  },
+  {
+   "u": "tech-khadamat-judicial-documents-platform-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "النيابة العامة تطلق منصة رقمية لطلب الوثائق القضائية عن بعد"
   },
   {
    "u": "tech-ump-dla-1-pristine-galaxy-2026.html",
