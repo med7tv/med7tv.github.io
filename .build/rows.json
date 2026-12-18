@@ -2,9 +2,11 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    28
+    30
    ],
    "order": [
+    "tan-chinese-firms-construction-tangier-2026.html",
+    "tan-tangier-airport-rail-final-lots-2026.html",
     "tan-tanger-med-car-smuggling-verdict.html",
     "tangier-school-land-shortage-academy.html",
     "tan-cereal-planting-rain-tangier-farmers.html",
@@ -65,7 +67,7 @@
   },
   "economy.html": {
    "groups": [
-    70
+    73
    ],
    "order": [
     "eco-amf-loan-agreement-563-million-2026.html",
@@ -78,6 +80,9 @@
     "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
     "eco-bam-jawahri-financial-resilience-2026.html",
     "eco-diesel-price-cut-52-centimes-2026.html",
+    "eco-afdb-morocco-2026-financing-940-million.html",
+    "eco-cour-des-comptes-public-revenues-84.html",
+    "eco-government-council-customs-2030-film-support-2026.html",
     "eco-bkam-inflation-targeting-delay-2028.html",
     "eco-mauritania-livestock-export-morocco-2026.html",
     "eco-morocco-kuwait-nine-agreements-2026.html",
@@ -264,7 +269,7 @@
   "society.html": {
    "groups": [
     18,
-    28
+    32
    ],
    "order": [
     "soc-drought-third-driest-season-start-2026.html",
@@ -272,6 +277,10 @@
     "soc-professional-competency-exams-phones-2026.html",
     "society-internet-age-ban-under-12-2026.html",
     "soc-social-support-agency-500k-2026.html",
+    "soc-marine-warning-waves-seven-metres-2026.html",
+    "soc-rabat-declaration-disability-2026.html",
+    "soc-snow-alert-four-provinces-2026.html",
+    "soc-youth-support-programmes-review-nador-2026.html",
     "society-autism-children-school-registration-question-2026.html",
     "society-taounate-teacher-pupils-photos-warning-2026.html",
     "society-ouahbi-family-code-children-internet-2026.html",
@@ -319,9 +328,10 @@
   },
   "health.html": {
    "groups": [
-    32
+    33
    ],
    "order": [
+    "health-minister-circular-47-measures-2026.html",
     "health-government-committee-health-sector-2026.html",
     "health-health-groups-meeting-mobilisation.html",
     "health-leishmaniasis-errachidia-written-question.html",
@@ -2831,6 +2841,86 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "economy.html|eco-afdb-morocco-2026-financing-940-million.html": {
+   "u": "eco-afdb-morocco-2026-financing-940-million.html",
+   "dek": "الممثل المقيم للبنك يقول إن الالتزامات تجاوزت 5 مليارات أورو في خمس سنوات، وإن 2026 تكرّس مستوى يقترب من مليار أورو سنويا.",
+   "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026t.jpg\" alt=\"الواجهة الكاملة لمبنى بنك المغرب بالرباط\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-cour-des-comptes-public-revenues-84.html": {
+   "u": "eco-cour-des-comptes-public-revenues-84.html",
+   "dek": "التقرير السنوي للمجلس برسم 2025-2026 يسجل ارتفاع هذه العائدات من 9,6 مليارات درهم سنة 2020 إلى 20,6 مليارات درهم سنة 2025، مع تحفظ على ارتباطها بأداء عدد محدود من المؤسسات.",
+   "img": "<img src=\"https://mawja7.com/mauritania-livestock-market-2026t.jpg\" alt=\"أغنام وماعز في سوق للمواشي في نواكشوط بموريتانيا\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-government-council-customs-2030-film-support-2026.html": {
+   "u": "eco-government-council-customs-2030-film-support-2026.html",
+   "dek": "خمسة مشاريع مراسيم صادق عليها المجلس برئاسة فاطمة الزهراء المنصوري، من بينها إعفاء واردات مرتبطة بالمونديال إلى غاية 2032، ورفع الدعم السينمائي من 30 إلى 40 في المائة.",
+   "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026t.jpg\" alt=\"الواجهة الكاملة لمبنى بنك المغرب بالرباط\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "health.html|health-minister-circular-47-measures-2026.html": {
+   "u": "health-minister-circular-47-measures-2026.html",
+   "dek": "بجيجو وجّه الدورية إلى الإدارة المركزية ومديري المجموعات الصحية الترابية ووكالتي الدم والأدوية، وتنص على إعادة تشغيل التجهيزات المتوقفة داخل 30 يوما وبرنامج تنفيذ داخل سبعة أيام.",
+   "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg\" alt=\"واجهة المركز الاستشفائي مولاي يوسف بالرباط عند المغرب، مبنى أبيض بواجهة زخرفية وعلم المغرب فوق السطح\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "society.html|soc-marine-warning-waves-seven-metres-2026.html": {
+   "u": "soc-marine-warning-waves-seven-metres-2026.html",
+   "dek": "وزارة التجهيز والماء تقول إن الأمواج ستتراوح بين أربعة وسبعة أمتار قادمة من القطاع الشمالي الغربي، من ليلة السبت 19 إلى الأحد 20 دجنبر، مع مد عال يصل إلى 3.20 مترا.",
+   "img": "<img src=\"https://mawja7.com/child-internet-age-2026t.jpg\" alt=\"طفل صغير يحمل هاتفا ذكيا بيديه وأحد والديه جالس إلى جانبه\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-rabat-declaration-disability-2026.html": {
+   "u": "soc-rabat-declaration-disability-2026.html",
+   "dek": "ممثلو جمعيات من 35 بلدا إفريقيا وقعوا الإعلان على هامش المنتدى الإفريقي للطفولة في وضعية إعاقة ذهنية، الذي احتضنته جامعة محمد السادس متعددة التخصصات التقنية بالرباط.",
+   "img": "<img src=\"https://mawja7.com/parliament-rabat-2026t.jpg\" alt=\"واجهة مبنى البرلمان بالرباط خلف سياج حديدي وأشجار\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-snow-alert-four-provinces-2026.html": {
+   "u": "soc-snow-alert-four-provinces-2026.html",
+   "dek": "المديرية العامة للأرصاد الجوية تتوقع الثلوج فوق مرتفعات 2000 متر في ميدلت وبني ملال وأزيلال والحوز، من السادسة مساء الخميس إلى السادسة صباح الجمعة.",
+   "img": "<img src=\"https://mawja7.com/parliament-rabat-2026t.jpg\" alt=\"واجهة مبنى البرلمان بالرباط خلف سياج حديدي وأشجار\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-youth-support-programmes-review-nador-2026.html": {
+   "u": "soc-youth-support-programmes-review-nador-2026.html",
+   "dek": "الوزير المنتدب المكلف بالشباب قال إن المرحلة المقبلة ستشهد مراجعة البرامج التي لم تحقق نتائجها، والانتقال من البرامج الموحدة إلى مسارات تراعي مؤهلات كل شاب.",
+   "img": "<img src=\"https://mawja7.com/child-internet-age-2026t.jpg\" alt=\"طفل صغير يحمل هاتفا ذكيا بيديه وأحد والديه جالس إلى جانبه\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "tangier.html|tan-chinese-firms-construction-tangier-2026.html": {
+   "u": "tan-chinese-firms-construction-tangier-2026.html",
+   "dek": "منعشون عقاريون يقولون إن شركات صينية بدأت تتكفل بأوراش وتسلمها في الآجال، وإن حضورها يتركز حاليا في المناطق الحرة والصناعية، مع تطلع إلى فتح مجال السكن أمامها.",
+   "img": "<img src=\"https://mawja7.com/images/99a3297013t.jpg\" alt=\"مبنى مدرسة ابتدائية عمومية بواجهة ملونة وعلم مغربي أمامها\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
+  },
+  "tangier.html|tan-tangier-airport-rail-final-lots-2026.html": {
+   "u": "tan-tangier-airport-rail-final-lots-2026.html",
+   "dek": "قيم الأشطر الثلاثة صارت معروفة: 397.31 مليون درهم للشركة الصينية، و636.39 مليونا للفرنسية، و1.619 مليار للمغربية، على خط مزدوج مكهرب بطول 22.5 كيلومتر.",
+   "img": "<img src=\"https://mawja7.com/images/535ff5dff5t.jpg\" alt=\"منظر جوي لميناء طنجة المتوسط من البحر، مع الأرصفة والرافعات والمياه المحيطة\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
