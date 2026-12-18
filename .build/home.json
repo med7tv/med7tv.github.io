@@ -390,15 +390,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-eid-livestock-herd-belfkih-2026.html",
+     "u": "soc-drought-third-driest-season-start-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/soc-drought-al-massira-august-2026t.jpg\" alt=\"سد المسيرة في غشت 2026 بمستوى منخفض من الماء وضفة جافة\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "وسط المغرب يسجل ثالث أجف بداية موسم مطري خلال ثلاثين سنة",
+     "date": "18 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-eid-livestock-herd-belfkih-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/soc-eid-herd-sheep-aitzer-2026t.jpg\" alt=\"قطيع أغنام يرعى في مرج أخضر قرب أيتزر\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الناطق الرسمي للحكومة: القطيع بين 5.5 و6 ملايين رأس والحاجة إلى الأضاحي نحو 9 ملايين",
      "date": "17 دجنبر 2026",
-     "dek": ""
+     "dek": "بلفقيه قال إن معطيات القطيع رُفعت رسميا إلى الملك بصفته أمير المؤمنين، وإن القرار في شعيرة عيد الأضحى يعود إليه، وإن الحكومة التزمت بإعادة تكوين القطيع والرفع من الاستيراد."
     },
     {
      "type": "row",
@@ -413,16 +425,16 @@
      "dek": "مذكرة وجهتها الوزارة إلى مديري الأكاديميات والمديريات الإقليمية تقرر مراقبة المترشحين بآلات كشف عند المداخل، ووضع كل هاتف في ظرف يحمل اسم صاحبه ورقم القاعة والامتحان."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "society-internet-age-ban-under-12-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/child-internet-age-2026t.jpg\" alt=\"طفل صغير يحمل هاتفا ذكيا بيديه وأحد والديه جالس إلى جانبه\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "مشروع قانون يمنع من هم دون 12 سنة من استعمال الإنترنت ويضع الفئة بين 12 و16 تحت شروط رقابية",
      "date": "17 دجنبر 2026",
-     "dek": "تصور الحكومة، كما شرحه وزير العدل في «نقطة إلى السطر»، يحدد سن الولوج إلى الشبكة: منع تام تحت 12 سنة، وولوج مراقب بين 12 و16 سنة. النص ما زال في مرحلة التشاور ولم ينشر بعد."
+     "dek": ""
     },
     {
      "type": "card",
@@ -433,18 +445,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "سؤال كتابي إلى وزير التربية عن رفض تسجيل أطفال التوحد بالمؤسسات التعليمية",
-     "date": "16 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/school-taounate-2026t.jpg\" alt=\"بناية مدرسة قروية وسورها الملون في المغرب، بصورة لا تظهر فيها وجوه التلاميذ\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل",
      "date": "16 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "soc-drought-third-driest-season-start-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "وسط المغرب يسجل ثالث أجف بداية موسم مطري خلال ثلاثين سنة"
+  },
+  {
    "u": "eco-dates-import-spec-2027-2026.html",
    "date": "18 دجنبر 2026",
    "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027"
@@ -550,11 +555,6 @@
    "u": "soc-marine-warning-waves-seven-metres-2026.html",
    "date": "17 دجنبر 2026",
    "title": "تحذير من اضطرابات بحرية قوية وأمواج تصل إلى سبعة أمتار بين العرائش وطرفاية"
-  },
-  {
-   "u": "soc-youth-support-programmes-review-nador-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "عبقري: الحكومة تتجه إلى مراجعة برامج دعم الشباب واعتماد المواكبة الفردية"
   }
  ],
  "ticker": [
@@ -612,6 +612,11 @@
    "u": "pol-organic-law-078-26-districts-six-cities-2026.html",
    "date": "17 دجنبر 2026",
    "title": "مشروع قانون تنظيمي يضيف ست مدن إلى نظام المقاطعات ويرفع عدد الحواضر إلى اثنتي عشرة"
+  },
+  {
+   "u": "soc-drought-third-driest-season-start-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "وسط المغرب يسجل ثالث أجف بداية موسم مطري خلال ثلاثين سنة"
   },
   {
    "u": "soc-eid-livestock-herd-belfkih-2026.html",
@@ -881,6 +886,16 @@
    },
    {
     "on": false,
+    "img": "https://mawja7.com/soc-drought-al-massira-august-2026.jpg",
+    "u": "soc-drought-third-driest-season-start-2026.html",
+    "title": "وسط المغرب يسجل ثالث أجف بداية موسم مطري خلال ثلاثين سنة",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "18 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/bam-rabat-facade-2026.jpg",
     "u": "eco-bam-jawahri-financial-resilience-2026.html",
     "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية",
@@ -894,16 +909,6 @@
     "img": "https://mawja7.com/eco-diesel-afriquia-bouznika-2026.jpg",
     "u": "eco-diesel-price-cut-52-centimes-2026.html",
     "title": "الغازوال ينخفض بـ52 سنتيما للتر والأسعار المتداولة تتراجع للشهر الثاني",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "17 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/eco-morocco-exports-tanger-med-2026.jpg",
-    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
-    "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",

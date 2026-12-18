@@ -260,10 +260,11 @@
   },
   "society.html": {
    "groups": [
-    21,
+    22,
     28
    ],
    "order": [
+    "soc-drought-third-driest-season-start-2026.html",
     "soc-marine-warning-waves-seven-metres-2026.html",
     "soc-youth-support-programmes-review-nador-2026.html",
     "soc-eid-livestock-herd-belfkih-2026.html",
@@ -2831,6 +2832,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|soc-drought-third-driest-season-start-2026.html": {
+   "u": "soc-drought-third-driest-season-start-2026.html",
+   "dek": "تقرير أمريكي: التساقطات في المناطق الزراعية الرئيسية بوسط المغرب بلغت 42 في المائة من المعدل الطبيعي إلى 12 دجنبر، بعجز تراكمي 101 مليمتر.",
+   "img": "<img src=\"https://mawja7.com/soc-drought-al-massira-august-2026t.jpg\" alt=\"سد المسيرة في غشت 2026 بمستوى منخفض من الماء وضفة جافة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
