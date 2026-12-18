@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-tourism-21-8-million-visitors-2027.html",
+     "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-tanger-med-marsa-maroc-stake-2026t.jpg\" alt=\"قارب قطر في ميناء طنجة المتوسط\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "طنجة المتوسط تعزز سيطرتها على مرسى المغرب وترفع حصتها إلى أكثر من 50 في المائة",
+     "date": "18 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-tourism-21-8-million-visitors-2027.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-tourism-jemaa-el-fna-2026t.jpg\" alt=\"ساحة جامع الفنا بمراكش\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المكتب الوطني للسياحة يستهدف 21.8 مليون سائح في 2027",
      "date": "18 دجنبر 2026",
-     "dek": ""
+     "dek": "المجلس الإداري للمكتب انعقد أمس برئاسة الوزير جلال شرف، وأعلن أن المغرب استقبل 17.38 مليون سائح إلى متم أكتوبر ومداخيل بـ131.8 مليار درهم."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "النص التنظيمي C(2026) 9161 المعتمد في 15 دجنبر يراجع التوجه الأولي، ويشترط إجراءات إخطار وموافقة مسبقة على الشحنات الموجهة إلى المغرب."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-mandarins-russia-market-2026t.jpg\" alt=\"يوسفي معروض للبيع في سوق\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "روسيا تستورد أزيد من 23 ألف طن من اليوسفي المغربي منذ بداية السنة",
      "date": "18 دجنبر 2026",
-     "dek": "أرقام جمعتها «إنترفاكس» من الهيئة الفيدرالية الروسية للرقابة البيطرية والصحة النباتية تظهر ارتفاع واردات اليوسفي 10 في المائة إلى أزيد من 797 ألف طن، وتركيا في المقدمة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المفوضية الأوروبية تتبنى نصا يدرج المغرب في قائمة تصدير خردة الحديد والصلب",
-     "date": "18 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-dates-import-spec-2027-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/dates-import-spec-2027-2026t.jpg\" alt=\"تمور معروضة للبيع في أكياس شفافة داخل قفة\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027",
      "date": "18 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "طنجة المتوسط تعزز سيطرتها على مرسى المغرب وترفع حصتها إلى أكثر من 50 في المائة"
+  },
+  {
    "u": "eco-tourism-21-8-million-visitors-2027.html",
    "date": "18 دجنبر 2026",
    "title": "المكتب الوطني للسياحة يستهدف 21.8 مليون سائح في 2027"
@@ -550,11 +555,6 @@
    "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
    "date": "18 دجنبر 2026",
    "title": "روسيا تستورد أزيد من 23 ألف طن من اليوسفي المغربي منذ بداية السنة"
-  },
-  {
-   "u": "eco-waste-nonferrous-list-exclusion-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "المفوضية الأوروبية تتبنى نصا يدرج المغرب في قائمة تصدير خردة الحديد والصلب"
   }
  ],
  "ticker": [
@@ -592,6 +592,11 @@
    "u": "eco-scrap-iron-steel-export-list-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب"
+  },
+  {
+   "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "طنجة المتوسط تعزز سيطرتها على مرسى المغرب وترفع حصتها إلى أكثر من 50 في المائة"
   },
   {
    "u": "eco-tourism-21-8-million-visitors-2027.html",
@@ -871,9 +876,9 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/eco-tourism-jemaa-el-fna-2026.jpg",
-    "u": "eco-tourism-21-8-million-visitors-2027.html",
-    "title": "المكتب الوطني للسياحة يستهدف 21.8 مليون سائح في 2027",
+    "img": "https://mawja7.com/eco-tanger-med-marsa-maroc-stake-2026.jpg",
+    "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
+    "title": "طنجة المتوسط تعزز سيطرتها على مرسى المغرب وترفع حصتها إلى أكثر من 50 في المائة",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",

@@ -65,9 +65,10 @@
   },
   "economy.html": {
    "groups": [
-    68
+    69
    ],
    "order": [
+    "eco-tanger-med-marsa-maroc-stake-2026.html",
     "eco-tourism-21-8-million-visitors-2027.html",
     "eco-scrap-iron-steel-export-list-2026.html",
     "eco-mandarins-russia-imports-23k-tonnes-2026.html",
@@ -2774,6 +2775,14 @@
    "u": "eco-tourism-21-8-million-visitors-2027.html",
    "dek": "المجلس الإداري للمكتب انعقد أمس برئاسة الوزير جلال شرف، وأعلن أن المغرب استقبل 17.38 مليون سائح إلى متم أكتوبر ومداخيل بـ131.8 مليار درهم.",
    "img": "<img src=\"https://mawja7.com/eco-tourism-jemaa-el-fna-2026t.jpg\" alt=\"ساحة جامع الفنا بمراكش\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-tanger-med-marsa-maroc-stake-2026.html": {
+   "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
+   "dek": "الوكالة الخاصة طنجة المتوسط اقتنت 11 مليونا و9 آلاف و341 سهما من أسهم الدولة في مرسى المغرب، أي أزيد من 15 في المائة من الرأسمال وحقوق التصويت.",
+   "img": "<img src=\"https://mawja7.com/eco-tanger-med-marsa-maroc-stake-2026t.jpg\" alt=\"قارب قطر في ميناء طنجة المتوسط\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
