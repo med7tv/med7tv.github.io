@@ -24,5 +24,14 @@
  "short": "تحذير من أمواج تصل إلى 7 أمتار بالسواحل الأطلسية",
  "slug": "soc-marine-warning-waves-seven-metres-2026",
  "date": "2026-12-17",
- "clip": 0
+ "clip": 0,
+ "image": {
+  "url": "https://mawja7.com/soc-marine-oualidia-swell-2026.jpg",
+  "kind": "illustrative",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Bertrand Soubeyrand / Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Oualidia_vague_sur_la_plage-photo_Bertrand_SOUBEYRAND.jpg"
+ },
+ "alt": "موجة تتحطم على صخور ساحل الوليدية على المحيط الأطلسي",
+ "imagereview": "clean · med7 image audit · 2026-12-18"
 }

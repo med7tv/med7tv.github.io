@@ -627,5 +627,32 @@
   "photographer": "",
   "licence": "All rights reserved",
   "source": "https://maroc.ma/ar/الأخبار/الشيف-محمد-قواش-سفير-جديد-لفن-الطبخ-المغربي-في-دليل-ميشلان"
+ },
+ "eco-council-meeting-rabat-2026.jpg": {
+  "file": "eco-council-meeting-rabat-2026.jpg",
+  "photographer": "رئاسة الحكومة",
+  "licence": "All rights reserved",
+  "source": "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+  "pages": [
+   "eco-government-council-customs-2030-film-support-2026.html"
+  ]
+ },
+ "soc-marine-oualidia-swell-2026.jpg": {
+  "file": "soc-marine-oualidia-swell-2026.jpg",
+  "photographer": "Bertrand Soubeyrand / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Oualidia_vague_sur_la_plage-photo_Bertrand_SOUBEYRAND.jpg",
+  "pages": [
+   "soc-marine-warning-waves-seven-metres-2026.html"
+  ]
+ },
+ "soc-snow-azilal-2026.jpg": {
+  "file": "soc-snow-azilal-2026.jpg",
+  "photographer": "Hamdinoure / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:La_neige.jpg",
+  "pages": [
+   "soc-snow-alert-four-provinces-2026.html"
+  ]
  }
 }
