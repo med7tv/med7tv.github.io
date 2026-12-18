@@ -67,9 +67,10 @@
   },
   "economy.html": {
    "groups": [
-    66
+    67
    ],
    "order": [
+    "eco-dates-import-spec-2027-2026.html",
     "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
     "eco-government-council-customs-2030-film-support-2026.html",
     "eco-afdb-morocco-2026-financing-940-million.html",
@@ -2579,7 +2580,7 @@
   "society.html|society-ouahbi-family-code-children-internet-2026.html": {
    "u": "society-ouahbi-family-code-children-internet-2026.html",
    "dek": "وزير العدل قال إن مراجعة مدونة الأسرة حسمت عددا من القضايا بالتشاور مع المجلس العلمي الأعلى وإن ملفات أخرى تنتظر توجيهات الملك، وكشف عن مشروع يخضع من هم دون السادسة عشرة للإشراف الأسري في استعمال الشبكة.",
-   "img": "<img src=\"https://mawja7.com/ouahbi-tv-still-2026.jpg\" alt=\"وزير العدل عبد اللطيف وهبي متحدثا أمام مذياعين في برنامج تلفزي\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/ouahbi-tv-still-2026t.jpg\" alt=\"وزير العدل عبد اللطيف وهبي متحدثا أمام مذياعين في برنامج تلفزي\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2587,7 +2588,7 @@
   "sports.html|sport-fifa-council-2030-world-cup-slots-2026.html": {
    "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
    "dek": "مجلس الاتحاد الدولي لكرة القدم صادق في الدوحة على توزيع مقاعد نسخة 2030، بتأهل تلقائي للبلدان الستة المستضيفة و46 مقعدا مباشرا وثمانية مقاعد في الملحق.",
-   "img": "<img src=\"https://mawja7.com/fifa-council-doha-2030-2026.jpg\" alt=\"جاني إنفانتينو يتحدث خلال الاجتماع الثامن والثلاثين لمجلس الفيفا في الدوحة إلى جانب الشيخ سلمان بن إبراهيم آل خليفة ومسؤول آخر\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/fifa-council-doha-2030-2026t.jpg\" alt=\"جاني إنفانتينو يتحدث خلال الاجتماع الثامن والثلاثين لمجلس الفيفا في الدوحة إلى جانب الشيخ سلمان بن إبراهيم آل خليفة ومسؤول آخر\" loading=\"lazy\">",
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
@@ -2595,7 +2596,7 @@
   "economy.html|eco-morocco-kuwait-nine-agreements-2026.html": {
    "u": "eco-morocco-kuwait-nine-agreements-2026.html",
    "dek": "بوريطة ووزير الخارجية الكويتي الشيخ جراح جابر الأحمد الصباح وقعا نصوصا تشمل التعاون الاقتصادي والفني والسياحة والثقافة والصناعة والتشغيل وحماية المستهلك.",
-   "img": "<img src=\"https://mawja7.com/kw-signing-rabat-2026.jpg\" alt=\"ناصر بوريطة ووزير الخارجية الكويتي يوقعان اتفاقيات أمام شاشة تحمل علمي البلدين وعنوان الدورة العاشرة للجنة العليا المشتركة\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/kw-signing-rabat-2026t.jpg\" alt=\"ناصر بوريطة ووزير الخارجية الكويتي يوقعان اتفاقيات أمام شاشة تحمل علمي البلدين وعنوان الدورة العاشرة للجنة العليا المشتركة\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2603,7 +2604,7 @@
   "society.html|society-taounate-teacher-pupils-photos-warning-2026.html": {
    "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
    "dek": "المديرية الإقليمية للتربية أصدرت بلاغا توضيحيا قالت فيه إن المعني نشر صورا ومقاطع فيديو لمتعلمين واستعمل صورا أخرى في طلب مساعدات دون موافقات مسبقة، وإنها وجهت إليه إنذارا بعد أن تقدم برسالة اعتذار التزم فيها بعدم التكرار.",
-   "img": "<img src=\"https://mawja7.com/school-taounate-2026.jpg\" alt=\"بناية مدرسة قروية وسورها الملون في المغرب، بصورة لا تظهر فيها وجوه التلاميذ\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/school-taounate-2026t.jpg\" alt=\"بناية مدرسة قروية وسورها الملون في المغرب، بصورة لا تظهر فيها وجوه التلاميذ\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2611,7 +2612,7 @@
   "culture.html|culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html": {
    "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
    "dek": "توفيت الثلاثاء 15 دجنبر بطنجة عن نحو 86 سنة، وهي من أبرز وجوه صون التراث اليهودي بالمدينة، وكانت من الفاعلين في تحويل كنيس «الصياغ» إلى متحف «بيت يهودا» الذي افتتح سنة 2022.",
-   "img": "<img src=\"https://mawja7.com/tangier-medina-2026.jpg\" alt=\"أقواس وقنطرة في المدينة العتيقة بطنجة، صورة للمدينة وليست للراحلة\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/tangier-medina-2026t.jpg\" alt=\"أقواس وقنطرة في المدينة العتيقة بطنجة، صورة للمدينة وليست للراحلة\" loading=\"lazy\">",
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
@@ -2619,7 +2620,7 @@
   "economy.html|eco-mauritania-livestock-export-morocco-2026.html": {
    "u": "eco-mauritania-livestock-export-morocco-2026.html",
    "dek": "مصدّرون ومستوردون يتحدثون عن قرب جغرافي وأسعار مناسبة قبل أقل من خمسة أشهر من عيد الأضحى، والمكتب الوطني للسلامة الصحية يذكّر بشروط المراقبة البيطرية عند الاستيراد.",
-   "img": "<img src=\"https://mawja7.com/mauritania-livestock-market-2026.jpg\" alt=\"أغنام وماعز في سوق للمواشي في نواكشوط بموريتانيا\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/mauritania-livestock-market-2026t.jpg\" alt=\"أغنام وماعز في سوق للمواشي في نواكشوط بموريتانيا\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2643,7 +2644,7 @@
   "economy.html|eco-bkam-inflation-targeting-delay-2028.html": {
    "u": "eco-bkam-inflation-targeting-delay-2028.html",
    "dek": "والي البنك عبد اللطيف الجواهري قال إن الورش جاهز بما في ذلك إعداد كتاب أبيض، لكن التفعيل أُجل سنة إضافية لإشراك الحكومة الجديدة وتعقد الظرفية الدولية، مع الإبقاء على نظام الصرف الحالي.",
-   "img": "<img src=\"https://mawja7.com/bkam-rabat-2026.jpg\" alt=\"واجهة مبنى بنك المغرب بالرباط بزخارف ونقوش كتابية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/bkam-rabat-2026t.jpg\" alt=\"واجهة مبنى بنك المغرب بالرباط بزخارف ونقوش كتابية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2659,7 +2660,7 @@
   "economy.html|eco-bam-jawahri-financial-resilience-2026.html": {
    "u": "eco-bam-jawahri-financial-resilience-2026.html",
    "dek": "والي بنك المغرب افتتح الاجتماع الحادي والعشرين رفيع المستوى حول الاستقرار المالي بالرباط بثلاثة متطلبات: استباق مواطن الهشاشة، وتعزيز قدرة السلطات على التحرك، وتعميق التعاون.",
-   "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026.jpg\" alt=\"الواجهة الكاملة لمبنى بنك المغرب بالرباط\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026t.jpg\" alt=\"الواجهة الكاملة لمبنى بنك المغرب بالرباط\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2667,7 +2668,7 @@
   "economy.html|eco-diesel-price-cut-52-centimes-2026.html": {
    "u": "eco-diesel-price-cut-52-centimes-2026.html",
    "dek": "السعر استقر في حدود 15,20 درهما للتر صباح الأربعاء، والبنزين حافظ على نحو 14,10 دراهم، في تراجع تراكمي يتجاوز 1,7 درهم في نحو شهر ونصف.",
-   "img": "",
+   "img": "<img src=\"https://mawja7.com/eco-diesel-afriquia-bouznika-2026t.jpg\" alt=\"محطة وقود أفريقيا ببوزنيقة ليلا تحت مظلتها المضاءة\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2691,7 +2692,7 @@
   "sports.html|sport-raja-wydad-derby-2026.html": {
    "u": "sport-raja-wydad-derby-2026.html",
    "dek": "المباراة مقررة الخميس 24 دجنبر بمركب محمد الخامس برسم الجولة 11، ومصدر من العصبة الوطنية يقول إنه لا توجه لتعديل التاريخ، فيما يواصل الرجاء ترتيب بيع التذاكر.",
-   "img": "<img src=\"https://mawja7.com/stade-mohamed-v-2026.jpg\" alt=\"صورة واسعة لمركب محمد الخامس بالدار البيضاء ممتلئا بالجماهير\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/stade-mohamed-v-2026t.jpg\" alt=\"صورة واسعة لمركب محمد الخامس بالدار البيضاء ممتلئا بالجماهير\" loading=\"lazy\">",
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
@@ -2699,7 +2700,7 @@
   "society.html|society-internet-age-ban-under-12-2026.html": {
    "u": "society-internet-age-ban-under-12-2026.html",
    "dek": "تصور الحكومة، كما شرحه وزير العدل في «نقطة إلى السطر»، يحدد سن الولوج إلى الشبكة: منع تام تحت 12 سنة، وولوج مراقب بين 12 و16 سنة. النص ما زال في مرحلة التشاور ولم ينشر بعد.",
-   "img": "<img src=\"https://mawja7.com/child-internet-age-2026.jpg\" alt=\"طفل صغير يحمل هاتفا ذكيا بيديه وأحد والديه جالس إلى جانبه\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/child-internet-age-2026t.jpg\" alt=\"طفل صغير يحمل هاتفا ذكيا بيديه وأحد والديه جالس إلى جانبه\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2739,7 +2740,7 @@
   "society.html|soc-professional-competency-exams-phones-2026.html": {
    "u": "soc-professional-competency-exams-phones-2026.html",
    "dek": "مذكرة وجهتها الوزارة إلى مديري الأكاديميات والمديريات الإقليمية تقرر مراقبة المترشحين بآلات كشف عند المداخل، ووضع كل هاتف في ظرف يحمل اسم صاحبه ورقم القاعة والامتحان.",
-   "img": "",
+   "img": "<img src=\"https://mawja7.com/soc-exams-classroom-2026t.jpg\" alt=\"متدربون داخل قاعة درس بالمغرب\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2755,7 +2756,7 @@
   "society.html|soc-eid-livestock-herd-belfkih-2026.html": {
    "u": "soc-eid-livestock-herd-belfkih-2026.html",
    "dek": "بلفقيه قال إن معطيات القطيع رُفعت رسميا إلى الملك بصفته أمير المؤمنين، وإن القرار في شعيرة عيد الأضحى يعود إليه، وإن الحكومة التزمت بإعادة تكوين القطيع والرفع من الاستيراد.",
-   "img": "",
+   "img": "<img src=\"https://mawja7.com/soc-eid-herd-sheep-aitzer-2026t.jpg\" alt=\"قطيع أغنام يرعى في مرج أخضر قرب أيتزر\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2818,7 +2819,15 @@
   "economy.html|eco-morocco-first-vegetable-fruit-supplier-spain-2026.html": {
    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
    "dek": "أرقام الفيدرالية الإسبانية FEPEX تظهر ارتفاع القيمة 5 في المائة في تسعة أشهر رغم تراجع الكميات 7 في المائة، بمتوسط 2.59 أورو للكيلوغرام مقابل 1.23 عموما.",
-   "img": "<img src=\"https://mawja7.com/eco-morocco-exports-tanger-med-2026.jpg\" alt=\"رافعات الحاويات في ميناء طنجة المتوسط فوق صفوف من الحاويات\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/eco-morocco-exports-tanger-med-2026t.jpg\" alt=\"رافعات الحاويات في ميناء طنجة المتوسط فوق صفوف من الحاويات\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-dates-import-spec-2027-2026.html": {
+   "u": "eco-dates-import-spec-2027-2026.html",
+   "dek": "الفيدرالية البيمهنية للتمور أعدت مشروع دفتر تحملات يشترط مهنيا نشيطا في القطاع ومستودعا مرخصا، ووزارة الفلاحة لم تصادق عليه بعد في صيغة ملزمة.",
+   "img": "<img src=\"https://mawja7.com/dates-import-spec-2027-2026t.jpg\" alt=\"تمور معروضة للبيع في أكياس شفافة داخل قفة\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"

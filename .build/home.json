@@ -138,22 +138,34 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
+     "u": "eco-dates-import-spec-2027-2026.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-morocco-exports-tanger-med-2026.jpg\" alt=\"رافعات الحاويات في ميناء طنجة المتوسط فوق صفوف من الحاويات\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/dates-import-spec-2027-2026t.jpg\" alt=\"تمور معروضة للبيع في أكياس شفافة داخل قفة\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027",
+     "date": "18 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
+     "img": "<img src=\"https://mawja7.com/eco-morocco-exports-tanger-med-2026t.jpg\" alt=\"رافعات الحاويات في ميناء طنجة المتوسط فوق صفوف من الحاويات\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو",
      "date": "17 دجنبر 2026",
-     "dek": ""
+     "dek": "أرقام الفيدرالية الإسبانية FEPEX تظهر ارتفاع القيمة 5 في المائة في تسعة أشهر رغم تراجع الكميات 7 في المائة، بمتوسط 2.59 أورو للكيلوغرام مقابل 1.23 عموما."
     },
     {
      "type": "row",
      "u": "eco-bam-jawahri-financial-resilience-2026.html",
      "wrap": true,
      "cls": "c-economy th",
-     "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026.jpg\" alt=\"الواجهة الكاملة لمبنى بنك المغرب بالرباط\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026t.jpg\" alt=\"الواجهة الكاملة لمبنى بنك المغرب بالرباط\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية",
@@ -161,38 +173,26 @@
      "dek": "والي بنك المغرب افتتح الاجتماع الحادي والعشرين رفيع المستوى حول الاستقرار المالي بالرباط بثلاثة متطلبات: استباق مواطن الهشاشة، وتعزيز قدرة السلطات على التحرك، وتعميق التعاون."
     },
     {
-     "type": "row",
-     "u": "eco-bkam-inflation-targeting-delay-2028.html",
-     "wrap": true,
-     "cls": "c-economy th",
-     "img": "<img src=\"https://mawja7.com/bkam-rabat-2026.jpg\" alt=\"واجهة مبنى بنك المغرب بالرباط بزخارف ونقوش كتابية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028",
-     "date": "16 دجنبر 2026",
-     "dek": "والي البنك عبد اللطيف الجواهري قال إن الورش جاهز بما في ذلك إعداد كتاب أبيض، لكن التفعيل أُجل سنة إضافية لإشراك الحكومة الجديدة وتعقد الظرفية الدولية، مع الإبقاء على نظام الصرف الحالي."
-    },
-    {
      "type": "card",
-     "u": "eco-mauritania-livestock-export-morocco-2026.html",
+     "u": "eco-diesel-price-cut-52-centimes-2026.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/mauritania-livestock-market-2026.jpg\" alt=\"أغنام وماعز في سوق للمواشي في نواكشوط بموريتانيا\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/eco-diesel-afriquia-bouznika-2026t.jpg\" alt=\"محطة وقود أفريقيا ببوزنيقة ليلا تحت مظلتها المضاءة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
-     "title": "مربو المواشي بموريتانيا يعلنون استعدادهم للتصدير إلى المغرب في حال اتفاق حكومي",
-     "date": "16 دجنبر 2026",
+     "title": "الغازوال ينخفض بـ52 سنتيما للتر والأسعار المتداولة تتراجع للشهر الثاني",
+     "date": "17 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "card",
-     "u": "eco-morocco-kuwait-nine-agreements-2026.html",
+     "u": "eco-bkam-inflation-targeting-delay-2028.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/kw-signing-rabat-2026.jpg\" alt=\"ناصر بوريطة ووزير الخارجية الكويتي يوقعان اتفاقيات أمام شاشة تحمل علمي البلدين وعنوان الدورة العاشرة للجنة العليا المشتركة\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/bkam-rabat-2026t.jpg\" alt=\"واجهة مبنى بنك المغرب بالرباط بزخارف ونقوش كتابية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
-     "title": "المغرب والكويت يوقعان تسع اتفاقيات وبرامج تنفيذية في ختام اللجنة العليا المشتركة بالرباط",
+     "title": "بنك المغرب يؤجل اعتماد نظام استهداف التضخم إلى يناير 2028",
      "date": "16 دجنبر 2026",
      "dek": ""
     }
@@ -207,7 +207,7 @@
      "u": "sport-raja-wydad-derby-2026.html",
      "wrap": false,
      "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/stade-mohamed-v-2026.jpg\" alt=\"صورة واسعة لمركب محمد الخامس بالدار البيضاء ممتلئا بالجماهير\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/stade-mohamed-v-2026t.jpg\" alt=\"صورة واسعة لمركب محمد الخامس بالدار البيضاء ممتلئا بالجماهير\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "ديربي الرجاء والوداد: الموعد قائم وترتيبات الجماهير لم تحسم بعد",
@@ -219,7 +219,7 @@
      "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
      "wrap": true,
      "cls": "c-sports th",
-     "img": "<img src=\"https://mawja7.com/fifa-council-doha-2030-2026.jpg\" alt=\"جاني إنفانتينو يتحدث خلال الاجتماع الثامن والثلاثين لمجلس الفيفا في الدوحة إلى جانب الشيخ سلمان بن إبراهيم آل خليفة ومسؤول آخر\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/fifa-council-doha-2030-2026t.jpg\" alt=\"جاني إنفانتينو يتحدث خلال الاجتماع الثامن والثلاثين لمجلس الفيفا في الدوحة إلى جانب الشيخ سلمان بن إبراهيم آل خليفة ومسؤول آخر\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا",
@@ -261,7 +261,7 @@
      "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/tangier-medina-2026.jpg\" alt=\"أقواس وقنطرة في المدينة العتيقة بطنجة، صورة للمدينة وليست للراحلة\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/tangier-medina-2026t.jpg\" alt=\"أقواس وقنطرة في المدينة العتيقة بطنجة، صورة للمدينة وليست للراحلة\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة",
@@ -390,61 +390,61 @@
    "items": [
     {
      "type": "big",
-     "u": "society-internet-age-ban-under-12-2026.html",
+     "u": "soc-eid-livestock-herd-belfkih-2026.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/child-internet-age-2026.jpg\" alt=\"طفل صغير يحمل هاتفا ذكيا بيديه وأحد والديه جالس إلى جانبه\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/soc-eid-herd-sheep-aitzer-2026t.jpg\" alt=\"قطيع أغنام يرعى في مرج أخضر قرب أيتزر\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
-     "title": "مشروع قانون يمنع من هم دون 12 سنة من استعمال الإنترنت ويضع الفئة بين 12 و16 تحت شروط رقابية",
+     "title": "الناطق الرسمي للحكومة: القطيع بين 5.5 و6 ملايين رأس والحاجة إلى الأضاحي نحو 9 ملايين",
      "date": "17 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "society-autism-children-school-registration-question-2026.html",
+     "u": "soc-professional-competency-exams-phones-2026.html",
      "wrap": true,
      "cls": "c-society th",
+     "img": "<img src=\"https://mawja7.com/soc-exams-classroom-2026t.jpg\" alt=\"متدربون داخل قاعة درس بالمغرب\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "وزارة التعليم تمنع الهواتف من قاعات امتحانات الكفاءة المهنية وتجمّعها عند المداخل",
+     "date": "17 دجنبر 2026",
+     "dek": "مذكرة وجهتها الوزارة إلى مديري الأكاديميات والمديريات الإقليمية تقرر مراقبة المترشحين بآلات كشف عند المداخل، ووضع كل هاتف في ظرف يحمل اسم صاحبه ورقم القاعة والامتحان."
+    },
+    {
+     "type": "row",
+     "u": "society-internet-age-ban-under-12-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
+     "img": "<img src=\"https://mawja7.com/child-internet-age-2026t.jpg\" alt=\"طفل صغير يحمل هاتفا ذكيا بيديه وأحد والديه جالس إلى جانبه\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "مشروع قانون يمنع من هم دون 12 سنة من استعمال الإنترنت ويضع الفئة بين 12 و16 تحت شروط رقابية",
+     "date": "17 دجنبر 2026",
+     "dek": "تصور الحكومة، كما شرحه وزير العدل في «نقطة إلى السطر»، يحدد سن الولوج إلى الشبكة: منع تام تحت 12 سنة، وولوج مراقب بين 12 و16 سنة. النص ما زال في مرحلة التشاور ولم ينشر بعد."
+    },
+    {
+     "type": "card",
+     "u": "society-autism-children-school-registration-question-2026.html",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/parliament-rabat-2026t.jpg\" alt=\"واجهة مبنى البرلمان بالرباط خلف سياج حديدي وأشجار\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "سؤال كتابي إلى وزير التربية عن رفض تسجيل أطفال التوحد بالمؤسسات التعليمية",
      "date": "16 دجنبر 2026",
-     "dek": "النائب محمد الغراس طالب، حسب ما أوردته «العمق المغربي»، بتدابير عملية تضمن حق الأطفال في وضعية التوحد وفرط الحركة في التسجيل والاستقبال والإدماج، ووضع حد لربط قبولهم بشروط لا تتوفر في عدد من المؤسسات."
-    },
-    {
-     "type": "row",
-     "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
-     "img": "<img src=\"https://mawja7.com/school-taounate-2026.jpg\" alt=\"بناية مدرسة قروية وسورها الملون في المغرب، بصورة لا تظهر فيها وجوه التلاميذ\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل",
-     "date": "16 دجنبر 2026",
-     "dek": "المديرية الإقليمية للتربية أصدرت بلاغا توضيحيا قالت فيه إن المعني نشر صورا ومقاطع فيديو لمتعلمين واستعمل صورا أخرى في طلب مساعدات دون موافقات مسبقة، وإنها وجهت إليه إنذارا بعد أن تقدم برسالة اعتذار التزم فيها بعدم التكرار."
-    },
-    {
-     "type": "card",
-     "u": "society-ouahbi-family-code-children-internet-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/ouahbi-tv-still-2026.jpg\" alt=\"وزير العدل عبد اللطيف وهبي متحدثا أمام مذياعين في برنامج تلفزي\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "وهبي: نص مدونة الأسرة جاهز ومشروع قانون لتنظيم ولوج الأطفال إلى الإنترنت",
-     "date": "16 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "card",
-     "u": "soc-tinghir-taxi-insult-prosecution.html",
+     "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/tinghir-oasis-2026t.jpg\" alt=\"مدينة تنغير من الأعلى: بيوت بلون ترابي وسط واحة كثيفة من النخيل، وخلفها سلسلة جبال جرداء تحت سماء زرقاء تمتد عليها سحابة رقيقة\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/school-taounate-2026t.jpg\" alt=\"بناية مدرسة قروية وسورها الملون في المغرب، بصورة لا تظهر فيها وجوه التلاميذ\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
-     "title": "النيابة العامة بتنغير تفتح بحثا قضائيا في واقعة إهانة سيدة وابنها من ذوي الاحتياجات الخاصة داخل سيارة أجرة",
+     "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ وعودته إلى العمل",
      "date": "16 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-dates-import-spec-2027-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027"
+  },
+  {
    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
    "date": "17 دجنبر 2026",
    "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو"
@@ -550,11 +555,6 @@
    "u": "soc-youth-support-programmes-review-nador-2026.html",
    "date": "17 دجنبر 2026",
    "title": "عبقري: الحكومة تتجه إلى مراجعة برامج دعم الشباب واعتماد المواكبة الفردية"
-  },
-  {
-   "u": "pol-organic-law-078-26-districts-six-cities-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "مشروع قانون تنظيمي يضيف ست مدن إلى نظام المقاطعات ويرفع عدد الحواضر إلى اثنتي عشرة"
   }
  ],
  "ticker": [
@@ -577,6 +577,11 @@
    "u": "eco-cour-des-comptes-public-revenues-84.html",
    "date": "17 دجنبر 2026",
    "title": "المجلس الأعلى للحسابات: ثلاث مؤسسات عمومية تستحوذ على نحو 84 في المائة من عائدات الميزانية من القطاع العام"
+  },
+  {
+   "u": "eco-dates-import-spec-2027-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027"
   },
   {
    "u": "eco-diesel-price-cut-52-centimes-2026.html",
@@ -696,7 +701,7 @@
    "cls": "c-culture",
    "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
    "au": "228",
-   "img": "https://mawja7.com/tangier-medina-2026.jpg",
+   "img": "https://mawja7.com/tangier-medina-2026t.jpg",
    "k": "ثقافة وفن",
    "title": "رحيل صونيا الكوهن طوليدانو حارسة الذاكرة اليهودية بطنجة"
   },
@@ -712,7 +717,7 @@
    "cls": "c-economy",
    "u": "eco-bkam-inflation-targeting-delay-2028.html",
    "au": "233",
-   "img": "https://mawja7.com/bkam-rabat-2026.jpg",
+   "img": "https://mawja7.com/bkam-rabat-2026t.jpg",
    "k": "اقتصاد",
    "title": "بنك المغرب يؤجل استهداف التضخم إلى 2028"
   },
@@ -720,7 +725,7 @@
    "cls": "c-economy",
    "u": "eco-mauritania-livestock-export-morocco-2026.html",
    "au": "229",
-   "img": "https://mawja7.com/mauritania-livestock-market-2026.jpg",
+   "img": "https://mawja7.com/mauritania-livestock-market-2026t.jpg",
    "k": "اقتصاد",
    "title": "موريتانيا مستعدة لتصدير المواشي إلى المغرب بشرط اتفاق حكومي"
   },
@@ -728,7 +733,7 @@
    "cls": "c-economy",
    "u": "eco-morocco-kuwait-nine-agreements-2026.html",
    "au": "226",
-   "img": "https://mawja7.com/kw-signing-rabat-2026.jpg",
+   "img": "https://mawja7.com/kw-signing-rabat-2026t.jpg",
    "k": "اقتصاد",
    "title": "تسع اتفاقيات مغربية-كويتية موقعة بالرباط"
   },
@@ -792,7 +797,7 @@
    "cls": "c-society",
    "u": "society-ouahbi-family-code-children-internet-2026.html",
    "au": "224",
-   "img": "https://mawja7.com/ouahbi-tv-still-2026.jpg",
+   "img": "https://mawja7.com/ouahbi-tv-still-2026t.jpg",
    "k": "مجتمع",
    "title": "وهبي: مدونة الأسرة جاهزة ومشروع قانون لتنظيم إنترنت الأطفال"
   },
@@ -800,7 +805,7 @@
    "cls": "c-society",
    "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
    "au": "227",
-   "img": "https://mawja7.com/school-taounate-2026.jpg",
+   "img": "https://mawja7.com/school-taounate-2026t.jpg",
    "k": "مجتمع",
    "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ"
   },
@@ -808,7 +813,7 @@
    "cls": "c-sports",
    "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
    "au": "225",
-   "img": "https://mawja7.com/fifa-council-doha-2030-2026.jpg",
+   "img": "https://mawja7.com/fifa-council-doha-2030-2026t.jpg",
    "k": "رياضة",
    "title": "الفيفا يقر توزيع مقاعد مونديال 2030 وتأهل المغرب التلقائي"
   },
@@ -866,9 +871,29 @@
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/dates-import-spec-2027-2026.jpg",
+    "u": "eco-dates-import-spec-2027-2026.html",
+    "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "18 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/bam-rabat-facade-2026.jpg",
     "u": "eco-bam-jawahri-financial-resilience-2026.html",
     "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "17 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/eco-diesel-afriquia-bouznika-2026.jpg",
+    "u": "eco-diesel-price-cut-52-centimes-2026.html",
+    "title": "الغازوال ينخفض بـ52 سنتيما للتر والأسعار المتداولة تتراجع للشهر الثاني",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
@@ -882,26 +907,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "17 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/king-council-ministers-districts-2026.jpg",
-    "u": "pol-organic-law-078-26-districts-six-cities-2026.html",
-    "title": "مشروع قانون تنظيمي يضيف ست مدن إلى نظام المقاطعات ويرفع عدد الحواضر إلى اثنتي عشرة",
-    "whole": true,
-    "ar": "675/450",
-    "k": "سياسة",
-    "d": "17 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/child-internet-age-2026.jpg",
-    "u": "society-internet-age-ban-under-12-2026.html",
-    "title": "مشروع قانون يمنع من هم دون 12 سنة من استعمال الإنترنت ويضع الفئة بين 12 و16 تحت شروط رقابية",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "17 دجنبر 2026"
    }
   ]
