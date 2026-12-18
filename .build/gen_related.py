@@ -27,9 +27,31 @@ NAME = {'c-tangier': 'طنجة', 'c-politics': 'سياسة', 'c-economy': 'اق�
         'c-society': 'مجتمع', 'c-health': 'صحة', 'c-tech': 'علوم وتكنولوجيا'}
 KEEP = 12
 
+import re
+
 rows = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
+# the audio registry still feeds the «الأخبار باختصار» brief panel below; it no longer
+# decides which stories the related block can show.
 clips = {c['u']: c for c in json.load(open(SITE + '.build/clips.json', encoding='utf8'))}
 imgs = {r['u']: r.get('img', '') for r in rows['rows'].values()}
+deks = {r['u']: r.get('dek', '') for r in rows['rows'].values()}
+
+
+def page_bits(u):
+    """Title and date come from the article page itself, as they do in gen_rows.
+
+    The block used to be fed from .build/clips.json, which only holds stories that have
+    audio: a section whose recent stories had no clip starved, and the build stopped with
+    'has only N story(ies) to fill the block with'. A related card is a picture with a
+    caption; audio has nothing to do with it (18 Dec 2026)."""
+    try:
+        s = open(SITE + u, encoding='utf8').read()
+    except OSError:
+        return None
+    h1 = re.search(r'<h1>(.*?)</h1>', s, re.S)
+    dt = re.search(r'<b>نُشر:</b>\s*([^<·]*)', s)
+    return {'t': re.sub(r'<[^>]+>', '', h1.group(1)).strip() if h1 else '',
+            'd': dt.group(1).strip() if dt else ''}
 
 out = {}
 missing = 0
@@ -37,15 +59,15 @@ for page, cls in SEC.items():
     sec = rows['sections'].get(page) or {}
     items = []
     for u in sec.get('order', [])[:KEEP]:
-        c = clips.get(u)
-        if not c:
+        bits = page_bits(u)
+        if not bits or not bits['t']:
             missing += 1
             continue
         if not imgs.get(u):
             # the related cards are pictures with a caption over them; a story with no
             # picture cannot be one of them
             continue
-        items.append({'u': u, 't': c['t'], 'd': c['d'],
+        items.append({'u': u, 't': bits['t'], 'd': bits['d'],
                       'img': imgs.get(u, ''), 'cls': cls, 'k': NAME[cls]})
     out[page] = items
 
