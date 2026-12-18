@@ -456,27 +456,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-health-groups-meeting-mobilisation.html",
+     "u": "health-government-committee-health-sector-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg\" alt=\"واجهة المركز الاستشفائي مولاي يوسف بالرباط عند المغرب، مبنى أبيض بواجهة زخرفية وعلم المغرب فوق السطح\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/health-gov-committee-2026.jpg\" alt=\"رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة بالرباط\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
+     "title": "رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة وتعلن تشكيل لجنة تقنية وطنية",
      "date": "16 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "health-leishmaniasis-errachidia-written-question.html",
+     "u": "health-health-groups-meeting-mobilisation.html",
      "wrap": true,
      "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg\" alt=\"واجهة المركز الاستشفائي مولاي يوسف بالرباط عند المغرب، مبنى أبيض بواجهة زخرفية وعلم المغرب فوق السطح\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
+     "date": "16 دجنبر 2026",
+     "dek": "وزير الصحة يونس بجيجو ترأس الاجتماع السادس لمؤتمر المجموعات الصحية الترابية ووكالات الصحة، وحضره المديرون الستة المعينون حديثا إلى جانب المديرين الجهويين والمفتش العام."
+    },
+    {
+     "type": "card",
+     "u": "health-leishmaniasis-errachidia-written-question.html",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/errachidia-oasis-2026t.jpg\" alt=\"سهل ترابي أحمر تعبره بساتين كثيفة في محيط الرشيدية، وتلة منخفضة على الأفق، تحت سماء ضبابية شاحبة في الصباح\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية",
      "date": "16 دجنبر 2026",
-     "dek": "النائب محمد كراوي يسأل عن التدابير الاستعجالية والإحصائيات المحدثة والأدوية والأطر الطبية بالمناطق المتضررة، والوزارة لم تجب بعد."
+     "dek": ""
     },
     {
      "type": "card",
@@ -488,18 +500,6 @@
      "k": "صحة",
      "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»",
      "date": "15 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-saudi-cardiac-mission-tangier-december.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/images/c9649f18b9t.jpg\" alt=\"جراحان بقفازات وقبعات عملية أثناء تدخل جراحي، وخلفهما لافتة تحمل شعار المملكة العربية السعودية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "بعثة طبية سعودية تجري عمليات قلب مفتوح وقسطرة لأطفال بطنجة",
-     "date": "14 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "health-government-committee-health-sector-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة وتعلن تشكيل لجنة تقنية وطنية"
+  },
+  {
    "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
    "date": "18 دجنبر 2026",
    "title": "طنجة المتوسط تعزز سيطرتها على مرسى المغرب وترفع حصتها إلى أكثر من 50 في المائة"
@@ -550,11 +555,6 @@
    "u": "eco-scrap-iron-steel-export-list-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب"
-  },
-  {
-   "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "روسيا تستورد أزيد من 23 ألف طن من اليوسفي المغربي منذ بداية السنة"
   }
  ],
  "ticker": [
@@ -607,6 +607,11 @@
    "u": "eco-waste-nonferrous-list-exclusion-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المفوضية الأوروبية تتبنى نصا يدرج المغرب في قائمة تصدير خردة الحديد والصلب"
+  },
+  {
+   "u": "health-government-committee-health-sector-2026.html",
+   "date": "16 دجنبر 2026",
+   "title": "رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة وتعلن تشكيل لجنة تقنية وطنية"
   },
   {
    "u": "pol-organic-law-078-26-districts-six-cities-2026.html",
