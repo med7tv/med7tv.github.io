@@ -65,9 +65,10 @@
   },
   "economy.html": {
    "groups": [
-    66
+    67
    ],
    "order": [
+    "eco-scrap-iron-steel-export-list-2026.html",
     "eco-mandarins-russia-imports-23k-tonnes-2026.html",
     "eco-waste-nonferrous-list-exclusion-2026.html",
     "eco-dates-import-spec-2027-2026.html",
@@ -2756,6 +2757,14 @@
    "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
    "dek": "أرقام جمعتها «إنترفاكس» من الهيئة الفيدرالية الروسية للرقابة البيطرية والصحة النباتية تظهر ارتفاع واردات اليوسفي 10 في المائة إلى أزيد من 797 ألف طن، وتركيا في المقدمة.",
    "img": "<img src=\"https://mawja7.com/eco-mandarins-russia-market-2026t.jpg\" alt=\"يوسفي معروض للبيع في سوق\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-scrap-iron-steel-export-list-2026.html": {
+   "u": "eco-scrap-iron-steel-export-list-2026.html",
+   "dek": "النص التنظيمي C(2026) 9161 المعتمد في 15 دجنبر يراجع التوجه الأولي، ويشترط إجراءات إخطار وموافقة مسبقة على الشحنات الموجهة إلى المغرب.",
+   "img": "<img src=\"https://mawja7.com/eco-scrap-exports-morocco-2026t.jpg\" alt=\"خردة حديد مضغوطة في ساحة ميناء\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"

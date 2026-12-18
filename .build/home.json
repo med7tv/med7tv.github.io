@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
+     "u": "eco-scrap-iron-steel-export-list-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-scrap-exports-morocco-2026t.jpg\" alt=\"خردة حديد مضغوطة في ساحة ميناء\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب",
+     "date": "18 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-mandarins-russia-market-2026t.jpg\" alt=\"يوسفي معروض للبيع في سوق\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "روسيا تستورد أزيد من 23 ألف طن من اليوسفي المغربي منذ بداية السنة",
      "date": "18 دجنبر 2026",
-     "dek": ""
+     "dek": "أرقام جمعتها «إنترفاكس» من الهيئة الفيدرالية الروسية للرقابة البيطرية والصحة النباتية تظهر ارتفاع واردات اليوسفي 10 في المائة إلى أزيد من 797 ألف طن، وتركيا في المقدمة."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "وثيقة مؤرخة في 15 دجنبر وتحت مرجع SWD(2026) 367 final تشير إلى نقائص في قدرات المعالجة ومراقبة التلوث، مع موافقة مبدئية على ثلاثة أصناف أخرى من النفايات."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-dates-import-spec-2027-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/dates-import-spec-2027-2026t.jpg\" alt=\"تمور معروضة للبيع في أكياس شفافة داخل قفة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027",
      "date": "18 دجنبر 2026",
-     "dek": "الفيدرالية البيمهنية للتمور أعدت مشروع دفتر تحملات يشترط مهنيا نشيطا في القطاع ومستودعا مرخصا، ووزارة الفلاحة لم تصادق عليه بعد في صيغة ملزمة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو",
-     "date": "17 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-bam-jawahri-financial-resilience-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026t.jpg\" alt=\"الواجهة الكاملة لمبنى بنك المغرب بالرباط\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية",
      "date": "17 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-scrap-iron-steel-export-list-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب"
+  },
+  {
    "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
    "date": "18 دجنبر 2026",
    "title": "روسيا تستورد أزيد من 23 ألف طن من اليوسفي المغربي منذ بداية السنة"
@@ -550,11 +555,6 @@
    "u": "soc-drought-third-driest-season-start-2026.html",
    "date": "18 دجنبر 2026",
    "title": "وسط المغرب يسجل ثالث أجف بداية موسم مطري خلال ثلاثين سنة"
-  },
-  {
-   "u": "eco-dates-import-spec-2027-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027"
   }
  ],
  "ticker": [
@@ -587,6 +587,11 @@
    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
    "date": "17 دجنبر 2026",
    "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو"
+  },
+  {
+   "u": "eco-scrap-iron-steel-export-list-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب"
   },
   {
    "u": "eco-waste-nonferrous-list-exclusion-2026.html",
@@ -660,7 +665,7 @@
   {
    "cls": "c-economy",
    "u": "eco-bkam-inflation-targeting-delay-2028.html",
-   "au": "233",
+   "au": "234",
    "img": "https://mawja7.com/bkam-rabat-2026t.jpg",
    "k": "اقتصاد",
    "title": "بنك المغرب يؤجل استهداف التضخم إلى 2028"
@@ -808,6 +813,14 @@
    "img": "https://mawja7.com/images/1c9f27b828t.jpg",
    "k": "مجتمع",
    "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-weather-rain-returns-north-thursday.html",
+   "au": "215",
+   "img": "https://mawja7.com/storm-north-morocco-2026t.jpg",
+   "k": "مجتمع",
+   "title": "الأمطار تعود إلى شمال المغرب ابتداء من الخميس"
   }
  ],
  "hero": {

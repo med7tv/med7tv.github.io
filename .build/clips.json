@@ -378,6 +378,15 @@
   "hidden": false
  },
  {
+  "n": 45,
+  "u": "soc-disability-survey.html",
+  "t": "بحث وطني: الإعاقة تمس 8.6% من السكان",
+  "d": "",
+  "img": "https://mawja7.com/images/d4bc33c070t.jpg",
+  "imgstyle": "",
+  "hidden": false
+ },
+ {
   "n": 46,
   "u": "cul-dar-si-said-reopens.html",
   "t": "متحف دار سي سعيد بمراكش يعيد فتح أبوابه",
@@ -2048,5 +2057,14 @@
     "img": "https://mawja7.com/bam-rabat-facade-2026-c.jpg"
    }
   ]
+ },
+ {
+  "n": 234,
+  "u": "eco-bkam-inflation-targeting-delay-2028.html",
+  "t": "بنك المغرب يؤجل استهداف التضخم إلى 2028",
+  "d": "",
+  "img": "https://mawja7.com/bkam-rabat-2026t.jpg",
+  "imgstyle": "",
+  "hidden": false
  }
 ]
