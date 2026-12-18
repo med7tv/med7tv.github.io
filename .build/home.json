@@ -402,6 +402,18 @@
     },
     {
      "type": "row",
+     "u": "soc-marine-warning-waves-seven-metres-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
+     "img": "<img src=\"https://mawja7.com/soc-marine-warning-oualidia-waves-2026t.jpg\" alt=\"أمواج المحيط الأطلسي تتحطم على صخور ساحلية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "تحذير من اضطرابات بحرية قوية وأمواج تصل إلى سبعة أمتار بين العرائش وطرفاية",
+     "date": "17 دجنبر 2026",
+     "dek": "وزارة التجهيز والماء تقول إن الأمواج ستتراوح بين أربعة وسبعة أمتار قادمة من القطاع الشمالي الغربي، من ليلة السبت 19 إلى الأحد 20 دجنبر، مع مد عال يصل إلى 3.20 مترا."
+    },
+    {
+     "type": "row",
      "u": "soc-eid-livestock-herd-belfkih-2026.html",
      "wrap": true,
      "cls": "c-society th",
@@ -413,39 +425,27 @@
      "dek": "بلفقيه قال إن معطيات القطيع رُفعت رسميا إلى الملك بصفته أمير المؤمنين، وإن القرار في شعيرة عيد الأضحى يعود إليه، وإن الحكومة التزمت بإعادة تكوين القطيع والرفع من الاستيراد."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-professional-competency-exams-phones-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/soc-exams-classroom-2026t.jpg\" alt=\"متدربون داخل قاعة درس بالمغرب\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "وزارة التعليم تمنع الهواتف من قاعات امتحانات الكفاءة المهنية وتجمّعها عند المداخل",
      "date": "17 دجنبر 2026",
-     "dek": "مذكرة وجهتها الوزارة إلى مديري الأكاديميات والمديريات الإقليمية تقرر مراقبة المترشحين بآلات كشف عند المداخل، ووضع كل هاتف في ظرف يحمل اسم صاحبه ورقم القاعة والامتحان."
-    },
-    {
-     "type": "card",
-     "u": "society-internet-age-ban-under-12-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/child-internet-age-2026t.jpg\" alt=\"طفل صغير يحمل هاتفا ذكيا بيديه وأحد والديه جالس إلى جانبه\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "مشروع قانون يمنع من هم دون 12 سنة من استعمال الإنترنت ويضع الفئة بين 12 و16 تحت شروط رقابية",
-     "date": "17 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "card",
-     "u": "society-autism-children-school-registration-question-2026.html",
+     "u": "soc-snow-alert-four-provinces-2026.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/parliament-rabat-2026t.jpg\" alt=\"واجهة مبنى البرلمان بالرباط خلف سياج حديدي وأشجار\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/soc-snow-alert-ifrane-snow-2026t.jpg\" alt=\"ثلوج تغطي أشجار الأرز في إفران\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
-     "title": "سؤال كتابي إلى وزير التربية عن رفض تسجيل أطفال التوحد بالمؤسسات التعليمية",
-     "date": "16 دجنبر 2026",
+     "title": "نشرة إنذارية برتقالية: تساقطات ثلجية من 8 إلى 12 سنتيمترا بأربعة أقاليم الخميس والجمعة",
+     "date": "17 دجنبر 2026",
      "dek": ""
     }
    ]
