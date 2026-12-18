@@ -36,6 +36,13 @@ SECTIONS = {
     'علوم وتكنولوجيا': ('tech.html', 'c-tech'),
 }
 
+# Main, 18 Dec 2026 (a rule as much as a fix): the line under the headline is the day the
+# story became READABLE ON THE SITE - the day it first answered publicly with its own
+# picture, routed through its section, for a reader who did not know the address. The body
+# carries the day the EVENT happened, and the two are never the same line. A story held for
+# a picture is dated the day it actually appears, not the day it was written, and not the
+# day of the event it reports. check_pubdate() enforces the part a machine can see: a page
+# may not claim a publication date earlier than the day it was first committed.
 # Drissi, 17 Dec 2026: a story with no usable picture runs without one rather than with an
 # unrelated picture, so the picture and its alt text are required together only when the
 # story carries a picture.
