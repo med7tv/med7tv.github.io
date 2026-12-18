@@ -2,11 +2,9 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    30
+    28
    ],
    "order": [
-    "tan-tangier-airport-rail-final-lots-2026.html",
-    "tan-chinese-firms-construction-tangier-2026.html",
     "tan-tanger-med-car-smuggling-verdict.html",
     "tangier-school-land-shortage-academy.html",
     "tan-cereal-planting-rain-tangier-farmers.html",
@@ -67,16 +65,13 @@
   },
   "economy.html": {
    "groups": [
-    69
+    66
    ],
    "order": [
     "eco-mandarins-russia-imports-23k-tonnes-2026.html",
     "eco-waste-nonferrous-list-exclusion-2026.html",
     "eco-dates-import-spec-2027-2026.html",
     "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
-    "eco-government-council-customs-2030-film-support-2026.html",
-    "eco-afdb-morocco-2026-financing-940-million.html",
-    "eco-cour-des-comptes-public-revenues-84.html",
     "eco-bam-jawahri-financial-resilience-2026.html",
     "eco-diesel-price-cut-52-centimes-2026.html",
     "eco-bkam-inflation-targeting-delay-2028.html",
@@ -262,19 +257,15 @@
   },
   "society.html": {
    "groups": [
-    22,
+    18,
     28
    ],
    "order": [
     "soc-drought-third-driest-season-start-2026.html",
-    "soc-marine-warning-waves-seven-metres-2026.html",
-    "soc-youth-support-programmes-review-nador-2026.html",
     "soc-eid-livestock-herd-belfkih-2026.html",
     "soc-professional-competency-exams-phones-2026.html",
-    "soc-snow-alert-four-provinces-2026.html",
     "society-internet-age-ban-under-12-2026.html",
     "soc-social-support-agency-500k-2026.html",
-    "soc-rabat-declaration-disability-2026.html",
     "society-autism-children-school-registration-question-2026.html",
     "society-taounate-teacher-pupils-photos-warning-2026.html",
     "society-ouahbi-family-code-children-internet-2026.html",
@@ -322,11 +313,9 @@
   },
   "health.html": {
    "groups": [
-    33
+    31
    ],
    "order": [
-    "health-minister-circular-47-measures-2026.html",
-    "health-government-committee-health-sector-2026.html",
     "health-health-groups-meeting-mobilisation.html",
     "health-leishmaniasis-errachidia-written-question.html",
     "health-king-warns-health-sector.html",
@@ -2652,14 +2641,6 @@
    "k": "اقتصاد",
    "cls": "c-economy th"
   },
-  "economy.html|eco-cour-des-comptes-public-revenues-84.html": {
-   "u": "eco-cour-des-comptes-public-revenues-84.html",
-   "dek": "التقرير السنوي للمجلس برسم 2025-2026 يسجل ارتفاع هذه العائدات من 9,6 مليارات درهم سنة 2020 إلى 20,6 مليارات درهم سنة 2025، مع تحفظ على ارتباطها بأداء عدد محدود من المؤسسات.",
-   "img": "",
-   "chip": "اقتصاد",
-   "k": "اقتصاد",
-   "cls": "c-economy th"
-  },
   "economy.html|eco-bam-jawahri-financial-resilience-2026.html": {
    "u": "eco-bam-jawahri-financial-resilience-2026.html",
    "dek": "والي بنك المغرب افتتح الاجتماع الحادي والعشرين رفيع المستوى حول الاستقرار المالي بالرباط بثلاثة متطلبات: استباق مواطن الهشاشة، وتعزيز قدرة السلطات على التحرك، وتعميق التعاون.",
@@ -2684,14 +2665,6 @@
    "k": "مجتمع",
    "cls": "c-society th"
   },
-  "society.html|soc-rabat-declaration-disability-2026.html": {
-   "u": "soc-rabat-declaration-disability-2026.html",
-   "dek": "ممثلو جمعيات من 35 بلدا إفريقيا وقعوا الإعلان على هامش المنتدى الإفريقي للطفولة في وضعية إعاقة ذهنية، الذي احتضنته جامعة محمد السادس متعددة التخصصات التقنية بالرباط.",
-   "img": "",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
-  },
   "sports.html|sport-raja-wydad-derby-2026.html": {
    "u": "sport-raja-wydad-derby-2026.html",
    "dek": "المباراة مقررة الخميس 24 دجنبر بمركب محمد الخامس برسم الجولة 11، ومصدر من العصبة الوطنية يقول إنه لا توجه لتعديل التاريخ، فيما يواصل الرجاء ترتيب بيع التذاكر.",
@@ -2708,38 +2681,6 @@
    "k": "مجتمع",
    "cls": "c-society th"
   },
-  "tangier.html|tan-chinese-firms-construction-tangier-2026.html": {
-   "u": "tan-chinese-firms-construction-tangier-2026.html",
-   "dek": "منعشون عقاريون يقولون إن شركات صينية بدأت تتكفل بأوراش وتسلمها في الآجال، وإن حضورها يتركز حاليا في المناطق الحرة والصناعية، مع تطلع إلى فتح مجال السكن أمامها.",
-   "img": "",
-   "chip": "طنجة",
-   "k": "طنجة",
-   "cls": "c-tangier th"
-  },
-  "society.html|soc-snow-alert-four-provinces-2026.html": {
-   "u": "soc-snow-alert-four-provinces-2026.html",
-   "dek": "المديرية العامة للأرصاد الجوية تتوقع الثلوج فوق مرتفعات 2000 متر في ميدلت وبني ملال وأزيلال والحوز، من السادسة مساء الخميس إلى السادسة صباح الجمعة.",
-   "img": "",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
-  },
-  "economy.html|eco-afdb-morocco-2026-financing-940-million.html": {
-   "u": "eco-afdb-morocco-2026-financing-940-million.html",
-   "dek": "الممثل المقيم للبنك يقول إن الالتزامات تجاوزت 5 مليارات أورو في خمس سنوات، وإن 2026 تكرّس مستوى يقترب من مليار أورو سنويا.",
-   "img": "",
-   "chip": "اقتصاد",
-   "k": "اقتصاد",
-   "cls": "c-economy th"
-  },
-  "tangier.html|tan-tangier-airport-rail-final-lots-2026.html": {
-   "u": "tan-tangier-airport-rail-final-lots-2026.html",
-   "dek": "قيم الأشطر الثلاثة صارت معروفة: 397.31 مليون درهم للشركة الصينية، و636.39 مليونا للفرنسية، و1.619 مليار للمغربية، على خط مزدوج مكهرب بطول 22.5 كيلومتر.",
-   "img": "",
-   "chip": "طنجة",
-   "k": "طنجة",
-   "cls": "c-tangier th"
-  },
   "society.html|soc-professional-competency-exams-phones-2026.html": {
    "u": "soc-professional-competency-exams-phones-2026.html",
    "dek": "مذكرة وجهتها الوزارة إلى مديري الأكاديميات والمديريات الإقليمية تقرر مراقبة المترشحين بآلات كشف عند المداخل، ووضع كل هاتف في ظرف يحمل اسم صاحبه ورقم القاعة والامتحان.",
@@ -2747,14 +2688,6 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
-  },
-  "economy.html|eco-government-council-customs-2030-film-support-2026.html": {
-   "u": "eco-government-council-customs-2030-film-support-2026.html",
-   "dek": "خمسة مشاريع مراسيم صادق عليها المجلس برئاسة فاطمة الزهراء المنصوري، من بينها إعفاء واردات مرتبطة بالمونديال إلى غاية 2032، ورفع الدعم السينمائي من 30 إلى 40 في المائة.",
-   "img": "",
-   "chip": "اقتصاد",
-   "k": "اقتصاد",
-   "cls": "c-economy th"
   },
   "society.html|soc-eid-livestock-herd-belfkih-2026.html": {
    "u": "soc-eid-livestock-herd-belfkih-2026.html",
@@ -2764,28 +2697,12 @@
    "k": "مجتمع",
    "cls": "c-society th"
   },
-  "health.html|health-government-committee-health-sector-2026.html": {
-   "u": "health-government-committee-health-sector-2026.html",
-   "dek": "اجتماع حكومي برئاسة فاطمة الزهراء المنصوري خُصص لتنزيل التوجيهات الملكية، وحضره وزراء الداخلية والمالية والصحة والتعليم العالي، وأسفر عن قرار تشكيل اللجان.",
-   "img": "",
-   "chip": "صحة",
-   "k": "صحة",
-   "cls": "c-health th"
-  },
   "tech.html|tech-ump-dla-1-pristine-galaxy-2026.html": {
    "u": "tech-ump-dla-1-pristine-galaxy-2026.html",
    "dek": "نرى مجرة «UMP-DLA-1» كما كانت قبل نحو 12.6 مليار سنة، حين كان عمر الكون 1.1 مليار سنة، واستدل الفريق على تركيب غازها من ضوء كوازار يقع خلفها.",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
-  },
-  "health.html|health-minister-circular-47-measures-2026.html": {
-   "u": "health-minister-circular-47-measures-2026.html",
-   "dek": "بجيجو وجّه الدورية إلى الإدارة المركزية ومديري المجموعات الصحية الترابية ووكالتي الدم والأدوية، وتنص على إعادة تشغيل التجهيزات المتوقفة داخل 30 يوما وبرنامج تنفيذ داخل سبعة أيام.",
-   "img": "",
-   "chip": "صحة",
-   "k": "صحة",
-   "cls": "c-health th"
   },
   "culture.html|culture-unesco-stamp-70-years-2026.html": {
    "u": "culture-unesco-stamp-70-years-2026.html",
@@ -2802,22 +2719,6 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
-  },
-  "society.html|soc-youth-support-programmes-review-nador-2026.html": {
-   "u": "soc-youth-support-programmes-review-nador-2026.html",
-   "dek": "الوزير المنتدب المكلف بالشباب قال إن المرحلة المقبلة ستشهد مراجعة البرامج التي لم تحقق نتائجها، والانتقال من البرامج الموحدة إلى مسارات تراعي مؤهلات كل شاب.",
-   "img": "",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
-  },
-  "society.html|soc-marine-warning-waves-seven-metres-2026.html": {
-   "u": "soc-marine-warning-waves-seven-metres-2026.html",
-   "dek": "وزارة التجهيز والماء تقول إن الأمواج ستتراوح بين أربعة وسبعة أمتار قادمة من القطاع الشمالي الغربي، من ليلة السبت 19 إلى الأحد 20 دجنبر، مع مد عال يصل إلى 3.20 مترا.",
-   "img": "",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
   },
   "economy.html|eco-morocco-first-vegetable-fruit-supplier-spain-2026.html": {
    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",

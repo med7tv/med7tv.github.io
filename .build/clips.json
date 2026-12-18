@@ -378,23 +378,6 @@
   "hidden": false
  },
  {
-  "n": 45,
-  "u": "soc-disability-survey.html",
-  "t": "بحث وطني: الإعاقة تمس 8.6% من السكان",
-  "d": "7 دجنبر 2026",
-  "img": "https://mawja7.com/images/d4bc33c070t.jpg",
-  "imgstyle": "",
-  "hidden": false,
-  "uses": [
-   {
-    "u": "soc-rabat-declaration-disability-2026.html",
-    "t": "«إعلان الرباط»: التزام إفريقي لتعزيز إدماج الأشخاص في وضعية إعاقة ذهنية",
-    "d": "17 دجنبر 2026",
-    "img": ""
-   }
-  ]
- },
- {
   "n": 46,
   "u": "cul-dar-si-said-reopens.html",
   "t": "متحف دار سي سعيد بمراكش يعيد فتح أبوابه",
@@ -2065,14 +2048,5 @@
     "img": "https://mawja7.com/bam-rabat-facade-2026-c.jpg"
    }
   ]
- },
- {
-  "n": 234,
-  "u": "eco-cour-des-comptes-public-revenues-84.html",
-  "t": "84 في المائة من عائدات الميزانية من القطاع العام تأتي من ثلاث مؤسسات",
-  "d": "17 دجنبر 2026",
-  "img": "",
-  "imgstyle": "",
-  "hidden": false
  }
 ]
