@@ -263,6 +263,44 @@ def local_image(url):
     return ''
 
 
+def check_pubdate(problems, warnings):
+    """A page may not be dated earlier than the day it first existed.
+
+    Main, 18 Dec 2026: the «نُشر» line is the day the story became readable on the site,
+    never the day of the event it reports. The event date lives in the body. This catches
+    the case a machine can see - a page claiming a publication date before it was ever
+    committed - and skips quietly when git cannot answer.
+    """
+    import subprocess, glob, os, re
+    from datetime import date
+    MON = {'يناير':1,'فبراير':2,'مارس':3,'أبريل':4,'ماي':5,'يونيو':6,'يوليوز':7,'غشت':8,
+           'شتنبر':9,'أكتوبر':10,'نونبر':11,'دجنبر':12}
+    for f in sorted(glob.glob('*.html')):
+        s = open(f, encoding='utf8').read()
+        m = re.search(r'<b>نُشر:</b>\s*(\d{1,2})\s+([^\s<]+)\s+(\d{4})', s)
+        if not m or m.group(2) not in MON:
+            continue
+        claimed = date(int(m.group(3)), MON[m.group(2)], int(m.group(1)))
+        try:
+            out = subprocess.run(['git','log','origin/main','--diff-filter=A','--format=%ad',
+                                  '--date=short','--',f], capture_output=True, text=True, timeout=10).stdout.split()
+        except Exception:
+            return
+        if not out:
+            continue
+        y, mo, d2 = (int(x) for x in out[-1].split('-'))
+        if claimed < date(y, mo, d2):
+            line = ('pubdate: %s says نُشر %s but the page first existed %s'
+                    % (f, claimed.isoformat(), out[-1]))
+            # The site was backfilled in the first fortnight, when pages carried the day of
+            # the event rather than the day they went up. Those are history and are not
+            # rewritten; the rule bites from 14 Dec 2026, the day the dating practice was set.
+            if claimed >= date(2026, 12, 14):
+                problems.append(line)
+            else:
+                warnings.append(line)
+
+
 def check_fit(problems):
     """An article that renders the whole photograph must declare the picture's real
     shape, or the panel falls back to a crop that can eat a watermark at the edge."""
@@ -533,6 +571,7 @@ def main():
     check_lists(problems)
     check_hygiene(problems, warnings, page)
     check_fit(problems)
+    check_pubdate(problems, warnings)
     check_sources(problems)
     check_alts(problems)
     if warnings:
