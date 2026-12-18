@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-bam-jawahri-financial-resilience-2026.html",
+     "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-morocco-exports-tanger-med-2026.jpg\" alt=\"رافعات الحاويات في ميناء طنجة المتوسط فوق صفوف من الحاويات\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو",
+     "date": "17 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-bam-jawahri-financial-resilience-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026.jpg\" alt=\"الواجهة الكاملة لمبنى بنك المغرب بالرباط\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية",
      "date": "17 دجنبر 2026",
-     "dek": ""
+     "dek": "والي بنك المغرب افتتح الاجتماع الحادي والعشرين رفيع المستوى حول الاستقرار المالي بالرباط بثلاثة متطلبات: استباق مواطن الهشاشة، وتعزيز قدرة السلطات على التحرك، وتعميق التعاون."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "والي البنك عبد اللطيف الجواهري قال إن الورش جاهز بما في ذلك إعداد كتاب أبيض، لكن التفعيل أُجل سنة إضافية لإشراك الحكومة الجديدة وتعقد الظرفية الدولية، مع الإبقاء على نظام الصرف الحالي."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-mauritania-livestock-export-morocco-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/mauritania-livestock-market-2026.jpg\" alt=\"أغنام وماعز في سوق للمواشي في نواكشوط بموريتانيا\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مربو المواشي بموريتانيا يعلنون استعدادهم للتصدير إلى المغرب في حال اتفاق حكومي",
      "date": "16 دجنبر 2026",
-     "dek": "مصدّرون ومستوردون يتحدثون عن قرب جغرافي وأسعار مناسبة قبل أقل من خمسة أشهر من عيد الأضحى، والمكتب الوطني للسلامة الصحية يذكّر بشروط المراقبة البيطرية عند الاستيراد."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب والكويت يوقعان تسع اتفاقيات وبرامج تنفيذية في ختام اللجنة العليا المشتركة بالرباط",
-     "date": "16 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-oncf-51-million-passengers-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/boraq-tanger-ville-2026t.jpg\" alt=\"قطار البراق التابع للمكتب الوطني للسكك الحديدية واقفا على رصيف محطة طنجة المدينة عند المغرب تحت سماء صافية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "المكتب الوطني للسكك الحديدية ينقل 51 مليون مسافر في أحد عشر شهرا والبراق يحمل خمسة ملايين ونصفا",
      "date": "16 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
+   "date": "17 دجنبر 2026",
+   "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو"
+  },
+  {
    "u": "soc-marine-warning-waves-seven-metres-2026.html",
    "date": "17 دجنبر 2026",
    "title": "تحذير من اضطرابات بحرية قوية وأمواج تصل إلى سبعة أمتار بين العرائش وطرفاية"
@@ -550,11 +555,6 @@
    "u": "pol-organic-law-078-26-districts-six-cities-2026.html",
    "date": "17 دجنبر 2026",
    "title": "مشروع قانون تنظيمي يضيف ست مدن إلى نظام المقاطعات ويرفع عدد الحواضر إلى اثنتي عشرة"
-  },
-  {
-   "u": "culture-unesco-stamp-70-years-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "طابع بريدي تذكاري بمناسبة سبعين عاما على انضمام المغرب إلى اليونسكو"
   }
  ],
  "ticker": [
@@ -587,6 +587,11 @@
    "u": "eco-government-council-customs-2030-film-support-2026.html",
    "date": "17 دجنبر 2026",
    "title": "مجلس الحكومة يصادق على إعفاءات جمركية لمونديال 2030 ويرفع دعم الإنتاجات الأجنبية إلى 40 في المائة"
+  },
+  {
+   "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
+   "date": "17 دجنبر 2026",
+   "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو"
   },
   {
    "u": "health-government-committee-health-sector-2026.html",
@@ -871,6 +876,16 @@
    },
    {
     "on": false,
+    "img": "https://mawja7.com/eco-morocco-exports-tanger-med-2026.jpg",
+    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
+    "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "17 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/king-council-ministers-districts-2026.jpg",
     "u": "pol-organic-law-078-26-districts-six-cities-2026.html",
     "title": "مشروع قانون تنظيمي يضيف ست مدن إلى نظام المقاطعات ويرفع عدد الحواضر إلى اثنتي عشرة",
@@ -887,16 +902,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "17 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/stade-mohamed-v-2026.jpg",
-    "u": "sport-raja-wydad-derby-2026.html",
-    "title": "ديربي الرجاء والوداد: الموعد قائم وترتيبات الجماهير لم تحسم بعد",
-    "whole": false,
-    "ar": "",
-    "k": "رياضة",
     "d": "17 دجنبر 2026"
    }
   ]

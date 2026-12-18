@@ -67,9 +67,10 @@
   },
   "economy.html": {
    "groups": [
-    65
+    66
    ],
    "order": [
+    "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
     "eco-government-council-customs-2030-film-support-2026.html",
     "eco-afdb-morocco-2026-financing-940-million.html",
     "eco-cour-des-comptes-public-revenues-84.html",
@@ -2813,6 +2814,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "economy.html|eco-morocco-first-vegetable-fruit-supplier-spain-2026.html": {
+   "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
+   "dek": "أرقام الفيدرالية الإسبانية FEPEX تظهر ارتفاع القيمة 5 في المائة في تسعة أشهر رغم تراجع الكميات 7 في المائة، بمتوسط 2.59 أورو للكيلوغرام مقابل 1.23 عموما.",
+   "img": "<img src=\"https://mawja7.com/eco-morocco-exports-tanger-med-2026.jpg\" alt=\"رافعات الحاويات في ميناء طنجة المتوسط فوق صفوف من الحاويات\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
