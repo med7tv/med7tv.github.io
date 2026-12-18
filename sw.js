@@ -8,9 +8,10 @@
      long;
    - a version bump drops the previous caches on activate.
    Only same-origin GETs are touched. Nothing is cached that the reader did not open. */
-/* 17 Dec 2026: v3 drops the v2 cache, so a reader who kept the old style.css and
-   app.js from before the picture-less story gets the current files on the next visit,
-   without touching the 283 pages that still point at v80 and v70. */
+/* 18 Dec 2026: every page on the site now asks for style.css?v=87 and app.js?v=72, one
+   version string everywhere, so a change to either file is picked up by bumping those two
+   numbers across the pages. This worker's own version only has to change when the shell
+   itself changes. */
 const VERSION = 'mawja7-v8';
 const SHELL = ['/', '/index.html', '/style.css', '/app.js', '/logo-600.png', '/favicon.svg', '/offline.html'];
 
