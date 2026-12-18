@@ -49,11 +49,14 @@ def make(url, kind):
     w, h = SIZES[kind]
     im = Image.open(src).convert('RGB')
     sw, sh = im.size
-    scale = max(w / sw, h / sh)
-    im = im.resize((max(w, int(sw * scale + .5)), max(h, int(sh * scale + .5))), Image.LANCZOS)
+    # A card is never drawn from a smaller picture by blowing it up (18 Dec): cap the
+    # scale at 1 so a small frame keeps its own pixels and the card just shows less.
+    scale = min(1.0, max(w / sw, h / sh))
+    im = im.resize((max(min(w, sw), int(sw * scale + .5)), max(min(h, sh), int(sh * scale + .5))), Image.LANCZOS)
     iw, ih = im.size
-    left = (iw - w) // 2
-    im.crop((left, 0, left + w, h)).save(dst, 'JPEG', quality=78, optimize=True, progressive=True)
+    cw, ch = min(w, iw), min(h, ih)
+    left = (iw - cw) // 2
+    im.crop((left, 0, left + cw, ch)).save(dst, 'JPEG', quality=78, optimize=True, progressive=True)
     return 1
 
 

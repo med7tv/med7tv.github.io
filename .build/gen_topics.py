@@ -67,7 +67,8 @@ def thumb(url):
         w, h = im.size
         side = min(w, h)
         left, top = (w - side) // 2, (h - side) // 2
-        im = im.crop((left, top, left + side, top + side)).resize((CIRCLE_PX, CIRCLE_PX), Image.LANCZOS)
+        px = min(CIRCLE_PX, side)   # never blow a small frame up for the circle (18 Dec)
+        im = im.crop((left, top, left + side, top + side)).resize((px, px), Image.LANCZOS)
         im.save(SITE + out, 'JPEG', quality=78, optimize=True, progressive=True)
     return HOST + out
 
