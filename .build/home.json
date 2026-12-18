@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-waste-nonferrous-list-exclusion-2026.html",
+     "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-mandarins-russia-market-2026t.jpg\" alt=\"يوسفي معروض للبيع في سوق\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "روسيا تستورد أزيد من 23 ألف طن من اليوسفي المغربي منذ بداية السنة",
+     "date": "18 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-waste-nonferrous-list-exclusion-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-waste-mooring-tanger-med-2026t.jpg\" alt=\"عمال يربطون سفينة في ميناء طنجة المتوسط\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المفوضية الأوروبية توصي باستبعاد المغرب من لائحة مصدّري نفايات المعادن غير الحديدية",
      "date": "18 دجنبر 2026",
-     "dek": ""
+     "dek": "وثيقة مؤرخة في 15 دجنبر وتحت مرجع SWD(2026) 367 final تشير إلى نقائص في قدرات المعالجة ومراقبة التلوث، مع موافقة مبدئية على ثلاثة أصناف أخرى من النفايات."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "الفيدرالية البيمهنية للتمور أعدت مشروع دفتر تحملات يشترط مهنيا نشيطا في القطاع ومستودعا مرخصا، ووزارة الفلاحة لم تصادق عليه بعد في صيغة ملزمة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-morocco-exports-tanger-med-2026t.jpg\" alt=\"رافعات الحاويات في ميناء طنجة المتوسط فوق صفوف من الحاويات\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو",
      "date": "17 دجنبر 2026",
-     "dek": "أرقام الفيدرالية الإسبانية FEPEX تظهر ارتفاع القيمة 5 في المائة في تسعة أشهر رغم تراجع الكميات 7 في المائة، بمتوسط 2.59 أورو للكيلوغرام مقابل 1.23 عموما."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية",
-     "date": "17 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-diesel-price-cut-52-centimes-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-diesel-afriquia-bouznika-2026t.jpg\" alt=\"محطة وقود أفريقيا ببوزنيقة ليلا تحت مظلتها المضاءة\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الغازوال ينخفض بـ52 سنتيما للتر والأسعار المتداولة تتراجع للشهر الثاني",
      "date": "17 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "روسيا تستورد أزيد من 23 ألف طن من اليوسفي المغربي منذ بداية السنة"
+  },
+  {
    "u": "eco-waste-nonferrous-list-exclusion-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المفوضية الأوروبية توصي باستبعاد المغرب من لائحة مصدّري نفايات المعادن غير الحديدية"
@@ -550,11 +555,6 @@
    "u": "eco-dates-import-spec-2027-2026.html",
    "date": "18 دجنبر 2026",
    "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027"
-  },
-  {
-   "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو"
   }
  ],
  "ticker": [
@@ -592,6 +592,11 @@
    "u": "eco-government-council-customs-2030-film-support-2026.html",
    "date": "17 دجنبر 2026",
    "title": "مجلس الحكومة يصادق على إعفاءات جمركية لمونديال 2030 ويرفع دعم الإنتاجات الأجنبية إلى 40 في المائة"
+  },
+  {
+   "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
+   "date": "18 دجنبر 2026",
+   "title": "روسيا تستورد أزيد من 23 ألف طن من اليوسفي المغربي منذ بداية السنة"
   },
   {
    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
@@ -891,6 +896,16 @@
    },
    {
     "on": false,
+    "img": "https://mawja7.com/eco-mandarins-russia-market-2026.jpg",
+    "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
+    "title": "روسيا تستورد أزيد من 23 ألف طن من اليوسفي المغربي منذ بداية السنة",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "18 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/eco-waste-mooring-tanger-med-2026.jpg",
     "u": "eco-waste-nonferrous-list-exclusion-2026.html",
     "title": "المفوضية الأوروبية توصي باستبعاد المغرب من لائحة مصدّري نفايات المعادن غير الحديدية",
@@ -908,16 +923,6 @@
     "ar": "",
     "k": "مجتمع",
     "d": "18 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/bam-rabat-facade-2026.jpg",
-    "u": "eco-bam-jawahri-financial-resilience-2026.html",
-    "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "17 دجنبر 2026"
    }
   ]
  }

@@ -67,9 +67,10 @@
   },
   "economy.html": {
    "groups": [
-    68
+    69
    ],
    "order": [
+    "eco-mandarins-russia-imports-23k-tonnes-2026.html",
     "eco-waste-nonferrous-list-exclusion-2026.html",
     "eco-dates-import-spec-2027-2026.html",
     "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
@@ -2846,6 +2847,14 @@
    "u": "eco-waste-nonferrous-list-exclusion-2026.html",
    "dek": "وثيقة مؤرخة في 15 دجنبر وتحت مرجع SWD(2026) 367 final تشير إلى نقائص في قدرات المعالجة ومراقبة التلوث، مع موافقة مبدئية على ثلاثة أصناف أخرى من النفايات.",
    "img": "<img src=\"https://mawja7.com/eco-waste-mooring-tanger-med-2026t.jpg\" alt=\"عمال يربطون سفينة في ميناء طنجة المتوسط\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-mandarins-russia-imports-23k-tonnes-2026.html": {
+   "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
+   "dek": "أرقام جمعتها «إنترفاكس» من الهيئة الفيدرالية الروسية للرقابة البيطرية والصحة النباتية تظهر ارتفاع واردات اليوسفي 10 في المائة إلى أزيد من 797 ألف طن، وتركيا في المقدمة.",
+   "img": "<img src=\"https://mawja7.com/eco-mandarins-russia-market-2026t.jpg\" alt=\"يوسفي معروض للبيع في سوق\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
