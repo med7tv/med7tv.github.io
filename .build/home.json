@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-scrap-iron-steel-export-list-2026.html",
+     "u": "eco-tourism-21-8-million-visitors-2027.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-tourism-jemaa-el-fna-2026t.jpg\" alt=\"ساحة جامع الفنا بمراكش\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "المكتب الوطني للسياحة يستهدف 21.8 مليون سائح في 2027",
+     "date": "18 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-scrap-iron-steel-export-list-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-scrap-exports-morocco-2026t.jpg\" alt=\"خردة حديد مضغوطة في ساحة ميناء\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب",
      "date": "18 دجنبر 2026",
-     "dek": ""
+     "dek": "النص التنظيمي C(2026) 9161 المعتمد في 15 دجنبر يراجع التوجه الأولي، ويشترط إجراءات إخطار وموافقة مسبقة على الشحنات الموجهة إلى المغرب."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "أرقام جمعتها «إنترفاكس» من الهيئة الفيدرالية الروسية للرقابة البيطرية والصحة النباتية تظهر ارتفاع واردات اليوسفي 10 في المائة إلى أزيد من 797 ألف طن، وتركيا في المقدمة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-waste-nonferrous-list-exclusion-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-waste-mooring-tanger-med-2026t.jpg\" alt=\"عمال يربطون سفينة في ميناء طنجة المتوسط\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المفوضية الأوروبية تتبنى نصا يدرج المغرب في قائمة تصدير خردة الحديد والصلب",
      "date": "18 دجنبر 2026",
-     "dek": "وثيقة مؤرخة في 15 دجنبر وتحت مرجع SWD(2026) 367 final تشير إلى نقائص في قدرات المعالجة ومراقبة التلوث، مع موافقة مبدئية على ثلاثة أصناف أخرى من النفايات."
+     "dek": ""
     },
     {
      "type": "card",
@@ -182,18 +194,6 @@
      "k": "اقتصاد",
      "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027",
      "date": "18 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-morocco-exports-tanger-med-2026t.jpg\" alt=\"رافعات الحاويات في ميناء طنجة المتوسط فوق صفوف من الحاويات\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو",
-     "date": "17 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-tourism-21-8-million-visitors-2027.html",
+   "date": "18 دجنبر 2026",
+   "title": "المكتب الوطني للسياحة يستهدف 21.8 مليون سائح في 2027"
+  },
+  {
    "u": "eco-scrap-iron-steel-export-list-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب"
@@ -550,11 +555,6 @@
    "u": "eco-waste-nonferrous-list-exclusion-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المفوضية الأوروبية توصي باستبعاد المغرب من لائحة مصدّري نفايات المعادن غير الحديدية"
-  },
-  {
-   "u": "soc-drought-third-driest-season-start-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "وسط المغرب يسجل ثالث أجف بداية موسم مطري خلال ثلاثين سنة"
   }
  ],
  "ticker": [
@@ -592,6 +592,11 @@
    "u": "eco-scrap-iron-steel-export-list-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب"
+  },
+  {
+   "u": "eco-tourism-21-8-million-visitors-2027.html",
+   "date": "18 دجنبر 2026",
+   "title": "المكتب الوطني للسياحة يستهدف 21.8 مليون سائح في 2027"
   },
   {
    "u": "eco-waste-nonferrous-list-exclusion-2026.html",
@@ -821,6 +826,14 @@
    "img": "https://mawja7.com/storm-north-morocco-2026t.jpg",
    "k": "مجتمع",
    "title": "الأمطار تعود إلى شمال المغرب ابتداء من الخميس"
+  },
+  {
+   "cls": "c-culture",
+   "u": "cul-anmugar-caftan-festival-taroudant.html",
+   "au": "201",
+   "img": "https://mawja7.com/images/a4b3230c23t.jpg",
+   "k": "ثقافة وفن",
+   "title": "مهرجان «أنموگار» يحتفي بالقفطان المغربي بتارودانت"
   }
  ],
  "hero": {
@@ -858,11 +871,11 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/eco-waste-mooring-tanger-med-2026.jpg",
-    "u": "eco-waste-nonferrous-list-exclusion-2026.html",
-    "title": "المفوضية الأوروبية تتبنى نصا يدرج المغرب في قائمة تصدير خردة الحديد والصلب",
-    "whole": true,
-    "ar": "1000/1500",
+    "img": "https://mawja7.com/eco-tourism-jemaa-el-fna-2026.jpg",
+    "u": "eco-tourism-21-8-million-visitors-2027.html",
+    "title": "المكتب الوطني للسياحة يستهدف 21.8 مليون سائح في 2027",
+    "whole": false,
+    "ar": "",
     "k": "اقتصاد",
     "d": "18 دجنبر 2026"
    }

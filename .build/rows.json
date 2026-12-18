@@ -65,9 +65,10 @@
   },
   "economy.html": {
    "groups": [
-    67
+    68
    ],
    "order": [
+    "eco-tourism-21-8-million-visitors-2027.html",
     "eco-scrap-iron-steel-export-list-2026.html",
     "eco-mandarins-russia-imports-23k-tonnes-2026.html",
     "eco-waste-nonferrous-list-exclusion-2026.html",
@@ -2765,6 +2766,14 @@
    "u": "eco-scrap-iron-steel-export-list-2026.html",
    "dek": "النص التنظيمي C(2026) 9161 المعتمد في 15 دجنبر يراجع التوجه الأولي، ويشترط إجراءات إخطار وموافقة مسبقة على الشحنات الموجهة إلى المغرب.",
    "img": "<img src=\"https://mawja7.com/eco-scrap-exports-morocco-2026t.jpg\" alt=\"خردة حديد مضغوطة في ساحة ميناء\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-tourism-21-8-million-visitors-2027.html": {
+   "u": "eco-tourism-21-8-million-visitors-2027.html",
+   "dek": "المجلس الإداري للمكتب انعقد أمس برئاسة الوزير جلال شرف، وأعلن أن المغرب استقبل 17.38 مليون سائح إلى متم أكتوبر ومداخيل بـ131.8 مليار درهم.",
+   "img": "<img src=\"https://mawja7.com/eco-tourism-jemaa-el-fna-2026t.jpg\" alt=\"ساحة جامع الفنا بمراكش\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
