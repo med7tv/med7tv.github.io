@@ -178,10 +178,11 @@
   },
   "culture.html": {
    "groups": [
-    8,
+    9,
     20
    ],
    "order": [
+    "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
     "cul-caftan-zellige-santiago-arabic-day-2026.html",
     "culture-unesco-stamp-70-years-2026.html",
     "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
@@ -2822,6 +2823,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "culture.html|cul-chef-mohamed-ouach-michelin-tarragona-2026.html": {
+   "u": "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
+   "dek": "ابن إقليم الناظور، المزداد سنة 1990، توج على رأس مطعم «إل تيرات» بمدينة تاراغونا، بعد مسار بدأ من غسل الأواني في مطعم شاطئي.",
+   "img": "<img src=\"https://mawja7.com/cul-chef-michelin-tarragona-2026t.jpg\" alt=\"الطاهي محمد قواش يحمل كأس نجمة ميشلان\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }
