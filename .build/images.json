@@ -1198,5 +1198,23 @@
   "file": "tech-sumsub-identity-fraud-2026",
   "source": "https://sumsub.com/identity-fraud-report-2026/",
   "thumb_bytes": 25322
+ },
+ "https://commons.wikimedia.org/wiki/File:Cimenterie_Jbal_Ressas_la_nuit.jpg": {
+  "bytes": 173380,
+  "file": "eco-cement-plant-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:Cimenterie_Jbal_Ressas_la_nuit.jpg",
+  "thumb_bytes": 7511
+ },
+ "https://commons.wikimedia.org/wiki/File:Moroccan_Caftan,_Bahia_Palace,_Marrakech,_Morocco.jpg": {
+  "bytes": 173112,
+  "file": "cul-caftan-moroccan-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:Moroccan_Caftan,_Bahia_Palace,_Marrakech,_Morocco.jpg",
+  "thumb_bytes": 20403
+ },
+ "https://commons.wikimedia.org/wiki/File:Tinghir.jpg": {
+  "bytes": 99467,
+  "file": "soc-tinghir-town-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:Tinghir.jpg",
+  "thumb_bytes": 12503
  }
 }
