@@ -1216,5 +1216,15 @@
   "file": "soc-tinghir-town-2026",
   "source": "https://commons.wikimedia.org/wiki/File:Tinghir.jpg",
   "thumb_bytes": 12503
+ },
+ "https://commons.wikimedia.org/wiki/File:INTERSOS_cliniche_mobili.jpg": {
+  "bytes": 184307,
+  "file": "soc-medical-caravan-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:INTERSOS_cliniche_mobili.jpg"
+ },
+ "https://commons.wikimedia.org/wiki/File:Bomberos-incendio-once-buenos-aires-2008.JPG": {
+  "bytes": 175457,
+  "file": "soc-fire-scene-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:Bomberos-incendio-once-buenos-aires-2008.JPG"
  }
 }
