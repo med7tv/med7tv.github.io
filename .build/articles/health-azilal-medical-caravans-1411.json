@@ -24,12 +24,18 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/azilal-health-caravan-2026.jpg",
-  "credit": "العمق المغربي",
-  "licence": "",
+  "url": "https://mawja7.com/soc-medical-care-2026.jpg",
+  "credit": "Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "kind": "illustrative",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg",
   "crop": "center"
  },
  "slug": "health-azilal-medical-caravans-1411",
- "alt": "أطر طبية وتمريضية أمام المركز الصحي القروي المستوى الثاني بأفورر في إقليم أزيلال خلال قافلة صحية",
- "fignote": "من القوافل الصحية لعملية «رعاية» بإقليم أزيلال."
+ "alt": "سماعة طبية على خلفية بيضاء",
+ "fignote": "من القوافل الصحية لعملية «رعاية» بإقليم أزيلال.",
+ "imagereview": "clean · med7 image audit · 2026-12-19",
+ "fit": "full",
+ "aspect": "240/161",
+ "maxw": 675
 }

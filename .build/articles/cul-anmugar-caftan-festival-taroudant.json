@@ -24,14 +24,19 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/images/a4b3230c23.jpg",
-  "credit": "العمق",
-  "licence": "",
+  "url": "https://mawja7.com/cul-caftan-moroccan-2026.jpg",
+  "credit": "Lvi / Wikimedia Commons",
+  "licence": "CC BY-SA 3.0",
+  "kind": "illustrative",
+  "source": "https://commons.wikimedia.org/wiki/File:Moroccan_Caftan,_Bahia_Palace,_Marrakech,_Morocco.jpg",
   "crop": "center"
  },
  "short": "مهرجان «أنموگار» يحتفي بالقفطان المغربي بتارودانت",
- "alt": "مصممة أزياء بمنديل رمادي ونظارة تقف في رواق معرض وتشير إلى قفطان أبيض مطروز على مجسم، وخلفها قفاطين معلقة وزخرفة جبسية ملونة",
+ "alt": "قفطان مغربي مخملي أحمر مطرز بخيوط ذهبية معروض داخل واجهة زجاجية",
  "slug": "cul-anmugar-caftan-festival-taroudant",
  "date": "14 دجنبر 2026",
- "imagereview": "clean · med7 image audit · 2026-12-14"
+ "imagereview": "clean · med7 image audit · 2026-12-19",
+ "fit": "full",
+ "aspect": "675/920",
+ "maxw": 675
 }

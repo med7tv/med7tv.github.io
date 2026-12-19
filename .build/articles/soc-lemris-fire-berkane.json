@@ -23,16 +23,20 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/images/b4bf30c785.jpg",
-  "credit": "العمق المغربي",
-  "licence": "",
+  "url": "https://mawja7.com/soc-fire-flames-2026.jpg",
+  "credit": "Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "kind": "illustrative",
+  "source": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg",
   "crop": "center"
  },
  "short": "حريق يلتهم مطاعم بلمريس في بركان",
- "alt": "هيكل مطعم متفحم تتصاعد منه سحب الدخان مع خراطيم إطفاء ممددة على الأرض",
+ "alt": "لهب متصاعد وجمر متوهج عن قرب",
  "slug": "soc-lemris-fire-berkane",
  "date": "2026-12-13",
  "clip": 185,
  "fit": "full",
- "aspect": "1542/2048"
+ "aspect": "4/3",
+ "imagereview": "clean · med7 image audit · 2026-12-19",
+ "maxw": 675
 }

@@ -309,7 +309,7 @@
      "u": "cul-anmugar-caftan-festival-taroudant.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/images/a4b3230c23t.jpg\" alt=\"مصممة أزياء بمنديل رمادي ونظارة تقف في رواق معرض وتشير إلى قفطان أبيض مطروز على مجسم، وخلفها قفاطين معلقة وزخرفة جبسية ملونة\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/cul-caftan-moroccan-2026t.jpg\" alt=\"قفطان مغربي مخملي أحمر مطرز بخيوط ذهبية معروض داخل واجهة زجاجية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "تارودانت تحتضن الدورة الأولى لمهرجان «أنموگار» للقفطان المغربي",
@@ -510,6 +510,18 @@
    "items": [
     {
      "type": "big",
+     "u": "tech-sumsub-identity-fraud-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/tech-sumsub-identity-fraud-2026t.jpg\" alt=\"غلاف تقرير الاحتيال في الهوية لسنة 2026: لقطة جوية لرصيف مشاة وسط حشد\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "تقرير دولي: الاحتيال بالهوية يتراجع عالميا والاحتيال المتبقي يصير أصعب في الكشف",
+     "date": "19 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "tech-khadamat-judicial-documents-platform-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -519,23 +531,16 @@
      "title": "النيابة العامة تطلق منصة رقمية لطلب الوثائق القضائية عن بعد",
      "date": "18 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tech-dgssi-ai-secure-use-guide.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/data-centre-2026t.jpg\" alt=\"ممر داخل مركز بيانات: صفوف من خزائن الخوادم السوداء على اليمين، وعربة تحمل شاشة أمام جدار شبكي أبيض، وأرضية مصقولة\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "المديرية العامة لأمن الأنظمة المعلوماتية تنشر دليلا للاستخدام الآمن للذكاء الاصطناعي",
-     "date": "16 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "tech-sumsub-identity-fraud-2026.html",
+   "date": "19 دجنبر 2026",
+   "title": "تقرير دولي: الاحتيال بالهوية يتراجع عالميا والاحتيال المتبقي يصير أصعب في الكشف"
+  },
   {
    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
    "date": "18 دجنبر 2026",
@@ -550,11 +555,6 @@
    "u": "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
    "date": "18 دجنبر 2026",
    "title": "الطاهي المغربي محمد قواش ينال نجمة ميشلان في إسبانيا"
-  },
-  {
-   "u": "eco-amf-loan-agreement-563-million-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "المغرب وصندوق النقد العربي يوقعان اتفاقية قرض بنحو 567 مليون دولار لدعم الإصلاحات"
   }
  ],
  "ticker": [
@@ -657,6 +657,11 @@
    "u": "tech-khadamat-judicial-documents-platform-2026.html",
    "date": "18 دجنبر 2026",
    "title": "النيابة العامة تطلق منصة رقمية لطلب الوثائق القضائية عن بعد"
+  },
+  {
+   "u": "tech-sumsub-identity-fraud-2026.html",
+   "date": "19 دجنبر 2026",
+   "title": "تقرير دولي: الاحتيال بالهوية يتراجع عالميا والاحتيال المتبقي يصير أصعب في الكشف"
   },
   {
    "u": "tech-ump-dla-1-pristine-galaxy-2026.html",
@@ -861,16 +866,26 @@
    "cls": "c-culture",
    "u": "cul-anmugar-caftan-festival-taroudant.html",
    "au": "201",
-   "img": "https://mawja7.com/images/a4b3230c23t.jpg",
+   "img": "https://mawja7.com/cul-caftan-moroccan-2026t.jpg",
    "k": "ثقافة وفن",
    "title": "مهرجان «أنموگار» يحتفي بالقفطان المغربي بتارودانت"
   }
  ],
  "hero": {
-  "cls": "hero c-culture",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/tech-sumsub-identity-fraud-2026.jpg",
+    "u": "tech-sumsub-identity-fraud-2026.html",
+    "title": "تقرير دولي: الاحتيال بالهوية يتراجع عالميا والاحتيال المتبقي يصير أصعب في الكشف",
+    "whole": true,
+    "ar": "1200/791",
+    "k": "علوم وتكنولوجيا",
+    "d": "19 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/cul-caftan-zellige-2026.jpg",
     "u": "cul-caftan-zellige-santiago-arabic-day-2026.html",
     "title": "القفطان والزليج المغربيان في سانتياغو بمناسبة اليوم العالمي للغة العربية",
@@ -896,16 +911,6 @@
     "title": "المغرب وصندوق النقد العربي يوقعان اتفاقية قرض بنحو 567 مليون دولار لدعم الإصلاحات",
     "whole": true,
     "ar": "880/565",
-    "k": "اقتصاد",
-    "d": "18 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/dates-import-spec-2027-2026.jpg",
-    "u": "eco-dates-import-spec-2027-2026.html",
-    "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027",
-    "whole": false,
-    "ar": "",
     "k": "اقتصاد",
     "d": "18 دجنبر 2026"
    }

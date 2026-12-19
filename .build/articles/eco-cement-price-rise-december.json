@@ -33,17 +33,19 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/cement-price-2026.jpg",
-  "credit": "العمق المغربي",
-  "licence": "",
+  "url": "https://mawja7.com/eco-cement-plant-2026.jpg",
+  "credit": "Smailtn / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "kind": "illustrative",
+  "source": "https://commons.wikimedia.org/wiki/File:Cimenterie_Jbal_Ressas_la_nuit.jpg",
   "crop": "center"
  },
  "short": "زيادة مرتقبة في سعر كيس الإسمنت",
- "alt": "مالج يحمل مسحوق إسمنت فوق حجر بناء إسمنتي",
+ "alt": "مصنع للإسمنت ليلا على سفح جبل، وأضواؤه مضاءة وسط الظلام",
  "slug": "eco-cement-price-rise-december",
  "date": "2026-12-14",
  "fit": "full",
- "aspect": "750/400",
- "imagereview": "clean · med7 image audit · 2026-12-14",
- "maxw": 750
+ "aspect": "675/450",
+ "imagereview": "clean · med7 image audit · 2026-12-19",
+ "maxw": 675
 }

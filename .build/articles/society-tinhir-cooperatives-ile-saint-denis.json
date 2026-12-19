@@ -24,12 +24,18 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/tinghir-cooperatives-paris-2026.jpg",
-  "credit": "العمق المغربي",
-  "licence": "",
+  "url": "https://mawja7.com/soc-tinghir-town-2026.jpg",
+  "credit": "Mossdiaz / Wikimedia Commons",
+  "licence": "Public domain",
+  "kind": "illustrative",
+  "source": "https://commons.wikimedia.org/wiki/File:Tinghir.jpg",
   "crop": "center"
  },
  "slug": "society-tinhir-cooperatives-ile-saint-denis",
- "alt": "رواق تعاونية للمنتوجات المجالية داخل المعرض المقام بضواحي باريس",
- "fignote": "من معرض التعاونيات في الأيام الثقافية المغربية بضواحي باريس، 12 و13 دجنبر 2026."
+ "alt": "مدينة تنغير من الأعلى وسط واحة النخيل والبناء الطيني",
+ "fignote": "من معرض التعاونيات في الأيام الثقافية المغربية بضواحي باريس، 12 و13 دجنبر 2026.",
+ "imagereview": "clean · med7 image audit · 2026-12-19",
+ "fit": "full",
+ "aspect": "675/433",
+ "maxw": 675
 }

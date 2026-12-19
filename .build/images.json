@@ -1226,5 +1226,15 @@
   "bytes": 175457,
   "file": "soc-fire-scene-2026",
   "source": "https://commons.wikimedia.org/wiki/File:Bomberos-incendio-once-buenos-aires-2008.JPG"
+ },
+ "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg": {
+  "bytes": 185395,
+  "file": "soc-fire-flames-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg"
+ },
+ "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg": {
+  "bytes": 85618,
+  "file": "soc-medical-care-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg"
  }
 }
