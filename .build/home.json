@@ -542,11 +542,6 @@
    "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز"
   },
   {
-   "u": "tech-sumsub-identity-fraud-2026.html",
-   "date": "19 دجنبر 2026",
-   "title": "تقرير دولي: الاحتيال بالهوية يتراجع عالميا والاحتيال المتبقي يصير أصعب في الكشف"
-  },
-  {
    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو"
@@ -555,6 +550,11 @@
    "u": "health-government-committee-health-sector-2026.html",
    "date": "17 دجنبر 2026",
    "title": "رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة وتعلن تشكيل لجنة تقنية وطنية"
+  },
+  {
+   "u": "health-dental-education-symposium-casablanca.html",
+   "date": "11 دجنبر 2026",
+   "title": "طب الأسنان: 32 دولة تجتمع بالدار البيضاء لصياغة معايير مشتركة لتكوين الأطباء في إفريقيا"
   }
  ],
  "ticker": [
@@ -888,36 +888,6 @@
     "ar": "1200/791",
     "k": "علوم وتكنولوجيا",
     "d": "19 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/world-hormuz-tankers-mines-2026.jpg",
-    "u": "world-hormuz-tankers-mines-2026.html",
-    "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز",
-    "whole": true,
-    "ar": "675/450",
-    "k": "حول العالم",
-    "d": "19 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/cul-caftan-zellige-2026.jpg",
-    "u": "cul-caftan-zellige-santiago-arabic-day-2026.html",
-    "title": "القفطان والزليج المغربيان في سانتياغو بمناسبة اليوم العالمي للغة العربية",
-    "whole": true,
-    "ar": "675/410",
-    "k": "ثقافة وفن",
-    "d": "18 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/cul-chef-michelin-tarragona-2026.jpg",
-    "u": "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
-    "title": "الطاهي المغربي محمد قواش ينال نجمة ميشلان في إسبانيا",
-    "whole": true,
-    "ar": "675/354",
-    "k": "ثقافة وفن",
-    "d": "18 دجنبر 2026"
    }
   ]
  }

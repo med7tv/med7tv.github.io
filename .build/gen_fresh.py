@@ -316,7 +316,9 @@ def main():
 
     if 'hero' in home:
         layers = []
-        for i, old in enumerate(home['hero']['layers']):
+        # Drissi, 19 Dec 2026 (via main): the top of the homepage is the first build's
+        # single lead story, not a slider rotating four or five items. One layer only.
+        for i, old in enumerate(home['hero']['layers'][:1]):
             u = pictured[i]
             a = arts[u]
             img = a['img'] or old['img']
@@ -341,6 +343,11 @@ def main():
         if key not in home or KEEP_TICKER:
             continue
         order = pictured if key == 'tline' else all_order
+        if key == 'tline':
+            # the strip is the headlines beside the lead, not the lead again: the first build
+            # never printed the lead story twice on the same screen (19 Dec 2026).
+            lead = (home.get('hero') or {}).get('layers', [{}])[0].get('u')
+            order = [u for u in order if u != lead]
         keep = len(home[key])
         chosen = list(order[:keep])
         if key == 'ticker':

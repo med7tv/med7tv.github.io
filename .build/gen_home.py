@@ -97,7 +97,9 @@ def replace_region(page, start_marker, end_marker, new_inner):
 def hero_html(hero, tline):
     layers = []
     captions = []
-    for idx, it in enumerate(hero['layers']):
+    # One lead, as the first build had it (Drissi, 19 Dec 2026): the slider that rotated
+    # four or five stories is gone. The whole-frame branch below still applies to it.
+    for idx, it in enumerate(hero['layers'][:1]):
         need = [k for k in ('u', 'title', 'img') if not it.get(k)]
         if need:
             return None, ['hero %s: %s' % (it.get('u'), ','.join(need))]
