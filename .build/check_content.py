@@ -572,6 +572,13 @@ def check_credit_registry(problems, warnings):
             missing.append('credit entry names no source')
         if name not in known:
             missing.append('not in images.json')
+        # Drissi, 19 Dec 2026: an outlet's own photograph is allowed, but the reader must
+        # see whose it is. The note under the picture is where the name goes.
+        who = outlet_named((row.get('photographer') or '') + ' ' + (row.get('source') or ''))
+        if who and not missing:
+            note = ' '.join(re.findall(r'<p class="fignote"[^>]*>([^<]*)</p>', s))
+            if who not in note.lower():
+                missing.append('outlet picture with no visible credit to %s' % who)
         if not missing:
             continue
         msg = 'credit: %s: %s (%s)' % (f, ', '.join(missing), name)
@@ -602,6 +609,32 @@ def check_imagereview(problems):
             continue          # a story with no picture has no pixels to review
         for problem in schema.imagereview_problems(d):
             problems.append(f'{problem} [{f.split("/")[-1]}]')
+
+
+# Outlets whose own photograph may now run on the site (Drissi, 19 Dec 2026, by voice):
+# an exclusive picture publishes with a visible credit to that outlet, and a picture two or
+# more outlets carry needs no permission at all. What the page must still show is the name,
+# visibly, in the note under the picture - never in an overlay, never as a bare label.
+OUTLETS = ['hespress', 'هسبريس', 'le360', 'barlamane', 'medias24', 'telquel', 'assabah',
+           'الصباح', 'akhbar', 'أخبار', 'lematin', 'المساء', 'almssae', 'snrt', 'menara',
+           'yabiladi', 'bladi', 'alyaoum24', 'اليوم 24', 'h24info', 'tanjadid', 'chouftv',
+           'العمق', 'المغربية', 'map', 'ماب', 'observateur', 'lavieeco', 'hibapress',
+           'sport7', 'elbotola', 'المنتخب', 'الأحداث', 'ahdath', 'فبراير', 'febrayer',
+           'moroccoworldnews', '2m.ma', 'medias', 'لوسيت', 'الصحراء المغربية', 'بيان اليوم']
+
+
+def outlet_named(text):
+    """The outlet a credit names, or '' for none."""
+    low = (text or '').lower()
+    for name in OUTLETS:
+        if len(name) <= 5 and name.isascii():
+            m = re.search(r'(?<![a-z])' + re.escape(name) + r'(?![a-z])', low)
+            if m:
+                return (text or '')[m.start():m.end()]
+        elif name in low:
+            i = low.index(name)
+            return (text or '')[i:i + len(name)]
+    return ''
 
 
 def check_credit(problems):
