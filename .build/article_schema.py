@@ -48,7 +48,7 @@ SECTIONS = {
 # story carries a picture.
 REQUIRED = ('section', 'title', 'short', 'dek', 'body', 'summary', 'keys',
             'sources', 'slug')
-OPTIONAL = ('fignote', 'date', 'clip', 'byline', 'imagereview', 'image', 'alt')
+OPTIONAL = ('fignote', 'date', 'clip', 'byline', 'imagereview', 'image', 'alt', 'fit', 'maxw', 'aspect')
 
 # Drissi's image rule (14 Dec 2026): every picture is looked at, pixel by pixel, before it
 # goes up, and the item records who looked and when. Items dated before that day predate

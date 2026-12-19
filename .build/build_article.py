@@ -404,7 +404,12 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
         # panel: the panel then takes exactly the picture's height, so nothing is cropped
         # and no letterbox band is painted under it (story 223, the King's portrait).
         img_style = ' style="position:static;width:100%;height:auto;display:block"'
-        ph_style = ' style="min-height:0;padding:0;display:block"'
+        # The declared aspect rides on the panel in the same build (19 Dec): check_fit reads
+        # it back off the page, and adding it by hand after every build is how the page and
+        # its data file drifted apart.
+        asp = (d.get('aspect') or '').strip()
+        ph_style = (' style="aspect-ratio:%s;min-height:0;padding:0;display:block"' % asp
+                    if asp else ' style="min-height:0;padding:0;display:block"')
     # maxw: a photograph smaller than the column is shown at its own width, centred,
     # never blown up to fill the panel: "maxw": 570 in the data file.
     if d.get('maxw'):
@@ -413,12 +418,16 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
     # The credit is an overlay on the picture, never a caption under it: <b> and not
     # <span>, because every span inside .ph wears the section badge.
     cred = cred_html(credit)
+    # A note under the picture, when the data file carries one: the words a reader needs to
+    # read the frame honestly ("the picture is from the archive, not from the event").
+    # Rendered here so a note cannot be forgotten on the story where it matters (19 Dec).
+    note = FIGNOTE % d['fignote'].strip() if (d.get('fignote') or '').strip() else ''
     return ('<figure class="fig">'
             '<div class="ph %s big"%s><img src="%s" alt="%s" loading="lazy"%s>%s<span%s>%s</span></div>%s</figure>'
             % (sec_cls, ph_style, img,
                alt if alt is not None else d.get('alt', ''), img_style, cred, bstyle,
                sec_name if sec_name is not None else d['section'],
-               ''))
+               note))
 
 
 def main(argv):
