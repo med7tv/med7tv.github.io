@@ -31,14 +31,19 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/images/2b5cf01b03.jpg",
-  "credit": "العمق",
-  "licence": "",
+  "url": "https://mawja7.com/eco-lekjaa-pensions-2026.jpg",
+  "credit": "Bouhada Mbark",
+  "licence": "CC BY-SA 4.0",
+  "kind": "illustrative",
+  "source": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg",
   "crop": "center"
  },
  "short": "19.4 مليار درهم للدعم و1700 درهم حد أدنى للمعاشات",
- "alt": "وزير الاقتصاد والمالية فوزي لقجع يتحدث أمام منصة في قاعة برلمانية بمقاعد حمراء، وأمامه ميكروفون",
+ "alt": "عملة معدنية من فئة خمسة دراهم مضاءة بضوء برتقالي على خلفية داكنة",
  "slug": "eco-lekjaa-oral-questions-support-pensions",
  "date": "14 دجنبر 2026",
- "imagereview": "clean · med7 image audit · 2026-12-14"
+ "imagereview": "clean · med7 image audit · 2026-12-14",
+ "aspect": "4/3",
+ "fit": "full",
+ "maxw": 675
 }
