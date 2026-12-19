@@ -94,8 +94,11 @@ def articles():
                   'img': og.group(1).strip() if og and 'icon-512' not in og.group(1) else '',
                   # a story whose figure is shown whole (fit: full) must not be cover-cropped
                   # anywhere else either: the hero and the cards carry the same rule.
+                  # the data file is the authority (main, 19 Dec): a page whose markup no
+                  # longer spells the whole-frame style out still declares fit: full there.
                   'whole': ('object-fit:contain' in s
-                            or 'position:static;width:100%;height:auto' in s),
+                            or 'position:static;width:100%;height:auto' in s
+                            or bool(whole_aspect(u))),
                   'ar': whole_aspect(u)}
     return out
 
@@ -123,6 +126,24 @@ def newest_first(order, arts, cl):
     return sorted(order, key=lambda u: (tuple(-x for x in arts[u]['dt']), pos[u]))
 
 
+def fix_img(img, u, arts):
+    """A whole-frame picture stays whole wherever the site repeats it.
+
+    rows.json carries the object-fit:contain style only for stories built by build_article;
+    reimage.py and older registry entries drop it, and the lead then cover-cropped a picture
+    chosen to be shown whole (main, 19 Dec 2026). The article's own data file is the source:
+    when it says fit: full, every card, row and lead gets the style here, whatever the
+    registry happens to say.
+    """
+    if not img or 'object-fit' in img:
+        return img
+    a = arts.get(u) or {}
+    if not a.get('whole'):
+        return img
+    return img.replace(' loading="lazy">', ' loading="lazy" style="object-fit:contain">', 1) \
+              if ' loading="lazy">' in img else img.replace('>', ' style="object-fit:contain">', 1)
+
+
 def card_thumb(url, kind='t'):
     """A card asks for the 400px variant that sits beside the full file (image pass 2)."""
     host = 'https://mawja7.com/'
@@ -137,8 +158,9 @@ def card_thumb(url, kind='t'):
 
 def card_img(u, a):
     """A story's card image, carrying the story's own alt text."""
-    return '<img src="%s" alt="%s" loading="lazy">' % (
-        card_thumb(a['img']), html.escape(alts.alt_for(u) or a['title'], quote=True))
+    return '<img src="%s" alt="%s" loading="lazy"%s>' % (
+        card_thumb(a['img']), html.escape(alts.alt_for(u) or a['title'], quote=True),
+        ' style="object-fit:contain"' if a.get('whole') else '')
 
 
 def item(cls, u, arts, row, kind):
@@ -148,7 +170,7 @@ def item(cls, u, arts, row, kind):
     return {'type': kind, 'u': u,
             'wrap': kind == 'row',
             'cls': base + (' th' if kind == 'row' else ' '),
-            'img': row.get('img') or card_img(u, a),
+            'img': fix_img(row.get('img') or card_img(u, a), u, arts),
             'label': row.get('k') or row.get('chip') or a['chip'],
             'k': row.get('k') or row.get('chip') or a['chip'],
             'title': a['title'],
@@ -163,7 +185,7 @@ def row_of(u, reg, arts):
         if key.split('|', 1)[1] == u:
             return r
     a = arts[u]
-    return {'img': card_img(u, a),
+    return {'img': fix_img(card_img(u, a), u, arts),
             'dek': a['dek'], 'k': a['chip'], 'cls': 'c-society th'}
 
 
@@ -175,7 +197,7 @@ def row_markup(u, reg, arts):
     label = r.get('k') or r.get('chip') or a['chip']
     return ('<a class="row" href="%s"><div class="ph %s th">%s<span>%s</span></div>'
             '<div><span class="k">%s</span><h3>%s</h3><p>%s</p><small>%s</small></div></a>'
-            % (u, base, r.get('img') or '', label, label, a['title'],
+            % (u, base, fix_img(r.get('img') or '', u, arts), label, label, a['title'],
                r.get('dek') or a['dek'], a['date']))
 
 
@@ -189,7 +211,7 @@ def featured_markup(u, rel, reg, arts):
     return ('<section class="wrap feat"><a class="fi" href="%s"><div class="ph %s big">%s'
             '<span>%s</span></div></a><div><span class="k">%s</span><a href="%s"><h2>%s</h2></a>'
             '<p>%s</p><div class="frel">%s</div></div></section>'
-            % (u, base, r.get('img') or '', label, label, u, a['title'],
+            % (u, base, fix_img(r.get('img') or '', u, arts), label, label, u, a['title'],
                r.get('dek') or a['dek'], rel_html))
 
 
@@ -390,7 +412,7 @@ def main():
         if r.get('img'):
             leads[page] = ('<a class="sfeat" href="%s"><div class="ph %s big">%s<span>%s</span></div>'
                            '<div><h2>%s</h2><p>%s</p><small>%s</small></div></a>'
-                           % (u, base, r.get('img'), label,
+                           % (u, base, fix_img(r.get('img'), u, arts), label,
                               arts[u]['title'], r.get('dek') or arts[u]['dek'], arts[u]['date']))
         else:
             # a lead with no picture: the words, the section label above them, a rule that

@@ -77,7 +77,11 @@ def main(argv):
         elif reg.endswith('rows.json'):
             key = '%s|%s' % (sec_page, page)
             if key in data['rows']:
-                data['rows'][key]['img'] = '<img src="%s" alt="%s" loading="lazy">' % (big, d['alt'])
+                # the whole-frame rule travels with the registry entry too (19 Dec): a
+                # story shown whole on its page must not be cover-cropped on a card.
+                data['rows'][key]['img'] = '<img src="%s" alt="%s" loading="lazy"%s>' % (
+                    big, d['alt'],
+                    ' style="object-fit:contain"' if d.get('fit') == 'full' else '')
                 hit += 1
         else:
             for r in data:

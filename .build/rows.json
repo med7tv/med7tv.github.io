@@ -2120,7 +2120,7 @@
   "tangier.html|tangier-school-land-shortage-academy.html": {
    "u": "tangier-school-land-shortage-academy.html",
    "dek": "المجلس الإداري للأكاديمية الجهوية ناقش الخصاص، مع تدفق نحو عشرين ألف تلميذ جديد على مدارس المدينة كل سنة.",
-   "img": "<img src=\"https://mawja7.com/images/99a3297013t.jpg\" alt=\"مبنى مدرسة ابتدائية عمومية بواجهة ملونة وعلم مغربي أمامها\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/images/99a3297013t.jpg\" alt=\"مبنى مدرسة ابتدائية عمومية بواجهة ملونة وعلم مغربي أمامها\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
@@ -2136,7 +2136,7 @@
   "health.html|health-azilal-medical-caravans-1411.html": {
    "u": "health-azilal-medical-caravans-1411.html",
    "dek": "عشر جماعات ترابية شملتها القوافل بين 4 و12 دجنبر، في إطار عملية «رعاية» والاستعداد لموجة البرد.",
-   "img": "<img src=\"https://mawja7.com/soc-medical-care-2026t.jpg\" alt=\"سماعة طبية على خلفية بيضاء\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/soc-medical-care-2026t.jpg\" alt=\"سماعة طبية على خلفية بيضاء\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
@@ -2144,7 +2144,7 @@
   "society.html|society-tinhir-cooperatives-ile-saint-denis.html": {
    "u": "society-tinhir-cooperatives-ile-saint-denis.html",
    "dek": "ثلاث تعاونيات قدمت منتجات الورد العطري والأزياء الأمازيغية والحلويات في إيل سان دوني.",
-   "img": "<img src=\"https://mawja7.com/soc-tinghir-town-2026t.jpg\" alt=\"مدينة تنغير من الأعلى وسط واحة النخيل والبناء الطيني\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/soc-tinghir-town-2026t.jpg\" alt=\"مدينة تنغير من الأعلى وسط واحة النخيل والبناء الطيني\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2160,7 +2160,7 @@
   "tech.html|tech-euro-digital-bam-2026.html": {
    "u": "tech-euro-digital-bam-2026.html",
    "dek": "البنك المركزي الأوروبي يحضّر تجربة في النصف الثاني من 2027 مع 36 مؤسسة أداء، والإصدار ما زال رهينا بالمسار التشريعي.",
-   "img": "<img src=\"https://mawja7.com/ecb-frankfurt-2026t.jpg\" alt=\"برجا البنك المركزي الأوروبي في فرانكفورت خلال مرحلة التشييد\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/ecb-frankfurt-2026t.jpg\" alt=\"برجا البنك المركزي الأوروبي في فرانكفورت خلال مرحلة التشييد\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
@@ -2192,7 +2192,7 @@
   "society.html|soc-lemris-fire-berkane.html": {
    "u": "soc-lemris-fire-berkane.html",
    "dek": "النيران أتت على مطعم بالكامل وامتدت إلى محلات مجاورة وسيارة، دون أن تتضح الأسباب بعد.",
-   "img": "<img src=\"https://mawja7.com/soc-fire-flames-2026t.jpg\" alt=\"لهب متصاعد وجمر متوهج عن قرب\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/soc-fire-flames-2026t.jpg\" alt=\"لهب متصاعد وجمر متوهج عن قرب\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2200,7 +2200,7 @@
   "world.html|world-iran-gas-largest-trade-center.html": {
    "u": "world-iran-gas-largest-trade-center.html",
    "dek": "التلفزيون الرسمي يقول إن القطع جاء بعد تفتيش رصد حرارة أعلى من الحد المسموح، والحكومة تقول إن البلاد تحتاج خفض الاستهلاك بـ20 في المائة.",
-   "img": "<img src=\"https://mawja7.com/images/51383fa66et.jpg\" alt=\"فنيو شركة الغاز يفحصون عدادا خارج مبنى في طهران، ضمن إجراءات ضبط الاستهلاك\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/images/51383fa66et.jpg\" alt=\"فنيو شركة الغاز يفحصون عدادا خارج مبنى في طهران، ضمن إجراءات ضبط الاستهلاك\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
@@ -2216,7 +2216,7 @@
   "culture.html|cul-lee-majors-dies-87.html": {
    "u": "cul-lee-majors-dies-87.html",
    "dek": "أعلنت زوجته وفاته السبت، ودعت الأسرة إلى التبرع لصالح أبحاث مرض الذئبة بدل إرسال الزهور.",
-   "img": "<img src=\"https://mawja7.com/images/31d91c4b15t.jpg\" alt=\"صورة رسمية بالأبيض والأسود للممثل لي ماجورز من سنة 1972\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/images/31d91c4b15t.jpg\" alt=\"صورة رسمية بالأبيض والأسود للممثل لي ماجورز من سنة 1972\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
@@ -2224,7 +2224,7 @@
   "world.html|world-pope-leo-new-cardinals-february.html": {
    "u": "world-pope-leo-new-cardinals-february.html",
    "dek": "أعلن ذلك في صلاة التبشير الملائكي، ومن بين الأسماء رؤساء أساقفة باريس ونيويورك ووستمنستر وأديس أبابا.",
-   "img": "<img src=\"https://mawja7.com/images/33d2707a4b.jpg\" alt=\"البابا ليو الرابع عشر يقرأ إعلانه من نافذة ساحة القديس بطرس\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/images/33d2707a4b.jpg\" alt=\"البابا ليو الرابع عشر يقرأ إعلانه من نافذة ساحة القديس بطرس\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
@@ -2232,7 +2232,7 @@
   "world.html|world-gibraltar-picardo-leaves-office.html": {
    "u": "world-gibraltar-picardo-leaves-office.html",
    "dek": "فابيان بيكاردو ستخلفه وزيرة الصحة جيما أرياس فاسكيث، أول امرأة تتولى المنصب، وتأجيل تصويت البرلمان الأوروبي على المعاهدة إلى فبراير.",
-   "img": "<img src=\"https://mawja7.com/images/87b007d68at.jpg\" alt=\"فابيان بيكاردو خلال برنامج تلفزيوني في استوديو بهيئة الإذاعة العامة في جبل طارق\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/images/87b007d68at.jpg\" alt=\"فابيان بيكاردو خلال برنامج تلفزيوني في استوديو بهيئة الإذاعة العامة في جبل طارق\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
@@ -2248,7 +2248,7 @@
   "world.html|world-somali-airlines-resume-35-years.html": {
    "u": "world-somali-airlines-resume-35-years.html",
    "dek": "مراسم إطلاق رسمي بمطار مقديشو بحضور الرئيس حسن شيخ محمود، والتلفزيون الرسمي يتحدث عن هبوط ثلاث طائرات.",
-   "img": "<img src=\"https://mawja7.com/somali-airlines-2026-2t.jpg\" alt=\"طائرة تابعة للخطوط الجوية الصومالية على مدرج مطار مقديشو وعاملان يقتربان منها\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/somali-airlines-2026-2t.jpg\" alt=\"طائرة تابعة للخطوط الجوية الصومالية على مدرج مطار مقديشو وعاملان يقتربان منها\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
@@ -2256,7 +2256,7 @@
   "economy.html|eco-cement-price-rise-december.html": {
    "u": "eco-cement-price-rise-december.html",
    "dek": "فاعلون في قطاع البناء يقولون إن الزيادة تعادل 60 درهما للطن، وينفون ما تردد عن زيادات تصل إلى 20 درهما للكيس.",
-   "img": "<img src=\"https://mawja7.com/eco-cement-plant-2026t.jpg\" alt=\"مصنع للإسمنت ليلا على سفح جبل، وأضواؤه مضاءة وسط الظلام\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/eco-cement-plant-2026t.jpg\" alt=\"مصنع للإسمنت ليلا على سفح جبل، وأضواؤه مضاءة وسط الظلام\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2264,7 +2264,7 @@
   "world.html|world-gansu-earthquake-39-dead.html": {
    "u": "world-gansu-earthquake-39-dead.html",
    "dek": "الزلزال ضرب محافظة هوينينغ الجبلية في وقت مبكر الاثنين، والسلطات المحلية فعلت إجراءات الطوارئ.",
-   "img": "<img src=\"https://mawja7.com/gansu-earthquake-2026t.jpg\" alt=\"عناصر الإنقاذ الصينية في صف واحد أمام شاحنات إطفاء على أرض مغطاة بالثلوج ليلا\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/gansu-earthquake-2026t.jpg\" alt=\"عناصر الإنقاذ الصينية في صف واحد أمام شاحنات إطفاء على أرض مغطاة بالثلوج ليلا\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
@@ -2280,7 +2280,7 @@
   "health.html|health-saudi-cardiac-mission-tangier-december.html": {
    "u": "health-saudi-cardiac-mission-tangier-december.html",
    "dek": "25 متطوعا من مركز الملك سلمان للإغاثة يعملون بالمركز الاستشفائي الجامعي محمد السادس إلى غاية 19 دجنبر، مع تكوين أطر مغربية.",
-   "img": "<img src=\"https://mawja7.com/images/c9649f18b9t.jpg\" alt=\"جراحان بقفازات وقبعات عملية أثناء تدخل جراحي، وخلفهما لافتة تحمل شعار المملكة العربية السعودية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/images/c9649f18b9t.jpg\" alt=\"جراحان بقفازات وقبعات عملية أثناء تدخل جراحي، وخلفهما لافتة تحمل شعار المملكة العربية السعودية\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
@@ -2320,7 +2320,7 @@
   "culture.html|cul-anmugar-caftan-festival-taroudant.html": {
    "u": "cul-anmugar-caftan-festival-taroudant.html",
    "dek": "المعرض، الذي امتد من 10 إلى 13 دجنبر، احتفى بالقفطان المغربي بعد عام من إدراجه في قائمة التراث الثقافي غير المادي للإنسانية، وتناول مسألة التقليد ونسب الزي إلى ثقافات أخرى.",
-   "img": "<img src=\"https://mawja7.com/cul-caftan-moroccan-2026t.jpg\" alt=\"قفطان مغربي مخملي أحمر مطرز بخيوط ذهبية معروض داخل واجهة زجاجية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/cul-caftan-moroccan-2026t.jpg\" alt=\"قفطان مغربي مخملي أحمر مطرز بخيوط ذهبية معروض داخل واجهة زجاجية\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
@@ -2368,7 +2368,7 @@
   "economy.html|eco-lekjaa-oral-questions-support-pensions.html": {
    "u": "eco-lekjaa-oral-questions-support-pensions.html",
    "dek": "وزير الاقتصاد والمالية أعلن في جلسة الأسئلة الشفوية بمجلس النواب أن رفع المعاشات سيهم 557 ألف مستفيد سنة 2027، وأن معاشات الأرامل سترتفع من 50 إلى 100 في المائة.",
-   "img": "<img src=\"https://mawja7.com/eco-lekjaa-pensions-2026t.jpg\" alt=\"عملة معدنية من فئة خمسة دراهم مضاءة بضوء برتقالي على خلفية داكنة\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/eco-lekjaa-pensions-2026t.jpg\" alt=\"عملة معدنية من فئة خمسة دراهم مضاءة بضوء برتقالي على خلفية داكنة\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2911,7 +2911,7 @@
   "tangier.html|tan-chinese-firms-construction-tangier-2026.html": {
    "u": "tan-chinese-firms-construction-tangier-2026.html",
    "dek": "منعشون عقاريون يقولون إن شركات صينية بدأت تتكفل بأوراش وتسلمها في الآجال، وإن حضورها يتركز حاليا في المناطق الحرة والصناعية، مع تطلع إلى فتح مجال السكن أمامها.",
-   "img": "<img src=\"https://mawja7.com/images/99a3297013t.jpg\" alt=\"مبنى مدرسة ابتدائية عمومية بواجهة ملونة وعلم مغربي أمامها\" loading=\"lazy\">",
+   "img": "",
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
@@ -2935,7 +2935,7 @@
   "world.html|world-hormuz-tankers-mines-2026.html": {
    "u": "world-hormuz-tankers-mines-2026.html",
    "dek": "البيان نقلته هيئة الإذاعة الإيرانية، وقال إن الناقلتين كانتا تبحران في مسارات غير مرخص لها، وإنهما ما زالتا تحترقان قرب جزيرة غنام شرقي المضيق. لا تأكيد مستقل للواقعة حتى الآن.",
-   "img": "<img src=\"https://mawja7.com/world-hormuz-tankers-mines-2026.jpg\" alt=\"مضيق هرمز وخليج عمان ليلا من مدار الأرض، وأضواء المدن على الساحلين\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/world-hormuz-tankers-mines-2026.jpg\" alt=\"مضيق هرمز وخليج عمان ليلا من مدار الأرض، وأضواء المدن على الساحلين\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
