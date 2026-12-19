@@ -496,6 +496,51 @@ def check_body_figure(problems, warnings):
             problems.append(f'bodyfig: {f}: no figure in the body - a reader sees the story with no picture')
 
 
+def check_credit_registry(problems, warnings):
+    """Every picture on an article page is in both registries, or the preflight fails.
+
+    Main's rule (19 Dec 2026): a photograph on the page with no credit line is a rights
+    problem, not untidiness. credits.json is what credits.html is built from; images.json
+    records where the file came from. A figure in neither cannot be attributed at all.
+    The 203 pictures already live when the rule was written are listed in
+    .build/credit_grandfathered.json and warn instead; nothing may be added to that list.
+    """
+    try:
+        grand = set(json.load(open('.build/credit_grandfathered.json', encoding='utf8')))
+    except FileNotFoundError:
+        grand = set()
+    cred = json.load(open('.build/credits.json', encoding='utf8'))
+    images = json.load(open('.build/images.json', encoding='utf8'))
+    known = {v['file'] + ('' if v['file'].endswith(('.jpg', '.jpeg', '.png')) else '.jpg')
+             for v in images.values() if isinstance(v, dict) and v.get('file')}
+    for f in sorted(glob.glob('*.html')):
+        s = open(f, encoding='utf8').read()
+        if 'class="dates"' not in s:
+            continue
+        m = re.search(r'<figure class="fig">(.*?)</figure>', s, re.S)
+        if not m:
+            continue
+        mm = re.search(r'<img[^>]*src="([^"]+)"', m.group(1))
+        if not mm:
+            continue
+        name = mm.group(1).split('/')[-1].split('?')[0]
+        row = cred.get(name) or {}
+        missing = []
+        if not row:
+            missing.append('no credit entry')
+        elif not (row.get('source') or '').strip():
+            missing.append('credit entry names no source')
+        if name not in known:
+            missing.append('not in images.json')
+        if not missing:
+            continue
+        msg = 'credit: %s: %s (%s)' % (f, ', '.join(missing), name)
+        if f in grand:
+            warnings.append(msg + ' - grandfathered')
+        else:
+            problems.append(msg + ' - a picture nobody can attribute')
+
+
 def check_imagereview(problems):
     """Every item published since the rule carries who looked at its picture, and when.
 
@@ -595,6 +640,7 @@ def main():
     check_imagereview(problems)
     check_picture_slots(problems)
     check_body_figure(problems, warnings)
+    check_credit_registry(problems, warnings)
     check_byline(problems, warnings)
     check_home(problems)
     check_picks(problems)

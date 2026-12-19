@@ -371,6 +371,21 @@ def add_credit(d):
     src = (img.get('source') or '').strip() or url
     credits[name] = {'file': name, 'photographer': who, 'licence': lic, 'source': src}
     json.dump(credits, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    # The second registry: images.json knows where each file came from and what it weighs.
+    # Main's rule (19 Dec 2026) is that a figure must be in both, so the build records it
+    # here at the same moment it records the credit - otherwise every new story would fail
+    # a check that only old stories could pass.
+    ipath = SITE + '.build/images.json'
+    images = json.load(open(ipath, encoding='utf8')) if os.path.exists(ipath) else {}
+    local = SITE + name
+    entry = {'bytes': os.path.getsize(local) if os.path.exists(local) else 0,
+             'file': name.rsplit('.', 1)[0],
+             'source': src}
+    thumb = SITE + name.rsplit('.', 1)[0] + 't.jpg'
+    if os.path.exists(thumb):
+        entry['thumb_bytes'] = os.path.getsize(thumb)
+    images[src] = entry
+    json.dump(images, open(ipath, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
 
 def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
