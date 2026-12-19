@@ -110,9 +110,17 @@ for sec in pools:
 
 
 def card_img(url):
-    """The viewer's picture: the card thumbnail, as the block carried before."""
+    """The viewer's picture: the card thumbnail, as the block carried before.
+
+    Only when that thumbnail is actually in the checkout: a whole-frame picture gets no card
+    variant by design, and pointing at one that was never made is a 404 in the circles viewer
+    (found 19 Dec 2026 by sweeping every asset a page references).
+    """
     rel = url.replace(HOST, '')
-    return HOST + re.sub(r'\.jpg$', 't.jpg', rel) if rel.lower().endswith('.jpg') else url
+    if not rel.lower().endswith('.jpg'):
+        return url
+    thumb_rel = re.sub(r'\.jpg$', 't.jpg', rel)
+    return HOST + thumb_rel if os.path.exists(thumb_rel) else url
 
 
 rings = [{'s': sec, 'a': [{'u': x['page'], 't': x['h'], 'i': card_img(x['img'])} for x in pools[sec]]}

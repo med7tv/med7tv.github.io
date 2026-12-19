@@ -588,6 +588,28 @@ def check_credit_registry(problems, warnings):
             problems.append(msg + ' - a picture nobody can attribute')
 
 
+def check_local_assets(problems):
+    """Every asset a page points at on our own host must exist in the checkout.
+
+    A file that is referenced but never built is a 404 on the live site, and when it is an
+    og:image the share card arrives with no picture at all (found 19 Dec 2026: three card
+    thumbnails nothing had ever created). This runs offline, before anything is uploaded.
+    """
+    import glob, os, re
+    pat = re.compile(r'https://mawja7\.com/([A-Za-z0-9._/%-]+\.(?:jpg|jpeg|png|webp|mp3))')
+    missing = {}
+    for page in sorted(glob.glob('*.html')):
+        s = open(page, encoding='utf8').read()
+        for m in pat.finditer(s):
+            rel = m.group(1)
+            if not os.path.exists(rel):
+                missing.setdefault(rel, set()).add(page)
+    if missing:
+        items = ['%s (%s)' % (k, ', '.join(sorted(v)[:2])) for k, v in sorted(missing.items())[:6]]
+        problems.append('assets: %d file(s) a page points at are not in the checkout: %s'
+                        % (len(missing), '; '.join(items)))
+
+
 def check_imagereview(problems):
     """Every item published since the rule carries who looked at its picture, and when.
 
@@ -721,6 +743,7 @@ def main():
     check_hygiene(problems, warnings, page)
     check_fit(problems)
     check_whole_cards(problems)
+    check_local_assets(problems)
     check_pubdate(problems, warnings)
     check_sources(problems)
     check_alts(problems)
