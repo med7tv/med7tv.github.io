@@ -324,6 +324,18 @@
    "items": [
     {
      "type": "big",
+     "u": "world-hormuz-tankers-mines-2026.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://mawja7.com/world-hormuz-tankers-mines-2026.jpg\" alt=\"مضيق هرمز وخليج عمان ليلا من مدار الأرض، وأضواء المدن على الساحلين\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز",
+     "date": "19 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-bitcoin-2026-halves-crypto-losses.html",
      "wrap": false,
      "cls": "c-world ",
@@ -367,18 +379,6 @@
      "label": "حول العالم",
      "k": "حول العالم",
      "title": "رئيس حكومة جبل طارق يعلن مغادرته منصبه في 17 دجنبر بعد 15 عاما",
-     "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-pope-leo-new-cardinals-february.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/images/33d2707a4b.jpg\" alt=\"البابا ليو الرابع عشر يقرأ إعلانه من نافذة ساحة القديس بطرس\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "البابا ليو الرابع عشر يعين سبعة كرادلة جدد في 22 فبراير",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "world-hormuz-tankers-mines-2026.html",
+   "date": "19 دجنبر 2026",
+   "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز"
+  },
+  {
    "u": "tech-sumsub-identity-fraud-2026.html",
    "date": "19 دجنبر 2026",
    "title": "تقرير دولي: الاحتيال بالهوية يتراجع عالميا والاحتيال المتبقي يصير أصعب في الكشف"
@@ -550,11 +555,6 @@
    "u": "health-government-committee-health-sector-2026.html",
    "date": "17 دجنبر 2026",
    "title": "رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة وتعلن تشكيل لجنة تقنية وطنية"
-  },
-  {
-   "u": "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "الطاهي المغربي محمد قواش ينال نجمة ميشلان في إسبانيا"
   }
  ],
  "ticker": [
@@ -667,6 +667,11 @@
    "u": "tech-ump-dla-1-pristine-galaxy-2026.html",
    "date": "17 دجنبر 2026",
    "title": "دراسة في «نيتشر»: مجرة خافتة تحتفظ بأنقى غاز بدائي رُصد حتى الآن"
+  },
+  {
+   "u": "world-hormuz-tankers-mines-2026.html",
+   "date": "19 دجنبر 2026",
+   "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز"
   }
  ],
  "stories": [
@@ -886,6 +891,16 @@
    },
    {
     "on": false,
+    "img": "https://mawja7.com/world-hormuz-tankers-mines-2026.jpg",
+    "u": "world-hormuz-tankers-mines-2026.html",
+    "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز",
+    "whole": true,
+    "ar": "675/450",
+    "k": "حول العالم",
+    "d": "19 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/cul-caftan-zellige-2026.jpg",
     "u": "cul-caftan-zellige-santiago-arabic-day-2026.html",
     "title": "القفطان والزليج المغربيان في سانتياغو بمناسبة اليوم العالمي للغة العربية",
@@ -902,16 +917,6 @@
     "whole": true,
     "ar": "675/354",
     "k": "ثقافة وفن",
-    "d": "18 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/eco-amf-loan-2026.jpg",
-    "u": "eco-amf-loan-agreement-563-million-2026.html",
-    "title": "المغرب وصندوق النقد العربي يوقعان اتفاقية قرض بنحو 567 مليون دولار لدعم الإصلاحات",
-    "whole": true,
-    "ar": "880/565",
-    "k": "اقتصاد",
     "d": "18 دجنبر 2026"
    }
   ]
