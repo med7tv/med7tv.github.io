@@ -646,7 +646,7 @@ OUTLETS = ['hespress', 'هسبريس', 'le360', 'barlamane', 'medias24', 'telque
            'العمق', 'المغربية', 'map', 'ماب', 'observateur', 'lavieeco', 'hibapress',
            'sport7', 'elbotola', 'المنتخب', 'الأحداث', 'ahdath', 'فبراير', 'febrayer',
            'moroccoworldnews', '2m.ma', 'medias', 'لوسيت', 'الصحراء المغربية', 'بيان اليوم',
-           'le12', 'le12.ma', 'oujdacity', 'tanja24', 'marocdip']
+           'le12', 'le12.ma', 'oujdacity', 'tanja24', 'marocdip', 'zawaya24', 'زوايا']
 
 
 def outlet_named(text):

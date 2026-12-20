@@ -271,10 +271,11 @@
   },
   "society.html": {
    "groups": [
-    18,
+    19,
     32
    ],
    "order": [
+    "soc-dgsn-medals-294-2026.html",
     "soc-drought-third-driest-season-start-2026.html",
     "soc-eid-livestock-herd-belfkih-2026.html",
     "soc-professional-competency-exams-phones-2026.html",
@@ -2975,6 +2976,14 @@
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "society.html|soc-dgsn-medals-294-2026.html": {
+   "u": "soc-dgsn-medals-294-2026.html",
+   "dek": "المدير العام للأمن الوطني عبد اللطيف حموشي أشرف بالرباط على مراسم تسليم أوسمة ملكية سامية أنعم بها الملك محمد السادس على 294 من أطر وموظفي ومتقاعدي المديرية العامة، في حفل احتضنه مقرها الجديد.",
+   "img": "<img src=\"https://mawja7.com/soc-dgsn-medals-294-2026.jpg\" alt=\"منصة حفل رسمي تحمل شعار المديرية العامة للأمن الوطني وعبارة حفل تسليم الأوسمة الملكية السامية\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
