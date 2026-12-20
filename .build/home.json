@@ -746,6 +746,14 @@
  ],
  "stories": [
   {
+   "cls": "c-world",
+   "u": "world-renfe-gls-data-breach-2026.html",
+   "au": "248",
+   "k": "حول العالم",
+   "img": "https://mawja7.com/world-renfe-gls-data-breach-2026.jpg",
+   "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
+  },
+  {
    "cls": "c-economy",
    "u": "eco-cndp-ai-procurement-data-2026.html",
    "au": "247",
@@ -936,14 +944,6 @@
    "img": "https://mawja7.com/ouahbi-tv-still-2026t.jpg",
    "k": "مجتمع",
    "title": "وهبي: مدونة الأسرة جاهزة ومشروع قانون لتنظيم إنترنت الأطفال"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-oncf-51-million-passengers-2026.html",
-   "au": "222",
-   "img": "https://mawja7.com/boraq-tanger-ville-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "51 مليون مسافر على قطارات المكتب الوطني للسكك الحديدية في أحد عشر شهرا"
   }
  ],
  "hero": {
