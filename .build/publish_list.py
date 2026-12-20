@@ -48,7 +48,11 @@ def articles():
         out.append({'u': f, 'date': d.group(1).strip() if d else '', 'dt': adate(d.group(1)) if d else (0, 0, 0),
                     't': re.sub(r'<[^>]+>', '', t.group(1)).strip() if t else f,
                     's': c.group(1).strip() if c else ''})
-    out.sort(key=lambda a: (tuple(-x for x in a['dt']), a['u']))
+    # within one day, order by when the story actually went up, not by file name:
+    # the same-day lead has to be the newest story (Drissi, 20 Dec 2026)
+    pub = json.load(open('.build/published_at.json', encoding='utf8')) \
+        if os.path.exists('.build/published_at.json') else {}
+    out.sort(key=lambda a: (tuple(-x for x in a['dt']), -pub.get(a['u'], 0), a['u']))
     return out
 
 

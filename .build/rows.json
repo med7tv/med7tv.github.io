@@ -332,9 +332,10 @@
   },
   "health.html": {
    "groups": [
-    35
+    36
    ],
    "order": [
+    "health-cannabis-medical-casablanca-2026.html",
     "health-uhc-tokyo-forum-2026.html",
     "health-east-hospitals-visit-2026.html",
     "health-government-committee-health-sector-2026.html",
@@ -2984,6 +2985,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "health.html|health-cannabis-medical-casablanca-2026.html": {
+   "u": "health-cannabis-medical-casablanca-2026.html",
+   "dek": "اليوم العلمي الثاني حول الاستعمال العلاجي للقنب الهندي بالدار البيضاء كشف حصيلة أربع سنوات: أربعة تراخيص لتسويق أدوية قائمة على النبتة، و177 شهادة تسجيل بين مكملات غذائية ومنتجات تجميلية، مع إقرار بفجوة بين المجهود الصناعي والوصف الطبي.",
+   "img": "<img src=\"https://mawja7.com/health-cannabis-medical-casablanca-2026.jpg\" alt=\"منصة لقاء علمي بلافتة اليوم العلمي الثاني حول الاستعمال العلاجي للقنب الهندي\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
