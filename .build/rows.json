@@ -150,10 +150,11 @@
   },
   "sports.html": {
    "groups": [
-    8,
+    9,
     16
    ],
    "order": [
+    "sport-moroccan-clubs-caf-wins-2026.html",
     "sport-raja-wydad-derby-2026.html",
     "sport-fifa-council-2030-world-cup-slots-2026.html",
     "sport-regragui-rennes-december.html",
@@ -2966,6 +2967,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "sports.html|sport-moroccan-clubs-caf-wins-2026.html": {
+   "u": "sport-moroccan-clubs-caf-wins-2026.html",
+   "dek": "المغرب الفاسي اكتسح حوريا كوناكري برباعية في دوري الأبطال، ونهضة بركان فاز على سيمبا بهدف من ركلة جزاء، والجيش الملكي على عزام بهدف خالد آيت ورخان في الوقت بدل الضائع.",
+   "img": "<img src=\"https://mawja7.com/sport-moroccan-clubs-caf-wins-2026.jpg\" alt=\"تركيب لصور لاعبين من نهضة بركان والمغرب الفاسي والجيش الملكي\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }
