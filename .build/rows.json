@@ -232,9 +232,10 @@
   },
   "world.html": {
    "groups": [
-    39
+    40
    ],
    "order": [
+    "world-storm-diane-spain-2026.html",
     "world-renfe-gls-data-breach-2026.html",
     "world-hormuz-tankers-mines-2026.html",
     "world-bitcoin-2026-halves-crypto-losses.html",
@@ -3101,6 +3102,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "world.html|world-storm-diane-spain-2026.html": {
+   "u": "world-storm-diane-spain-2026.html",
+   "dek": "نحو 500 تدخل في غاليسيا وحدها، ورياح بلغت 156 كيلومترا في الساعة في إستاكا دي باريس، وتحذير أحمر ساحلي من غاليسيا إلى إقليم الباسك، مع بقاء التحذيرات إلى الاثنين، والمنظومة الجوية نفسها هي التي عبرت شمال المغرب اليوم الأحد",
+   "img": "<img src=\"https://mawja7.com/world-storm-diane-spain-2026.jpg\" alt=\"أمواج بيضاء ترتطم بحاجز حجري وتتطاير رشاشا عاليا أمام رعن صخري تحت سماء رمادية\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
   }
  }
 }
