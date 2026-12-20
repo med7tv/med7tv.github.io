@@ -68,9 +68,10 @@
   },
   "economy.html": {
    "groups": [
-    76
+    77
    ],
    "order": [
+    "eco-holdings-tax-groups-lekjaa-2026.html",
     "eco-cndp-ai-procurement-data-2026.html",
     "eco-made-in-europe-cars-morocco-2026.html",
     "eco-ouarzazate-ambassadors-tourism-2026.html",
@@ -3065,6 +3066,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "economy.html|eco-holdings-tax-groups-lekjaa-2026.html": {
+   "u": "eco-holdings-tax-groups-lekjaa-2026.html",
+   "dek": "عرض وزير الاقتصاد والمالية أمام الاتحاد العام لمقاولات المغرب مراجعة النظام الضريبي للشركات القابضة والمجموعات الاقتصادية ضمن التحضير لقانون المالية لسنة 2028",
+   "img": "<img src=\"https://mawja7.com/eco-holdings-tax-groups-lekjaa-2026.jpg\" alt=\"وزير الاقتصاد والمالية فوزي لقجع يتحدث إلى جانب مسؤولين خلال اجتماع بمقر الاتحاد العام لمقاولات المغرب، وخلفه شاشة تحمل عنوان اللقاء وتاريخه\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
