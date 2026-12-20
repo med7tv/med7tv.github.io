@@ -701,6 +701,14 @@
  ],
  "stories": [
   {
+   "cls": "c-society",
+   "u": "soc-dgsn-medals-294-2026.html",
+   "au": "235",
+   "img": "https://mawja7.com/soc-dgsn-medals-294-2026.jpg",
+   "k": "مجتمع",
+   "title": "أوسمة ملكية لـ294 من الأمن الوطني"
+  },
+  {
    "cls": "c-economy",
    "u": "eco-bam-jawahri-financial-resilience-2026.html",
    "au": "233",
@@ -735,7 +743,7 @@
   {
    "cls": "c-economy",
    "u": "eco-bkam-inflation-targeting-delay-2028.html",
-   "au": "234",
+   "au": "233",
    "img": "https://mawja7.com/bkam-rabat-2026t.jpg",
    "k": "اقتصاد",
    "title": "بنك المغرب يؤجل استهداف التضخم إلى 2028"
@@ -891,14 +899,6 @@
    "img": "https://mawja7.com/storm-north-morocco-2026t.jpg",
    "k": "مجتمع",
    "title": "الأمطار تعود إلى شمال المغرب ابتداء من الخميس"
-  },
-  {
-   "cls": "c-culture",
-   "u": "cul-anmugar-caftan-festival-taroudant.html",
-   "au": "201",
-   "img": "https://mawja7.com/cul-caftan-moroccan-2026t.jpg",
-   "k": "ثقافة وفن",
-   "title": "مهرجان «أنموگار» يحتفي بالقفطان المغربي بتارودانت"
   }
  ],
  "hero": {
