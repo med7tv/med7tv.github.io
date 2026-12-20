@@ -381,9 +381,10 @@
   },
   "tech.html": {
    "groups": [
-    15
+    16
    ],
    "order": [
+    "tech-webb-hebe-first-stars-2026.html",
     "tech-morocco-india-digital-payments-2026.html",
     "tech-sumsub-identity-fraud-2026.html",
     "tech-khadamat-judicial-documents-platform-2026.html",
@@ -3038,6 +3039,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "tech.html|tech-webb-hebe-first-stars-2026.html": {
+   "u": "tech-webb-hebe-first-stars-2026.html",
+   "dek": "تجمعان نجميان في مجرة عمرها يعود إلى 440 مليون سنة بعد الانفجار العظيم، نصف نجومهما على الأقل من الجمهرة الثالثة التي تتجاوز كتلتها مائة ضعف كتلة الشمس، في ثلاث دراسات علمية أعلنت عنها وكالة الفضاء الأوروبية",
+   "img": "<img src=\"https://mawja7.com/tech-webb-hebe-first-stars-2026.jpg\" alt=\"حقل مجرات عميق أسود تتخلله مجرات مضيئة، مع مربع مكبر يحدد موقع مجرة هيبي الزرقاء والمجرة جي إن زد 11\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }

@@ -510,6 +510,18 @@
    "items": [
     {
      "type": "big",
+     "u": "tech-webb-hebe-first-stars-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/tech-webb-hebe-first-stars-2026.jpg\" alt=\"حقل مجرات عميق أسود تتخلله مجرات مضيئة، مع مربع مكبر يحدد موقع مجرة هيبي الزرقاء والمجرة جي إن زد 11\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "تلسكوب جيمس ويب يقدم أول دليل رصدي على نجوم الجيل الأول داخل مجرة «هيبي»",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "tech-morocco-india-digital-payments-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -519,23 +531,16 @@
      "title": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية",
      "date": "20 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tech-sumsub-identity-fraud-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/tech-sumsub-identity-fraud-2026t.jpg\" alt=\"غلاف تقرير الاحتيال في الهوية لسنة 2026: لقطة جوية لرصيف مشاة وسط حشد\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "تقرير دولي: الاحتيال بالهوية يتراجع عالميا والاحتيال المتبقي يصير أصعب في الكشف",
-     "date": "19 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "tech-webb-hebe-first-stars-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "تلسكوب جيمس ويب يقدم أول دليل رصدي على نجوم الجيل الأول داخل مجرة «هيبي»"
+  },
   {
    "u": "eco-made-in-europe-cars-morocco-2026.html",
    "date": "20 دجنبر 2026",
@@ -550,11 +555,6 @@
    "u": "sport-rades-mca-fans-stadium-2026.html",
    "date": "20 دجنبر 2026",
    "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة"
-  },
-  {
-   "u": "sport-irt-tangier-general-assembly-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "اتحاد طنجة: جمع عام ساخن يفتح ملف أموال الدعم والشركة الرياضية ويثير أزمة ثقة في الرئيس"
   }
  ],
  "ticker": [
@@ -724,6 +724,11 @@
    "title": "دراسة في «نيتشر»: مجرة خافتة تحتفظ بأنقى غاز بدائي رُصد حتى الآن"
   },
   {
+   "u": "tech-webb-hebe-first-stars-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "تلسكوب جيمس ويب يقدم أول دليل رصدي على نجوم الجيل الأول داخل مجرة «هيبي»"
+  },
+  {
    "u": "world-hormuz-tankers-mines-2026.html",
    "date": "19 دجنبر 2026",
    "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز"
@@ -731,11 +736,19 @@
  ],
  "stories": [
   {
+   "cls": "c-tech",
+   "u": "tech-webb-hebe-first-stars-2026.html",
+   "au": "246",
+   "k": "علوم وتكنولوجيا",
+   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026.jpg",
+   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
+  },
+  {
    "cls": "c-economy",
    "u": "eco-made-in-europe-cars-morocco-2026.html",
    "au": "245",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/eco-made-in-europe-cars-morocco-2026.jpg",
+   "k": "اقتصاد",
    "title": "«صنع في أوروبا» يُبقي المغرب خارج امتيازات السيارات"
   },
   {
@@ -921,27 +934,19 @@
    "img": "https://mawja7.com/king-official-portrait-2026.jpg",
    "k": "سياسة",
    "title": "جلالة الملك يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-health-groups-meeting-mobilisation.html",
-   "au": "232",
-   "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg",
-   "k": "صحة",
-   "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/eco-made-in-europe-cars-morocco-2026.jpg",
-    "u": "eco-made-in-europe-cars-morocco-2026.html",
-    "title": "«صنع في أوروبا» يستبعد المغرب من امتيازات السيارات ورابطة المصنعين الأوروبيين تعترض",
+    "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026.jpg",
+    "u": "tech-webb-hebe-first-stars-2026.html",
+    "title": "تلسكوب جيمس ويب يقدم أول دليل رصدي على نجوم الجيل الأول داخل مجرة «هيبي»",
     "whole": true,
-    "ar": "1600/1066",
-    "k": "اقتصاد",
+    "ar": "1600/775",
+    "k": "علوم وتكنولوجيا",
     "d": "20 دجنبر 2026"
    }
   ]
