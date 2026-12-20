@@ -238,8 +238,12 @@ def build_page(d, date_ar, next_row, rel_rows):
     # The template is the newest page, and it may carry more than one source line.
     # Replace the whole run: matching only the first left the rest in place, so every
     # new story inherited the previous story's sources.
+    also = ''.join(
+        '<p class="also" dir="auto" style="font-size:15px;padding:8px 0 0">'
+        'اقرأ أيضا: <a href="%s">%s</a></p>' % (x['u'], x['t'])
+        for x in (d.get('seealso') or []))
     rep(r'(?:<p class="srcs" dir="auto">.*?</p>\s*)+',
-        lambda m: srcs, 'sources line')
+        lambda m: srcs + also, 'sources line')
     cards = ''.join(
         '<a class="card" href="%s"><div class="ph %s "><img src="%s" alt="%s" loading="lazy">'
         '<span>%s</span></div><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'

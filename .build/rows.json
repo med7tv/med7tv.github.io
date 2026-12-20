@@ -278,10 +278,11 @@
   },
   "society.html": {
    "groups": [
-    19,
+    20,
     32
    ],
    "order": [
+    "soc-rainfall-readings-24h-2026.html",
     "soc-dgsn-medals-294-2026.html",
     "soc-drought-third-driest-season-start-2026.html",
     "soc-eid-livestock-herd-belfkih-2026.html",
@@ -3074,6 +3075,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|soc-rainfall-readings-24h-2026.html": {
+   "u": "soc-rainfall-readings-24h-2026.html",
+   "dek": "معطيات المديرية العامة للأرصاد الجوية تضع طنجة الميناء والحاجب في الصدارة بـ24 مليمترا خلال الأربع والعشرين ساعة الماضية، تليهما رباط الخير وتاونات والقصر الكبير بـ22 مليمترا، ومكناس 18 مليمترا وطنجة 17",
+   "img": "<img src=\"https://mawja7.com/soc-rainfall-readings-24h-2026.jpg\" alt=\"شارع مبتل بالمياه تعكس أضواء السيارات، مع سائق دراجة نارية للشرطة على اليمين ومبانٍ في الخلفية\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
