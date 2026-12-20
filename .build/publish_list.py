@@ -52,7 +52,9 @@ def articles():
     # the same-day lead has to be the newest story (Drissi, 20 Dec 2026)
     pub = json.load(open('.build/published_at.json', encoding='utf8')) \
         if os.path.exists('.build/published_at.json') else {}
-    out.sort(key=lambda a: (tuple(-x for x in a['dt']), -pub.get(a['u'], 0), a['u']))
+    # a page built a moment ago has no cache entry yet: its own mtime is the build time
+    ts = lambda u: pub.get(u) or int(os.path.getmtime(u))
+    out.sort(key=lambda a: (tuple(-x for x in a['dt']), -ts(a['u']), a['u']))
     return out
 
 

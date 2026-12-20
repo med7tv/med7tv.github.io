@@ -510,6 +510,18 @@
    "items": [
     {
      "type": "big",
+     "u": "tech-morocco-india-digital-payments-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/tech-morocco-india-digital-payments-2026.jpg\" alt=\"وفدان مغربي وهندي حول طاولة اجتماع يتوسطها علم المغرب وعلم الهند\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "tech-sumsub-identity-fraud-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -519,23 +531,16 @@
      "title": "تقرير دولي: الاحتيال بالهوية يتراجع عالميا والاحتيال المتبقي يصير أصعب في الكشف",
      "date": "19 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tech-khadamat-judicial-documents-platform-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/tech-khadamat-portal-2026t.jpg\" alt=\"الصفحة الرئيسية لبوابة الخدمات الرقمية لرئاسة النيابة العامة\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "النيابة العامة تطلق منصة رقمية لطلب الوثائق القضائية عن بعد",
-     "date": "18 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "tech-morocco-india-digital-payments-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية"
+  },
   {
    "u": "health-cannabis-medical-casablanca-2026.html",
    "date": "20 دجنبر 2026",
@@ -550,11 +555,6 @@
    "u": "sport-moroccan-clubs-caf-wins-2026.html",
    "date": "20 دجنبر 2026",
    "title": "ثلاثة انتصارات مغربية في أمسية قارية: الفاسي 4-0 وبركان 1-0 والجيش بهدف في الوقت بدل الضائع"
-  },
-  {
-   "u": "health-uhc-tokyo-forum-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي"
   }
  ],
  "ticker": [
@@ -689,6 +689,11 @@
    "title": "النيابة العامة تطلق منصة رقمية لطلب الوثائق القضائية عن بعد"
   },
   {
+   "u": "tech-morocco-india-digital-payments-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية"
+  },
+  {
    "u": "tech-sumsub-identity-fraud-2026.html",
    "date": "19 دجنبر 2026",
    "title": "تقرير دولي: الاحتيال بالهوية يتراجع عالميا والاحتيال المتبقي يصير أصعب في الكشف"
@@ -706,11 +711,19 @@
  ],
  "stories": [
   {
+   "cls": "c-tech",
+   "u": "tech-morocco-india-digital-payments-2026.html",
+   "au": "241",
+   "img": "https://mawja7.com/tech-morocco-india-digital-payments-2026.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "المغرب يطلب خبرة الهند في الأداء الرقمي والهوية"
+  },
+  {
    "cls": "c-health",
    "u": "health-cannabis-medical-casablanca-2026.html",
    "au": "240",
-   "k": "صحة",
    "img": "https://mawja7.com/health-cannabis-medical-casablanca-2026.jpg",
+   "k": "صحة",
    "title": "4 تراخيص و177 منتجا للقنب الهندي الطبي"
   },
   {
@@ -896,27 +909,19 @@
    "img": "https://mawja7.com/errachidia-oasis-2026t.jpg",
    "k": "صحة",
    "title": "سؤال كتابي عن تفشي الليشمانيا بالرشيدية"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-tinghir-taxi-insult-prosecution.html",
-   "au": "216",
-   "img": "https://mawja7.com/tinghir-oasis-2026t.jpg",
-   "k": "مجتمع",
-   "title": "بحث قضائي في إهانة سيدة وابنها داخل سيارة أجرة بتنغير"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/health-cannabis-medical-casablanca-2026.jpg",
-    "u": "health-cannabis-medical-casablanca-2026.html",
-    "title": "القنب الهندي الطبي: أربعة تراخيص لتسويق أدوية و177 منتجا مسجلا بعد أربع سنوات من التقنين",
+    "img": "https://mawja7.com/tech-morocco-india-digital-payments-2026.jpg",
+    "u": "tech-morocco-india-digital-payments-2026.html",
+    "title": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية",
     "whole": true,
     "ar": "1600/840",
-    "k": "صحة",
+    "k": "علوم وتكنولوجيا",
     "d": "20 دجنبر 2026"
    }
   ]

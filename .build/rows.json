@@ -377,9 +377,10 @@
   },
   "tech.html": {
    "groups": [
-    14
+    15
    ],
    "order": [
+    "tech-morocco-india-digital-payments-2026.html",
     "tech-sumsub-identity-fraud-2026.html",
     "tech-khadamat-judicial-documents-platform-2026.html",
     "tech-ump-dla-1-pristine-galaxy-2026.html",
@@ -2993,6 +2994,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "tech.html|tech-morocco-india-digital-payments-2026.html": {
+   "u": "tech-morocco-india-digital-payments-2026.html",
+   "dek": "مباحثات نيودلهي بين الوزير المنتدب المكلف بالتجارة الخارجية عمر حجيرة ووزير الدولة الهندي للتجارة والصناعة جيتين براسادا انتهت إلى إعراب المغرب عن اهتمامه بتجربة الهند في البنيات الرقمية العمومية، وعلى رأسها واجهة الأداء الموحدة ومنظومة الهوية الرقمية، مع فتح الباب أمام شركات التكنولوجيا المالية الهندية.",
+   "img": "<img src=\"https://mawja7.com/tech-morocco-india-digital-payments-2026.jpg\" alt=\"وفدان مغربي وهندي حول طاولة اجتماع يتوسطها علم المغرب وعلم الهند\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }
