@@ -574,11 +574,14 @@ def check_credit_registry(problems, warnings):
             missing.append('not in images.json')
         # Drissi, 19 Dec 2026: an outlet's own photograph is allowed, but the reader must
         # see whose it is. The note under the picture is where the name goes.
-        who = outlet_named((row.get('photographer') or '') + ' ' + (row.get('source') or ''))
-        if who and not missing:
+        # the outlet as the credit line writes it - never the host name in the source URL,
+        # which would demand the Latin spelling on an Arabic page
+        names = [n for n in (outlet_named(row.get('photographer') or ''),
+                             outlet_named(row.get('licence') or '')) if n]
+        if names and not missing:
             note = ' '.join(re.findall(r'<p class="fignote"[^>]*>([^<]*)</p>', s))
-            if who not in note.lower():
-                missing.append('outlet picture with no visible credit to %s' % who)
+            if not any(n in note for n in names):
+                missing.append('outlet picture with no visible credit to %s' % names[0])
         if not missing:
             continue
         msg = 'credit: %s: %s (%s)' % (f, ', '.join(missing), name)

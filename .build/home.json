@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tan-tanger-med-car-smuggling-verdict.html",
+     "u": "tan-tangier-rain-alert-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/tan-tangier-rain-alert-2026.jpg\" alt=\"شارع غمرته مياه الأمطار وسط أشجار النخيل\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-tanger-med-car-smuggling-verdict.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/images/535ff5dff5t.jpg\" alt=\"منظر جوي لميناء طنجة المتوسط من البحر، مع الأرصفة والرافعات والمياه المحيطة\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "طنجة: أحكام بالسجن وغرامة بأكثر من 83 مليون درهم في ملف تهريب نحو ألف سيارة إلى إسبانيا",
      "date": "14 دجنبر 2026",
-     "dek": ""
+     "dek": "غرفة الجنايات الابتدائية بمحكمة الاستئناف بطنجة أدانت ثمانية متهمين بأحكام تراوحت بين ثلاث وست سنوات، وبرأت متهمًا تاسعًا، في ملف سيارات مقتناة بقروض بنكية وموجهة إلى إسبانيا."
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "المجلس الإداري للأكاديمية الجهوية ناقش الخصاص، مع تدفق نحو عشرين ألف تلميذ جديد على مدارس المدينة كل سنة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tan-cereal-planting-rain-tangier-farmers.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"https://mawja7.com/tangier-cereal-field-2026t.jpg\" alt=\"حقل حبوب غمرته مياه الأمطار في الجهة الشمالية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "فلاحو جهة طنجة يستعجلون الأمطار لاستكمال زراعة الحبوب",
      "date": "13 دجنبر 2026",
-     "dek": "توقعات تساقطات الأسبوع المقبل تدفع إلى توسيع المساحات، وغلاء الأسمدة وثمن الحرث يرفعان الكلفة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -50,18 +62,6 @@
      "k": "طنجة",
      "title": "كلية العلوم والتقنيات بطنجة تقتني أجهزة للمسح المائي وقياس الأعماق",
      "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-bus-depot-centre-tender.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/images/29af159c09t.jpg\" alt=\"ورشة ميكانيكية مجهزة برافعات لصيانة المركبات، صورة توضيحية وليست لموقع المشروع بطنجة\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "طنجة: طلب عروض لبناء مركز لإيواء الحافلات بـ27,36 مليون درهم",
-     "date": "12 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "tan-tangier-rain-alert-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل"
+  },
+  {
    "u": "world-hormuz-tankers-mines-2026.html",
    "date": "19 دجنبر 2026",
    "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز"
@@ -550,11 +555,6 @@
    "u": "health-government-committee-health-sector-2026.html",
    "date": "17 دجنبر 2026",
    "title": "رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة وتعلن تشكيل لجنة تقنية وطنية"
-  },
-  {
-   "u": "health-dental-education-symposium-casablanca.html",
-   "date": "11 دجنبر 2026",
-   "title": "طب الأسنان: 32 دولة تجتمع بالدار البيضاء لصياغة معايير مشتركة لتكوين الأطباء في إفريقيا"
   }
  ],
  "ticker": [
@@ -652,6 +652,11 @@
    "u": "soc-social-support-agency-500k-2026.html",
    "date": "17 دجنبر 2026",
    "title": "وكالة الدعم الاجتماعي تستهدف مواكبة 500 ألف مستفيد نحو العمل المهيكل بحلول 2031"
+  },
+  {
+   "u": "tan-tangier-rain-alert-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل"
   },
   {
    "u": "tech-khadamat-judicial-documents-platform-2026.html",
@@ -877,17 +882,17 @@
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-tangier",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/tech-sumsub-identity-fraud-2026.jpg",
-    "u": "tech-sumsub-identity-fraud-2026.html",
-    "title": "تقرير دولي: الاحتيال بالهوية يتراجع عالميا والاحتيال المتبقي يصير أصعب في الكشف",
+    "img": "https://mawja7.com/tan-tangier-rain-alert-2026.jpg",
+    "u": "tan-tangier-rain-alert-2026.html",
+    "title": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل",
     "whole": true,
-    "ar": "1200/791",
-    "k": "علوم وتكنولوجيا",
-    "d": "19 دجنبر 2026"
+    "ar": "675/450",
+    "k": "طنجة",
+    "d": "20 دجنبر 2026"
    }
   ]
  }
