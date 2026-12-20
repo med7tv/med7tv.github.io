@@ -69,6 +69,17 @@ def whole_aspect(u):
     return d.get('aspect', '') if d.get('fit') == 'full' else ''
 
 
+def whole_trending(u):
+    """True when the story's own data file carries "trending": true."""
+    f = SITE + '.build/articles/' + u[:-5] + '.json'
+    if not os.path.exists(f):
+        return False
+    try:
+        return json.load(open(f, encoding='utf8')).get('trending') is True
+    except Exception:                                   # noqa: BLE001
+        return False
+
+
 def articles():
     """Every published article, read from its own page."""
     out = {}
@@ -99,7 +110,10 @@ def articles():
                   'whole': ('object-fit:contain' in s
                             or 'position:static;width:100%;height:auto' in s
                             or bool(whole_aspect(u))),
-                  'ar': whole_aspect(u)}
+                  'ar': whole_aspect(u),
+                  # Drissi, 20 Dec 2026: the desk marks the day's most-shared item and
+                  # that story takes the lead regardless of section recency.
+                  'trending': bool(whole_trending(u))}
     return out
 
 
@@ -313,6 +327,10 @@ def main():
     # surfaces: a story with no picture cannot fill one, so they take the newest stories
     # that have a picture. The ticker, the cards and the rows carry the picture-less story.
     pictured = [u for u in all_order if arts[u]['img']]
+    # the desk's trending pick takes the lead even when a newer story exists
+    trend = [u for u in pictured if arts[u].get('trending')]
+    if trend:
+        pictured = trend + [u for u in pictured if u not in trend]
 
     if 'hero' in home:
         layers = []
