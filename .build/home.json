@@ -456,27 +456,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-uhc-tokyo-forum-2026.html",
+     "u": "health-east-hospitals-visit-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/health-uhc-tokyo-forum-2026.jpg\" alt=\"قادة ومشاركون في منتدى طوكيو للتغطية الصحية الشاملة\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "img": "<img src=\"https://mawja7.com/health-east-hospitals-visit-2026.jpg\" alt=\"مسؤولون بقبعات واقية داخل ورش بناء مستشفى\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي",
+     "title": "بجيجو يتفقد أوراش مستشفيات بركان وتاوريرت وجرسيف ويحث على تسريع الإنجاز",
      "date": "20 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "health-government-committee-health-sector-2026.html",
+     "u": "health-uhc-tokyo-forum-2026.html",
      "wrap": true,
      "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/health-uhc-tokyo-forum-2026.jpg\" alt=\"قادة ومشاركون في منتدى طوكيو للتغطية الصحية الشاملة\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي",
+     "date": "20 دجنبر 2026",
+     "dek": "منتدى طوكيو رفيع المستوى للتغطية الصحية الشاملة، الذي استضافته اليابان والبنك الدولي ومنظمة الصحة العالمية يوم 12 دجنبر، أعلن أولويات وتعهدات جديدة للدفعة الثانية من الدول."
+    },
+    {
+     "type": "card",
+     "u": "health-government-committee-health-sector-2026.html",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/health-gov-committee-2026t.jpg\" alt=\"رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة بالرباط\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "صحة",
      "k": "صحة",
      "title": "رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة وتعلن تشكيل لجنة تقنية وطنية",
      "date": "17 دجنبر 2026",
-     "dek": "الاجتماع انعقد الأربعاء بالرباط بعد بلاغ الديوان الملكي، وخلص إلى لجنة تقنية وطنية تبدأ أشغالها الخميس تليها لجان محلية."
+     "dek": ""
     },
     {
      "type": "card",
@@ -487,18 +499,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
-     "date": "16 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-leishmaniasis-errachidia-written-question.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/errachidia-oasis-2026t.jpg\" alt=\"سهل ترابي أحمر تعبره بساتين كثيفة في محيط الرشيدية، وتلة منخفضة على الأفق، تحت سماء ضبابية شاحبة في الصباح\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية",
      "date": "16 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "health-east-hospitals-visit-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "بجيجو يتفقد أوراش مستشفيات بركان وتاوريرت وجرسيف ويحث على تسريع الإنجاز"
+  },
+  {
    "u": "health-uhc-tokyo-forum-2026.html",
    "date": "20 دجنبر 2026",
    "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي"
@@ -550,11 +555,6 @@
    "u": "world-hormuz-tankers-mines-2026.html",
    "date": "19 دجنبر 2026",
    "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز"
-  },
-  {
-   "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو"
   }
  ],
  "ticker": [
@@ -622,6 +622,11 @@
    "u": "eco-waste-nonferrous-list-exclusion-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المفوضية الأوروبية تتبنى نصا يدرج المغرب في قائمة تصدير خردة الحديد والصلب"
+  },
+  {
+   "u": "health-east-hospitals-visit-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "بجيجو يتفقد أوراش مستشفيات بركان وتاوريرت وجرسيف ويحث على تسريع الإنجاز"
   },
   {
    "u": "health-government-committee-health-sector-2026.html",
@@ -887,16 +892,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/tan-tangier-rain-alert-2026.jpg",
-    "u": "tan-tangier-rain-alert-2026.html",
-    "title": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل",
+    "img": "https://mawja7.com/health-uhc-tokyo-forum-2026.jpg",
+    "u": "health-uhc-tokyo-forum-2026.html",
+    "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي",
     "whole": true,
-    "ar": "675/450",
-    "k": "طنجة",
+    "ar": "1200/758",
+    "k": "صحة",
     "d": "20 دجنبر 2026"
    }
   ]

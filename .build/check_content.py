@@ -645,7 +645,8 @@ OUTLETS = ['hespress', 'هسبريس', 'le360', 'barlamane', 'medias24', 'telque
            'yabiladi', 'bladi', 'alyaoum24', 'اليوم 24', 'h24info', 'tanjadid', 'chouftv',
            'العمق', 'المغربية', 'map', 'ماب', 'observateur', 'lavieeco', 'hibapress',
            'sport7', 'elbotola', 'المنتخب', 'الأحداث', 'ahdath', 'فبراير', 'febrayer',
-           'moroccoworldnews', '2m.ma', 'medias', 'لوسيت', 'الصحراء المغربية', 'بيان اليوم']
+           'moroccoworldnews', '2m.ma', 'medias', 'لوسيت', 'الصحراء المغربية', 'بيان اليوم',
+           'le12', 'le12.ma', 'oujdacity', 'tanja24', 'marocdip']
 
 
 def outlet_named(text):
@@ -676,7 +677,8 @@ def check_credit(problems):
              'yabiladi', 'bladi', 'alyaoum24', 'اليوم 24', 'h24info', 'tanjadid', 'chouftv',
              'العمق', 'المغربية', 'map', 'ماب', 'observateur', 'lavieeco', 'hibapress',
              'sport7', 'elbotola', 'المنتخب', 'الأحداث', 'ahdath', 'فبراير', 'febrayer',
-             'moroccoworldnews', '2m.ma', 'medias', 'لوسيت', 'الصحراء المغربية', 'بيان اليوم']
+             'moroccoworldnews', '2m.ma', 'medias', 'لوسيت', 'الصحراء المغربية', 'بيان اليوم',
+           'le12', 'le12.ma', 'oujdacity', 'tanja24', 'marocdip']
     # the credits page must list every picture whose licence asks for attribution
     if os.path.exists('.build/credits.json') and os.path.exists('credits.html'):
         page = open('credits.html', encoding='utf8').read()
