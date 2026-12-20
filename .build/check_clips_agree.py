@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Prove the clip registry and every surface built from it agree, both ways.
+
+20 Dec 2026: Drissi found «بالمختصر» sitting still and main found the data underneath
+it dirty - one story carrying two clips (233 and 234), clip 234 and clip 45 with a
+blank date, and four surfaces reporting four different counts. Nothing compared them,
+so the dirt was invisible: each surface was generated from the same registry, and a
+bad registry row simply produced a bad row everywhere.
+
+The surfaces and what each one is allowed to hold:
+  .build/clips.json   one row per clip on disk, hidden flag and shared-story list
+  audio<N>*.js        the clip parts; one clip may span up to six files a..f
+  audio.html          one row per visible clip, plus one extra row per shared story
+  radio.js            one entry per visible clip
+  brief.html          the newest BRIEF_LIMIT visible clips, one card per story
+
+Exit 1 with the list of what disagrees. Nothing is written.
+"""
+import glob
+import json
+import os
+import re
+import sys
+
+SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
+BRIEF_LIMIT = 48
+
+bad = []
+reg_rows = json.load(open(SITE + '.build/clips.json', encoding='utf8'))
+reg = {r['n']: r for r in reg_rows}
+
+# 1. one row per number, and numbers unique
+nums = [r['n'] for r in reg_rows]
+if len(nums) != len(set(nums)):
+    bad.append('clips.json: duplicate clip numbers %s'
+               % sorted({n for n in nums if nums.count(n) > 1}))
+
+# 2. clip files on disk <-> registry rows
+on_disk = {}
+for p in glob.glob(SITE + 'audio*.js'):
+    m = re.match(r'audio(\d+)([a-f]?)\.js$', os.path.basename(p))
+    if m:
+        on_disk.setdefault(int(m.group(1)), []).append(m.group(2))
+for n in sorted(set(on_disk) - set(reg)):
+    bad.append('clip %d has parts on disk but no registry row' % n)
+for n in sorted(set(reg) - set(on_disk)):
+    bad.append('clip %d has a registry row but no audio file' % n)
+for n, parts in sorted(on_disk.items()):
+    base = SITE + 'audio%d.js' % n
+    if not os.path.exists(base):
+        bad.append('clip %d has no base part audio%d.js' % (n, n))
+    for p in parts:
+        if p and os.path.getsize(SITE + 'audio%d%s.js' % (n, p)) < 1000:
+            bad.append('clip %d part %s is a stub (%d bytes)'
+                       % (n, p, os.path.getsize(SITE + 'audio%d%s.js' % (n, p))))
+
+# 3. no story may carry two clips
+by_page = {}
+for r in reg_rows:
+    by_page.setdefault(r['u'], []).append(r['n'])
+for page, ns in sorted(by_page.items()):
+    if len(ns) > 1:
+        bad.append('%s carries %d clips %s; a story has one clip'
+                   % (page, len(ns), sorted(ns)))
+
+# 4. no visible clip may have a blank date, and every page must exist
+for r in reg_rows:
+    if not r.get('hidden') and not (r.get('d') or '').strip():
+        bad.append('clip %d (%s) has a blank date' % (r['n'], r['u']))
+    if not os.path.exists(SITE + r['u']):
+        bad.append('clip %d points at a page that does not exist: %s' % (r['n'], r['u']))
+    for use in (r.get('uses') or []):
+        if not os.path.exists(SITE + use['u']):
+            bad.append('clip %d is shared with a page that does not exist: %s'
+                       % (r['n'], use['u']))
+
+visible = [r for r in reg_rows if not r.get('hidden')]
+uses = sum(len(r.get('uses') or []) for r in visible)
+
+# 5. audio.html: one row per visible clip plus one per shared story
+page = open(SITE + 'audio.html', encoding='utf8').read()
+rows = re.findall(r'<div class="ar-row" data-i="(\d+)">.*?<div class="ar-t"><a href="([^"]+)">',
+                  page, re.S)
+if len(rows) != len(visible) + uses:
+    bad.append('audio.html holds %d rows; the registry allows %d (%d visible clips + %d '
+               'shared stories)' % (len(rows), len(visible) + uses, len(visible), uses))
+want = {}
+for r in visible:
+    want.setdefault(r['n'] - 1, []).append(r['u'])
+    for use in (r.get('uses') or []):
+        want.setdefault(r['n'] - 1, []).append(use['u'])
+got = {}
+for i, u in rows:
+    got.setdefault(int(i), []).append(u)
+for i in sorted(set(want) | set(got)):
+    if sorted(want.get(i, [])) != sorted(got.get(i, [])):
+        bad.append('audio.html row data-i=%d points at %s; the registry says %s'
+                   % (i, sorted(got.get(i, [])), sorted(want.get(i, []))))
+
+# 6. radio.js: one entry per visible clip
+m = re.search(r'window\.MED7_RADIO=(\[.*?\]);', open(SITE + 'radio.js', encoding='utf8').read(), re.S)
+if not m:
+    bad.append('radio.js: window.MED7_RADIO is missing')
+else:
+    try:
+        radio = json.loads(m.group(1))
+    except Exception as exc:                            # noqa: BLE001
+        bad.append('radio.js: MED7_RADIO is not readable JSON (%s)' % exc)
+        radio = []
+    if len(radio) != len(visible):
+        bad.append('radio.js lists %d clips; the registry has %d visible'
+                   % (len(radio), len(visible)))
+    if radio and visible and radio[0]['n'] != max(r['n'] for r in visible):
+        bad.append('radio.js starts at clip %d; the newest visible clip is %d'
+                   % (radio[0]['n'], max(r['n'] for r in visible)))
+
+# 7. the parts manifest in all three copies names exactly the clips on disk
+for f in ('index.html', 'audio.html', 'radio.html'):
+    mm = re.search(r'MED7_PARTS=(\{.*?\})', open(SITE + f, encoding='utf8').read(), re.S)
+    if not mm:
+        bad.append('%s: MED7_PARTS is missing' % f)
+        continue
+    try:
+        parts = json.loads(mm.group(1))
+    except Exception as exc:                            # noqa: BLE001
+        bad.append('%s: MED7_PARTS is not readable JSON (%s)' % (f, exc))
+        continue
+    if set(int(k) for k in parts) != set(on_disk):
+        bad.append('%s: MED7_PARTS covers %d clips; %d are on disk'
+                   % (f, len(parts), len(on_disk)))
+
+# 8. brief.html: the newest BRIEF_LIMIT visible clips, one card per story
+brief = open(SITE + 'brief.html', encoding='utf8').read()
+cards = re.findall(r'<a class="card" href="([^"]+)">', brief)
+if len(cards) != min(BRIEF_LIMIT, len(visible)):
+    bad.append('brief.html shows %d cards; the newest %d of %d visible clips are expected'
+               % (len(cards), min(BRIEF_LIMIT, len(visible)), len(visible)))
+dups = {u for u in cards if cards.count(u) > 1}
+if dups:
+    bad.append('brief.html shows the same story twice: %s' % sorted(dups))
+if cards:
+    newest = max(visible, key=lambda r: r['n'])
+    if cards[0] != newest['u']:
+        bad.append('brief.html leads with %s; the newest clip %d belongs to %s'
+                   % (cards[0], newest['n'], newest['u']))
+
+if bad:
+    print('FAIL: the clip surfaces disagree (%d)' % len(bad))
+    for b in bad:
+        print('  ' + b)
+    sys.exit(1)
+print('clips agree ok: %d clips (%d visible, %d hidden) | audio.html %d rows | radio.js %d '
+      '| brief.html %d cards | parts %d'
+      % (len(reg_rows), len(visible), len(reg_rows) - len(visible), len(rows),
+         len(visible), len(cards), len(on_disk)))
