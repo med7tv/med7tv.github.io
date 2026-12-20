@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-newyear-hotels-north-2026.html",
+     "u": "eco-morocco-india-trade-surplus-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-morocco-india-trade-surplus-2026.jpg\" alt=\"مسؤولان في بدلتين يتصافحان بحرارة خلال لقاء بنيودلهي، وبينهما مسؤول هندي بقميص أبيض وسترة رمادية\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "فائض تجاري لصالح المغرب في مبادلاته مع الهند تقترب من أربعة مليارات دولار",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-newyear-hotels-north-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-newyear-hotels-north-2026.jpg\" alt=\"فناء داخلي لفندق بجدران بيضاء ومسبح صغير ووسائد وأرائك للاستجمام تحت الشمس\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "فنادق جهة طنجة تطوان الحسيمة تطرح عروضا تنافسية لاستقبال رأس السنة",
      "date": "20 دجنبر 2026",
-     "dek": ""
+     "dek": "المجلس الإقليمي للسياحة بتطوان يقول إن المؤسسات الفندقية أعدت حزما عائلية وعروض إقامة طويلة وسهرات فنية وجولات سياحية تشمل مدن الجهة، في وقت يتنافس فيه المهنيون على جودة الخدمة لا على السعر وحده"
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "عرض وزير الاقتصاد والمالية أمام الاتحاد العام لمقاولات المغرب مراجعة النظام الضريبي للشركات القابضة والمجموعات الاقتصادية ضمن التحضير لقانون المالية لسنة 2028"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-cndp-ai-procurement-data-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-cndp-ai-procurement-data-2026.jpg\" alt=\"أعضاء لجنة نقاش يجلسون على منصة أمام شاشة كبيرة تحمل عنوان الجلسة وأسماء المشاركين في قاعة مؤتمرات\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "تحذير من توظيف الذكاء الاصطناعي في المشتريات دون ضمانات لحماية المعطيات الشخصية",
      "date": "20 دجنبر 2026",
-     "dek": "مسؤول باللجنة الوطنية لمراقبة حماية المعطيات يكشف في ملتقى مهنيي المشتريات بالدار البيضاء عن مخاطر جمع المعطيات بشكل مفرط وإعادة استعمالها ونقلها إلى الخارج دون ضمانات قانونية"
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "«صنع في أوروبا» يستبعد المغرب من امتيازات السيارات ورابطة المصنعين الأوروبيين تعترض",
-     "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026.jpg\" alt=\"وفد دبلوماسي يضم سفراء وقائمين بالأعمال يجلس في خيمة تقليدية خلال لقاء بورزازات\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "ورزازات تستقبل سفراء إحدى وعشرين دولة لاستعراض رؤيتها السياحية",
      "date": "20 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-morocco-india-trade-surplus-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "فائض تجاري لصالح المغرب في مبادلاته مع الهند تقترب من أربعة مليارات دولار"
+  },
+  {
    "u": "eco-newyear-hotels-north-2026.html",
    "date": "20 دجنبر 2026",
    "title": "فنادق جهة طنجة تطوان الحسيمة تطرح عروضا تنافسية لاستقبال رأس السنة"
@@ -550,11 +555,6 @@
    "u": "eco-holdings-tax-groups-lekjaa-2026.html",
    "date": "20 دجنبر 2026",
    "title": "الحكومة تتجه إلى تحرير الرساميل داخل المجموعات وإرجاء الضريبة إلى حين توزيع الأرباح"
-  },
-  {
-   "u": "world-renfe-gls-data-breach-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "هجوم سيبراني يسرب بيانات عملاء «رينفي» وشركة طرود في إسبانيا"
   }
  ],
  "ticker": [
@@ -617,6 +617,11 @@
    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو"
+  },
+  {
+   "u": "eco-morocco-india-trade-surplus-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "فائض تجاري لصالح المغرب في مبادلاته مع الهند تقترب من أربعة مليارات دولار"
   },
   {
    "u": "eco-newyear-hotels-north-2026.html",
@@ -762,10 +767,18 @@
  "stories": [
   {
    "cls": "c-economy",
+   "u": "eco-morocco-india-trade-surplus-2026.html",
+   "au": "252",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/eco-morocco-india-trade-surplus-2026.jpg",
+   "title": "المغرب يسجل فائضا تجاريا مع الهند"
+  },
+  {
+   "cls": "c-economy",
    "u": "eco-newyear-hotels-north-2026.html",
    "au": "251",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/eco-newyear-hotels-north-2026.jpg",
+   "k": "اقتصاد",
    "title": "عروض رأس السنة بفنادق شمال المغرب"
   },
   {
@@ -951,14 +964,6 @@
    "img": "https://mawja7.com/tangier-medina-2026t.jpg",
    "k": "ثقافة وفن",
    "title": "رحيل صونيا الكوهن طوليدانو حارسة الذاكرة اليهودية بطنجة"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-morocco-kuwait-nine-agreements-2026.html",
-   "au": "226",
-   "img": "https://mawja7.com/kw-signing-rabat-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "تسع اتفاقيات مغربية-كويتية موقعة بالرباط"
   }
  ],
  "hero": {
@@ -966,11 +971,11 @@
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/eco-newyear-hotels-north-2026.jpg",
-    "u": "eco-newyear-hotels-north-2026.html",
-    "title": "فنادق جهة طنجة تطوان الحسيمة تطرح عروضا تنافسية لاستقبال رأس السنة",
+    "img": "https://mawja7.com/eco-morocco-india-trade-surplus-2026.jpg",
+    "u": "eco-morocco-india-trade-surplus-2026.html",
+    "title": "فائض تجاري لصالح المغرب في مبادلاته مع الهند تقترب من أربعة مليارات دولار",
     "whole": true,
-    "ar": "800/533",
+    "ar": "1200/900",
     "k": "اقتصاد",
     "d": "20 دجنبر 2026"
    }

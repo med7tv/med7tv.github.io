@@ -68,9 +68,10 @@
   },
   "economy.html": {
    "groups": [
-    78
+    79
    ],
    "order": [
+    "eco-morocco-india-trade-surplus-2026.html",
     "eco-newyear-hotels-north-2026.html",
     "eco-holdings-tax-groups-lekjaa-2026.html",
     "eco-cndp-ai-procurement-data-2026.html",
@@ -3089,6 +3090,14 @@
    "u": "eco-newyear-hotels-north-2026.html",
    "dek": "المجلس الإقليمي للسياحة بتطوان يقول إن المؤسسات الفندقية أعدت حزما عائلية وعروض إقامة طويلة وسهرات فنية وجولات سياحية تشمل مدن الجهة، في وقت يتنافس فيه المهنيون على جودة الخدمة لا على السعر وحده",
    "img": "<img src=\"https://mawja7.com/eco-newyear-hotels-north-2026.jpg\" alt=\"فناء داخلي لفندق بجدران بيضاء ومسبح صغير ووسائد وأرائك للاستجمام تحت الشمس\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-india-trade-surplus-2026.html": {
+   "u": "eco-morocco-india-trade-surplus-2026.html",
+   "dek": "المكتب الإعلامي الحكومي الهندي يقول إن المبادلات بلغت 3.96 مليارات دولار في السنة المالية المنتهية، بصادرات هندية بنحو 1.07 مليار وواردات من المغرب بنحو 2.9 مليار، غالبيتها فوسفاط وأسمدة",
+   "img": "<img src=\"https://mawja7.com/eco-morocco-india-trade-surplus-2026.jpg\" alt=\"مسؤولان في بدلتين يتصافحان بحرارة خلال لقاء بنيودلهي، وبينهما مسؤول هندي بقميص أبيض وسترة رمادية\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
