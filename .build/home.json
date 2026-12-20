@@ -741,6 +741,14 @@
  ],
  "stories": [
   {
+   "cls": "c-economy",
+   "u": "eco-cndp-ai-procurement-data-2026.html",
+   "au": "247",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/eco-cndp-ai-procurement-data-2026.jpg",
+   "title": "مخاطر الذكاء الاصطناعي في المشتريات على المعطيات الشخصية"
+  },
+  {
    "cls": "c-tech",
    "u": "tech-webb-hebe-first-stars-2026.html",
    "au": "246",
@@ -931,14 +939,6 @@
    "img": "https://mawja7.com/boraq-tanger-ville-2026t.jpg",
    "k": "اقتصاد",
    "title": "51 مليون مسافر على قطارات المكتب الوطني للسكك الحديدية في أحد عشر شهرا"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-king-seoul-private-visit-2026.html",
-   "au": "223",
-   "img": "https://mawja7.com/king-official-portrait-2026.jpg",
-   "k": "سياسة",
-   "title": "جلالة الملك يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية"
   }
  ],
  "hero": {
