@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-made-in-europe-cars-morocco-2026.html",
+     "u": "eco-cndp-ai-procurement-data-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-cndp-ai-procurement-data-2026.jpg\" alt=\"أعضاء لجنة نقاش يجلسون على منصة أمام شاشة كبيرة تحمل عنوان الجلسة وأسماء المشاركين في قاعة مؤتمرات\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "تحذير من توظيف الذكاء الاصطناعي في المشتريات دون ضمانات لحماية المعطيات الشخصية",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-made-in-europe-cars-morocco-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-made-in-europe-cars-morocco-2026.jpg\" alt=\"سيارات بيجو 208 في نهاية خط التجميع داخل مصنع بالقنيطرة وعمال بقمصان برتقالية\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "«صنع في أوروبا» يستبعد المغرب من امتيازات السيارات ورابطة المصنعين الأوروبيين تعترض",
      "date": "20 دجنبر 2026",
-     "dek": ""
+     "dek": "البرلمان الأوروبي يتبنى صيغة تشترط تجميع المركبات في أوروبا وخمسة وسبعين في المائة من المكونات، ورابطة المصنعين الأوروبيين تحذر من تعريض الاستثمارات للخطر، ووزير الصناعة يقول إن أثر القيود لن يتجاوز خمسة في المائة من القدرات"
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "وفد دبلوماسي يضم سفراء وقائمين بالأعمال اطلع على مؤهلات الإقليم الطبيعية والثقافية والسينمائية، في لقاء خصص لتنويع الأسواق السياحية وفتح آفاق الشراكات والاستثمار"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-morocco-exports-tanger-med-2026t.jpg\" alt=\"رافعات الحاويات في ميناء طنجة المتوسط فوق صفوف من الحاويات\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو",
      "date": "18 دجنبر 2026",
-     "dek": "أرقام الفيدرالية الإسبانية FEPEX تظهر ارتفاع القيمة 5 في المائة في تسعة أشهر رغم تراجع الكميات 7 في المائة، بمتوسط 2.59 أورو للكيلوغرام مقابل 1.23 عموما."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب وصندوق النقد العربي يوقعان اتفاقية قرض بنحو 567 مليون دولار لدعم الإصلاحات",
-     "date": "18 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-tanger-med-marsa-maroc-stake-2026t.jpg\" alt=\"قارب قطر في ميناء طنجة المتوسط\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "طنجة المتوسط تعزز سيطرتها على مرسى المغرب وترفع حصتها إلى أكثر من 50 في المائة",
      "date": "18 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-cndp-ai-procurement-data-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "تحذير من توظيف الذكاء الاصطناعي في المشتريات دون ضمانات لحماية المعطيات الشخصية"
+  },
+  {
    "u": "tech-webb-hebe-first-stars-2026.html",
    "date": "20 دجنبر 2026",
    "title": "تلسكوب جيمس ويب يقدم أول دليل رصدي على نجوم الجيل الأول داخل مجرة «هيبي»"
@@ -550,11 +555,6 @@
    "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
    "date": "20 دجنبر 2026",
    "title": "ورزازات تستقبل سفراء إحدى وعشرين دولة لاستعراض رؤيتها السياحية"
-  },
-  {
-   "u": "sport-rades-mca-fans-stadium-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة"
   }
  ],
  "ticker": [
@@ -582,6 +582,11 @@
    "u": "eco-bam-jawahri-financial-resilience-2026.html",
    "date": "17 دجنبر 2026",
    "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية"
+  },
+  {
+   "u": "eco-cndp-ai-procurement-data-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "تحذير من توظيف الذكاء الاصطناعي في المشتريات دون ضمانات لحماية المعطيات الشخصية"
   },
   {
    "u": "eco-dates-import-spec-2027-2026.html",
@@ -739,8 +744,8 @@
    "cls": "c-tech",
    "u": "tech-webb-hebe-first-stars-2026.html",
    "au": "246",
-   "k": "علوم وتكنولوجيا",
    "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026.jpg",
+   "k": "علوم وتكنولوجيا",
    "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
   },
   {
@@ -937,16 +942,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026.jpg",
-    "u": "tech-webb-hebe-first-stars-2026.html",
-    "title": "تلسكوب جيمس ويب يقدم أول دليل رصدي على نجوم الجيل الأول داخل مجرة «هيبي»",
+    "img": "https://mawja7.com/eco-cndp-ai-procurement-data-2026.jpg",
+    "u": "eco-cndp-ai-procurement-data-2026.html",
+    "title": "تحذير من توظيف الذكاء الاصطناعي في المشتريات دون ضمانات لحماية المعطيات الشخصية",
     "whole": true,
-    "ar": "1600/775",
-    "k": "علوم وتكنولوجيا",
+    "ar": "1280/853",
+    "k": "اقتصاد",
     "d": "20 دجنبر 2026"
    }
   ]

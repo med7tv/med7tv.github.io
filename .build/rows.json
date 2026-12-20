@@ -68,9 +68,10 @@
   },
   "economy.html": {
    "groups": [
-    75
+    76
    ],
    "order": [
+    "eco-cndp-ai-procurement-data-2026.html",
     "eco-made-in-europe-cars-morocco-2026.html",
     "eco-ouarzazate-ambassadors-tourism-2026.html",
     "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
@@ -3047,6 +3048,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "economy.html|eco-cndp-ai-procurement-data-2026.html": {
+   "u": "eco-cndp-ai-procurement-data-2026.html",
+   "dek": "مسؤول باللجنة الوطنية لمراقبة حماية المعطيات يكشف في ملتقى مهنيي المشتريات بالدار البيضاء عن مخاطر جمع المعطيات بشكل مفرط وإعادة استعمالها ونقلها إلى الخارج دون ضمانات قانونية",
+   "img": "<img src=\"https://mawja7.com/eco-cndp-ai-procurement-data-2026.jpg\" alt=\"أعضاء لجنة نقاش يجلسون على منصة أمام شاشة كبيرة تحمل عنوان الجلسة وأسماء المشاركين في قاعة مؤتمرات\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
