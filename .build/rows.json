@@ -68,9 +68,10 @@
   },
   "economy.html": {
    "groups": [
-    74
+    75
    ],
    "order": [
+    "eco-made-in-europe-cars-morocco-2026.html",
     "eco-ouarzazate-ambassadors-tourism-2026.html",
     "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
     "eco-amf-loan-agreement-563-million-2026.html",
@@ -3026,6 +3027,14 @@
    "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
    "dek": "وفد دبلوماسي يضم سفراء وقائمين بالأعمال اطلع على مؤهلات الإقليم الطبيعية والثقافية والسينمائية، في لقاء خصص لتنويع الأسواق السياحية وفتح آفاق الشراكات والاستثمار",
    "img": "<img src=\"https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026.jpg\" alt=\"وفد دبلوماسي يضم سفراء وقائمين بالأعمال يجلس في خيمة تقليدية خلال لقاء بورزازات\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-made-in-europe-cars-morocco-2026.html": {
+   "u": "eco-made-in-europe-cars-morocco-2026.html",
+   "dek": "البرلمان الأوروبي يتبنى صيغة تشترط تجميع المركبات في أوروبا وخمسة وسبعين في المائة من المكونات، ورابطة المصنعين الأوروبيين تحذر من تعريض الاستثمارات للخطر، ووزير الصناعة يقول إن أثر القيود لن يتجاوز خمسة في المائة من القدرات",
+   "img": "<img src=\"https://mawja7.com/eco-made-in-europe-cars-morocco-2026.jpg\" alt=\"سيارات بيجو 208 في نهاية خط التجميع داخل مصنع بالقنيطرة وعمال بقمصان برتقالية\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"

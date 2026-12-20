@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
+     "u": "eco-made-in-europe-cars-morocco-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-made-in-europe-cars-morocco-2026.jpg\" alt=\"سيارات بيجو 208 في نهاية خط التجميع داخل مصنع بالقنيطرة وعمال بقمصان برتقالية\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "«صنع في أوروبا» يستبعد المغرب من امتيازات السيارات ورابطة المصنعين الأوروبيين تعترض",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026.jpg\" alt=\"وفد دبلوماسي يضم سفراء وقائمين بالأعمال يجلس في خيمة تقليدية خلال لقاء بورزازات\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "ورزازات تستقبل سفراء إحدى وعشرين دولة لاستعراض رؤيتها السياحية",
      "date": "20 دجنبر 2026",
-     "dek": ""
+     "dek": "وفد دبلوماسي يضم سفراء وقائمين بالأعمال اطلع على مؤهلات الإقليم الطبيعية والثقافية والسينمائية، في لقاء خصص لتنويع الأسواق السياحية وفتح آفاق الشراكات والاستثمار"
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "أرقام الفيدرالية الإسبانية FEPEX تظهر ارتفاع القيمة 5 في المائة في تسعة أشهر رغم تراجع الكميات 7 في المائة، بمتوسط 2.59 أورو للكيلوغرام مقابل 1.23 عموما."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-amf-loan-agreement-563-million-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-amf-loan-2026t.jpg\" alt=\"وزير الاقتصاد والمالية فوزي لقجع والمدير العام لصندوق النقد العربي فهد بن محمد التركي يحملان اتفاقية القرض الموقعة بالرباط\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب وصندوق النقد العربي يوقعان اتفاقية قرض بنحو 567 مليون دولار لدعم الإصلاحات",
      "date": "18 دجنبر 2026",
-     "dek": "الاتفاقية وُقعت الجمعة 18 دجنبر بمقر وزارة الاقتصاد والمالية بالرباط بمبلغ يناهز 567 مليون دولار حسب بلاغ الوزارة، وتوجه لدعم إصلاحات المالية العامة والقطاع المالي ومناخ الاستثمار؛ وبيان الصندوق كما نقلته «وام» قدّر المبلغ في 563 مليون دولار."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "طنجة المتوسط تعزز سيطرتها على مرسى المغرب وترفع حصتها إلى أكثر من 50 في المائة",
-     "date": "18 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-tourism-21-8-million-visitors-2027.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-tourism-jemaa-el-fna-2026t.jpg\" alt=\"ساحة جامع الفنا بمراكش\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "المكتب الوطني للسياحة يستهدف 21.8 مليون سائح في 2027",
      "date": "18 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-made-in-europe-cars-morocco-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "«صنع في أوروبا» يستبعد المغرب من امتيازات السيارات ورابطة المصنعين الأوروبيين تعترض"
+  },
+  {
    "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
    "date": "20 دجنبر 2026",
    "title": "ورزازات تستقبل سفراء إحدى وعشرين دولة لاستعراض رؤيتها السياحية"
@@ -550,11 +555,6 @@
    "u": "sport-irt-tangier-general-assembly-2026.html",
    "date": "20 دجنبر 2026",
    "title": "اتحاد طنجة: جمع عام ساخن يفتح ملف أموال الدعم والشركة الرياضية ويثير أزمة ثقة في الرئيس"
-  },
-  {
-   "u": "tech-morocco-india-digital-payments-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية"
   }
  ],
  "ticker": [
@@ -592,6 +592,11 @@
    "u": "eco-diesel-price-cut-52-centimes-2026.html",
    "date": "17 دجنبر 2026",
    "title": "الغازوال ينخفض بـ52 سنتيما للتر والأسعار المتداولة تتراجع للشهر الثاني"
+  },
+  {
+   "u": "eco-made-in-europe-cars-morocco-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "«صنع في أوروبا» يستبعد المغرب من امتيازات السيارات ورابطة المصنعين الأوروبيين تعترض"
   },
   {
    "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
@@ -727,10 +732,18 @@
  "stories": [
   {
    "cls": "c-economy",
+   "u": "eco-made-in-europe-cars-morocco-2026.html",
+   "au": "245",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/eco-made-in-europe-cars-morocco-2026.jpg",
+   "title": "«صنع في أوروبا» يُبقي المغرب خارج امتيازات السيارات"
+  },
+  {
+   "cls": "c-economy",
    "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
    "au": "244",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026.jpg",
+   "k": "اقتصاد",
    "title": "سفراء 21 دولة في ورزازات لعرض الرؤية السياحية للإقليم"
   },
   {
@@ -916,14 +929,6 @@
    "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg",
    "k": "صحة",
    "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي"
-  },
-  {
-   "cls": "c-culture",
-   "u": "culture-tanger-festival-22-figures.html",
-   "au": "220",
-   "img": "https://mawja7.com/tangier-festival-2026-figurest.jpg",
-   "k": "ثقافة وفن",
-   "title": "حصيلة الدورة الثانية والعشرين بالأرقام"
   }
  ],
  "hero": {
@@ -931,9 +936,9 @@
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026.jpg",
-    "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
-    "title": "ورزازات تستقبل سفراء إحدى وعشرين دولة لاستعراض رؤيتها السياحية",
+    "img": "https://mawja7.com/eco-made-in-europe-cars-morocco-2026.jpg",
+    "u": "eco-made-in-europe-cars-morocco-2026.html",
+    "title": "«صنع في أوروبا» يستبعد المغرب من امتيازات السيارات ورابطة المصنعين الأوروبيين تعترض",
     "whole": true,
     "ar": "1600/1066",
     "k": "اقتصاد",
