@@ -456,27 +456,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-government-committee-health-sector-2026.html",
+     "u": "health-uhc-tokyo-forum-2026.html",
      "wrap": false,
      "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/health-uhc-tokyo-forum-2026.jpg\" alt=\"قادة ومشاركون في منتدى طوكيو للتغطية الصحية الشاملة\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-government-committee-health-sector-2026.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/health-gov-committee-2026t.jpg\" alt=\"رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة بالرباط\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "صحة",
      "k": "صحة",
      "title": "رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة وتعلن تشكيل لجنة تقنية وطنية",
      "date": "17 دجنبر 2026",
-     "dek": ""
+     "dek": "الاجتماع انعقد الأربعاء بالرباط بعد بلاغ الديوان الملكي، وخلص إلى لجنة تقنية وطنية تبدأ أشغالها الخميس تليها لجان محلية."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-health-groups-meeting-mobilisation.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg\" alt=\"واجهة المركز الاستشفائي مولاي يوسف بالرباط عند المغرب، مبنى أبيض بواجهة زخرفية وعلم المغرب فوق السطح\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "اجتماع لتعبئة المنظومة الصحية بعد التنبيه الملكي، بمشاركة مديري المجموعات الصحية الترابية الجدد",
      "date": "16 دجنبر 2026",
-     "dek": "وزير الصحة يونس بجيجو ترأس الاجتماع السادس لمؤتمر المجموعات الصحية الترابية ووكالات الصحة، وحضره المديرون الستة المعينون حديثا إلى جانب المديرين الجهويين والمفتش العام."
+     "dek": ""
     },
     {
      "type": "card",
@@ -488,18 +500,6 @@
      "k": "صحة",
      "title": "سؤال كتابي إلى وزير الصحة عن الانتشار المتسارع لداء الليشمانيا بإقليم الرشيدية",
      "date": "16 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-king-warns-health-sector.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/king-health-council-2026t.jpg\" alt=\"الملك محمد السادس جالسا إلى مكتب، وخلفه ولي العهد\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "الملك ينبه وزير الصحة إلى «الوضعية المزرية» لقطاع الصحة ويؤكد أن الأمر «لا يمكن أن يستمر»",
-     "date": "15 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "health-uhc-tokyo-forum-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي"
+  },
+  {
    "u": "tan-tangier-rain-alert-2026.html",
    "date": "20 دجنبر 2026",
    "title": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل"
@@ -550,11 +555,6 @@
    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو"
-  },
-  {
-   "u": "health-government-committee-health-sector-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة وتعلن تشكيل لجنة تقنية وطنية"
   }
  ],
  "ticker": [
@@ -627,6 +627,11 @@
    "u": "health-government-committee-health-sector-2026.html",
    "date": "17 دجنبر 2026",
    "title": "رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة وتعلن تشكيل لجنة تقنية وطنية"
+  },
+  {
+   "u": "health-uhc-tokyo-forum-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي"
   },
   {
    "u": "pol-organic-law-078-26-districts-six-cities-2026.html",

@@ -330,9 +330,10 @@
   },
   "health.html": {
    "groups": [
-    33
+    34
    ],
    "order": [
+    "health-uhc-tokyo-forum-2026.html",
     "health-government-committee-health-sector-2026.html",
     "health-minister-circular-47-measures-2026.html",
     "health-health-groups-meeting-mobilisation.html",
@@ -2948,6 +2949,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "health.html|health-uhc-tokyo-forum-2026.html": {
+   "u": "health-uhc-tokyo-forum-2026.html",
+   "dek": "منتدى طوكيو رفيع المستوى للتغطية الصحية الشاملة، الذي استضافته اليابان والبنك الدولي ومنظمة الصحة العالمية يوم 12 دجنبر، أعلن أولويات وتعهدات جديدة للدفعة الثانية من الدول.",
+   "img": "<img src=\"https://mawja7.com/health-uhc-tokyo-forum-2026.jpg\" alt=\"قادة ومشاركون في منتدى طوكيو للتغطية الصحية الشاملة\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
