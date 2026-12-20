@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
+     "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026.jpg\" alt=\"وفد دبلوماسي يضم سفراء وقائمين بالأعمال يجلس في خيمة تقليدية خلال لقاء بورزازات\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "ورزازات تستقبل سفراء إحدى وعشرين دولة لاستعراض رؤيتها السياحية",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-morocco-exports-tanger-med-2026t.jpg\" alt=\"رافعات الحاويات في ميناء طنجة المتوسط فوق صفوف من الحاويات\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو",
      "date": "18 دجنبر 2026",
-     "dek": ""
+     "dek": "أرقام الفيدرالية الإسبانية FEPEX تظهر ارتفاع القيمة 5 في المائة في تسعة أشهر رغم تراجع الكميات 7 في المائة، بمتوسط 2.59 أورو للكيلوغرام مقابل 1.23 عموما."
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "الاتفاقية وُقعت الجمعة 18 دجنبر بمقر وزارة الاقتصاد والمالية بالرباط بمبلغ يناهز 567 مليون دولار حسب بلاغ الوزارة، وتوجه لدعم إصلاحات المالية العامة والقطاع المالي ومناخ الاستثمار؛ وبيان الصندوق كما نقلته «وام» قدّر المبلغ في 563 مليون دولار."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-tanger-med-marsa-maroc-stake-2026t.jpg\" alt=\"قارب قطر في ميناء طنجة المتوسط\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "طنجة المتوسط تعزز سيطرتها على مرسى المغرب وترفع حصتها إلى أكثر من 50 في المائة",
      "date": "18 دجنبر 2026",
-     "dek": "الوكالة الخاصة طنجة المتوسط اقتنت 11 مليونا و9 آلاف و341 سهما من أسهم الدولة في مرسى المغرب، أي أزيد من 15 في المائة من الرأسمال وحقوق التصويت."
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المكتب الوطني للسياحة يستهدف 21.8 مليون سائح في 2027",
-     "date": "18 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-scrap-iron-steel-export-list-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-scrap-exports-morocco-2026t.jpg\" alt=\"خردة حديد مضغوطة في ساحة ميناء\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب",
      "date": "18 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "ورزازات تستقبل سفراء إحدى وعشرين دولة لاستعراض رؤيتها السياحية"
+  },
+  {
    "u": "sport-rades-mca-fans-stadium-2026.html",
    "date": "20 دجنبر 2026",
    "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة"
@@ -550,11 +555,6 @@
    "u": "tech-morocco-india-digital-payments-2026.html",
    "date": "20 دجنبر 2026",
    "title": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية"
-  },
-  {
-   "u": "health-cannabis-medical-casablanca-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "القنب الهندي الطبي: أربعة تراخيص لتسويق أدوية و177 منتجا مسجلا بعد أربع سنوات من التقنين"
   }
  ],
  "ticker": [
@@ -602,6 +602,11 @@
    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو"
+  },
+  {
+   "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "ورزازات تستقبل سفراء إحدى وعشرين دولة لاستعراض رؤيتها السياحية"
   },
   {
    "u": "eco-scrap-iron-steel-export-list-2026.html",
@@ -721,12 +726,12 @@
  ],
  "stories": [
   {
-   "cls": "c-sports",
-   "u": "sport-rades-mca-fans-stadium-2026.html",
-   "au": "243",
-   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026.jpg",
-   "k": "رياضة",
-   "title": "اقتحام مدرجات رادس وتأخير المباراة"
+   "cls": "c-economy",
+   "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
+   "au": "244",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026.jpg",
+   "title": "سفراء 21 دولة في ورزازات لعرض الرؤية السياحية للإقليم"
   },
   {
    "cls": "c-sports",
@@ -735,6 +740,14 @@
    "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026.jpg",
    "k": "رياضة",
    "title": "أزمة ثقة في اتحاد طنجة"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-rades-mca-fans-stadium-2026.html",
+   "au": "243",
+   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026.jpg",
+   "k": "رياضة",
+   "title": "اقتحام مدرجات رادس وتأخير المباراة"
   },
   {
    "cls": "c-tech",
@@ -911,27 +924,19 @@
    "img": "https://mawja7.com/tangier-festival-2026-figurest.jpg",
    "k": "ثقافة وفن",
    "title": "حصيلة الدورة الثانية والعشرين بالأرقام"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-dgssi-ai-secure-use-guide.html",
-   "au": "219",
-   "img": "https://mawja7.com/data-centre-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دليل وطني للاستخدام الآمن للذكاء الاصطناعي"
   }
  ],
  "hero": {
-  "cls": "hero c-sports",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026.jpg",
-    "u": "sport-rades-mca-fans-stadium-2026.html",
-    "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة",
+    "img": "https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026.jpg",
+    "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
+    "title": "ورزازات تستقبل سفراء إحدى وعشرين دولة لاستعراض رؤيتها السياحية",
     "whole": true,
-    "ar": "1600/840",
-    "k": "رياضة",
+    "ar": "1600/1066",
+    "k": "اقتصاد",
     "d": "20 دجنبر 2026"
    }
   ]
