@@ -229,9 +229,10 @@
   },
   "world.html": {
    "groups": [
-    38
+    39
    ],
    "order": [
+    "world-renfe-gls-data-breach-2026.html",
     "world-hormuz-tankers-mines-2026.html",
     "world-bitcoin-2026-halves-crypto-losses.html",
     "world-gansu-earthquake-39-dead.html",
@@ -3056,6 +3057,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "world.html|world-renfe-gls-data-breach-2026.html": {
+   "u": "world-renfe-gls-data-breach-2026.html",
+   "dek": "شركة السكك الحديدية الحكومية تقول إن متسللين وصلوا إلى عناوين البريد وأرقام الهواتف وكلمات مرور برنامج الولاء، وشركة تابعة لمجموعة «جي إل إس» تعلن تسريب أسماء وعناوين مرسلي الطرود ومتسلميها",
+   "img": "<img src=\"https://mawja7.com/world-renfe-gls-data-breach-2026.jpg\" alt=\"قطار أبيض وأحمر تابع لشركة رينفي يسير على سكة حديد بين إشارات وأعمدة كهرباء\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
   }
  }
 }

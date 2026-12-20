@@ -324,6 +324,18 @@
    "items": [
     {
      "type": "big",
+     "u": "world-renfe-gls-data-breach-2026.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://mawja7.com/world-renfe-gls-data-breach-2026.jpg\" alt=\"قطار أبيض وأحمر تابع لشركة رينفي يسير على سكة حديد بين إشارات وأعمدة كهرباء\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "هجوم سيبراني يسرب بيانات عملاء «رينفي» وشركة طرود في إسبانيا",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-hormuz-tankers-mines-2026.html",
      "wrap": false,
      "cls": "c-world ",
@@ -367,18 +379,6 @@
      "label": "حول العالم",
      "k": "حول العالم",
      "title": "الخطوط الجوية الصومالية تستأنف نشاطها بعد توقف دام 35 عاما",
-     "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-gibraltar-picardo-leaves-office.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/images/87b007d68at.jpg\" alt=\"فابيان بيكاردو خلال برنامج تلفزيوني في استوديو بهيئة الإذاعة العامة في جبل طارق\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "رئيس حكومة جبل طارق يعلن مغادرته منصبه في 17 دجنبر بعد 15 عاما",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "world-renfe-gls-data-breach-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "هجوم سيبراني يسرب بيانات عملاء «رينفي» وشركة طرود في إسبانيا"
+  },
+  {
    "u": "eco-cndp-ai-procurement-data-2026.html",
    "date": "20 دجنبر 2026",
    "title": "تحذير من توظيف الذكاء الاصطناعي في المشتريات دون ضمانات لحماية المعطيات الشخصية"
@@ -550,11 +555,6 @@
    "u": "eco-made-in-europe-cars-morocco-2026.html",
    "date": "20 دجنبر 2026",
    "title": "«صنع في أوروبا» يستبعد المغرب من امتيازات السيارات ورابطة المصنعين الأوروبيين تعترض"
-  },
-  {
-   "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "ورزازات تستقبل سفراء إحدى وعشرين دولة لاستعراض رؤيتها السياحية"
   }
  ],
  "ticker": [
@@ -737,6 +737,11 @@
    "u": "world-hormuz-tankers-mines-2026.html",
    "date": "19 دجنبر 2026",
    "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز"
+  },
+  {
+   "u": "world-renfe-gls-data-breach-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "هجوم سيبراني يسرب بيانات عملاء «رينفي» وشركة طرود في إسبانيا"
   }
  ],
  "stories": [
@@ -744,8 +749,8 @@
    "cls": "c-economy",
    "u": "eco-cndp-ai-procurement-data-2026.html",
    "au": "247",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/eco-cndp-ai-procurement-data-2026.jpg",
+   "k": "اقتصاد",
    "title": "مخاطر الذكاء الاصطناعي في المشتريات على المعطيات الشخصية"
   },
   {
@@ -942,16 +947,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-world",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/eco-cndp-ai-procurement-data-2026.jpg",
-    "u": "eco-cndp-ai-procurement-data-2026.html",
-    "title": "تحذير من توظيف الذكاء الاصطناعي في المشتريات دون ضمانات لحماية المعطيات الشخصية",
+    "img": "https://mawja7.com/world-renfe-gls-data-breach-2026.jpg",
+    "u": "world-renfe-gls-data-breach-2026.html",
+    "title": "هجوم سيبراني يسرب بيانات عملاء «رينفي» وشركة طرود في إسبانيا",
     "whole": true,
-    "ar": "1280/853",
-    "k": "اقتصاد",
+    "ar": "1600/1200",
+    "k": "حول العالم",
     "d": "20 دجنبر 2026"
    }
   ]
