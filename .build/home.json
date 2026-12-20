@@ -751,6 +751,14 @@
  ],
  "stories": [
   {
+   "cls": "c-economy",
+   "u": "eco-holdings-tax-groups-lekjaa-2026.html",
+   "au": "249",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/eco-holdings-tax-groups-lekjaa-2026.jpg",
+   "title": "إرجاء الضريبة على رساميل المجموعات إلى حين توزيع الأرباح"
+  },
+  {
    "cls": "c-world",
    "u": "world-renfe-gls-data-breach-2026.html",
    "au": "248",
@@ -941,14 +949,6 @@
    "img": "https://mawja7.com/fifa-council-doha-2030-2026t.jpg",
    "k": "رياضة",
    "title": "الفيفا يقر توزيع مقاعد مونديال 2030 وتأهل المغرب التلقائي"
-  },
-  {
-   "cls": "c-society",
-   "u": "society-ouahbi-family-code-children-internet-2026.html",
-   "au": "224",
-   "img": "https://mawja7.com/ouahbi-tv-still-2026t.jpg",
-   "k": "مجتمع",
-   "title": "وهبي: مدونة الأسرة جاهزة ومشروع قانون لتنظيم إنترنت الأطفال"
   }
  ],
  "hero": {
