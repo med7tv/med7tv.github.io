@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-holdings-tax-groups-lekjaa-2026.html",
+     "u": "eco-newyear-hotels-north-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-newyear-hotels-north-2026.jpg\" alt=\"فناء داخلي لفندق بجدران بيضاء ومسبح صغير ووسائد وأرائك للاستجمام تحت الشمس\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "فنادق جهة طنجة تطوان الحسيمة تطرح عروضا تنافسية لاستقبال رأس السنة",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-holdings-tax-groups-lekjaa-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-holdings-tax-groups-lekjaa-2026.jpg\" alt=\"وزير الاقتصاد والمالية فوزي لقجع يتحدث إلى جانب مسؤولين خلال اجتماع بمقر الاتحاد العام لمقاولات المغرب، وخلفه شاشة تحمل عنوان اللقاء وتاريخه\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الحكومة تتجه إلى تحرير الرساميل داخل المجموعات وإرجاء الضريبة إلى حين توزيع الأرباح",
      "date": "20 دجنبر 2026",
-     "dek": ""
+     "dek": "عرض وزير الاقتصاد والمالية أمام الاتحاد العام لمقاولات المغرب مراجعة النظام الضريبي للشركات القابضة والمجموعات الاقتصادية ضمن التحضير لقانون المالية لسنة 2028"
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "مسؤول باللجنة الوطنية لمراقبة حماية المعطيات يكشف في ملتقى مهنيي المشتريات بالدار البيضاء عن مخاطر جمع المعطيات بشكل مفرط وإعادة استعمالها ونقلها إلى الخارج دون ضمانات قانونية"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-made-in-europe-cars-morocco-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-made-in-europe-cars-morocco-2026.jpg\" alt=\"سيارات بيجو 208 في نهاية خط التجميع داخل مصنع بالقنيطرة وعمال بقمصان برتقالية\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "«صنع في أوروبا» يستبعد المغرب من امتيازات السيارات ورابطة المصنعين الأوروبيين تعترض",
      "date": "20 دجنبر 2026",
-     "dek": "البرلمان الأوروبي يتبنى صيغة تشترط تجميع المركبات في أوروبا وخمسة وسبعين في المائة من المكونات، ورابطة المصنعين الأوروبيين تحذر من تعريض الاستثمارات للخطر، ووزير الصناعة يقول إن أثر القيود لن يتجاوز خمسة في المائة من القدرات"
+     "dek": ""
     },
     {
      "type": "card",
@@ -182,18 +194,6 @@
      "k": "اقتصاد",
      "title": "ورزازات تستقبل سفراء إحدى وعشرين دولة لاستعراض رؤيتها السياحية",
      "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-morocco-exports-tanger-med-2026t.jpg\" alt=\"رافعات الحاويات في ميناء طنجة المتوسط فوق صفوف من الحاويات\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو",
-     "date": "18 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-newyear-hotels-north-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "فنادق جهة طنجة تطوان الحسيمة تطرح عروضا تنافسية لاستقبال رأس السنة"
+  },
+  {
    "u": "soc-rainfall-readings-24h-2026.html",
    "date": "20 دجنبر 2026",
    "title": "طنجة الميناء والحاجب يتصدران مقاييس الأمطار خلال الأربع والعشرين ساعة الماضية"
@@ -550,11 +555,6 @@
    "u": "world-renfe-gls-data-breach-2026.html",
    "date": "20 دجنبر 2026",
    "title": "هجوم سيبراني يسرب بيانات عملاء «رينفي» وشركة طرود في إسبانيا"
-  },
-  {
-   "u": "eco-cndp-ai-procurement-data-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "تحذير من توظيف الذكاء الاصطناعي في المشتريات دون ضمانات لحماية المعطيات الشخصية"
   }
  ],
  "ticker": [
@@ -617,6 +617,11 @@
    "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
    "date": "18 دجنبر 2026",
    "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو"
+  },
+  {
+   "u": "eco-newyear-hotels-north-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "فنادق جهة طنجة تطوان الحسيمة تطرح عروضا تنافسية لاستقبال رأس السنة"
   },
   {
    "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
@@ -756,19 +761,27 @@
  ],
  "stories": [
   {
+   "cls": "c-economy",
+   "u": "eco-newyear-hotels-north-2026.html",
+   "au": "251",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/eco-newyear-hotels-north-2026.jpg",
+   "title": "عروض رأس السنة بفنادق شمال المغرب"
+  },
+  {
    "cls": "c-society",
    "u": "soc-rainfall-readings-24h-2026.html",
    "au": "250",
-   "k": "مجتمع",
    "img": "https://mawja7.com/soc-rainfall-readings-24h-2026.jpg",
+   "k": "مجتمع",
    "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
   },
   {
    "cls": "c-economy",
    "u": "eco-holdings-tax-groups-lekjaa-2026.html",
    "au": "249",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/eco-holdings-tax-groups-lekjaa-2026.jpg",
+   "k": "اقتصاد",
    "title": "إرجاء الضريبة على رساميل المجموعات إلى حين توزيع الأرباح"
   },
   {
@@ -946,27 +959,19 @@
    "img": "https://mawja7.com/kw-signing-rabat-2026t.jpg",
    "k": "اقتصاد",
    "title": "تسع اتفاقيات مغربية-كويتية موقعة بالرباط"
-  },
-  {
-   "cls": "c-society",
-   "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
-   "au": "227",
-   "img": "https://mawja7.com/school-taounate-2026t.jpg",
-   "k": "مجتمع",
-   "title": "تاونات: إنذار لعون تربوي بعد نشر صور تلاميذ"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/soc-rainfall-readings-24h-2026.jpg",
-    "u": "soc-rainfall-readings-24h-2026.html",
-    "title": "طنجة الميناء والحاجب يتصدران مقاييس الأمطار خلال الأربع والعشرين ساعة الماضية",
+    "img": "https://mawja7.com/eco-newyear-hotels-north-2026.jpg",
+    "u": "eco-newyear-hotels-north-2026.html",
+    "title": "فنادق جهة طنجة تطوان الحسيمة تطرح عروضا تنافسية لاستقبال رأس السنة",
     "whole": true,
-    "ar": "1600/900",
-    "k": "مجتمع",
+    "ar": "800/533",
+    "k": "اقتصاد",
     "d": "20 دجنبر 2026"
    }
   ]

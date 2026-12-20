@@ -68,9 +68,10 @@
   },
   "economy.html": {
    "groups": [
-    77
+    78
    ],
    "order": [
+    "eco-newyear-hotels-north-2026.html",
     "eco-holdings-tax-groups-lekjaa-2026.html",
     "eco-cndp-ai-procurement-data-2026.html",
     "eco-made-in-europe-cars-morocco-2026.html",
@@ -3083,6 +3084,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "economy.html|eco-newyear-hotels-north-2026.html": {
+   "u": "eco-newyear-hotels-north-2026.html",
+   "dek": "المجلس الإقليمي للسياحة بتطوان يقول إن المؤسسات الفندقية أعدت حزما عائلية وعروض إقامة طويلة وسهرات فنية وجولات سياحية تشمل مدن الجهة، في وقت يتنافس فيه المهنيون على جودة الخدمة لا على السعر وحده",
+   "img": "<img src=\"https://mawja7.com/eco-newyear-hotels-north-2026.jpg\" alt=\"فناء داخلي لفندق بجدران بيضاء ومسبح صغير ووسائد وأرائك للاستجمام تحت الشمس\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
