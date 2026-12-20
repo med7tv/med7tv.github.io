@@ -756,5 +756,17 @@
   "photographer": "Le360",
   "licence": "Le360، صورة منبر واحد",
   "source": "https://es.le360.ma/"
+ },
+ "sport-irt-tangier-general-assembly-2026.jpg": {
+  "file": "sport-irt-tangier-general-assembly-2026.jpg",
+  "photographer": "صورة الاجتماع العام",
+  "licence": "SATV، صورة منبر واحد",
+  "source": "https://en.satv.ma/"
+ },
+ "sport-rades-mca-fans-stadium-2026.jpg": {
+  "file": "sport-rades-mca-fans-stadium-2026.jpg",
+  "photographer": "Le360",
+  "licence": "Le360، صورة منبر واحد",
+  "source": "https://ar.sport.le360.ma/"
  }
 }

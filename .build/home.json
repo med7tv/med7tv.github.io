@@ -204,50 +204,50 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-moroccan-clubs-caf-wins-2026.html",
+     "u": "sport-rades-mca-fans-stadium-2026.html",
      "wrap": false,
      "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/sport-moroccan-clubs-caf-wins-2026.jpg\" alt=\"تركيب لصور لاعبين من نهضة بركان والمغرب الفاسي والجيش الملكي\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "img": "<img src=\"https://mawja7.com/sport-rades-mca-fans-stadium-2026.jpg\" alt=\"مدرجات ملعب رادس ممتلئة بالآلاف من أنصار الفريق الجزائري\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "رياضة",
      "k": "رياضة",
-     "title": "ثلاثة انتصارات مغربية في أمسية قارية: الفاسي 4-0 وبركان 1-0 والجيش بهدف في الوقت بدل الضائع",
+     "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة",
      "date": "20 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "sport-raja-wydad-derby-2026.html",
+     "u": "sport-irt-tangier-general-assembly-2026.html",
      "wrap": true,
      "cls": "c-sports th",
+     "img": "<img src=\"https://mawja7.com/sport-irt-tangier-general-assembly-2026.jpg\" alt=\"أعضاء مكتب اتحاد طنجة حول طاولة الجمع العام أمام شاشة تحمل عنوان الاجتماع\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "اتحاد طنجة: جمع عام ساخن يفتح ملف أموال الدعم والشركة الرياضية ويثير أزمة ثقة في الرئيس",
+     "date": "20 دجنبر 2026",
+     "dek": "الجمع العام العادي للاتحاد انعقد السبت في فندق خارج المدينة، ووجه المنخرطون وأعضاء المكتب انتقادات مباشرة للرئيس نصر الله كرطيط بسبب انفراده بالقرار وعدم إطلاعهم على تفاصيل مالية النادي وأموال الدعم العمومي."
+    },
+    {
+     "type": "row",
+     "u": "sport-moroccan-clubs-caf-wins-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
+     "img": "<img src=\"https://mawja7.com/sport-moroccan-clubs-caf-wins-2026.jpg\" alt=\"تركيب لصور لاعبين من نهضة بركان والمغرب الفاسي والجيش الملكي\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "ثلاثة انتصارات مغربية في أمسية قارية: الفاسي 4-0 وبركان 1-0 والجيش بهدف في الوقت بدل الضائع",
+     "date": "20 دجنبر 2026",
+     "dek": "المغرب الفاسي اكتسح حوريا كوناكري برباعية في دوري الأبطال، ونهضة بركان فاز على سيمبا بهدف من ركلة جزاء، والجيش الملكي على عزام بهدف خالد آيت ورخان في الوقت بدل الضائع."
+    },
+    {
+     "type": "card",
+     "u": "sport-raja-wydad-derby-2026.html",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/stade-mohamed-v-2026t.jpg\" alt=\"صورة واسعة لمركب محمد الخامس بالدار البيضاء ممتلئا بالجماهير\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "ديربي الرجاء والوداد: الموعد قائم وترتيبات الجماهير لم تحسم بعد",
      "date": "17 دجنبر 2026",
-     "dek": "المباراة مقررة الخميس 24 دجنبر بمركب محمد الخامس برسم الجولة 11، ومصدر من العصبة الوطنية يقول إنه لا توجه لتعديل التاريخ، فيما يواصل الرجاء ترتيب بيع التذاكر."
-    },
-    {
-     "type": "row",
-     "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
-     "img": "<img src=\"https://mawja7.com/fifa-council-doha-2030-2026t.jpg\" alt=\"جاني إنفانتينو يتحدث خلال الاجتماع الثامن والثلاثين لمجلس الفيفا في الدوحة إلى جانب الشيخ سلمان بن إبراهيم آل خليفة ومسؤول آخر\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "الفيفا يقر مقاعد مونديال 2030: تأهل تلقائي للمغرب وتسعة مقاعد مباشرة لإفريقيا",
-     "date": "16 دجنبر 2026",
-     "dek": "مجلس الاتحاد الدولي لكرة القدم صادق في الدوحة على توزيع مقاعد نسخة 2030، بتأهل تلقائي للبلدان الستة المستضيفة و46 مقعدا مباشرا وثمانية مقاعد في الملحق."
-    },
-    {
-     "type": "card",
-     "u": "sport-regragui-rennes-december.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/images/ff0bfeadf3t.jpg\" alt=\"صورة قريبة للمدرب وليد الركراكي بقميص أسود، وخلفه جمهور باللونين الأحمر والأخضر\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "وليد الركراكي مدربا جديدا لنادي رين الفرنسي",
-     "date": "14 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,16 @@
  ],
  "tline": [
   {
+   "u": "sport-rades-mca-fans-stadium-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة"
+  },
+  {
+   "u": "sport-irt-tangier-general-assembly-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "اتحاد طنجة: جمع عام ساخن يفتح ملف أموال الدعم والشركة الرياضية ويثير أزمة ثقة في الرئيس"
+  },
+  {
    "u": "tech-morocco-india-digital-payments-2026.html",
    "date": "20 دجنبر 2026",
    "title": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية"
@@ -545,16 +555,6 @@
    "u": "health-cannabis-medical-casablanca-2026.html",
    "date": "20 دجنبر 2026",
    "title": "القنب الهندي الطبي: أربعة تراخيص لتسويق أدوية و177 منتجا مسجلا بعد أربع سنوات من التقنين"
-  },
-  {
-   "u": "tan-tangier-rain-alert-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل"
-  },
-  {
-   "u": "sport-moroccan-clubs-caf-wins-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "ثلاثة انتصارات مغربية في أمسية قارية: الفاسي 4-0 وبركان 1-0 والجيش بهدف في الوقت بدل الضائع"
   }
  ],
  "ticker": [
@@ -674,9 +674,19 @@
    "title": "وكالة الدعم الاجتماعي تستهدف مواكبة 500 ألف مستفيد نحو العمل المهيكل بحلول 2031"
   },
   {
+   "u": "sport-irt-tangier-general-assembly-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "اتحاد طنجة: جمع عام ساخن يفتح ملف أموال الدعم والشركة الرياضية ويثير أزمة ثقة في الرئيس"
+  },
+  {
    "u": "sport-moroccan-clubs-caf-wins-2026.html",
    "date": "20 دجنبر 2026",
    "title": "ثلاثة انتصارات مغربية في أمسية قارية: الفاسي 4-0 وبركان 1-0 والجيش بهدف في الوقت بدل الضائع"
+  },
+  {
+   "u": "sport-rades-mca-fans-stadium-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة"
   },
   {
    "u": "tan-tangier-rain-alert-2026.html",
@@ -710,6 +720,22 @@
   }
  ],
  "stories": [
+  {
+   "cls": "c-sports",
+   "u": "sport-rades-mca-fans-stadium-2026.html",
+   "au": "243",
+   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026.jpg",
+   "k": "رياضة",
+   "title": "اقتحام مدرجات رادس وتأخير المباراة"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-irt-tangier-general-assembly-2026.html",
+   "au": "242",
+   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026.jpg",
+   "k": "رياضة",
+   "title": "أزمة ثقة في اتحاد طنجة"
+  },
   {
    "cls": "c-tech",
    "u": "tech-morocco-india-digital-payments-2026.html",
@@ -893,35 +919,19 @@
    "img": "https://mawja7.com/data-centre-2026t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "دليل وطني للاستخدام الآمن للذكاء الاصطناعي"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-pensions-bills-finance-committee-approval.html",
-   "au": "218",
-   "img": "https://mawja7.com/parliament-rabat-2026t.jpg",
-   "k": "سياسة",
-   "title": "لجنة المالية تصادق على مشاريع رفع المعاشات"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-leishmaniasis-errachidia-written-question.html",
-   "au": "217",
-   "img": "https://mawja7.com/errachidia-oasis-2026t.jpg",
-   "k": "صحة",
-   "title": "سؤال كتابي عن تفشي الليشمانيا بالرشيدية"
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-sports",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/tech-morocco-india-digital-payments-2026.jpg",
-    "u": "tech-morocco-india-digital-payments-2026.html",
-    "title": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية",
+    "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026.jpg",
+    "u": "sport-rades-mca-fans-stadium-2026.html",
+    "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة",
     "whole": true,
     "ar": "1600/840",
-    "k": "علوم وتكنولوجيا",
+    "k": "رياضة",
     "d": "20 دجنبر 2026"
    }
   ]

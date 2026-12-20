@@ -150,10 +150,12 @@
   },
   "sports.html": {
    "groups": [
-    9,
+    11,
     16
    ],
    "order": [
+    "sport-rades-mca-fans-stadium-2026.html",
+    "sport-irt-tangier-general-assembly-2026.html",
     "sport-moroccan-clubs-caf-wins-2026.html",
     "sport-raja-wydad-derby-2026.html",
     "sport-fifa-council-2030-world-cup-slots-2026.html",
@@ -3002,6 +3004,22 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "sports.html|sport-irt-tangier-general-assembly-2026.html": {
+   "u": "sport-irt-tangier-general-assembly-2026.html",
+   "dek": "الجمع العام العادي للاتحاد انعقد السبت في فندق خارج المدينة، ووجه المنخرطون وأعضاء المكتب انتقادات مباشرة للرئيس نصر الله كرطيط بسبب انفراده بالقرار وعدم إطلاعهم على تفاصيل مالية النادي وأموال الدعم العمومي.",
+   "img": "<img src=\"https://mawja7.com/sport-irt-tangier-general-assembly-2026.jpg\" alt=\"أعضاء مكتب اتحاد طنجة حول طاولة الجمع العام أمام شاشة تحمل عنوان الاجتماع\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-rades-mca-fans-stadium-2026.html": {
+   "u": "sport-rades-mca-fans-stadium-2026.html",
+   "dek": "آلاف من أنصار مولودية الجزائر دخلوا ملعب حمادي العقربي برادس صباح السبت قبل ساعات من مواجهة النادي الإفريقي، دون تذاكر ولا تفتيش، ما دفع السلطات التونسية إلى تعزيز حضورها الأمني ومطالبتهم بالخروج، وأجّل الاتحاد الإفريقي انطلاق المباراة التي انتهت بفوز المولودية بهدف.",
+   "img": "<img src=\"https://mawja7.com/sport-rades-mca-fans-stadium-2026.jpg\" alt=\"مدرجات ملعب رادس ممتلئة بالآلاف من أنصار الفريق الجزائري\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }

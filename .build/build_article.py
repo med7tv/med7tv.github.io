@@ -509,8 +509,11 @@ def main(argv):
 
     add_credit(d)
 
-    for cmd in (['.build/gen_clips.py', 'write'], ['.build/gen_fresh.py'],
-                ['.build/gen_brief.py'], ['.build/publish_list.py'],
+    # publish_list writes published.html, and gen_fresh takes the hero and the strips from
+    # that order, so the list has to be written first (20 Dec 2026: a story built a minute
+    # after another was not the hero because gen_fresh ran before the list was rewritten).
+    for cmd in (['.build/gen_clips.py', 'write'], ['.build/publish_list.py'],
+                ['.build/gen_fresh.py'], ['.build/gen_brief.py'],
                 ['.build/gen_credits.py'], ['.build/gen_related.py'], ['.build/gen_topics.py'],
                 ['.build/apply_structured.py'], ['.build/check_structured.py'],
                 ['.build/check_audio_map.py'], ['.build/check_clips_agree.py'], ['.build/check_audio_fresh.py', '--warn'],

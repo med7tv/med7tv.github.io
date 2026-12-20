@@ -1281,5 +1281,15 @@
   "bytes": 220327,
   "file": "tech-morocco-india-digital-payments-2026",
   "source": "https://es.le360.ma/"
+ },
+ "https://en.satv.ma/": {
+  "bytes": 324790,
+  "file": "sport-irt-tangier-general-assembly-2026",
+  "source": "https://en.satv.ma/"
+ },
+ "https://ar.sport.le360.ma/": {
+  "bytes": 309823,
+  "file": "sport-rades-mca-fans-stadium-2026",
+  "source": "https://ar.sport.le360.ma/"
  }
 }
