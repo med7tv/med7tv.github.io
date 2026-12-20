@@ -157,8 +157,12 @@ def build_page(d, date_ar, next_row, rel_rows):
     srcs = '\n    '.join('<p class="srcs" dir="auto">المصدر: %s</p>'
                          % s['name'].strip() for s in d['sources'])
 
-    s = rd(newest_article())
-    assert page not in s
+    tpl = newest_article()
+    s = rd(tpl)
+    # the template must not be this story's own page. It is allowed to link to it:
+    # a rebuilt story is deleted first, and the page it was cut from may still carry
+    # a next/related card pointing at it.
+    assert tpl != page, 'the template is this page'
 
     def rep(pat, repl, what):
         nonlocal s
@@ -200,7 +204,13 @@ def build_page(d, date_ar, next_row, rel_rows):
     rep(r'<span class="chip">.*?</span>',
         lambda m: '<span class="chip">%s</span>' % sec_name, 'chip')
     rep(r'<h1>.*?</h1>', lambda m: '<h1>%s</h1>' % title, 'h1')
-    rep(r'<p class="sub">.*?</p>', lambda m: '<p class="sub">%s</p>' % dek, 'sub')
+    # the standfirst is optional in the template: lead_layout.py moves the figure up under
+    # the h1 and takes the sub paragraph out, so a page built after that (every page since
+    # 17 Dec) no longer carries one, and a template cut from it must not stop the build.
+    s2, _n = re.subn(r'<p class="sub">.*?</p>', lambda m: '<p class="sub">%s</p>' % dek, s,
+                     count=1, flags=re.S)
+    if _n:
+        s = s2
     rep(r'<span>دقائق القراءة: \d+</span>',
         lambda m: '<span>دقائق القراءة: %d</span>' % minutes, 'reading minutes')
     rep(r'<b>نُشر:</b>\s*[^<]*', lambda m: '<b>نُشر:</b> ' + date_ar, 'date')

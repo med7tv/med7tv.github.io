@@ -456,27 +456,27 @@
    "items": [
     {
      "type": "big",
-     "u": "health-east-hospitals-visit-2026.html",
+     "u": "health-uhc-tokyo-forum-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/health-east-hospitals-visit-2026.jpg\" alt=\"مسؤولون بقبعات واقية داخل ورش بناء مستشفى\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "بجيجو يتفقد أوراش مستشفيات بركان وتاوريرت وجرسيف ويحث على تسريع الإنجاز",
-     "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "row",
-     "u": "health-uhc-tokyo-forum-2026.html",
-     "wrap": true,
-     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/health-uhc-tokyo-forum-2026.jpg\" alt=\"قادة ومشاركون في منتدى طوكيو للتغطية الصحية الشاملة\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "صحة",
      "k": "صحة",
      "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي",
      "date": "20 دجنبر 2026",
-     "dek": "منتدى طوكيو رفيع المستوى للتغطية الصحية الشاملة، الذي استضافته اليابان والبنك الدولي ومنظمة الصحة العالمية يوم 12 دجنبر، أعلن أولويات وتعهدات جديدة للدفعة الثانية من الدول."
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-east-hospitals-visit-2026.html",
+     "wrap": true,
+     "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/health-east-hospitals-visit-2026.jpg\" alt=\"مسؤولون بقبعات واقية داخل ورش بناء مستشفى\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "بجيجو يتفقد أوراش مستشفيات بركان وتاوريرت وجرسيف ويحث على تسريع الإنجاز",
+     "date": "20 دجنبر 2026",
+     "dek": "زيارة ميدانية أمس السبت شملت أوراش المراكز الاستشفائية الإقليمية الثلاثة بجهة الشرق، في إطار تتبع التوجيهات الملكية لإصلاح المنظومة الصحية."
     },
     {
      "type": "card",
@@ -537,9 +537,9 @@
  ],
  "tline": [
   {
-   "u": "soc-dgsn-medals-294-2026.html",
+   "u": "tan-tangier-rain-alert-2026.html",
    "date": "20 دجنبر 2026",
-   "title": "أوسمة ملكية لـ294 من أسرة الأمن الوطني: 152 موظفا في الخدمة و142 متقاعدا"
+   "title": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل"
   },
   {
    "u": "sport-moroccan-clubs-caf-wins-2026.html",
@@ -547,14 +547,14 @@
    "title": "ثلاثة انتصارات مغربية في أمسية قارية: الفاسي 4-0 وبركان 1-0 والجيش بهدف في الوقت بدل الضائع"
   },
   {
-   "u": "health-east-hospitals-visit-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "بجيجو يتفقد أوراش مستشفيات بركان وتاوريرت وجرسيف ويحث على تسريع الإنجاز"
-  },
-  {
    "u": "health-uhc-tokyo-forum-2026.html",
    "date": "20 دجنبر 2026",
    "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي"
+  },
+  {
+   "u": "health-east-hospitals-visit-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "بجيجو يتفقد أوراش مستشفيات بركان وتاوريرت وجرسيف ويحث على تسريع الإنجاز"
   }
  ],
  "ticker": [
@@ -701,12 +701,44 @@
  ],
  "stories": [
   {
+   "cls": "c-health",
+   "u": "health-east-hospitals-visit-2026.html",
+   "au": "236",
+   "img": "https://mawja7.com/health-east-hospitals-visit-2026.jpg",
+   "k": "صحة",
+   "title": "بجيجو يتفقد أوراش مستشفيات جهة الشرق"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-uhc-tokyo-forum-2026.html",
+   "au": "237",
+   "img": "https://mawja7.com/health-uhc-tokyo-forum-2026.jpg",
+   "k": "صحة",
+   "title": "المغرب ضمن ثماني دول لتسريع التمويل الصحي"
+  },
+  {
    "cls": "c-society",
    "u": "soc-dgsn-medals-294-2026.html",
    "au": "235",
    "img": "https://mawja7.com/soc-dgsn-medals-294-2026.jpg",
    "k": "مجتمع",
    "title": "أوسمة ملكية لـ294 من الأمن الوطني"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-moroccan-clubs-caf-wins-2026.html",
+   "au": "238",
+   "img": "https://mawja7.com/sport-moroccan-clubs-caf-wins-2026.jpg",
+   "k": "رياضة",
+   "title": "ثلاثة انتصارات مغربية قاريا"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-tangier-rain-alert-2026.html",
+   "au": "239",
+   "img": "https://mawja7.com/tan-tangier-rain-alert-2026.jpg",
+   "k": "طنجة",
+   "title": "طنجة ترفع اليقظة أمام الأمطار"
   },
   {
    "cls": "c-economy",
@@ -867,38 +899,6 @@
    "img": "https://mawja7.com/customs-parcels-2026t.jpg",
    "k": "اقتصاد",
    "title": "قواعد جديدة لمرور الطرود عند الجمارك"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-morocco-germany-kfw-501-million.html",
-   "au": "213",
-   "img": "https://mawja7.com/ouad-rmel-dam-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "501 مليون أورو من ألمانيا لدعم أربعة قطاعات"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-king-warns-health-sector.html",
-   "au": "212",
-   "img": "https://mawja7.com/king-health-council-2026t.jpg",
-   "k": "صحة",
-   "title": "الملك ينبه وزير الصحة إلى وضع «لا يمكن أن يستمر»"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-higher-education-strike-december-15-16.html",
-   "au": "211",
-   "img": "https://mawja7.com/images/1c9f27b828t.jpg",
-   "k": "مجتمع",
-   "title": "موظفو التعليم العالي والأحياء الجامعية يخوضون إضراباً وطنياً يومي 15 و16 دجنبر"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-weather-rain-returns-north-thursday.html",
-   "au": "215",
-   "img": "https://mawja7.com/storm-north-morocco-2026t.jpg",
-   "k": "مجتمع",
-   "title": "الأمطار تعود إلى شمال المغرب ابتداء من الخميس"
   }
  ],
  "hero": {

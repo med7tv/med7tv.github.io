@@ -335,8 +335,8 @@
     35
    ],
    "order": [
-    "health-east-hospitals-visit-2026.html",
     "health-uhc-tokyo-forum-2026.html",
+    "health-east-hospitals-visit-2026.html",
     "health-government-committee-health-sector-2026.html",
     "health-minister-circular-47-measures-2026.html",
     "health-health-groups-meeting-mobilisation.html",
@@ -2945,26 +2945,26 @@
    "k": "حول العالم",
    "cls": "c-world th"
   },
-  "tangier.html|tan-tangier-rain-alert-2026.html": {
-   "u": "tan-tangier-rain-alert-2026.html",
-   "dek": "السلطات المحلية والمجلس الجماعي عبّأا المصالح المعنية، مع تركيز على النقاط السوداء، ونائب العمدة يقول إن الأوضاع «عادية ولا تدعو إلى القلق».",
-   "img": "<img src=\"https://mawja7.com/tan-tangier-rain-alert-2026.jpg\" alt=\"شارع غمرته مياه الأمطار وسط أشجار النخيل\" loading=\"lazy\" style=\"object-fit:contain\">",
-   "chip": "طنجة",
-   "k": "طنجة",
-   "cls": "c-tangier th"
-  },
-  "health.html|health-uhc-tokyo-forum-2026.html": {
-   "u": "health-uhc-tokyo-forum-2026.html",
-   "dek": "منتدى طوكيو رفيع المستوى للتغطية الصحية الشاملة، الذي استضافته اليابان والبنك الدولي ومنظمة الصحة العالمية يوم 12 دجنبر، أعلن أولويات وتعهدات جديدة للدفعة الثانية من الدول.",
-   "img": "<img src=\"https://mawja7.com/health-uhc-tokyo-forum-2026.jpg\" alt=\"قادة ومشاركون في منتدى طوكيو للتغطية الصحية الشاملة\" loading=\"lazy\" style=\"object-fit:contain\">",
-   "chip": "صحة",
-   "k": "صحة",
-   "cls": "c-health th"
+  "society.html|soc-dgsn-medals-294-2026.html": {
+   "u": "soc-dgsn-medals-294-2026.html",
+   "dek": "المدير العام للأمن الوطني عبد اللطيف حموشي أشرف بالرباط على مراسم تسليم أوسمة ملكية سامية أنعم بها الملك محمد السادس على 294 من أطر وموظفي ومتقاعدي المديرية العامة، في حفل احتضنه مقرها الجديد.",
+   "img": "<img src=\"https://mawja7.com/soc-dgsn-medals-294-2026.jpg\" alt=\"منصة حفل رسمي تحمل شعار المديرية العامة للأمن الوطني وعبارة حفل تسليم الأوسمة الملكية السامية\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   },
   "health.html|health-east-hospitals-visit-2026.html": {
    "u": "health-east-hospitals-visit-2026.html",
    "dek": "زيارة ميدانية أمس السبت شملت أوراش المراكز الاستشفائية الإقليمية الثلاثة بجهة الشرق، في إطار تتبع التوجيهات الملكية لإصلاح المنظومة الصحية.",
    "img": "<img src=\"https://mawja7.com/health-east-hospitals-visit-2026.jpg\" alt=\"مسؤولون بقبعات واقية داخل ورش بناء مستشفى\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-uhc-tokyo-forum-2026.html": {
+   "u": "health-uhc-tokyo-forum-2026.html",
+   "dek": "منتدى طوكيو رفيع المستوى للتغطية الصحية الشاملة، الذي استضافته اليابان والبنك الدولي ومنظمة الصحة العالمية يوم 12 دجنبر، أعلن أولويات وتعهدات جديدة للدفعة الثانية من الدول.",
+   "img": "<img src=\"https://mawja7.com/health-uhc-tokyo-forum-2026.jpg\" alt=\"قادة ومشاركون في منتدى طوكيو للتغطية الصحية الشاملة\" loading=\"lazy\" style=\"object-fit:contain\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
@@ -2977,13 +2977,13 @@
    "k": "رياضة",
    "cls": "c-sports th"
   },
-  "society.html|soc-dgsn-medals-294-2026.html": {
-   "u": "soc-dgsn-medals-294-2026.html",
-   "dek": "المدير العام للأمن الوطني عبد اللطيف حموشي أشرف بالرباط على مراسم تسليم أوسمة ملكية سامية أنعم بها الملك محمد السادس على 294 من أطر وموظفي ومتقاعدي المديرية العامة، في حفل احتضنه مقرها الجديد.",
-   "img": "<img src=\"https://mawja7.com/soc-dgsn-medals-294-2026.jpg\" alt=\"منصة حفل رسمي تحمل شعار المديرية العامة للأمن الوطني وعبارة حفل تسليم الأوسمة الملكية السامية\" loading=\"lazy\" style=\"object-fit:contain\">",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
+  "tangier.html|tan-tangier-rain-alert-2026.html": {
+   "u": "tan-tangier-rain-alert-2026.html",
+   "dek": "السلطات المحلية والمجلس الجماعي عبّأا المصالح المعنية، مع تركيز على النقاط السوداء، ونائب العمدة يقول إن الأوضاع «عادية ولا تدعو إلى القلق».",
+   "img": "<img src=\"https://mawja7.com/tan-tangier-rain-alert-2026.jpg\" alt=\"شارع غمرته مياه الأمطار وسط أشجار النخيل\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
