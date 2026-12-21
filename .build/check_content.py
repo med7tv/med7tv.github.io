@@ -236,7 +236,9 @@ NO_SCRIPT = re.compile(r'<(script|style)\b.*?</\1>', re.S | re.I)
 PCT = re.compile(r'%(?:[0-9A-Fa-f]{2})')
 RAWURL = re.compile(r'https?://')
 SRC_BLOCK = re.compile(r'<p class="srcs"[^>]*>(.*?)</p>', re.S)
-OUTBOUND = re.compile(r'<a\b[^>]*?href="(https?://[^"]+)"')
+# The WhatsApp channel link sits in the footer and at the end of every article (21 Dec
+# 2026). It is navigation, not a source, so it never counts as an outbound link.
+OUTBOUND = re.compile(r'<a\b[^>]*?href="(https?://(?!whatsapp\.com/channel/)[^"]+)"')
 SRC_LINK = re.compile(r'<a [^>]*>(.*?)</a>', re.S)
 FIGURE = re.compile(r'<figure class="fig">(.*?)</figure>', re.S)
 IMG_SRC = re.compile(r'<img [^>]*src="([^"]*)"')
