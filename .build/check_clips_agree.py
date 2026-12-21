@@ -158,7 +158,11 @@ dups = {u for u in cards if cards.count(u) > 1}
 if dups:
     bad.append('brief.html shows the same story twice: %s' % sorted(dups))
 if cards:
-    newest = max(visible, key=lambda r: r['n'])
+    # A story may run without a picture (main, 21 Dec 2026: an archive frame that is not the
+    # subject does not ship). The brief panel is cards, so it can only carry pictured clips:
+    # the newest *pictured* clip must lead, not simply the newest clip.
+    pictured = [r for r in visible if (r.get('img') or '').strip()] or visible
+    newest = max(pictured, key=lambda r: r['n'])
     if cards[0] != newest['u']:
         bad.append('brief.html leads with %s; the newest clip %d belongs to %s'
                    % (cards[0], newest['n'], newest['u']))
