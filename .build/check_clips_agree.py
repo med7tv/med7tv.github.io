@@ -179,6 +179,24 @@ for r in reg_rows:
         bad.append('clip %d (%s) is dated %r but its page prints %r'
                    % (r['n'], r['u'], r.get('d'), m.group(1).strip()))
 
+# 10. related.js carries the «الأخبار باختصار» panel (MED7_BRIEF). It is rebuilt from the
+# registry, so its dates must match clips.json too (21 Dec 2026: it kept 20 دجنبر for three
+# re-dated stories after everything else had moved).
+import json as _json
+try:
+    _rel = open(SITE + 'related.js', encoding='utf8').read()
+    _m = re.search(r'MED7_BRIEF\s*=\s*(\[.*?\]);', _rel, re.S)
+    if _m:
+        _by_u = {r['u']: r for r in reg_rows}
+        for _it in _json.loads(_m.group(1)):
+            _u = _it.get('u') or _it.get('href') or ''
+            _r = _by_u.get(_u)
+            if _r and norm(_it.get('d')) != norm(_r.get('d')):
+                bad.append('related.js brief for %s is dated %r but the registry says %r'
+                           % (_u, _it.get('d'), _r.get('d')))
+except FileNotFoundError:
+    pass
+
 if bad:
     print('FAIL: the clip surfaces disagree (%d)' % len(bad))
     for b in bad:
