@@ -396,9 +396,10 @@
   },
   "tech.html": {
    "groups": [
-    17
+    18
    ],
    "order": [
+    "tech-fez-flood-ai-models-comparison-2026.html",
     "tech-moulouya-flood-susceptibility-2026.html",
     "tech-webb-hebe-first-stars-2026.html",
     "tech-morocco-india-digital-payments-2026.html",
@@ -3191,6 +3192,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "tech.html|tech-fez-flood-ai-models-comparison-2026.html": {
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "dek": "دراسة في مجلة GeoHazards تقارن وفق بروتوكول مضبوط أربع بنى حسابية وخمسة إعدادات تدريب وخمس وحدات انتباه داخل نموذج واحد، وتخلص إلى أن أكبر الخسائر تأتي من إعدادات التدريب غير الملائمة وليس من حجم النموذج",
+   "img": "<img src=\"https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg\" alt=\"خمسة أعمدة متجاورة في صفين: صورة رادارية رمادية، ثم خريطة زرقاء على خلفية داكنة للفيضان، ثم ثلاث خرائط توقع بأشكال متقاربة\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }

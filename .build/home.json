@@ -510,6 +510,18 @@
    "items": [
     {
      "type": "big",
+     "u": "tech-fez-flood-ai-models-comparison-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg\" alt=\"خمسة أعمدة متجاورة في صفين: صورة رادارية رمادية، ثم خريطة زرقاء على خلفية داكنة للفيضان، ثم ثلاث خرائط توقع بأشكال متقاربة\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "باحثون بفاس يقارنون نماذج الذكاء الاصطناعي لرسم خرائط الفيضانات: النموذج الأكبر لم يكن الأدق",
+     "date": "21 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "tech-moulouya-flood-susceptibility-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -519,23 +531,16 @@
      "title": "دراسة: 277 دوارا و37 ألف هكتار من الأراضي المسقية مهددة بالفيضانات بحوض ملوية",
      "date": "21 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tech-webb-hebe-first-stars-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/tech-webb-hebe-first-stars-2026.jpg\" alt=\"حقل مجرات عميق أسود تتخلله مجرات مضيئة، مع مربع مكبر يحدد موقع مجرة هيبي الزرقاء والمجرة جي إن زد 11\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "تلسكوب جيمس ويب يقدم أول دليل رصدي على نجوم الجيل الأول داخل مجرة «هيبي»",
-     "date": "20 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "باحثون بفاس يقارنون نماذج الذكاء الاصطناعي لرسم خرائط الفيضانات: النموذج الأكبر لم يكن الأدق"
+  },
   {
    "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
    "date": "21 دجنبر 2026",
@@ -550,11 +555,6 @@
    "u": "health-mers-china-who-2026.html",
    "date": "21 دجنبر 2026",
    "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
-  },
-  {
-   "u": "cul-mounir-death-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "رحيل محمد منير «الكينغ» عن 72 سنة بعد وعكة صحية"
   }
  ],
  "ticker": [
@@ -817,9 +817,22 @@
    "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
    "date": "21 دجنبر 2026",
    "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة"
+  },
+  {
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "باحثون بفاس يقارنون نماذج الذكاء الاصطناعي لرسم خرائط الفيضانات: النموذج الأكبر لم يكن الأدق"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tech",
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "au": "262",
+   "k": "علوم وتكنولوجيا",
+   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg",
+   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
+  },
   {
    "cls": "c-economy",
    "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
@@ -1011,27 +1024,19 @@
    "img": "https://mawja7.com/sport-moroccan-clubs-caf-wins-2026.jpg",
    "k": "رياضة",
    "title": "ثلاثة انتصارات مغربية قاريا"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-east-hospitals-visit-2026.html",
-   "au": "236",
-   "img": "https://mawja7.com/health-east-hospitals-visit-2026.jpg",
-   "k": "صحة",
-   "title": "بجيجو يتفقد أوراش مستشفيات جهة الشرق"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026.jpg",
-    "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
-    "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
+    "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg",
+    "u": "tech-fez-flood-ai-models-comparison-2026.html",
+    "title": "باحثون بفاس يقارنون نماذج الذكاء الاصطناعي لرسم خرائط الفيضانات: النموذج الأكبر لم يكن الأدق",
+    "whole": true,
+    "ar": "1905/804",
+    "k": "علوم وتكنولوجيا",
     "d": "21 دجنبر 2026"
    }
   ]
