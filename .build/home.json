@@ -258,27 +258,39 @@
    "items": [
     {
      "type": "big",
-     "u": "cul-mounir-death-2026.html",
+     "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/cul-mounir-death-2026.jpg\" alt=\"رجل ستيني بشعر مجعد رمادي يجلس على كرسي خشبي حاملا ميكروفونا، مرتديا سترة رمادية فاتحة وقميصا أبيض، وخلفه أضواء مسرح وشاشة مضيئة\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026.jpg\" alt=\"أوانٍ أسطوانية وأغطية من الألباستر بلون عاجي، بينها غطاء على هيئة رأس آدمي بشعر مستعار، ورأس منحوت صغير على قاعدة، وقطعة حجرية مستطيلة منقوشة، معروضة على طاولة بيضاء\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
-     "title": "رحيل محمد منير «الكينغ» عن 72 سنة بعد وعكة صحية",
+     "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست",
      "date": "21 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
+     "u": "cul-mounir-death-2026.html",
      "wrap": true,
      "cls": "c-culture th",
+     "img": "<img src=\"https://mawja7.com/cul-mounir-death-2026.jpg\" alt=\"رجل ستيني بشعر مجعد رمادي يجلس على كرسي خشبي حاملا ميكروفونا، مرتديا سترة رمادية فاتحة وقميصا أبيض، وخلفه أضواء مسرح وشاشة مضيئة\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "رحيل محمد منير «الكينغ» عن 72 سنة بعد وعكة صحية",
+     "date": "21 دجنبر 2026",
+     "dek": "وزارة الثقافة المصرية تنعى صاحب «شبابيك» و«حدوتة مصرية»، الذي ولد في منشية النوبة سنة 1954 ومزج التراث النوبي بالموسيقى المعاصرة"
+    },
+    {
+     "type": "card",
+     "u": "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
+     "wrap": false,
+     "cls": "c-culture ",
      "img": "<img src=\"https://mawja7.com/cul-chef-michelin-tarragona-2026t.jpg\" alt=\"الطاهي محمد قواش يحمل كأس نجمة ميشلان\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "الطاهي المغربي محمد قواش ينال نجمة ميشلان في إسبانيا",
      "date": "18 دجنبر 2026",
-     "dek": "ابن إقليم الناظور، المزداد سنة 1990، توج على رأس مطعم «إل تيرات» بمدينة تاراغونا، بعد مسار بدأ من غسل الأواني في مطعم شاطئي."
+     "dek": ""
     },
     {
      "type": "card",
@@ -301,18 +313,6 @@
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة",
-     "date": "16 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "culture-tanger-festival-22-figures.html",
-     "wrap": false,
-     "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/tangier-festival-2026-figurest.jpg\" alt=\"إنفوغرافيك داكن الخلفية بعنوان «طنجة المشهدية 2026 بالأرقام» يعرض أعداد المشاركين والدول والجلسات العلمية والعروض والماستر كلاس\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "ثقافة وفن",
-     "k": "ثقافة وفن",
-     "title": "مهرجان طنجة للفنون المشهدية ينشر حصيلة دورته الثانية والعشرين بالأرقام",
      "date": "16 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست"
+  },
+  {
    "u": "tech-fez-flood-ai-models-comparison-2026.html",
    "date": "21 دجنبر 2026",
    "title": "باحثون بفاس يقارنون نماذج الذكاء الاصطناعي لرسم خرائط الفيضانات: النموذج الأكبر لم يكن الأدق"
@@ -550,11 +555,6 @@
    "u": "eco-inflation-november-2026-tangier-tetouan.html",
    "date": "21 دجنبر 2026",
    "title": "التضخم يعود إلى 2.9 في المائة سنويا في نونبر وطنجة وتطوان فوق المعدل الوطني"
-  },
-  {
-   "u": "health-mers-china-who-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
   }
  ],
  "ticker": [
@@ -822,9 +822,22 @@
    "u": "tech-fez-flood-ai-models-comparison-2026.html",
    "date": "21 دجنبر 2026",
    "title": "باحثون بفاس يقارنون نماذج الذكاء الاصطناعي لرسم خرائط الفيضانات: النموذج الأكبر لم يكن الأدق"
+  },
+  {
+   "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست"
   }
  ],
  "stories": [
+  {
+   "cls": "c-culture",
+   "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
+   "au": "263",
+   "k": "ثقافة وفن",
+   "img": "https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026.jpg",
+   "title": "تابوت الملكة إيزيس نفرت والأمير خع إم واست بجنوب سقارة"
+  },
   {
    "cls": "c-tech",
    "u": "tech-fez-flood-ai-models-comparison-2026.html",
@@ -1016,27 +1029,19 @@
    "img": "https://mawja7.com/soc-dgsn-medals-294-2026.jpg",
    "k": "مجتمع",
    "title": "أوسمة ملكية لـ294 من الأمن الوطني"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-moroccan-clubs-caf-wins-2026.html",
-   "au": "238",
-   "img": "https://mawja7.com/sport-moroccan-clubs-caf-wins-2026.jpg",
-   "k": "رياضة",
-   "title": "ثلاثة انتصارات مغربية قاريا"
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-culture",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg",
-    "u": "tech-fez-flood-ai-models-comparison-2026.html",
-    "title": "باحثون بفاس يقارنون نماذج الذكاء الاصطناعي لرسم خرائط الفيضانات: النموذج الأكبر لم يكن الأدق",
-    "whole": true,
-    "ar": "1905/804",
-    "k": "علوم وتكنولوجيا",
+    "img": "https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026.jpg",
+    "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
+    "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست",
+    "whole": false,
+    "ar": "",
+    "k": "ثقافة وفن",
     "d": "21 دجنبر 2026"
    }
   ]

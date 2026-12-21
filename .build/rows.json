@@ -199,10 +199,11 @@
   },
   "culture.html": {
    "groups": [
-    10,
+    11,
     20
    ],
    "order": [
+    "cul-saqqara-19th-dynasty-discovery-2026.html",
     "cul-mounir-death-2026.html",
     "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
     "cul-caftan-zellige-santiago-arabic-day-2026.html",
@@ -3200,6 +3201,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "culture.html|cul-saqqara-19th-dynasty-discovery-2026.html": {
+   "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
+   "dek": "وزارة السياحة والآثار المصرية تعلن العثور على بئر دفن وحجرات من الأسرة التاسعة عشرة، بينها تابوت من الجرانيت الوردي للملكة إيزيس نفرت وتابوت للأمير خع إم واست، وحجرة مغلقة بحالتها الأصلية تضم أواني ألباستر وتمائم",
+   "img": "<img src=\"https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026.jpg\" alt=\"أوانٍ أسطوانية وأغطية من الألباستر بلون عاجي، بينها غطاء على هيئة رأس آدمي بشعر مستعار، ورأس منحوت صغير على قاعدة، وقطعة حجرية مستطيلة منقوشة، معروضة على طاولة بيضاء\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }
