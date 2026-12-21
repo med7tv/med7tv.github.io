@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    32
+    33
    ],
    "order": [
+    "tan-wali-private-clinics-meeting-2026.html",
     "tan-health-group-care-pathways-2026.html",
     "tan-tangier-rain-alert-2026.html",
     "tan-chinese-firms-construction-tangier-2026.html",
@@ -3146,6 +3147,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "tangier.html|tan-wali-private-clinics-meeting-2026.html": {
+   "u": "tan-wali-private-clinics-meeting-2026.html",
+   "dek": "الدعوة وجهتها السلطات الولائية إلى مديري المصحات الخاصة والعيادات الطبية بمختلف التخصصات لحضور اجتماع اليوم الاثنين برئاسة الوالي وبحضور المدير العام للمجموعة الصحية الترابية، في إطار تنزيل التعليمات الملكية لإصلاح المنظومة الصحية",
+   "img": "<img src=\"https://mawja7.com/tan-wali-private-clinics-meeting-2026.jpg\" alt=\"واجهة مقر ولاية جهة طنجة تطوان الحسيمة وعلم المغرب مرفوع فوقه، وساحة أمامية بالممرات\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
