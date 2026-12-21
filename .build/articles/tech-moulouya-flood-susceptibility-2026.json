@@ -44,5 +44,15 @@
  "maxw": 675,
  "aspect": "1300/804",
  "fignote": "خريطة التعرض للفيضانات بحوض ملوية كما وردت في الدراسة (خريطة: الباحثون، مجلة Applied Sciences، رخصة CC BY)",
- "imagereview": "clean · med7 image audit · 2026-12-20"
+ "imagereview": "clean · med7 image audit · 2026-12-20",
+ "seealso": [
+  {
+   "u": "tan-tangier-rain-alert-2026.html",
+   "t": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل"
+  },
+  {
+   "u": "tech-morocco-india-digital-payments-2026.html",
+   "t": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية"
+  }
+ ]
 }

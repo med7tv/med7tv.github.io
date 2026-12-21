@@ -238,10 +238,20 @@ def build_page(d, date_ar, next_row, rel_rows):
     # The template is the newest page, and it may carry more than one source line.
     # Replace the whole run: matching only the first left the rest in place, so every
     # new story inherited the previous story's sources.
+    # A data file that names the same target twice used to print the link twice, and that
+    # shipped live on the day's lead story (21 Dec 2026). Dedupe by URL here, so no page can
+    # carry a repeat inside «اقرأ أيضا» whatever the data file holds.
+    _seen = set()
+    _also = []
+    for _x in (d.get('seealso') or []):
+        _u = (_x.get('u') or '').strip()
+        if _u and _u not in _seen:
+            _seen.add(_u)
+            _also.append(_x)
     also = ''.join(
         '<p class="also" dir="auto" style="font-size:15px;padding:8px 0 0">'
         'اقرأ أيضا: <a href="%s">%s</a></p>' % (x['u'], x['t'])
-        for x in (d.get('seealso') or []))
+        for x in _also)
     rep(r'(?:<p class="srcs" dir="auto">.*?</p>\s*)+',
         lambda m: srcs + also, 'sources line')
     # The WhatsApp channel line ends every article (21 Dec 2026). It is injected here as
