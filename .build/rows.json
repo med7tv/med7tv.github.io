@@ -70,9 +70,10 @@
   },
   "economy.html": {
    "groups": [
-    80
+    81
    ],
    "order": [
+    "eco-inflation-november-2026-tangier-tetouan.html",
     "eco-agri-inputs-payment-180-days-2026.html",
     "eco-morocco-india-trade-surplus-2026.html",
     "eco-newyear-hotels-north-2026.html",
@@ -3173,6 +3174,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "economy.html|eco-inflation-november-2026-tangier-tetouan.html": {
+   "u": "eco-inflation-november-2026-tangier-tetouan.html",
+   "dek": "مذكرة المندوبية السامية للتخطيط تسجل ارتفاعا شهريا بنسبة 0.4 في المائة مدفوعا بالخضر، ومتوسط سنة كاملة يبلغ 1.5 في المائة بتطوان و1 في المائة بطنجة مقابل 0.7 في المائة وطنيا",
+   "img": "<img src=\"https://mawja7.com/eco-inflation-november-2026-tangier-tetouan.jpg\" alt=\"سوق مفتوحة تحت خيام قماشية، وأكوام من الخضر والفواكه على الأرض وفي أقفاص بلاستيكية، وناس يتجولون بينها تحت سماء صافية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
