@@ -70,9 +70,10 @@
   },
   "economy.html": {
    "groups": [
-    82
+    83
    ],
    "order": [
+    "eco-pm-questioning-purchasing-power-2026.html",
     "eco-algeciras-tanger-med-trucks-500k-2026.html",
     "eco-inflation-november-2026-tangier-tetouan.html",
     "eco-agri-inputs-payment-180-days-2026.html",
@@ -3209,6 +3210,14 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "economy.html|eco-pm-questioning-purchasing-power-2026.html": {
+   "u": "eco-pm-questioning-purchasing-power-2026.html",
+   "dek": "رئيسة الحكومة تعرض في مجلس النواب مقاربة على محورين، التحكم في الأسعار وتحسين المداخيل، وتعلن إجراءات استعجالية وثلاثة أوراش هيكلية، وتقول إن الوسطاء يستحوذون على 45 في المائة من السعر النهائي وإن تسقيف المحروقات سيكلف 58 مليار درهم",
+   "img": "<img src=\"https://mawja7.com/eco-pm-questioning-purchasing-power-2026.jpg\" alt=\"ملصق رسمي بمجلس النواب يعلن جلسة الأسئلة الشفهية الشهرية الخاصة برئيسة الحكومة، بخلفية حمراء وصورة لقاعة الجلسات\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

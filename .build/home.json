@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
+     "u": "eco-pm-questioning-purchasing-power-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-pm-questioning-purchasing-power-2026.jpg\" alt=\"ملصق رسمي بمجلس النواب يعلن جلسة الأسئلة الشفهية الشهرية الخاصة برئيسة الحكومة، بخلفية حمراء وصورة لقاعة الجلسات\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة",
+     "date": "21 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026.jpg\" alt=\"رصيف ميناء وعبارة زرقاء وخضراء مفتوحة من مؤخرتها، وشاحنة بيضاء بمقطورة تدخل إليها عبر منحدر، تحت سماء زرقاء بغيوم\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة",
      "date": "21 دجنبر 2026",
-     "dek": ""
+     "dek": "إحصائيات نونبر لسلطة ميناء خليج الجزيرة الخضراء تسجل 460 ألفا و219 شاحنة على الخط منذ يناير بزيادة 1.8 في المائة، وتتوقع تجاوز الحاجز في الأيام المقبلة، مع ثلاث شركات وتسع سفن وأكثر من عشرين رحلة يومية في الشتاء"
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "مذكرة المندوبية السامية للتخطيط تسجل ارتفاعا شهريا بنسبة 0.4 في المائة مدفوعا بالخضر، ومتوسط سنة كاملة يبلغ 1.5 في المائة بتطوان و1 في المائة بطنجة مقابل 0.7 في المائة وطنيا"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-morocco-india-trade-surplus-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-morocco-india-trade-surplus-2026.jpg\" alt=\"مسؤولان في بدلتين يتصافحان بحرارة خلال لقاء بنيودلهي، وبينهما مسؤول هندي بقميص أبيض وسترة رمادية\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "فائض تجاري لصالح المغرب في مبادلاته مع الهند تقترب من أربعة مليارات دولار",
      "date": "20 دجنبر 2026",
-     "dek": "المكتب الإعلامي الحكومي الهندي يقول إن المبادلات بلغت 3.96 مليارات دولار في السنة المالية المنتهية، بصادرات هندية بنحو 1.07 مليار وواردات من المغرب بنحو 2.9 مليار، غالبيتها فوسفاط وأسمدة"
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "فنادق جهة طنجة تطوان الحسيمة تطرح عروضا تنافسية لاستقبال رأس السنة",
-     "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-holdings-tax-groups-lekjaa-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-holdings-tax-groups-lekjaa-2026.jpg\" alt=\"وزير الاقتصاد والمالية فوزي لقجع يتحدث إلى جانب مسؤولين خلال اجتماع بمقر الاتحاد العام لمقاولات المغرب، وخلفه شاشة تحمل عنوان اللقاء وتاريخه\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الحكومة تتجه إلى تحرير الرساميل داخل المجموعات وإرجاء الضريبة إلى حين توزيع الأرباح",
      "date": "20 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-pm-questioning-purchasing-power-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+  },
+  {
    "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
    "date": "21 دجنبر 2026",
    "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست"
@@ -550,11 +555,6 @@
    "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
    "date": "21 دجنبر 2026",
    "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة"
-  },
-  {
-   "u": "eco-inflation-november-2026-tangier-tetouan.html",
-   "date": "21 دجنبر 2026",
-   "title": "التضخم يعود إلى 2.9 في المائة سنويا في نونبر وطنجة وتطوان فوق المعدل الوطني"
   }
  ],
  "ticker": [
@@ -827,9 +827,22 @@
    "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
    "date": "21 دجنبر 2026",
    "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست"
+  },
+  {
+   "u": "eco-pm-questioning-purchasing-power-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-pm-questioning-purchasing-power-2026.html",
+   "au": "264",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026.jpg",
+   "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+  },
   {
    "cls": "c-culture",
    "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
@@ -1021,27 +1034,19 @@
    "img": "https://mawja7.com/health-cannabis-medical-casablanca-2026.jpg",
    "k": "صحة",
    "title": "4 تراخيص و177 منتجا للقنب الهندي الطبي"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-dgsn-medals-294-2026.html",
-   "au": "235",
-   "img": "https://mawja7.com/soc-dgsn-medals-294-2026.jpg",
-   "k": "مجتمع",
-   "title": "أوسمة ملكية لـ294 من الأمن الوطني"
   }
  ],
  "hero": {
-  "cls": "hero c-culture",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026.jpg",
-    "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
-    "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست",
-    "whole": false,
-    "ar": "",
-    "k": "ثقافة وفن",
+    "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026.jpg",
+    "u": "eco-pm-questioning-purchasing-power-2026.html",
+    "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة",
+    "whole": true,
+    "ar": "900/675",
+    "k": "اقتصاد",
     "d": "21 دجنبر 2026"
    }
   ]
