@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-inflation-november-2026-tangier-tetouan.html",
+     "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026.jpg\" alt=\"رصيف ميناء وعبارة زرقاء وخضراء مفتوحة من مؤخرتها، وشاحنة بيضاء بمقطورة تدخل إليها عبر منحدر، تحت سماء زرقاء بغيوم\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة",
+     "date": "21 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-inflation-november-2026-tangier-tetouan.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-inflation-november-2026-tangier-tetouan.jpg\" alt=\"سوق مفتوحة تحت خيام قماشية، وأكوام من الخضر والفواكه على الأرض وفي أقفاص بلاستيكية، وناس يتجولون بينها تحت سماء صافية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "التضخم يعود إلى 2.9 في المائة سنويا في نونبر وطنجة وتطوان فوق المعدل الوطني",
      "date": "21 دجنبر 2026",
-     "dek": ""
+     "dek": "مذكرة المندوبية السامية للتخطيط تسجل ارتفاعا شهريا بنسبة 0.4 في المائة مدفوعا بالخضر، ومتوسط سنة كاملة يبلغ 1.5 في المائة بتطوان و1 في المائة بطنجة مقابل 0.7 في المائة وطنيا"
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "المكتب الإعلامي الحكومي الهندي يقول إن المبادلات بلغت 3.96 مليارات دولار في السنة المالية المنتهية، بصادرات هندية بنحو 1.07 مليار وواردات من المغرب بنحو 2.9 مليار، غالبيتها فوسفاط وأسمدة"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-newyear-hotels-north-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-newyear-hotels-north-2026.jpg\" alt=\"فناء داخلي لفندق بجدران بيضاء ومسبح صغير ووسائد وأرائك للاستجمام تحت الشمس\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "فنادق جهة طنجة تطوان الحسيمة تطرح عروضا تنافسية لاستقبال رأس السنة",
      "date": "20 دجنبر 2026",
-     "dek": "المجلس الإقليمي للسياحة بتطوان يقول إن المؤسسات الفندقية أعدت حزما عائلية وعروض إقامة طويلة وسهرات فنية وجولات سياحية تشمل مدن الجهة، في وقت يتنافس فيه المهنيون على جودة الخدمة لا على السعر وحده"
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الحكومة تتجه إلى تحرير الرساميل داخل المجموعات وإرجاء الضريبة إلى حين توزيع الأرباح",
-     "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-cndp-ai-procurement-data-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-cndp-ai-procurement-data-2026.jpg\" alt=\"أعضاء لجنة نقاش يجلسون على منصة أمام شاشة كبيرة تحمل عنوان الجلسة وأسماء المشاركين في قاعة مؤتمرات\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "تحذير من توظيف الذكاء الاصطناعي في المشتريات دون ضمانات لحماية المعطيات الشخصية",
      "date": "20 دجنبر 2026",
      "dek": ""
     }
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة"
+  },
+  {
    "u": "eco-inflation-november-2026-tangier-tetouan.html",
    "date": "21 دجنبر 2026",
    "title": "التضخم يعود إلى 2.9 في المائة سنويا في نونبر وطنجة وتطوان فوق المعدل الوطني"
@@ -550,11 +555,6 @@
    "u": "cul-mounir-death-2026.html",
    "date": "21 دجنبر 2026",
    "title": "رحيل محمد منير «الكينغ» عن 72 سنة بعد وعكة صحية"
-  },
-  {
-   "u": "tan-wali-private-clinics-meeting-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "والي جهة طنجة يستدعي مديري المصحات والعيادات الخاصة إلى اجتماع موسع بمقر الولاية"
   }
  ],
  "ticker": [
@@ -812,15 +812,28 @@
    "u": "eco-inflation-november-2026-tangier-tetouan.html",
    "date": "21 دجنبر 2026",
    "title": "التضخم يعود إلى 2.9 في المائة سنويا في نونبر وطنجة وتطوان فوق المعدل الوطني"
+  },
+  {
+   "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة"
   }
  ],
  "stories": [
   {
    "cls": "c-economy",
+   "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
+   "au": "261",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026.jpg",
+   "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط"
+  },
+  {
+   "cls": "c-economy",
    "u": "eco-inflation-november-2026-tangier-tetouan.html",
    "au": "260",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/eco-inflation-november-2026-tangier-tetouan.jpg",
+   "k": "اقتصاد",
    "title": "التضخم 2.9 في المائة في نونبر وطنجة وتطوان فوق المعدل الوطني"
   },
   {
@@ -1006,14 +1019,6 @@
    "img": "https://mawja7.com/health-east-hospitals-visit-2026.jpg",
    "k": "صحة",
    "title": "بجيجو يتفقد أوراش مستشفيات جهة الشرق"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-uhc-tokyo-forum-2026.html",
-   "au": "237",
-   "img": "https://mawja7.com/health-uhc-tokyo-forum-2026.jpg",
-   "k": "صحة",
-   "title": "المغرب ضمن ثماني دول لتسريع التمويل الصحي"
   }
  ],
  "hero": {
@@ -1021,9 +1026,9 @@
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/eco-inflation-november-2026-tangier-tetouan.jpg",
-    "u": "eco-inflation-november-2026-tangier-tetouan.html",
-    "title": "التضخم يعود إلى 2.9 في المائة سنويا في نونبر وطنجة وتطوان فوق المعدل الوطني",
+    "img": "https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026.jpg",
+    "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
+    "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",

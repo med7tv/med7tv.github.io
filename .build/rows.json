@@ -70,9 +70,10 @@
   },
   "economy.html": {
    "groups": [
-    81
+    82
    ],
    "order": [
+    "eco-algeciras-tanger-med-trucks-500k-2026.html",
     "eco-inflation-november-2026-tangier-tetouan.html",
     "eco-agri-inputs-payment-180-days-2026.html",
     "eco-morocco-india-trade-surplus-2026.html",
@@ -3179,6 +3180,14 @@
    "u": "eco-inflation-november-2026-tangier-tetouan.html",
    "dek": "مذكرة المندوبية السامية للتخطيط تسجل ارتفاعا شهريا بنسبة 0.4 في المائة مدفوعا بالخضر، ومتوسط سنة كاملة يبلغ 1.5 في المائة بتطوان و1 في المائة بطنجة مقابل 0.7 في المائة وطنيا",
    "img": "<img src=\"https://mawja7.com/eco-inflation-november-2026-tangier-tetouan.jpg\" alt=\"سوق مفتوحة تحت خيام قماشية، وأكوام من الخضر والفواكه على الأرض وفي أقفاص بلاستيكية، وناس يتجولون بينها تحت سماء صافية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-algeciras-tanger-med-trucks-500k-2026.html": {
+   "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
+   "dek": "إحصائيات نونبر لسلطة ميناء خليج الجزيرة الخضراء تسجل 460 ألفا و219 شاحنة على الخط منذ يناير بزيادة 1.8 في المائة، وتتوقع تجاوز الحاجز في الأيام المقبلة، مع ثلاث شركات وتسع سفن وأكثر من عشرين رحلة يومية في الشتاء",
+   "img": "<img src=\"https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026.jpg\" alt=\"رصيف ميناء وعبارة زرقاء وخضراء مفتوحة من مؤخرتها، وشاحنة بيضاء بمقطورة تدخل إليها عبر منحدر، تحت سماء زرقاء بغيوم\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
