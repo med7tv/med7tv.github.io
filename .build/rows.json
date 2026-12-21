@@ -348,9 +348,10 @@
   },
   "health.html": {
    "groups": [
-    36
+    37
    ],
    "order": [
+    "health-mers-china-who-2026.html",
     "health-cannabis-medical-casablanca-2026.html",
     "health-uhc-tokyo-forum-2026.html",
     "health-east-hospitals-visit-2026.html",
@@ -3164,6 +3165,14 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "health.html|health-mers-china-who-2026.html": {
+   "u": "health-mers-china-who-2026.html",
+   "dek": "إشعار منظمة الصحة العالمية يقول إن السلطات الصينية أبلغتها في 18 دجنبر بثلاث حالات مؤكدة في أورومتشي، جميعها فوق الخمسين ولها أمراض مزمنة، مع متابعة 367 مخالطا دون تسجيل إصابات ثانوية حتى الآن",
+   "img": "<img src=\"https://mawja7.com/health-mers-china-who-2026.jpg\" alt=\"صفحة إشعار منظمة الصحة العالمية: عنوان «متلازمة الشرق الأوسط التنفسية (ميرس) - الصين» وتاريخ 20 دجنبر 2026، ثم قسم «الوضع في لمحة» وفقرة تذكر إبلاغ الصين بثلاث حالات مؤكدة بينها وفاة واحدة في أورومتشي، ثم قسم «وصف الوضع» والحالة الأولى\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }

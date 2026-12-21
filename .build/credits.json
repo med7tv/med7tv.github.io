@@ -845,12 +845,6 @@
   "licence": "Larachenews، صورة الاجتماع، الإشارة إلى المصدر",
   "source": "https://larachenews.com/static/uploads/2026/12/IMG_0886.jpeg"
  },
- "eco-agri-inputs-payment-180-days-2026.jpg": {
-  "file": "eco-agri-inputs-payment-180-days-2026.jpg",
-  "photographer": "Shadygaz",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026.jpg"
- },
  "tan-wali-private-clinics-meeting-2026.jpg": {
   "file": "tan-wali-private-clinics-meeting-2026.jpg",
   "photographer": "",
@@ -862,5 +856,11 @@
   "photographer": "",
   "licence": "Al Jazeera Net، صورة من الحساب الرسمي للفنان، تنشر مع الإشارة إلى المصدر",
   "source": "https://mawja7.com/cul-mounir-death-2026.jpg"
+ },
+ "health-mers-china-who-2026.jpg": {
+  "file": "health-mers-china-who-2026.jpg",
+  "photographer": "",
+  "licence": "WHO Disease Outbreak News، وثيقة رسمية منشورة، تظهر صفحتها كما هي",
+  "source": "https://mawja7.com/health-mers-china-who-2026.jpg"
  }
 }

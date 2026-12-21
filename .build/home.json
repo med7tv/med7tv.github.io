@@ -456,27 +456,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-cannabis-medical-casablanca-2026.html",
+     "u": "health-mers-china-who-2026.html",
      "wrap": false,
      "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/health-mers-china-who-2026.jpg\" alt=\"صفحة إشعار منظمة الصحة العالمية: عنوان «متلازمة الشرق الأوسط التنفسية (ميرس) - الصين» وتاريخ 20 دجنبر 2026، ثم قسم «الوضع في لمحة» وفقرة تذكر إبلاغ الصين بثلاث حالات مؤكدة بينها وفاة واحدة في أورومتشي، ثم قسم «وصف الوضع» والحالة الأولى\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة",
+     "date": "21 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-cannabis-medical-casablanca-2026.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/health-cannabis-medical-casablanca-2026.jpg\" alt=\"منصة لقاء علمي بلافتة اليوم العلمي الثاني حول الاستعمال العلاجي للقنب الهندي\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "صحة",
      "k": "صحة",
      "title": "القنب الهندي الطبي: أربعة تراخيص لتسويق أدوية و177 منتجا مسجلا بعد أربع سنوات من التقنين",
      "date": "20 دجنبر 2026",
-     "dek": ""
+     "dek": "اليوم العلمي الثاني حول الاستعمال العلاجي للقنب الهندي بالدار البيضاء كشف حصيلة أربع سنوات: أربعة تراخيص لتسويق أدوية قائمة على النبتة، و177 شهادة تسجيل بين مكملات غذائية ومنتجات تجميلية، مع إقرار بفجوة بين المجهود الصناعي والوصف الطبي."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-uhc-tokyo-forum-2026.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/health-uhc-tokyo-forum-2026.jpg\" alt=\"قادة ومشاركون في منتدى طوكيو للتغطية الصحية الشاملة\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "صحة",
      "k": "صحة",
      "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي",
      "date": "20 دجنبر 2026",
-     "dek": "منتدى طوكيو رفيع المستوى للتغطية الصحية الشاملة، الذي استضافته اليابان والبنك الدولي ومنظمة الصحة العالمية يوم 12 دجنبر، أعلن أولويات وتعهدات جديدة للدفعة الثانية من الدول."
+     "dek": ""
     },
     {
      "type": "card",
@@ -488,18 +500,6 @@
      "k": "صحة",
      "title": "بجيجو يتفقد أوراش مستشفيات بركان وتاوريرت وجرسيف ويحث على تسريع الإنجاز",
      "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-government-committee-health-sector-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/health-gov-committee-2026t.jpg\" alt=\"رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة بالرباط\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة وتعلن تشكيل لجنة تقنية وطنية",
-     "date": "17 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "health-mers-china-who-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
+  },
+  {
    "u": "cul-mounir-death-2026.html",
    "date": "21 دجنبر 2026",
    "title": "رحيل محمد منير «الكينغ» عن 72 سنة بعد وعكة صحية"
@@ -550,11 +555,6 @@
    "u": "eco-agri-inputs-payment-180-days-2026.html",
    "date": "21 دجنبر 2026",
    "title": "مشروع مرسوم بأجل أداء يصل إلى 180 يوما لمهنيي المدخلات الفلاحية أحيل على مجلس المنافسة"
-  },
-  {
-   "u": "tan-health-group-care-pathways-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "المجموعة الصحية بطنجة–تطوان–الحسيمة تجتمع برؤساء المسالك العلاجية لتيسير مسار المرضى"
   }
  ],
  "ticker": [
@@ -802,9 +802,22 @@
    "u": "cul-mounir-death-2026.html",
    "date": "21 دجنبر 2026",
    "title": "رحيل محمد منير «الكينغ» عن 72 سنة بعد وعكة صحية"
+  },
+  {
+   "u": "health-mers-china-who-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
   }
  ],
  "stories": [
+  {
+   "cls": "c-health",
+   "u": "health-mers-china-who-2026.html",
+   "au": "259",
+   "img": "https://mawja7.com/health-mers-china-who-2026.jpg",
+   "k": "صحة",
+   "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
+  },
   {
    "cls": "c-culture",
    "u": "cul-mounir-death-2026.html",
@@ -812,14 +825,6 @@
    "img": "https://mawja7.com/cul-mounir-death-2026.jpg",
    "k": "ثقافة وفن",
    "title": "رحيل محمد منير عن 72 سنة"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-agri-inputs-payment-180-days-2026.html",
-   "au": "257",
-   "img": "",
-   "k": "اقتصاد",
-   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
   },
   {
    "cls": "c-sports",
@@ -844,6 +849,14 @@
    "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-agri-inputs-payment-180-days-2026.html",
+   "au": "257",
+   "img": "",
+   "k": "اقتصاد",
+   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
   },
   {
    "cls": "c-society",
@@ -996,27 +1009,19 @@
    "img": "https://mawja7.com/tan-tangier-rain-alert-2026.jpg",
    "k": "طنجة",
    "title": "طنجة ترفع اليقظة أمام الأمطار"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-bam-jawahri-financial-resilience-2026.html",
-   "au": "233",
-   "img": "https://mawja7.com/bam-rabat-facade-2026-c.jpg",
-   "k": "اقتصاد",
-   "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية"
   }
  ],
  "hero": {
-  "cls": "hero c-culture",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/cul-mounir-death-2026.jpg",
-    "u": "cul-mounir-death-2026.html",
-    "title": "رحيل محمد منير «الكينغ» عن 72 سنة بعد وعكة صحية",
+    "img": "https://mawja7.com/health-mers-china-who-2026.jpg",
+    "u": "health-mers-china-who-2026.html",
+    "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة",
     "whole": false,
     "ar": "",
-    "k": "ثقافة وفن",
+    "k": "صحة",
     "d": "21 دجنبر 2026"
    }
   ]
