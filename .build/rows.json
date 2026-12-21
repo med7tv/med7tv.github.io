@@ -352,9 +352,10 @@
   },
   "health.html": {
    "groups": [
-    37
+    38
    ],
    "order": [
+    "health-private-sector-cheques-bijou-2026.html",
     "health-mers-china-who-2026.html",
     "health-cannabis-medical-casablanca-2026.html",
     "health-uhc-tokyo-forum-2026.html",
@@ -3218,6 +3219,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "health.html|health-private-sector-cheques-bijou-2026.html": {
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "dek": "لقاء تشاوري مع الهيئات النقابية والمهنية للقطاع الصحي الخاص ينتهي بالإعلان عن تصد صارم لشيكات الضمان والأداء خارج الفوترة الرسمية، وعن بنية إدارية جديدة بالوزارة وتسريع مراجعة التعريفة الوطنية المرجعية",
+   "img": "",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }

@@ -537,6 +537,11 @@
  ],
  "tline": [
   {
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "وزير الصحة يتوعد المصحات المخالفة ويعلن بنية إدارية خاصة بالقطاع الصحي الخاص"
+  },
+  {
    "u": "eco-pm-questioning-purchasing-power-2026.html",
    "date": "21 دجنبر 2026",
    "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
@@ -550,11 +555,6 @@
    "u": "tech-fez-flood-ai-models-comparison-2026.html",
    "date": "21 دجنبر 2026",
    "title": "باحثون بفاس يقارنون نماذج الذكاء الاصطناعي لرسم خرائط الفيضانات: النموذج الأكبر لم يكن الأدق"
-  },
-  {
-   "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة"
   }
  ],
  "ticker": [
@@ -832,9 +832,22 @@
    "u": "eco-pm-questioning-purchasing-power-2026.html",
    "date": "21 دجنبر 2026",
    "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+  },
+  {
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "وزير الصحة يتوعد المصحات المخالفة ويعلن بنية إدارية خاصة بالقطاع الصحي الخاص"
   }
  ],
  "stories": [
+  {
+   "cls": "c-health",
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "au": "265",
+   "k": "صحة",
+   "img": "",
+   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
+  },
   {
    "cls": "c-economy",
    "u": "eco-pm-questioning-purchasing-power-2026.html",
@@ -1026,14 +1039,6 @@
    "img": "https://mawja7.com/tech-morocco-india-digital-payments-2026.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "المغرب يطلب خبرة الهند في الأداء الرقمي والهوية"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-cannabis-medical-casablanca-2026.html",
-   "au": "240",
-   "img": "https://mawja7.com/health-cannabis-medical-casablanca-2026.jpg",
-   "k": "صحة",
-   "title": "4 تراخيص و177 منتجا للقنب الهندي الطبي"
   }
  ],
  "hero": {
