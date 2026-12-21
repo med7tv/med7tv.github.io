@@ -816,6 +816,14 @@
  ],
  "stories": [
   {
+   "cls": "c-economy",
+   "u": "eco-inflation-november-2026-tangier-tetouan.html",
+   "au": "260",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/eco-inflation-november-2026-tangier-tetouan.jpg",
+   "title": "التضخم 2.9 في المائة في نونبر وطنجة وتطوان فوق المعدل الوطني"
+  },
+  {
    "cls": "c-health",
    "u": "health-mers-china-who-2026.html",
    "au": "259",
@@ -1006,14 +1014,6 @@
    "img": "https://mawja7.com/health-uhc-tokyo-forum-2026.jpg",
    "k": "صحة",
    "title": "المغرب ضمن ثماني دول لتسريع التمويل الصحي"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-tangier-rain-alert-2026.html",
-   "au": "239",
-   "img": "https://mawja7.com/tan-tangier-rain-alert-2026.jpg",
-   "k": "طنجة",
-   "title": "طنجة ترفع اليقظة أمام الأمطار"
   }
  ],
  "hero": {
