@@ -69,9 +69,10 @@
   },
   "economy.html": {
    "groups": [
-    79
+    80
    ],
    "order": [
+    "eco-agri-inputs-payment-180-days-2026.html",
     "eco-morocco-india-trade-surplus-2026.html",
     "eco-newyear-hotels-north-2026.html",
     "eco-holdings-tax-groups-lekjaa-2026.html",
@@ -3137,6 +3138,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "economy.html|eco-agri-inputs-payment-180-days-2026.html": {
+   "u": "eco-agri-inputs-payment-180-days-2026.html",
+   "dek": "رئيسة الحكومة فاطمة الزهراء المنصوري أحالت مشروع مرسوم يحدد أجلا استثنائيا للأداء لا يتجاوز 180 يوما لمهنيي استيراد وتوزيع وبيع المدخلات الفلاحية على مجلس المنافسة لإبداء الرأي، قبل إحالته على المصادقة",
+   "img": "<img src=\"https://mawja7.com/eco-agri-inputs-payment-180-days-2026.jpg\" alt=\"عمال يفرغون أكياس سماد NPK أمام مستودع، بعضها مرصوف على الأرض وبعضها على عربة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
