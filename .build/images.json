@@ -1421,5 +1421,15 @@
   "bytes": 6262,
   "file": "min-bijou-official-2026-c",
   "source": "https://mawja7.com/min-bijou-official-2026-c.jpg"
+ },
+ "https://mawja7.com/mers-cov-niaid-tem.jpg": {
+  "bytes": 53553,
+  "file": "mers-cov-niaid-tem",
+  "source": "https://mawja7.com/mers-cov-niaid-tem.jpg"
+ },
+ "https://mawja7.com/mers-cov-niaid-tem-c.jpg": {
+  "bytes": 5456,
+  "file": "mers-cov-niaid-tem-c",
+  "source": "https://mawja7.com/mers-cov-niaid-tem-c.jpg"
  }
 }

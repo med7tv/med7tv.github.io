@@ -857,12 +857,6 @@
   "licence": "Al Jazeera Net، صورة من الحساب الرسمي للفنان، تنشر مع الإشارة إلى المصدر",
   "source": "https://mawja7.com/cul-mounir-death-2026.jpg"
  },
- "health-mers-china-who-2026.jpg": {
-  "file": "health-mers-china-who-2026.jpg",
-  "photographer": "",
-  "licence": "WHO Disease Outbreak News، وثيقة رسمية منشورة، تظهر صفحتها كما هي",
-  "source": "https://mawja7.com/health-mers-china-who-2026.jpg"
- },
  "eco-inflation-november-2026-tangier-tetouan.jpg": {
   "file": "eco-inflation-november-2026-tangier-tetouan.jpg",
   "photographer": "",
@@ -903,6 +897,15 @@
   "source": "https://www.fatimazahraelmansouri.com/ar/press/",
   "pages": [
    "eco-pm-questioning-purchasing-power-2026.html"
+  ]
+ },
+ "mers-cov-niaid-tem.jpg": {
+  "file": "mers-cov-niaid-tem.jpg",
+  "photographer": "NIAID / CDC PHIL",
+  "licence": "Public domain، صورة رسمية من مكتبة الصور الصحية العمومية بمراكز مكافحة الأمراض الأمريكية",
+  "source": "https://phil.cdc.gov/Details.aspx?pid=18115",
+  "pages": [
+   "health-mers-china-who-2026.html"
   ]
  }
 }
