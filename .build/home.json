@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-morocco-india-trade-surplus-2026.html",
+     "u": "eco-agri-inputs-payment-180-days-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-agri-inputs-payment-180-days-2026.jpg\" alt=\"عمال يفرغون أكياس سماد NPK أمام مستودع، بعضها مرصوف على الأرض وبعضها على عربة\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "مشروع مرسوم بأجل أداء يصل إلى 180 يوما لمهنيي المدخلات الفلاحية أحيل على مجلس المنافسة",
+     "date": "21 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-morocco-india-trade-surplus-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-morocco-india-trade-surplus-2026.jpg\" alt=\"مسؤولان في بدلتين يتصافحان بحرارة خلال لقاء بنيودلهي، وبينهما مسؤول هندي بقميص أبيض وسترة رمادية\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "فائض تجاري لصالح المغرب في مبادلاته مع الهند تقترب من أربعة مليارات دولار",
      "date": "20 دجنبر 2026",
-     "dek": ""
+     "dek": "المكتب الإعلامي الحكومي الهندي يقول إن المبادلات بلغت 3.96 مليارات دولار في السنة المالية المنتهية، بصادرات هندية بنحو 1.07 مليار وواردات من المغرب بنحو 2.9 مليار، غالبيتها فوسفاط وأسمدة"
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "المجلس الإقليمي للسياحة بتطوان يقول إن المؤسسات الفندقية أعدت حزما عائلية وعروض إقامة طويلة وسهرات فنية وجولات سياحية تشمل مدن الجهة، في وقت يتنافس فيه المهنيون على جودة الخدمة لا على السعر وحده"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-holdings-tax-groups-lekjaa-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-holdings-tax-groups-lekjaa-2026.jpg\" alt=\"وزير الاقتصاد والمالية فوزي لقجع يتحدث إلى جانب مسؤولين خلال اجتماع بمقر الاتحاد العام لمقاولات المغرب، وخلفه شاشة تحمل عنوان اللقاء وتاريخه\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الحكومة تتجه إلى تحرير الرساميل داخل المجموعات وإرجاء الضريبة إلى حين توزيع الأرباح",
      "date": "20 دجنبر 2026",
-     "dek": "عرض وزير الاقتصاد والمالية أمام الاتحاد العام لمقاولات المغرب مراجعة النظام الضريبي للشركات القابضة والمجموعات الاقتصادية ضمن التحضير لقانون المالية لسنة 2028"
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "تحذير من توظيف الذكاء الاصطناعي في المشتريات دون ضمانات لحماية المعطيات الشخصية",
-     "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-made-in-europe-cars-morocco-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-made-in-europe-cars-morocco-2026.jpg\" alt=\"سيارات بيجو 208 في نهاية خط التجميع داخل مصنع بالقنيطرة وعمال بقمصان برتقالية\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "«صنع في أوروبا» يستبعد المغرب من امتيازات السيارات ورابطة المصنعين الأوروبيين تعترض",
      "date": "20 دجنبر 2026",
      "dek": ""
     }
@@ -796,6 +796,14 @@
  ],
  "stories": [
   {
+   "cls": "c-economy",
+   "u": "eco-agri-inputs-payment-180-days-2026.html",
+   "au": "257",
+   "img": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026.jpg",
+   "k": "اقتصاد",
+   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
+  },
+  {
    "cls": "c-sports",
    "u": "sport-ouzale-obituary-2026.html",
    "au": "255",
@@ -818,14 +826,6 @@
    "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-storm-diane-spain-2026.html",
-   "au": "253",
-   "img": "https://mawja7.com/world-storm-diane-spain-2026.jpg",
-   "k": "حول العالم",
-   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
   },
   {
    "cls": "c-economy",
@@ -916,6 +916,14 @@
    "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
   },
   {
+   "cls": "c-world",
+   "u": "world-storm-diane-spain-2026.html",
+   "au": "253",
+   "img": "https://mawja7.com/world-storm-diane-spain-2026.jpg",
+   "k": "حول العالم",
+   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
+  },
+  {
    "cls": "c-tech",
    "u": "tech-morocco-india-digital-payments-2026.html",
    "au": "241",
@@ -986,27 +994,19 @@
    "img": "https://mawja7.com/images/54a6e55c45t.jpg",
    "k": "مجتمع",
    "title": "وكالة الدعم الاجتماعي تستهدف مواكبة 500 ألف مستفيد نحو العمل المهيكل بحلول 2031"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-bkam-inflation-targeting-delay-2028.html",
-   "au": "233",
-   "img": "https://mawja7.com/bkam-rabat-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "بنك المغرب يؤجل استهداف التضخم إلى 2028"
   }
  ],
  "hero": {
-  "cls": "hero c-sports",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/sport-ouzale-obituary-2026.jpg",
-    "u": "sport-ouzale-obituary-2026.html",
-    "title": "رحيل امحمد أوزال، الرئيس الأسبق للرجاء وصاحب أول لقب قاري في تاريخه",
-    "whole": true,
-    "ar": "1240/930",
-    "k": "رياضة",
+    "img": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026.jpg",
+    "u": "eco-agri-inputs-payment-180-days-2026.html",
+    "title": "مشروع مرسوم بأجل أداء يصل إلى 180 يوما لمهنيي المدخلات الفلاحية أحيل على مجلس المنافسة",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
     "d": "21 دجنبر 2026"
    }
   ]

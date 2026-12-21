@@ -27,9 +27,19 @@
    "date": "2026-12-21"
   }
  ],
+ "image": {
+  "url": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026.jpg",
+  "credit": "Shadygaz / ويكيميديا كومنز",
+  "licence": "CC BY-SA 4.0",
+  "crop": "center",
+  "kind": "illustrative"
+ },
+ "alt": "عمال يفرغون أكياس سماد NPK أمام مستودع، بعضها مرصوف على الأرض وبعضها على عربة",
  "short": "أجل أداء استثنائي لموردي المدخلات الفلاحية",
  "slug": "eco-agri-inputs-payment-180-days-2026",
  "date": "21 دجنبر 2026",
+ "fignote": "صورة أرشيفية من نيجيريا: تفريغ أكياس سماد NPK أمام مستودع، وليست من الموضوع (الصورة: Shadygaz / ويكيميديا كومنز)",
+ "imagereview": "clean · med7 image audit · 2026-12-21",
  "seealso": [
   {
    "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
