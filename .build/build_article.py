@@ -244,6 +244,14 @@ def build_page(d, date_ar, next_row, rel_rows):
         for x in (d.get('seealso') or []))
     rep(r'(?:<p class="srcs" dir="auto">.*?</p>\s*)+',
         lambda m: srcs + also, 'sources line')
+    # The WhatsApp channel line ends every article (21 Dec 2026). It is injected here as
+    # well as site-wide by gen_social.py so a page built from an older template still
+    # carries it.
+    CH = 'https://whatsapp.com/channel/0029VbEjUf4Fsn0pHCud3t0r'
+    follow = ('<p class="follow" dir="auto"><a class="wa" href="%s" target="_blank" '
+              'rel="noopener">تابعونا على واتساب</a></p>' % CH)
+    if 'class="follow"' not in s:
+        rep(r'<div class="rel">', lambda m: follow + m.group(0), 'follow line')
     cards = ''.join(
         '<a class="card" href="%s"><div class="ph %s "><img src="%s" alt="%s" loading="lazy">'
         '<span>%s</span></div><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
