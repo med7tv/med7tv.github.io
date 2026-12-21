@@ -163,6 +163,22 @@ if cards:
         bad.append('brief.html leads with %s; the newest clip %d belongs to %s'
                    % (cards[0], newest['n'], newest['u']))
 
+# 9. Every clip carries the same date its story page prints (21 Dec 2026: clips.json kept
+# 20 دجنبر for three stories that had been re-dated to 21, so the registry, the listen page
+# and the homepage told different stories about when they went up).
+import glob as _glob
+for r in reg_rows:
+    page = SITE + r['u']
+    if not os.path.exists(page):
+        bad.append('clip %d points at a page that does not exist: %s' % (r['n'], r['u']))
+        continue
+    m = re.search(r'<b>نُشر:</b>\s*(\d{1,2}\s+[^\s<]+\s+\d{4})',
+                  open(page, encoding='utf8').read())
+    norm = lambda v: re.sub(r'[\s\u00b7]+$', '', (v or '').strip())
+    if m and norm(r.get('d')) != norm(m.group(1)):
+        bad.append('clip %d (%s) is dated %r but its page prints %r'
+                   % (r['n'], r['u'], r.get('d'), m.group(1).strip()))
+
 if bad:
     print('FAIL: the clip surfaces disagree (%d)' % len(bad))
     for b in bad:
