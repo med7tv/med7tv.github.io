@@ -806,6 +806,14 @@
  ],
  "stories": [
   {
+   "cls": "c-culture",
+   "u": "cul-mounir-death-2026.html",
+   "au": "258",
+   "img": "https://mawja7.com/cul-mounir-death-2026.jpg",
+   "k": "ثقافة وفن",
+   "title": "رحيل محمد منير عن 72 سنة"
+  },
+  {
    "cls": "c-economy",
    "u": "eco-agri-inputs-payment-180-days-2026.html",
    "au": "257",
@@ -836,54 +844,6 @@
    "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-cndp-ai-procurement-data-2026.html",
-   "au": "247",
-   "img": "https://mawja7.com/eco-cndp-ai-procurement-data-2026.jpg",
-   "k": "اقتصاد",
-   "title": "مخاطر الذكاء الاصطناعي في المشتريات على المعطيات الشخصية"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-holdings-tax-groups-lekjaa-2026.html",
-   "au": "249",
-   "img": "https://mawja7.com/eco-holdings-tax-groups-lekjaa-2026.jpg",
-   "k": "اقتصاد",
-   "title": "إرجاء الضريبة على رساميل المجموعات إلى حين توزيع الأرباح"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-made-in-europe-cars-morocco-2026.html",
-   "au": "245",
-   "img": "https://mawja7.com/eco-made-in-europe-cars-morocco-2026.jpg",
-   "k": "اقتصاد",
-   "title": "«صنع في أوروبا» يُبقي المغرب خارج امتيازات السيارات"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-morocco-india-trade-surplus-2026.html",
-   "au": "252",
-   "img": "https://mawja7.com/eco-morocco-india-trade-surplus-2026.jpg",
-   "k": "اقتصاد",
-   "title": "المغرب يسجل فائضا تجاريا مع الهند"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-newyear-hotels-north-2026.html",
-   "au": "251",
-   "img": "https://mawja7.com/eco-newyear-hotels-north-2026.jpg",
-   "k": "اقتصاد",
-   "title": "عروض رأس السنة بفنادق شمال المغرب"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
-   "au": "244",
-   "img": "https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026.jpg",
-   "k": "اقتصاد",
-   "title": "سفراء 21 دولة في ورزازات لعرض الرؤية السياحية للإقليم"
   },
   {
    "cls": "c-society",
@@ -932,6 +892,54 @@
    "img": "https://mawja7.com/world-storm-diane-spain-2026.jpg",
    "k": "حول العالم",
    "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-cndp-ai-procurement-data-2026.html",
+   "au": "247",
+   "img": "https://mawja7.com/eco-cndp-ai-procurement-data-2026.jpg",
+   "k": "اقتصاد",
+   "title": "مخاطر الذكاء الاصطناعي في المشتريات على المعطيات الشخصية"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-holdings-tax-groups-lekjaa-2026.html",
+   "au": "249",
+   "img": "https://mawja7.com/eco-holdings-tax-groups-lekjaa-2026.jpg",
+   "k": "اقتصاد",
+   "title": "إرجاء الضريبة على رساميل المجموعات إلى حين توزيع الأرباح"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-made-in-europe-cars-morocco-2026.html",
+   "au": "245",
+   "img": "https://mawja7.com/eco-made-in-europe-cars-morocco-2026.jpg",
+   "k": "اقتصاد",
+   "title": "«صنع في أوروبا» يُبقي المغرب خارج امتيازات السيارات"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-morocco-india-trade-surplus-2026.html",
+   "au": "252",
+   "img": "https://mawja7.com/eco-morocco-india-trade-surplus-2026.jpg",
+   "k": "اقتصاد",
+   "title": "المغرب يسجل فائضا تجاريا مع الهند"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-newyear-hotels-north-2026.html",
+   "au": "251",
+   "img": "https://mawja7.com/eco-newyear-hotels-north-2026.jpg",
+   "k": "اقتصاد",
+   "title": "عروض رأس السنة بفنادق شمال المغرب"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
+   "au": "244",
+   "img": "https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026.jpg",
+   "k": "اقتصاد",
+   "title": "سفراء 21 دولة في ورزازات لعرض الرؤية السياحية للإقليم"
   },
   {
    "cls": "c-tech",
@@ -996,14 +1004,6 @@
    "img": "https://mawja7.com/bam-rabat-facade-2026-c.jpg",
    "k": "اقتصاد",
    "title": "الجواهري يدعو إلى مقاربة نظامية واستشرافية للمرونة المالية"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-social-support-agency-500k-2026.html",
-   "au": "101",
-   "img": "https://mawja7.com/images/54a6e55c45t.jpg",
-   "k": "مجتمع",
-   "title": "وكالة الدعم الاجتماعي تستهدف مواكبة 500 ألف مستفيد نحو العمل المهيكل بحلول 2031"
   }
  ],
  "hero": {
