@@ -197,10 +197,11 @@
   },
   "culture.html": {
    "groups": [
-    9,
+    10,
     20
    ],
    "order": [
+    "cul-mounir-death-2026.html",
     "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
     "cul-caftan-zellige-santiago-arabic-day-2026.html",
     "culture-unesco-stamp-70-years-2026.html",
@@ -3155,6 +3156,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "culture.html|cul-mounir-death-2026.html": {
+   "u": "cul-mounir-death-2026.html",
+   "dek": "وزارة الثقافة المصرية تنعى صاحب «شبابيك» و«حدوتة مصرية»، الذي ولد في منشية النوبة سنة 1954 ومزج التراث النوبي بالموسيقى المعاصرة",
+   "img": "<img src=\"https://mawja7.com/cul-mounir-death-2026.jpg\" alt=\"رجل ستيني بشعر مجعد رمادي يجلس على كرسي خشبي حاملا ميكروفونا، مرتديا سترة رمادية فاتحة وقميصا أبيض، وخلفه أضواء مسرح وشاشة مضيئة\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }
