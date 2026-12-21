@@ -42,6 +42,15 @@ runs; anything not committed here is temporary.
   printed as notes: the fix there is a photo or a caption, not markup.
 - `check_links.py` — every internal page link resolves to a file. The daily check runs it
   first, because a dead link reaches a reader before it reaches us.
+- `check_clips_agree.py` — proves the clip registry and every surface built from it agree, both
+  ways: clip files on disk against registry rows, one clip per story, no blank date, the audio
+  rows, the radio list, the brief page's lead, the parts manifest, the footer panel in
+  `related.js`, and every clip date against the «نُشر» line on its own page. Reads only.
+- `check_brief.py` — the «بالمختصر» surfaces the registry check reads only for dates: the footer
+  panel's order and duplicates, an entry that points at a story with no clip or no page, a
+  missing panel, and the date printed on each `brief.html` card. The panel is built by
+  `gen_related.py` and the cards by `gen_brief.py`, so a renewal that runs one and not the other
+  leaves a list or a date behind.
 - `gen_brief.py` — builds `brief.html`, the «بالمختصر» page, from the newest items in
   `clips.json`. The homepage's brief cards and this page are one list.
 - `build_article.py` — builds an article page and its placements (homepage card,
