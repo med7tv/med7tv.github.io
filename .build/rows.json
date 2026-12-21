@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    31
+    32
    ],
    "order": [
+    "tan-health-group-care-pathways-2026.html",
     "tan-tangier-rain-alert-2026.html",
     "tan-chinese-firms-construction-tangier-2026.html",
     "tan-tangier-airport-rail-final-lots-2026.html",
@@ -156,10 +157,11 @@
   },
   "sports.html": {
    "groups": [
-    11,
+    12,
     16
    ],
    "order": [
+    "sport-ouzale-obituary-2026.html",
     "sport-rades-mca-fans-stadium-2026.html",
     "sport-irt-tangier-general-assembly-2026.html",
     "sport-moroccan-clubs-caf-wins-2026.html",
@@ -388,9 +390,10 @@
   },
   "tech.html": {
    "groups": [
-    16
+    17
    ],
    "order": [
+    "tech-moulouya-flood-susceptibility-2026.html",
     "tech-webb-hebe-first-stars-2026.html",
     "tech-morocco-india-digital-payments-2026.html",
     "tech-sumsub-identity-fraud-2026.html",
@@ -3110,6 +3113,30 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "tech.html|tech-moulouya-flood-susceptibility-2026.html": {
+   "u": "tech-moulouya-flood-susceptibility-2026.html",
+   "dek": "بحث نشرته مجلة «أبلايد ساينسز» يضع 37.8 في المائة من حوض ملوية الأعلى والأوسط في فئتي القابلية المرتفعة والمرتفعة جدا، بينها 210 دواوير و32 ألف هكتار مسقي في الفئة المرتفعة وحدها",
+   "img": "<img src=\"https://mawja7.com/tech-moulouya-flood-susceptibility-2026.jpg\" alt=\"خريطة ملونة لحوض ملوية تظهر باللون الأحمر الفاتح مناطق عالية القابلية للفيضان على طول الأودية والسفوح، وباللون الأزرق مناطق منخفضة القابلية، مع أسماء مدن مثل إيتزر وبومية وتونفيت\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "sports.html|sport-ouzale-obituary-2026.html": {
+   "u": "sport-ouzale-obituary-2026.html",
+   "dek": "توفي اليوم الأحد عن أربعة وثمانين سنة بعد مسار بدأ داخل مكتب الرجاء سنة 1972 وقاده إلى رئاسة النادي بين 1989 و1992، ثم إلى رئاسة الجامعة الملكية لألعاب القوى بين 2000 و2006",
+   "img": "<img src=\"https://mawja7.com/sport-ouzale-obituary-2026.jpg\" alt=\"رجل مسن بشعر رمادي ونظارة يتحدث في ميكروفون وهو يرتدي معطفا أسود ووشاحا داكنا، وخلفه خلفية بيضاء\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "tangier.html|tan-health-group-care-pathways-2026.html": {
+   "u": "tan-health-group-care-pathways-2026.html",
+   "dek": "اجتماع تنسيقي في سياق التعبئة التي أعقبت التنبيه الملكي، يهدف إلى تحسين ظروف استقبال المرضى والتكفل بهم، في وقت تواصل فيه المجموعة تعزيز أطرها الطبية بمناصب جديدة وتعيينات في المستشفيات",
+   "img": "<img src=\"https://mawja7.com/tan-health-group-care-pathways-2026.jpg\" alt=\"قاعة اجتماع كبيرة بطاولة طويلة يحيط بها أطباء ومسؤولون، بينهم نساء بالوزرات البيضاء، وإلى اليسار صورة للملك محمد السادس معلقة على الحائط\" loading=\"lazy\" style=\"object-fit:contain\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }

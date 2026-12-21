@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tan-tangier-rain-alert-2026.html",
+     "u": "tan-health-group-care-pathways-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/tan-health-group-care-pathways-2026.jpg\" alt=\"قاعة اجتماع كبيرة بطاولة طويلة يحيط بها أطباء ومسؤولون، بينهم نساء بالوزرات البيضاء، وإلى اليسار صورة للملك محمد السادس معلقة على الحائط\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "المجموعة الصحية بطنجة–تطوان–الحسيمة تجتمع برؤساء المسالك العلاجية لتيسير مسار المرضى",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-tangier-rain-alert-2026.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/tan-tangier-rain-alert-2026.jpg\" alt=\"شارع غمرته مياه الأمطار وسط أشجار النخيل\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل",
      "date": "20 دجنبر 2026",
-     "dek": ""
+     "dek": "السلطات المحلية والمجلس الجماعي عبّأا المصالح المعنية، مع تركيز على النقاط السوداء، ونائب العمدة يقول إن الأوضاع «عادية ولا تدعو إلى القلق»."
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "غرفة الجنايات الابتدائية بمحكمة الاستئناف بطنجة أدانت ثمانية متهمين بأحكام تراوحت بين ثلاث وست سنوات، وبرأت متهمًا تاسعًا، في ملف سيارات مقتناة بقروض بنكية وموجهة إلى إسبانيا."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tangier-school-land-shortage-academy.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"https://mawja7.com/images/99a3297013t.jpg\" alt=\"مبنى مدرسة ابتدائية عمومية بواجهة ملونة وعلم مغربي أمامها\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "ندرة الوعاء العقاري تعرقل بناء مدارس جديدة بطنجة",
      "date": "13 دجنبر 2026",
-     "dek": "المجلس الإداري للأكاديمية الجهوية ناقش الخصاص، مع تدفق نحو عشرين ألف تلميذ جديد على مدارس المدينة كل سنة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -49,18 +61,6 @@
      "label": "طنجة",
      "k": "طنجة",
      "title": "فلاحو جهة طنجة يستعجلون الأمطار لاستكمال زراعة الحبوب",
-     "date": "13 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-fst-tanger-water-survey-devices.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/images/9fb2150412t.jpg\" alt=\"صورة جوية لسد وبحيرة بين تلال وأشجار، صورة توضيحية لمسطح مائي\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "كلية العلوم والتقنيات بطنجة تقتني أجهزة للمسح المائي وقياس الأعماق",
      "date": "13 دجنبر 2026",
      "dek": ""
     }
@@ -204,15 +204,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-rades-mca-fans-stadium-2026.html",
+     "u": "sport-ouzale-obituary-2026.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/sport-ouzale-obituary-2026.jpg\" alt=\"رجل مسن بشعر رمادي ونظارة يتحدث في ميكروفون وهو يرتدي معطفا أسود ووشاحا داكنا، وخلفه خلفية بيضاء\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "رحيل امحمد أوزال، الرئيس الأسبق للرجاء وصاحب أول لقب قاري في تاريخه",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-rades-mca-fans-stadium-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/sport-rades-mca-fans-stadium-2026.jpg\" alt=\"مدرجات ملعب رادس ممتلئة بالآلاف من أنصار الفريق الجزائري\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة",
      "date": "20 دجنبر 2026",
-     "dek": ""
+     "dek": "آلاف من أنصار مولودية الجزائر دخلوا ملعب حمادي العقربي برادس صباح السبت قبل ساعات من مواجهة النادي الإفريقي، دون تذاكر ولا تفتيش، ما دفع السلطات التونسية إلى تعزيز حضورها الأمني ومطالبتهم بالخروج، وأجّل الاتحاد الإفريقي انطلاق المباراة التي انتهت بفوز المولودية بهدف."
     },
     {
      "type": "row",
@@ -227,27 +239,15 @@
      "dek": "الجمع العام العادي للاتحاد انعقد السبت في فندق خارج المدينة، ووجه المنخرطون وأعضاء المكتب انتقادات مباشرة للرئيس نصر الله كرطيط بسبب انفراده بالقرار وعدم إطلاعهم على تفاصيل مالية النادي وأموال الدعم العمومي."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-moroccan-clubs-caf-wins-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/sport-moroccan-clubs-caf-wins-2026.jpg\" alt=\"تركيب لصور لاعبين من نهضة بركان والمغرب الفاسي والجيش الملكي\" loading=\"lazy\" style=\"object-fit:contain\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "ثلاثة انتصارات مغربية في أمسية قارية: الفاسي 4-0 وبركان 1-0 والجيش بهدف في الوقت بدل الضائع",
      "date": "20 دجنبر 2026",
-     "dek": "المغرب الفاسي اكتسح حوريا كوناكري برباعية في دوري الأبطال، ونهضة بركان فاز على سيمبا بهدف من ركلة جزاء، والجيش الملكي على عزام بهدف خالد آيت ورخان في الوقت بدل الضائع."
-    },
-    {
-     "type": "card",
-     "u": "sport-raja-wydad-derby-2026.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/stade-mohamed-v-2026t.jpg\" alt=\"صورة واسعة لمركب محمد الخامس بالدار البيضاء ممتلئا بالجماهير\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "ديربي الرجاء والوداد: الموعد قائم وترتيبات الجماهير لم تحسم بعد",
-     "date": "17 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -510,6 +510,18 @@
    "items": [
     {
      "type": "big",
+     "u": "tech-moulouya-flood-susceptibility-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/tech-moulouya-flood-susceptibility-2026.jpg\" alt=\"خريطة ملونة لحوض ملوية تظهر باللون الأحمر الفاتح مناطق عالية القابلية للفيضان على طول الأودية والسفوح، وباللون الأزرق مناطق منخفضة القابلية، مع أسماء مدن مثل إيتزر وبومية وتونفيت\" loading=\"lazy\" style=\"object-fit:contain\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "دراسة: 277 دوارا و37 ألف هكتار من الأراضي المسقية مهددة بالفيضانات بحوض ملوية",
+     "date": "20 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "tech-webb-hebe-first-stars-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -519,42 +531,30 @@
      "title": "تلسكوب جيمس ويب يقدم أول دليل رصدي على نجوم الجيل الأول داخل مجرة «هيبي»",
      "date": "20 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tech-morocco-india-digital-payments-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/tech-morocco-india-digital-payments-2026.jpg\" alt=\"وفدان مغربي وهندي حول طاولة اجتماع يتوسطها علم المغرب وعلم الهند\" loading=\"lazy\" style=\"object-fit:contain\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية",
-     "date": "20 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
   {
+   "u": "tan-health-group-care-pathways-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "المجموعة الصحية بطنجة–تطوان–الحسيمة تجتمع برؤساء المسالك العلاجية لتيسير مسار المرضى"
+  },
+  {
+   "u": "sport-ouzale-obituary-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "رحيل امحمد أوزال، الرئيس الأسبق للرجاء وصاحب أول لقب قاري في تاريخه"
+  },
+  {
+   "u": "tech-moulouya-flood-susceptibility-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "دراسة: 277 دوارا و37 ألف هكتار من الأراضي المسقية مهددة بالفيضانات بحوض ملوية"
+  },
+  {
    "u": "world-storm-diane-spain-2026.html",
    "date": "20 دجنبر 2026",
    "title": "العاصفة ديان تشل شمال إسبانيا: مفقود وجرحى وقطع طرق وتحذير أحمر على الساحل"
-  },
-  {
-   "u": "eco-morocco-india-trade-surplus-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "فائض تجاري لصالح المغرب في مبادلاته مع الهند تقترب من أربعة مليارات دولار"
-  },
-  {
-   "u": "eco-newyear-hotels-north-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "فنادق جهة طنجة تطوان الحسيمة تطرح عروضا تنافسية لاستقبال رأس السنة"
-  },
-  {
-   "u": "soc-rainfall-readings-24h-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "طنجة الميناء والحاجب يتصدران مقاييس الأمطار خلال الأربع والعشرين ساعة الماضية"
   }
  ],
  "ticker": [
@@ -719,9 +719,19 @@
    "title": "ثلاثة انتصارات مغربية في أمسية قارية: الفاسي 4-0 وبركان 1-0 والجيش بهدف في الوقت بدل الضائع"
   },
   {
+   "u": "sport-ouzale-obituary-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "رحيل امحمد أوزال، الرئيس الأسبق للرجاء وصاحب أول لقب قاري في تاريخه"
+  },
+  {
    "u": "sport-rades-mca-fans-stadium-2026.html",
    "date": "20 دجنبر 2026",
    "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة"
+  },
+  {
+   "u": "tan-health-group-care-pathways-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "المجموعة الصحية بطنجة–تطوان–الحسيمة تجتمع برؤساء المسالك العلاجية لتيسير مسار المرضى"
   },
   {
    "u": "tan-tangier-rain-alert-2026.html",
@@ -737,6 +747,11 @@
    "u": "tech-morocco-india-digital-payments-2026.html",
    "date": "20 دجنبر 2026",
    "title": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية"
+  },
+  {
+   "u": "tech-moulouya-flood-susceptibility-2026.html",
+   "date": "20 دجنبر 2026",
+   "title": "دراسة: 277 دوارا و37 ألف هكتار من الأراضي المسقية مهددة بالفيضانات بحوض ملوية"
   },
   {
    "u": "tech-sumsub-identity-fraud-2026.html",
@@ -771,11 +786,35 @@
  ],
  "stories": [
   {
+   "cls": "c-tangier",
+   "u": "tan-health-group-care-pathways-2026.html",
+   "au": "256",
+   "k": "طنجة",
+   "img": "https://mawja7.com/tan-health-group-care-pathways-2026.jpg",
+   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-ouzale-obituary-2026.html",
+   "au": "255",
+   "img": "https://mawja7.com/sport-ouzale-obituary-2026.jpg",
+   "k": "رياضة",
+   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-moulouya-flood-susceptibility-2026.html",
+   "au": "254",
+   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
+  },
+  {
    "cls": "c-world",
    "u": "world-storm-diane-spain-2026.html",
    "au": "253",
-   "k": "حول العالم",
    "img": "https://mawja7.com/world-storm-diane-spain-2026.jpg",
+   "k": "حول العالم",
    "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
   },
   {
@@ -945,43 +984,19 @@
    "img": "https://mawja7.com/bkam-rabat-2026t.jpg",
    "k": "اقتصاد",
    "title": "بنك المغرب يؤجل استهداف التضخم إلى 2028"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-bitcoin-2026-halves-crypto-losses.html",
-   "au": "231",
-   "img": "https://mawja7.com/bitcoin-coin-2026t.jpg",
-   "k": "حول العالم",
-   "title": "بيتكوين تنهي 2026 بنحو نصف قيمتها"
-  },
-  {
-   "cls": "c-society",
-   "u": "society-autism-children-school-registration-question-2026.html",
-   "au": "230",
-   "img": "https://mawja7.com/parliament-rabat-2026t.jpg",
-   "k": "مجتمع",
-   "title": "سؤال برلماني عن رفض تسجيل أطفال التوحد بالمدارس"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-mauritania-livestock-export-morocco-2026.html",
-   "au": "229",
-   "img": "https://mawja7.com/mauritania-livestock-market-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "موريتانيا مستعدة لتصدير المواشي إلى المغرب بشرط اتفاق حكومي"
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-tangier",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/world-storm-diane-spain-2026.jpg",
-    "u": "world-storm-diane-spain-2026.html",
-    "title": "العاصفة ديان تشل شمال إسبانيا: مفقود وجرحى وقطع طرق وتحذير أحمر على الساحل",
+    "img": "https://mawja7.com/tan-health-group-care-pathways-2026.jpg",
+    "u": "tan-health-group-care-pathways-2026.html",
+    "title": "المجموعة الصحية بطنجة–تطوان–الحسيمة تجتمع برؤساء المسالك العلاجية لتيسير مسار المرضى",
     "whole": true,
-    "ar": "1600/980",
-    "k": "حول العالم",
+    "ar": "1400/933",
+    "k": "طنجة",
     "d": "20 دجنبر 2026"
    }
   ]

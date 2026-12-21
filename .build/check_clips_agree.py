@@ -114,6 +114,25 @@ else:
         bad.append('radio.js starts at clip %d; the newest visible clip is %d'
                    % (radio[0]['n'], max(r['n'] for r in visible)))
 
+# 9. a hidden clip must say why it is hidden, and a complete clip may not be hidden.
+# 20 Dec 2026: clip 224 sat hidden with healthy parts, a live page and a date, so it
+# played from its own page and never appeared on audio.html, radio.js or brief.html.
+# Nothing compared "hidden" against the evidence that the clip is fine, so the flag
+# silently removed a working clip from every list. Hiding is now an explicit decision.
+for r in reg_rows:
+    if not r.get('hidden'):
+        continue
+    why = (r.get('hidden_reason') or '').strip()
+    if not why:
+        bad.append('clip %d (%s) is hidden with no hidden_reason; hiding removes it from '
+                   'audio.html, radio.js and brief.html' % (r['n'], r['u']))
+    else:
+        n = r['n']
+        if n in on_disk and os.path.exists(SITE + r['u']) and (r.get('d') or '').strip():
+            bad.append('clip %d (%s) is hidden as %r but it has complete parts, a live page '
+                       'and a date - unhide it or say what is broken'
+                       % (n, r['u'], why))
+
 # 7. the parts manifest in all three copies names exactly the clips on disk
 for f in ('index.html', 'audio.html', 'radio.html'):
     mm = re.search(r'MED7_PARTS=(\{.*?\})', open(SITE + f, encoding='utf8').read(), re.S)
