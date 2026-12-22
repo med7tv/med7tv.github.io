@@ -84,18 +84,6 @@
     },
     {
      "type": "card",
-     "u": "pol-usfp-ambassador-israel-rejection.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/parliament-rabat-2026b.jpg\" alt=\"مبنى البرلمان بالرباط\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع",
-     "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
      "u": "pol-organic-law-078-26-districts-six-cities-2026.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -587,11 +575,6 @@
    "u": "eco-cereals-december-rain-deficit.html",
    "date": "22 دجنبر 2026",
    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
-  },
-  {
-   "u": "pol-usfp-ambassador-israel-rejection.html",
-   "date": "22 دجنبر 2026",
-   "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع"
   },
   {
    "u": "soc-health-reference-tariff-2006.html",

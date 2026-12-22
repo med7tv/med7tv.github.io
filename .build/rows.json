@@ -48,7 +48,6 @@
    ],
    "order": [
     "pol-mansouri-fuel-subsidy-58-billion.html",
-    "pol-usfp-ambassador-israel-rejection.html",
     "pol-organic-law-078-26-districts-six-cities-2026.html",
     "pol-king-seoul-private-visit-2026.html",
     "pol-pensions-bills-finance-committee-approval.html",
@@ -3251,14 +3250,6 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
-  },
-  "politics.html|pol-usfp-ambassador-israel-rejection.html": {
-   "u": "pol-usfp-ambassador-israel-rejection.html",
-   "dek": "المكتب السياسي للحزب بعد اجتماعه العادي الأحد بالدار البيضاء يطالب بالتراجع الفوري عن التعيين وبإلغاء الاتفاقية وكل ما ترتب عنها، وينتقد المتابعات القضائية لأعضائه",
-   "img": "<img src=\"https://mawja7.com/parliament-rabat-2026b.jpg\" alt=\"مبنى البرلمان بالرباط\" loading=\"lazy\">",
-   "chip": "سياسة",
-   "k": "سياسة",
-   "cls": "c-politics th"
   },
   "health.html|health-moroccan-surgeon-florence-retina.html": {
    "u": "health-moroccan-surgeon-florence-retina.html",
