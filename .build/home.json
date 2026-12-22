@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "health-minister-emergency-measures-2026.html",
+   "date": "22 دجنبر 2026",
+   "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار"
+  },
+  {
    "u": "culture-farmati-film-carthage-pro-prize.html",
    "date": "22 دجنبر 2026",
    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
@@ -1135,6 +1140,46 @@
     "whole": false,
     "ar": "",
     "k": "صحة",
+    "d": "22 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/culture-farmati-carthage-2026.jpg",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو",
+    "whole": false,
+    "ar": "",
+    "k": "ثقافة وفن",
+    "d": "22 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/eco-ancfcc-record-revenue-2026.jpg",
+    "u": "eco-ancfcc-record-revenue-2026.html",
+    "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "22 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/casablanca-airport-terminal1-2026.jpg",
+    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "22 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/tangier-cereal-field-2026b.jpg",
+    "u": "eco-cereals-december-rain-deficit.html",
+    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
     "d": "22 دجنبر 2026"
    }
   ]
