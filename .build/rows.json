@@ -44,9 +44,10 @@
   },
   "politics.html": {
    "groups": [
-    18
+    19
    ],
    "order": [
+    "pol-mansouri-fuel-subsidy-58-billion.html",
     "pol-usfp-ambassador-israel-rejection.html",
     "pol-organic-law-078-26-districts-six-cities-2026.html",
     "pol-king-seoul-private-visit-2026.html",
@@ -71,9 +72,10 @@
   },
   "economy.html": {
    "groups": [
-    84
+    85
    ],
    "order": [
+    "eco-umt-wage-demand-25-30.html",
     "eco-cereals-december-rain-deficit.html",
     "eco-pm-questioning-purchasing-power-2026.html",
     "eco-algeciras-tanger-med-trucks-500k-2026.html",
@@ -202,10 +204,11 @@
   },
   "culture.html": {
    "groups": [
-    11,
+    12,
     20
    ],
    "order": [
+    "culture-farmati-film-carthage-pro-prize.html",
     "cul-saqqara-19th-dynasty-discovery-2026.html",
     "cul-mounir-death-2026.html",
     "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
@@ -292,10 +295,11 @@
   },
   "society.html": {
    "groups": [
-    20,
+    21,
     32
    ],
    "order": [
+    "society-rabat-agdal-signalling-fault.html",
     "soc-rainfall-readings-24h-2026.html",
     "soc-dgsn-medals-294-2026.html",
     "soc-drought-third-driest-season-start-2026.html",
@@ -354,9 +358,10 @@
   },
   "health.html": {
    "groups": [
-    39
+    40
    ],
    "order": [
+    "health-moroccan-surgeon-florence-retina.html",
     "soc-health-reference-tariff-2006.html",
     "health-private-sector-cheques-bijou-2026.html",
     "health-mers-china-who-2026.html",
@@ -3254,6 +3259,46 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "health.html|health-moroccan-surgeon-florence-retina.html": {
+   "u": "health-moroccan-surgeon-florence-retina.html",
+   "dek": "الدكتور محمد زيدي، استشاري طب العيون وجراح الشبكية، شارك للمرة الثانية في مؤتمر فلوريتينا بإيطاليا، وكان الطبيب الوحيد من إفريقيا في برنامجه الجراحي المباشر بتقنية ثلاثية الأبعاد",
+   "img": "<img src=\"https://mawja7.com/health-moroccan-surgeon-florence-2026.jpg\" alt=\"فريق طبي داخل قاعة عمليات مجهزة بشاشة ثلاثية الأبعاد\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "society.html|society-rabat-agdal-signalling-fault.html": {
+   "u": "society-rabat-agdal-signalling-fault.html",
+   "dek": "المكتب الوطني للسكك الحديدية يقول إن العطب وقع بين الثامنة والتاسعة صباحا وأثر على مركز التشوير بالمحطة، وإن فرقه أعادت الحركة إلى طبيعتها، فيما اشتكى مسافرون من التأخر بين القنيطرة والدار البيضاء",
+   "img": "<img src=\"https://mawja7.com/boraq-tanger-ville-2026b.jpg\" alt=\"رصيف محطة قطارات مع قطارين ومسافرين\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "economy.html|eco-umt-wage-demand-25-30.html": {
+   "u": "eco-umt-wage-demand-25-30.html",
+   "dek": "النقابة تطالب بزيادة عامة في القطاعين العام والخاص، وبربط الأجور بالأسعار، ورفع المعاشات والحد الأدنى إلى نحو خمسة آلاف درهم، في دورة مجلسها الوطني ببوزنيقة",
+   "img": "<img src=\"https://mawja7.com/eco-umt-wage-demand-2026.jpg\" alt=\"متحدث نقابي في ندوة صحفية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "politics.html|pol-mansouri-fuel-subsidy-58-billion.html": {
+   "u": "pol-mansouri-fuel-subsidy-58-billion.html",
+   "dek": "رئيسة الحكومة تعرض بمجلس النواب الخيارات التي درسها المجلس التنفيذي في ملف المحروقات، وتقول إن خيار صندوق المقاصة كان سيفرض التراجع عن برامج الدعم الاجتماعي",
+   "img": "<img src=\"https://mawja7.com/pol-mansouri-fuel-subsidy-2026.jpg\" alt=\"رئيسة الحكومة تتحدث من منصة برلمانية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "culture.html|culture-farmati-film-carthage-pro-prize.html": {
+   "u": "culture-farmati-film-carthage-pro-prize.html",
+   "dek": "مشروع الفيلم المغربي «ثلاثون سنة بعد» لمصطفى فرماتي يفوز بجائزة في ورشة تكميل، ضمن الدورة السابعة والثلاثين لأيام قرطاج السينمائية التي تختتم السبت بتونس",
+   "img": "<img src=\"https://mawja7.com/culture-farmati-carthage-2026.jpg\" alt=\"تسليم جائزة في منصة قرطاج برو\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }

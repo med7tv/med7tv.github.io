@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-mansouri-fuel-subsidy-58-billion.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/pol-mansouri-fuel-subsidy-2026.jpg\" alt=\"رئيسة الحكومة تتحدث من منصة برلمانية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-usfp-ambassador-israel-rejection.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -117,18 +129,6 @@
      "title": "لجنة المالية بمجلس المستشارين تصادق بالإجماع على ثلاثة مشاريع قوانين لرفع المعاشات",
      "date": "16 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-french-greens-melenchon-2027.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/images/769671060ct.jpg\" alt=\"علم فرنسا يرفرف على سارية أمام سماء زرقاء صافية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "الخضر الفرنسيون يصوّتون لصالح دعم ميلانشون في رئاسية 2027",
-     "date": "13 دجنبر 2026",
-     "dek": ""
     }
    ]
   },
@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-cereals-december-rain-deficit.html",
+     "u": "eco-umt-wage-demand-25-30.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-umt-wage-demand-2026.jpg\" alt=\"متحدث نقابي في ندوة صحفية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-cereals-december-rain-deficit.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/tangier-cereal-field-2026bt.jpg\" alt=\"أرض فلاحية جافة في منطقة شمال المغرب\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "عجز التساقطات بلغ 58 في المائة بوسط المملكة منذ فاتح شتنبر، ولم تتلق المنطقة سوى 42 في المائة من معدلها المعتاد بعجز تراكمي قدره 101 مليمتر، في بداية موسم تعد من بين الأجف منذ نحو ثلاثة عقود، بينما تجاوز مخزون السدود 11 مليار متر مكعب بنسبة ملء تفوق 64 في المائة"
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "رئيسة الحكومة تعرض في مجلس النواب مقاربة على محورين، التحكم في الأسعار وتحسين المداخيل، وتعلن إجراءات استعجالية وثلاثة أوراش هيكلية، وتقول إن الوسطاء يستحوذون على 45 في المائة من السعر النهائي وإن تسقيف المحروقات سيكلف 58 مليار درهم"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026t.jpg\" alt=\"رصيف ميناء وعبارة زرقاء وخضراء مفتوحة من مؤخرتها، وشاحنة بيضاء بمقطورة تدخل إليها عبر منحدر، تحت سماء زرقاء بغيوم\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة",
      "date": "21 دجنبر 2026",
-     "dek": "إحصائيات نونبر لسلطة ميناء خليج الجزيرة الخضراء تسجل 460 ألفا و219 شاحنة على الخط منذ يناير بزيادة 1.8 في المائة، وتتوقع تجاوز الحاجز في الأيام المقبلة، مع ثلاث شركات وتسع سفن وأكثر من عشرين رحلة يومية في الشتاء"
+     "dek": ""
     },
     {
      "type": "card",
@@ -182,18 +194,6 @@
      "k": "اقتصاد",
      "title": "التضخم يعود إلى 2.9 في المائة سنويا في نونبر وطنجة وتطوان فوق المعدل الوطني",
      "date": "21 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-morocco-india-trade-surplus-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-morocco-india-trade-surplus-2026t.jpg\" alt=\"مسؤولان في بدلتين يتصافحان بحرارة خلال لقاء بنيودلهي، وبينهما مسؤول هندي بقميص أبيض وسترة رمادية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "فائض تجاري لصالح المغرب في مبادلاته مع الهند تقترب من أربعة مليارات دولار",
-     "date": "20 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -258,27 +258,39 @@
    "items": [
     {
      "type": "big",
-     "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
+     "u": "culture-farmati-film-carthage-pro-prize.html",
      "wrap": false,
      "cls": "c-culture ",
+     "img": "<img src=\"https://mawja7.com/culture-farmati-carthage-2026.jpg\" alt=\"تسليم جائزة في منصة قرطاج برو\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
+     "wrap": true,
+     "cls": "c-culture th",
      "img": "<img src=\"https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026t.jpg\" alt=\"أوانٍ أسطوانية وأغطية من الألباستر بلون عاجي، بينها غطاء على هيئة رأس آدمي بشعر مستعار، ورأس منحوت صغير على قاعدة، وقطعة حجرية مستطيلة منقوشة، معروضة على طاولة بيضاء\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست",
      "date": "21 دجنبر 2026",
-     "dek": ""
+     "dek": "وزارة السياحة والآثار المصرية تعلن العثور على بئر دفن وحجرات من الأسرة التاسعة عشرة، بينها تابوت من الجرانيت الوردي للملكة إيزيس نفرت وتابوت للأمير خع إم واست، وحجرة مغلقة بحالتها الأصلية تضم أواني ألباستر وتمائم"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "cul-mounir-death-2026.html",
-     "wrap": true,
-     "cls": "c-culture th",
+     "wrap": false,
+     "cls": "c-culture ",
      "img": "<img src=\"https://mawja7.com/cul-mounir-death-2026t.jpg\" alt=\"رجل ستيني بشعر مجعد رمادي يجلس على كرسي خشبي حاملا ميكروفونا، مرتديا سترة رمادية فاتحة وقميصا أبيض، وخلفه أضواء مسرح وشاشة مضيئة\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "رحيل محمد منير «الكينغ» عن 72 سنة بعد وعكة صحية",
      "date": "21 دجنبر 2026",
-     "dek": "وزارة الثقافة المصرية تنعى صاحب «شبابيك» و«حدوتة مصرية»، الذي ولد في منشية النوبة سنة 1954 ومزج التراث النوبي بالموسيقى المعاصرة"
+     "dek": ""
     },
     {
      "type": "card",
@@ -302,18 +314,6 @@
      "k": "ثقافة وفن",
      "title": "القفطان والزليج المغربيان في سانتياغو بمناسبة اليوم العالمي للغة العربية",
      "date": "18 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
-     "wrap": false,
-     "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/tangier-medina-2026t.jpg\" alt=\"أقواس وقنطرة في المدينة العتيقة بطنجة، صورة للمدينة وليست للراحلة\" loading=\"lazy\">",
-     "label": "ثقافة وفن",
-     "k": "ثقافة وفن",
-     "title": "رحيل صونيا الكوهن طوليدانو، حارسة الذاكرة اليهودية المغربية بطنجة",
-     "date": "16 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -390,15 +390,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-rainfall-readings-24h-2026.html",
+     "u": "society-rabat-agdal-signalling-fault.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/boraq-tanger-ville-2026b.jpg\" alt=\"رصيف محطة قطارات مع قطارين ومسافرين\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-rainfall-readings-24h-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg\" alt=\"شارع مبتل بالمياه تعكس أضواء السيارات، مع سائق دراجة نارية للشرطة على اليمين ومبانٍ في الخلفية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "طنجة الميناء والحاجب يتصدران مقاييس الأمطار خلال الأربع والعشرين ساعة الماضية",
      "date": "20 دجنبر 2026",
-     "dek": ""
+     "dek": "معطيات المديرية العامة للأرصاد الجوية تضع طنجة الميناء والحاجب في الصدارة بـ24 مليمترا خلال الأربع والعشرين ساعة الماضية، تليهما رباط الخير وتاونات والقصر الكبير بـ22 مليمترا، ومكناس 18 مليمترا وطنجة 17"
     },
     {
      "type": "row",
@@ -413,16 +425,16 @@
      "dek": "المدير العام للأمن الوطني عبد اللطيف حموشي أشرف بالرباط على مراسم تسليم أوسمة ملكية سامية أنعم بها الملك محمد السادس على 294 من أطر وموظفي ومتقاعدي المديرية العامة، في حفل احتضنه مقرها الجديد."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-drought-third-driest-season-start-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/soc-drought-al-massira-august-2026t.jpg\" alt=\"سد المسيرة في غشت 2026 بمستوى منخفض من الماء وضفة جافة\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "وسط المغرب يسجل ثالث أجف بداية موسم مطري خلال ثلاثين سنة",
      "date": "18 دجنبر 2026",
-     "dek": "تقرير أمريكي: التساقطات في المناطق الزراعية الرئيسية بوسط المغرب بلغت 42 في المائة من المعدل الطبيعي إلى 12 دجنبر، بعجز تراكمي 101 مليمتر."
+     "dek": ""
     },
     {
      "type": "card",
@@ -435,18 +447,6 @@
      "title": "الناطق الرسمي للحكومة: القطيع بين 5.5 و6 ملايين رأس والحاجة إلى الأضاحي نحو 9 ملايين",
      "date": "17 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-professional-competency-exams-phones-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/soc-exams-classroom-2026t.jpg\" alt=\"متدربون داخل قاعة درس بالمغرب\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "وزارة التعليم تمنع الهواتف من قاعات امتحانات الكفاءة المهنية وتجمّعها عند المداخل",
-     "date": "17 دجنبر 2026",
-     "dek": ""
     }
    ]
   },
@@ -456,27 +456,39 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-health-reference-tariff-2006.html",
+     "u": "health-moroccan-surgeon-florence-retina.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026b.jpg\" alt=\"واجهة مستشفى عمومي بالرباط\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/health-moroccan-surgeon-florence-2026.jpg\" alt=\"فريق طبي داخل قاعة عمليات مجهزة بشاشة ثلاثية الأبعاد\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة",
+     "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا",
      "date": "22 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "health-private-sector-cheques-bijou-2026.html",
+     "u": "soc-health-reference-tariff-2006.html",
      "wrap": true,
      "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026b.jpg\" alt=\"واجهة مستشفى عمومي بالرباط\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة",
+     "date": "22 دجنبر 2026",
+     "dek": "الشبكة المغربية للدفاع عن الحق في الصحة تطالب بمراجعة متزامنة للتعريفة الوطنية المرجعية ونسب التعويض، وبسقف لنفقات الأسر، بعد التنبيه الملكي على اختلالات المنظومة الصحية"
+    },
+    {
+     "type": "card",
+     "u": "health-private-sector-cheques-bijou-2026.html",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/min-bijou-official-2026t.jpg\" alt=\"صورة رسمية لوزير الصحة والحماية الاجتماعية يونس بجيجو، رجل بنظارات وبدلة سوداء وربطة عنق داكنة، وخلفه علم المغرب\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "وزير الصحة يتوعد المصحات المخالفة ويعلن بنية إدارية خاصة بالقطاع الصحي الخاص",
      "date": "21 دجنبر 2026",
-     "dek": "لقاء تشاوري مع الهيئات النقابية والمهنية للقطاع الصحي الخاص ينتهي بالإعلان عن تصد صارم لشيكات الضمان والأداء خارج الفوترة الرسمية، وعن بنية إدارية جديدة بالوزارة وتسريع مراجعة التعريفة الوطنية المرجعية"
+     "dek": ""
     },
     {
      "type": "card",
@@ -488,18 +500,6 @@
      "k": "صحة",
      "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة",
      "date": "21 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-cannabis-medical-casablanca-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/health-cannabis-medical-casablanca-2026t.jpg\" alt=\"منصة لقاء علمي بلافتة اليوم العلمي الثاني حول الاستعمال العلاجي للقنب الهندي\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "القنب الهندي الطبي: أربعة تراخيص لتسويق أدوية و177 منتجا مسجلا بعد أربع سنوات من التقنين",
-     "date": "20 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -537,27 +537,57 @@
  ],
  "tline": [
   {
-   "u": "soc-health-reference-tariff-2006.html",
+   "u": "pol-mansouri-fuel-subsidy-58-billion.html",
    "date": "22 دجنبر 2026",
-   "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
+   "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
+  },
+  {
+   "u": "eco-umt-wage-demand-25-30.html",
+   "date": "22 دجنبر 2026",
+   "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
+  },
+  {
+   "u": "society-rabat-agdal-signalling-fault.html",
+   "date": "22 دجنبر 2026",
+   "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
+  },
+  {
+   "u": "health-moroccan-surgeon-florence-retina.html",
+   "date": "22 دجنبر 2026",
+   "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
+  }
+ ],
+ "ticker": [
+  {
+   "u": "culture-farmati-film-carthage-pro-prize.html",
+   "date": "22 دجنبر 2026",
+   "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
+  },
+  {
+   "u": "pol-mansouri-fuel-subsidy-58-billion.html",
+   "date": "22 دجنبر 2026",
+   "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
+  },
+  {
+   "u": "eco-umt-wage-demand-25-30.html",
+   "date": "22 دجنبر 2026",
+   "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
+  },
+  {
+   "u": "society-rabat-agdal-signalling-fault.html",
+   "date": "22 دجنبر 2026",
+   "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
+  },
+  {
+   "u": "health-moroccan-surgeon-florence-retina.html",
+   "date": "22 دجنبر 2026",
+   "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
   },
   {
    "u": "eco-cereals-december-rain-deficit.html",
    "date": "22 دجنبر 2026",
    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
   },
-  {
-   "u": "health-mers-china-who-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
-  },
-  {
-   "u": "eco-pm-questioning-purchasing-power-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
-  }
- ],
- "ticker": [
   {
    "u": "pol-usfp-ambassador-israel-rejection.html",
    "date": "22 دجنبر 2026",
@@ -567,11 +597,6 @@
    "u": "soc-health-reference-tariff-2006.html",
    "date": "22 دجنبر 2026",
    "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
-  },
-  {
-   "u": "eco-cereals-december-rain-deficit.html",
-   "date": "22 دجنبر 2026",
-   "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
   },
   {
    "u": "health-mers-china-who-2026.html",
@@ -1057,16 +1082,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-politics",
+  "cls": "hero c-culture",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/parliament-rabat-2026b.jpg",
-    "u": "pol-usfp-ambassador-israel-rejection.html",
-    "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع",
+    "img": "https://mawja7.com/culture-farmati-carthage-2026.jpg",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو",
     "whole": false,
     "ar": "",
-    "k": "سياسة",
+    "k": "ثقافة وفن",
     "d": "22 دجنبر 2026"
    }
   ]
