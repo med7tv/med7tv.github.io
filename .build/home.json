@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-ancfcc-record-revenue-2026.html",
+     "u": "eco-casablanca-airport-12-million-passengers-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/casablanca-airport-terminal1-2026t.jpg\" alt=\"ممر داخل المحطة الأولى بمطار محمد الخامس بالدار البيضاء\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-ancfcc-record-revenue-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-ancfcc-record-revenue-2026t.jpg\" alt=\"اجتماع المجلس الإداري للوكالة الوطنية للمحافظة العقارية بالرباط\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "المجلس الإداري للوكالة الوطنية للمحافظة العقارية والمسح العقاري والخرائطية صادق على حصيلة 2026: نمو رقم المعاملات بـ12 في المائة، وتحفيظ 1,2 مليون هكتار، وإحداث 453 ألف رسم عقاري، مع 165 ألف رسم بالعالم القروي"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "هسبريس نقلت عن مصادر وصفتها بالمطلعة أن المفتشية العامة للمالية تدقق في إدراج تكاليف دراسات تقنية وهندسية ضمن أصول مشاريع تخلت عنها مؤسسات ومقاولات عمومية، بقيمة تقديرية تناهز 73 مليون درهم في عينة من تسع مؤسسات، ولم تنشر المفتشية أي تقرير بهذه المعطيات"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-kenya-morocco-tax-treaty-consultation.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-kenya-tax-treaty-2026.jpg\" alt=\"إطار من أرشيف موجة 7 عن الملف الضريبي\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب",
      "date": "22 دجنبر 2026",
-     "dek": "الخزانة الكينية تدعو الشركات والمستثمرين والمهنيين إلى تقديم ملاحظاتهم حول مشروع اتفاقية لتجنب الازدواج الضريبي حتى 8 فبراير 2027، والاتفاقية لم تدخل حيز التنفيذ بعد"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة",
-     "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-umt-wage-demand-25-30.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-umt-wage-demand-2026.jpg\" alt=\"متحدث نقابي في ندوة صحفية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة",
      "date": "22 دجنبر 2026",
      "dek": ""
     }
@@ -524,6 +524,11 @@
   }
  ],
  "tline": [
+  {
+   "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+   "date": "22 دجنبر 2026",
+   "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
+  },
   {
    "u": "society-dgsn-bank-fraud-27-million.html",
    "date": "22 دجنبر 2026",
@@ -900,6 +905,11 @@
    "u": "soc-professional-competency-exams-phones-2026.html",
    "date": "17 دجنبر 2026",
    "title": "وزارة التعليم تمنع الهواتف من قاعات امتحانات الكفاءة المهنية وتجمّعها عند المداخل"
+  },
+  {
+   "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+   "date": "22 دجنبر 2026",
+   "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
   }
  ],
  "stories": [
@@ -1105,16 +1115,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/tan-region-council-vote-2026.jpg",
-    "u": "tan-tanger-region-sorep-company-2026.html",
-    "title": "جهة طنجة تطوان الحسيمة تصادق على تحويل وكالتها الجهوية إلى شركة برأسمال مليون درهم",
+    "img": "https://mawja7.com/casablanca-airport-terminal1-2026.jpg",
+    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة",
     "whole": false,
     "ar": "",
-    "k": "طنجة",
+    "k": "اقتصاد",
     "d": "22 دجنبر 2026"
    }
   ]

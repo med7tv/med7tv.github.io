@@ -72,9 +72,10 @@
   },
   "economy.html": {
    "groups": [
-    89
+    90
    ],
    "order": [
+    "eco-casablanca-airport-12-million-passengers-2026.html",
     "eco-ancfcc-record-revenue-2026.html",
     "eco-igf-audit-abandoned-project-studies.html",
     "eco-kenya-morocco-tax-treaty-consultation.html",
@@ -3362,6 +3363,14 @@
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "economy.html|eco-casablanca-airport-12-million-passengers-2026.html": {
+   "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+   "dek": "مطارات المغرب تقول إن المطار تجاوز حجره كامل حركة سنة 2025 التي بلغت 11,4 مليون مسافر، بنمو يزيد على 14 في المائة في سنتين، في إطار استراتيجية «مطارات 2030»",
+   "img": "<img src=\"https://mawja7.com/casablanca-airport-terminal1-2026t.jpg\" alt=\"ممر داخل المحطة الأولى بمطار محمد الخامس بالدار البيضاء\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
