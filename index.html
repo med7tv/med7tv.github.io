@@ -29,6 +29,8 @@
    the paragraph gone the grid kept its rows at the top and left a void under them, with the
    last row's rule stranded in it. The rows now spread over the column's full height. */
 .blk .bs{align-content:space-between}
+/* a column that holds a single row has nothing to spread: the row takes the height */
+.blk .bs:has(> a:only-child){align-content:stretch}
 .htline{position:relative;z-index:2;margin-top:-106px}
 /* ticker: every item whole, its date visible, and nothing enters mid-word */
 .tick .tt a{flex:0 0 auto;padding:10px 18px}
