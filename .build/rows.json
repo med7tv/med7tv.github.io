@@ -297,10 +297,11 @@
   },
   "society.html": {
    "groups": [
-    21,
+    22,
     32
    ],
    "order": [
+    "society-dgsn-annual-results-2026.html",
     "society-rabat-agdal-signalling-fault.html",
     "soc-rainfall-readings-24h-2026.html",
     "soc-dgsn-medals-294-2026.html",
@@ -3317,6 +3318,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|society-dgsn-annual-results-2026.html": {
+   "u": "society-dgsn-annual-results-2026.html",
+   "dek": "المديرية العامة للأمن الوطني تنشر حصيلتها السنوية في سنة تزامنت مع الذكرى السبعين لتأسيسها، وتتحدث عن 790 ألف قضية معالجة ونسبة استجلاء 94.5 في المائة وافتتاح مقرها الجديد بالرباط",
+   "img": "",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
