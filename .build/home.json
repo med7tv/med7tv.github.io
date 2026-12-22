@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-treasury-debt-external-share-69.html",
+     "u": "eco-kenya-morocco-tax-treaty-consultation.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-kenya-tax-treaty-2026.jpg\" alt=\"إطار من أرشيف موجة 7 عن الملف الضريبي\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-treasury-debt-external-share-69.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026b.jpg\" alt=\"واجهة مؤسسة مالية بالرباط\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "معطيات مديرية الخزينة والمالية الخارجية برسم نونبر تظهر ارتفاع الدين الخارجي بـ13.7 في المائة مقابل 2.2 في المائة للدين الداخلي، وبلوغ رصيد مديونية الخزينة 1204 مليارات و500 مليون درهم"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "النقابة تطالب بزيادة عامة في القطاعين العام والخاص، وبربط الأجور بالأسعار، ورفع المعاشات والحد الأدنى إلى نحو خمسة آلاف درهم، في دورة مجلسها الوطني ببوزنيقة"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-cereals-december-rain-deficit.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/tangier-cereal-field-2026bt.jpg\" alt=\"أرض فلاحية جافة في منطقة شمال المغرب\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب",
      "date": "22 دجنبر 2026",
-     "dek": "عجز التساقطات بلغ 58 في المائة بوسط المملكة منذ فاتح شتنبر، ولم تتلق المنطقة سوى 42 في المائة من معدلها المعتاد بعجز تراكمي قدره 101 مليمتر، في بداية موسم تعد من بين الأجف منذ نحو ثلاثة عقود، بينما تجاوز مخزون السدود 11 مليار متر مكعب بنسبة ملء تفوق 64 في المائة"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة",
-     "date": "21 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026t.jpg\" alt=\"رصيف ميناء وعبارة زرقاء وخضراء مفتوحة من مؤخرتها، وشاحنة بيضاء بمقطورة تدخل إليها عبر منحدر، تحت سماء زرقاء بغيوم\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة",
      "date": "21 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-treasury-debt-external-share-69.html",
+   "date": "22 دجنبر 2026",
+   "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
+  },
+  {
    "u": "culture-farmati-film-carthage-pro-prize.html",
    "date": "22 دجنبر 2026",
    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
@@ -538,14 +543,14 @@
    "u": "health-moroccan-surgeon-florence-retina.html",
    "date": "22 دجنبر 2026",
    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
-  },
-  {
-   "u": "pol-mansouri-fuel-subsidy-58-billion.html",
-   "date": "22 دجنبر 2026",
-   "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
   }
  ],
  "ticker": [
+  {
+   "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+   "date": "22 دجنبر 2026",
+   "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
+  },
   {
    "u": "eco-treasury-debt-external-share-69.html",
    "date": "22 دجنبر 2026",
@@ -1074,9 +1079,9 @@
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/bam-rabat-facade-2026b.jpg",
-    "u": "eco-treasury-debt-external-share-69.html",
-    "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة",
+    "img": "https://mawja7.com/eco-kenya-tax-treaty-2026.jpg",
+    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
