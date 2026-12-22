@@ -16,6 +16,19 @@ CHECK = '--check' in sys.argv
 
 
 CLS = {'big': 'card big', 'card': 'card', 'row': 'row'}
+# The weather and prayer panel. Both numbers come from a live source in the reader's own
+# browser, never from this build: a temperature or a prayer time baked into the page would
+# be wrong by the next morning. If either source is unreachable the panel stays hidden and
+# the block falls back to its own height, so a reader never sees a stale number.
+WEATHER_PANEL = (
+    '<div class="wx" id="wx" hidden>'
+    '<div class="wx-h"><b>طنجة</b><span>الطقس ومواقيت الصلاة</span></div>'
+    '<div class="wx-b" id="wx-weather" hidden><span class="wx-k">الطقس الآن</span>'
+    '<b id="wx-temp"></b><small id="wx-desc"></small></div>'
+    '<div class="wx-p" id="wx-prayer" hidden></div>'
+    '<small class="wx-s">الطقس: Open-Meteo · المواقيت: AlAdhan، طريقة وزارة الأوقاف المغربية</small>'
+    '</div>')
+
 
 
 def item_html(it):
@@ -48,7 +61,14 @@ def block_html(b):
         if h is None:
             return None, ['%s: %s' % (it.get('u'), ','.join(miss))]
         rest.append(h)
-    return head + '<div class="bg">' + big + '<div class="bs">' + ''.join(rest) + '</div></div></section>', []
+    # Drissi, 22 Dec 2026 (23:58, by voice): fill the space left in the column beside the big
+    # card with the weather and the prayer times for Tangier. The block that holds a single
+    # small card is where that space is, so the panel goes there, as a second cell of the
+    # same column: the two share the column's height and nothing is left empty.
+    body = ''.join(rest)
+    if len(items) == 2:
+        body += WEATHER_PANEL
+    return head + '<div class="bg">' + big + '<div class="bs">' + body + '</div></div></section>', []
 
 
 PLAY = ('<span class="pl"><svg viewBox="0 0 24 24" width="18" height="18" fill="#fff">'
