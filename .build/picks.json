@@ -2,66 +2,66 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "u": "eco-igf-audit-abandoned-project-studies.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة"
+   },
+   {
+    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
    },
    {
     "u": "eco-treasury-debt-external-share-69.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
    },
    {
     "u": "culture-farmati-film-carthage-pro-prize.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
     "u": "eco-umt-wage-demand-25-30.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
-   },
-   {
-    "u": "health-moroccan-surgeon-florence-retina.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    }
   ],
   "politics.html": [
    {
-    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "u": "eco-igf-audit-abandoned-project-studies.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة"
+   },
+   {
+    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
    },
    {
     "u": "eco-treasury-debt-external-share-69.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
    },
    {
     "u": "culture-farmati-film-carthage-pro-prize.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
     "u": "eco-umt-wage-demand-25-30.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
-   },
-   {
-    "u": "health-moroccan-surgeon-florence-retina.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    }
   ],
   "economy.html": [
@@ -86,182 +86,182 @@
   ],
   "sports.html": [
    {
-    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "u": "eco-igf-audit-abandoned-project-studies.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة"
+   },
+   {
+    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
    },
    {
     "u": "eco-treasury-debt-external-share-69.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
    },
    {
     "u": "culture-farmati-film-carthage-pro-prize.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
     "u": "eco-umt-wage-demand-25-30.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
-   },
-   {
-    "u": "health-moroccan-surgeon-florence-retina.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    }
   ],
   "culture.html": [
    {
-    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "u": "eco-igf-audit-abandoned-project-studies.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة"
+   },
+   {
+    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
    },
    {
     "u": "eco-treasury-debt-external-share-69.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
    },
    {
     "u": "eco-umt-wage-demand-25-30.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
-   },
-   {
-    "u": "health-moroccan-surgeon-florence-retina.html",
-    "n": "4",
-    "k": "صحة",
-    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    }
   ],
   "world.html": [
    {
-    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "u": "eco-igf-audit-abandoned-project-studies.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة"
+   },
+   {
+    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
    },
    {
     "u": "eco-treasury-debt-external-share-69.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
    },
    {
     "u": "culture-farmati-film-carthage-pro-prize.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
     "u": "eco-umt-wage-demand-25-30.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
-   },
-   {
-    "u": "health-moroccan-surgeon-florence-retina.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    }
   ],
   "society.html": [
    {
-    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "u": "eco-igf-audit-abandoned-project-studies.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة"
+   },
+   {
+    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
    },
    {
     "u": "eco-treasury-debt-external-share-69.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
    },
    {
     "u": "culture-farmati-film-carthage-pro-prize.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
-   },
-   {
-    "u": "eco-umt-wage-demand-25-30.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
    }
   ],
   "health.html": [
    {
-    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "u": "eco-igf-audit-abandoned-project-studies.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة"
+   },
+   {
+    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
    },
    {
     "u": "eco-treasury-debt-external-share-69.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
    },
    {
     "u": "culture-farmati-film-carthage-pro-prize.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
     "u": "eco-umt-wage-demand-25-30.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
-   },
-   {
-    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
    }
   ],
   "tech.html": [
    {
-    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "u": "eco-igf-audit-abandoned-project-studies.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة"
+   },
+   {
+    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
    },
    {
     "u": "eco-treasury-debt-external-share-69.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
    },
    {
     "u": "culture-farmati-film-carthage-pro-prize.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
     "u": "eco-umt-wage-demand-25-30.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
-   },
-   {
-    "u": "health-moroccan-surgeon-florence-retina.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    }
   ]
  }

@@ -71,9 +71,10 @@
   },
   "economy.html": {
    "groups": [
-    87
+    88
    ],
    "order": [
+    "eco-igf-audit-abandoned-project-studies.html",
     "eco-kenya-morocco-tax-treaty-consultation.html",
     "eco-treasury-debt-external-share-69.html",
     "eco-umt-wage-demand-25-30.html",
@@ -3305,6 +3306,14 @@
    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
    "dek": "الخزانة الكينية تدعو الشركات والمستثمرين والمهنيين إلى تقديم ملاحظاتهم حول مشروع اتفاقية لتجنب الازدواج الضريبي حتى 8 فبراير 2027، والاتفاقية لم تدخل حيز التنفيذ بعد",
    "img": "<img src=\"https://mawja7.com/eco-kenya-tax-treaty-2026.jpg\" alt=\"إطار من أرشيف موجة 7 عن الملف الضريبي\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-igf-audit-abandoned-project-studies.html": {
+   "u": "eco-igf-audit-abandoned-project-studies.html",
+   "dek": "هسبريس نقلت عن مصادر وصفتها بالمطلعة أن المفتشية العامة للمالية تدقق في إدراج تكاليف دراسات تقنية وهندسية ضمن أصول مشاريع تخلت عنها مؤسسات ومقاولات عمومية، بقيمة تقديرية تناهز 73 مليون درهم في عينة من تسع مؤسسات، ولم تنشر المفتشية أي تقرير بهذه المعطيات",
+   "img": "<img src=\"https://mawja7.com/eco-igf-audit-abandoned-studies-2026t.jpg\" alt=\"اجتماع حكومي في قاعة مجلس بالرباط\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"

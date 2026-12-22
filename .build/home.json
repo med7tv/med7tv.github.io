@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+     "u": "eco-igf-audit-abandoned-project-studies.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-igf-audit-abandoned-studies-2026t.jpg\" alt=\"اجتماع حكومي في قاعة مجلس بالرباط\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-kenya-tax-treaty-2026.jpg\" alt=\"إطار من أرشيف موجة 7 عن الملف الضريبي\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "الخزانة الكينية تدعو الشركات والمستثمرين والمهنيين إلى تقديم ملاحظاتهم حول مشروع اتفاقية لتجنب الازدواج الضريبي حتى 8 فبراير 2027، والاتفاقية لم تدخل حيز التنفيذ بعد"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "معطيات مديرية الخزينة والمالية الخارجية برسم نونبر تظهر ارتفاع الدين الخارجي بـ13.7 في المائة مقابل 2.2 في المائة للدين الداخلي، وبلوغ رصيد مديونية الخزينة 1204 مليارات و500 مليون درهم"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-umt-wage-demand-25-30.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-umt-wage-demand-2026.jpg\" alt=\"متحدث نقابي في ندوة صحفية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة",
      "date": "22 دجنبر 2026",
-     "dek": "النقابة تطالب بزيادة عامة في القطاعين العام والخاص، وبربط الأجور بالأسعار، ورفع المعاشات والحد الأدنى إلى نحو خمسة آلاف درهم، في دورة مجلسها الوطني ببوزنيقة"
+     "dek": ""
     },
     {
      "type": "card",
@@ -170,18 +182,6 @@
      "k": "اقتصاد",
      "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب",
      "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-pm-questioning-purchasing-power-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/pm-mansouri-official-2026t.jpg\" alt=\"صورة رسمية لرئيسة الحكومة فاطمة الزهراء المنصوري، امرأة بنظارات ذات إطار أحمر وسترة سوداء، أمام خلفية زرقاء داكنة\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة",
-     "date": "21 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+   "date": "22 دجنبر 2026",
+   "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
+  },
+  {
    "u": "eco-treasury-debt-external-share-69.html",
    "date": "22 دجنبر 2026",
    "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
@@ -538,14 +543,14 @@
    "u": "eco-umt-wage-demand-25-30.html",
    "date": "22 دجنبر 2026",
    "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
-  },
-  {
-   "u": "health-moroccan-surgeon-florence-retina.html",
-   "date": "22 دجنبر 2026",
-   "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
   }
  ],
  "ticker": [
+  {
+   "u": "eco-igf-audit-abandoned-project-studies.html",
+   "date": "22 دجنبر 2026",
+   "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة"
+  },
   {
    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
    "date": "22 دجنبر 2026",
@@ -1079,9 +1084,9 @@
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/eco-kenya-tax-treaty-2026.jpg",
-    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
-    "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب",
+    "img": "https://mawja7.com/eco-igf-audit-abandoned-studies-2026.jpg",
+    "u": "eco-igf-audit-abandoned-project-studies.html",
+    "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
