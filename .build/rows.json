@@ -71,9 +71,10 @@
   },
   "economy.html": {
    "groups": [
-    88
+    89
    ],
    "order": [
+    "eco-ancfcc-record-revenue-2026.html",
     "eco-igf-audit-abandoned-project-studies.html",
     "eco-kenya-morocco-tax-treaty-consultation.html",
     "eco-treasury-debt-external-share-69.html",
@@ -3335,6 +3336,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "economy.html|eco-ancfcc-record-revenue-2026.html": {
+   "u": "eco-ancfcc-record-revenue-2026.html",
+   "dek": "المجلس الإداري للوكالة الوطنية للمحافظة العقارية والمسح العقاري والخرائطية صادق على حصيلة 2026: نمو رقم المعاملات بـ12 في المائة، وتحفيظ 1,2 مليون هكتار، وإحداث 453 ألف رسم عقاري، مع 165 ألف رسم بالعالم القروي",
+   "img": "<img src=\"https://mawja7.com/eco-ancfcc-record-revenue-2026t.jpg\" alt=\"اجتماع المجلس الإداري للوكالة الوطنية للمحافظة العقارية بالرباط\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

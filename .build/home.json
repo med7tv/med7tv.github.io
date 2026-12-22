@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-igf-audit-abandoned-project-studies.html",
+     "u": "eco-ancfcc-record-revenue-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/eco-ancfcc-record-revenue-2026t.jpg\" alt=\"اجتماع المجلس الإداري للوكالة الوطنية للمحافظة العقارية بالرباط\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-igf-audit-abandoned-project-studies.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-igf-audit-abandoned-studies-2026t.jpg\" alt=\"اجتماع حكومي في قاعة مجلس بالرباط\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "هسبريس نقلت عن مصادر وصفتها بالمطلعة أن المفتشية العامة للمالية تدقق في إدراج تكاليف دراسات تقنية وهندسية ضمن أصول مشاريع تخلت عنها مؤسسات ومقاولات عمومية، بقيمة تقديرية تناهز 73 مليون درهم في عينة من تسع مؤسسات، ولم تنشر المفتشية أي تقرير بهذه المعطيات"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "الخزانة الكينية تدعو الشركات والمستثمرين والمهنيين إلى تقديم ملاحظاتهم حول مشروع اتفاقية لتجنب الازدواج الضريبي حتى 8 فبراير 2027، والاتفاقية لم تدخل حيز التنفيذ بعد"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-treasury-debt-external-share-69.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026b.jpg\" alt=\"واجهة مؤسسة مالية بالرباط\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة",
      "date": "22 دجنبر 2026",
-     "dek": "معطيات مديرية الخزينة والمالية الخارجية برسم نونبر تظهر ارتفاع الدين الخارجي بـ13.7 في المائة مقابل 2.2 في المائة للدين الداخلي، وبلوغ رصيد مديونية الخزينة 1204 مليارات و500 مليون درهم"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة",
-     "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-cereals-december-rain-deficit.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/tangier-cereal-field-2026bt.jpg\" alt=\"أرض فلاحية جافة في منطقة شمال المغرب\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب",
      "date": "22 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-ancfcc-record-revenue-2026.html",
+   "date": "22 دجنبر 2026",
+   "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
+  },
+  {
    "u": "society-midaoui-student-cost-16000.html",
    "date": "22 دجنبر 2026",
    "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا"
@@ -538,11 +543,6 @@
    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
    "date": "22 دجنبر 2026",
    "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
-  },
-  {
-   "u": "eco-treasury-debt-external-share-69.html",
-   "date": "22 دجنبر 2026",
-   "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
   }
  ],
  "ticker": [
@@ -885,6 +885,11 @@
    "u": "society-midaoui-student-cost-16000.html",
    "date": "22 دجنبر 2026",
    "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا"
+  },
+  {
+   "u": "eco-ancfcc-record-revenue-2026.html",
+   "date": "22 دجنبر 2026",
+   "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
   }
  ],
  "stories": [
@@ -1090,16 +1095,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/soc-midaoui-student-cost-2026.jpg",
-    "u": "society-midaoui-student-cost-16000.html",
-    "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا",
+    "img": "https://mawja7.com/eco-ancfcc-record-revenue-2026.jpg",
+    "u": "eco-ancfcc-record-revenue-2026.html",
+    "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة",
     "whole": false,
     "ar": "",
-    "k": "مجتمع",
+    "k": "اقتصاد",
     "d": "22 دجنبر 2026"
    }
   ]
