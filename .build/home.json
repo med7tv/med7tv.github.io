@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-umt-wage-demand-25-30.html",
+     "u": "eco-treasury-debt-external-share-69.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026b.jpg\" alt=\"واجهة مؤسسة مالية بالرباط\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-umt-wage-demand-25-30.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/eco-umt-wage-demand-2026.jpg\" alt=\"متحدث نقابي في ندوة صحفية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "النقابة تطالب بزيادة عامة في القطاعين العام والخاص، وبربط الأجور بالأسعار، ورفع المعاشات والحد الأدنى إلى نحو خمسة آلاف درهم، في دورة مجلسها الوطني ببوزنيقة"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "عجز التساقطات بلغ 58 في المائة بوسط المملكة منذ فاتح شتنبر، ولم تتلق المنطقة سوى 42 في المائة من معدلها المعتاد بعجز تراكمي قدره 101 مليمتر، في بداية موسم تعد من بين الأجف منذ نحو ثلاثة عقود، بينما تجاوز مخزون السدود 11 مليار متر مكعب بنسبة ملء تفوق 64 في المائة"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-pm-questioning-purchasing-power-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/pm-mansouri-official-2026t.jpg\" alt=\"صورة رسمية لرئيسة الحكومة فاطمة الزهراء المنصوري، امرأة بنظارات ذات إطار أحمر وسترة سوداء، أمام خلفية زرقاء داكنة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة",
      "date": "21 دجنبر 2026",
-     "dek": "رئيسة الحكومة تعرض في مجلس النواب مقاربة على محورين، التحكم في الأسعار وتحسين المداخيل، وتعلن إجراءات استعجالية وثلاثة أوراش هيكلية، وتقول إن الوسطاء يستحوذون على 45 في المائة من السعر النهائي وإن تسقيف المحروقات سيكلف 58 مليار درهم"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة",
-     "date": "21 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-inflation-november-2026-tangier-tetouan.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-inflation-november-2026-tangier-tetouant.jpg\" alt=\"سوق مفتوحة تحت خيام قماشية، وأكوام من الخضر والفواكه على الأرض وفي أقفاص بلاستيكية، وناس يتجولون بينها تحت سماء صافية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "التضخم يعود إلى 2.9 في المائة سنويا في نونبر وطنجة وتطوان فوق المعدل الوطني",
      "date": "21 دجنبر 2026",
      "dek": ""
     }
@@ -525,9 +525,9 @@
  ],
  "tline": [
   {
-   "u": "pol-mansouri-fuel-subsidy-58-billion.html",
+   "u": "culture-farmati-film-carthage-pro-prize.html",
    "date": "22 دجنبر 2026",
-   "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
+   "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
   },
   {
    "u": "eco-umt-wage-demand-25-30.html",
@@ -535,41 +535,46 @@
    "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
   },
   {
-   "u": "society-rabat-agdal-signalling-fault.html",
-   "date": "22 دجنبر 2026",
-   "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
-  },
-  {
    "u": "health-moroccan-surgeon-florence-retina.html",
    "date": "22 دجنبر 2026",
    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
+  },
+  {
+   "u": "pol-mansouri-fuel-subsidy-58-billion.html",
+   "date": "22 دجنبر 2026",
+   "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
   }
  ],
  "ticker": [
+  {
+   "u": "eco-treasury-debt-external-share-69.html",
+   "date": "22 دجنبر 2026",
+   "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
+  },
   {
    "u": "culture-farmati-film-carthage-pro-prize.html",
    "date": "22 دجنبر 2026",
    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
   },
   {
-   "u": "pol-mansouri-fuel-subsidy-58-billion.html",
-   "date": "22 دجنبر 2026",
-   "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
-  },
-  {
    "u": "eco-umt-wage-demand-25-30.html",
    "date": "22 دجنبر 2026",
    "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
   },
   {
-   "u": "society-rabat-agdal-signalling-fault.html",
-   "date": "22 دجنبر 2026",
-   "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
-  },
-  {
    "u": "health-moroccan-surgeon-florence-retina.html",
    "date": "22 دجنبر 2026",
    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
+  },
+  {
+   "u": "pol-mansouri-fuel-subsidy-58-billion.html",
+   "date": "22 دجنبر 2026",
+   "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
+  },
+  {
+   "u": "society-rabat-agdal-signalling-fault.html",
+   "date": "22 دجنبر 2026",
+   "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
   },
   {
    "u": "eco-cereals-december-rain-deficit.html",
@@ -1065,16 +1070,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-culture",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/culture-farmati-carthage-2026.jpg",
-    "u": "culture-farmati-film-carthage-pro-prize.html",
-    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو",
+    "img": "https://mawja7.com/bam-rabat-facade-2026b.jpg",
+    "u": "eco-treasury-debt-external-share-69.html",
+    "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة",
     "whole": false,
     "ar": "",
-    "k": "ثقافة وفن",
+    "k": "اقتصاد",
     "d": "22 دجنبر 2026"
    }
   ]

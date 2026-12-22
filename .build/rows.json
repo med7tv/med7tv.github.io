@@ -44,7 +44,7 @@
   },
   "politics.html": {
    "groups": [
-    19
+    18
    ],
    "order": [
     "pol-mansouri-fuel-subsidy-58-billion.html",
@@ -71,9 +71,10 @@
   },
   "economy.html": {
    "groups": [
-    85
+    86
    ],
    "order": [
+    "eco-treasury-debt-external-share-69.html",
     "eco-umt-wage-demand-25-30.html",
     "eco-cereals-december-rain-deficit.html",
     "eco-pm-questioning-purchasing-power-2026.html",
@@ -3290,6 +3291,14 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "economy.html|eco-treasury-debt-external-share-69.html": {
+   "u": "eco-treasury-debt-external-share-69.html",
+   "dek": "معطيات مديرية الخزينة والمالية الخارجية برسم نونبر تظهر ارتفاع الدين الخارجي بـ13.7 في المائة مقابل 2.2 في المائة للدين الداخلي، وبلوغ رصيد مديونية الخزينة 1204 مليارات و500 مليون درهم",
+   "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026b.jpg\" alt=\"واجهة مؤسسة مالية بالرباط\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
