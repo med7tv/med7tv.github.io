@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "society-dgsn-bank-fraud-27-million.html",
+     "u": "society-rabat-bar-election-challenge-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/courtroom-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمقاعد خشبية ومنصة القاضي\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "society-dgsn-bank-fraud-27-million.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/soc-dgsn-bank-fraud-2026t.jpg\" alt=\"عملة بيتكوين معدنية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "التصيد الرقمي والصوتي أسلوبان رئيسيان في الاحتيال البنكي، والمشتبه فيهم يقبلون على العملات المشفرة لتمويه مسار الأموال، مع 995 قضية احتيال بنكي ورقمي و161 قضية تزييف للعملة خلال 2026"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "وزير التعليم العالي يوضح أمام لجنة برلمانية أن الكلفة تناهز 10 آلاف درهم دون الخدمات الاجتماعية و16 ألفا معها، مقابل 300 ألف درهم في الجامعات الأوروبية، ويتحدث عن توجه للتخلي عن التكوين المستمر"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "society-rabat-agdal-signalling-fault.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/boraq-tanger-ville-2026b.jpg\" alt=\"رصيف محطة قطارات مع قطارين ومسافرين\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات",
      "date": "22 دجنبر 2026",
-     "dek": "المكتب الوطني للسكك الحديدية يقول إن العطب وقع بين الثامنة والتاسعة صباحا وأثر على مركز التشوير بالمحطة، وإن فرقه أعادت الحركة إلى طبيعتها، فيما اشتكى مسافرون من التأخر بين القنيطرة والدار البيضاء"
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "طنجة الميناء والحاجب يتصدران مقاييس الأمطار خلال الأربع والعشرين ساعة الماضية",
-     "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-dgsn-medals-294-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/soc-dgsn-medals-294-2026t.jpg\" alt=\"منصة حفل رسمي تحمل شعار المديرية العامة للأمن الوطني وعبارة حفل تسليم الأوسمة الملكية السامية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "أوسمة ملكية لـ294 من أسرة الأمن الوطني: 152 موظفا في الخدمة و142 متقاعدا",
      "date": "20 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "society-rabat-bar-election-challenge-2026.html",
+   "date": "22 دجنبر 2026",
+   "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني"
+  },
+  {
    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
    "date": "22 دجنبر 2026",
    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
@@ -538,11 +543,6 @@
    "u": "culture-farmati-film-carthage-pro-prize.html",
    "date": "22 دجنبر 2026",
    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
-  },
-  {
-   "u": "eco-ancfcc-record-revenue-2026.html",
-   "date": "22 دجنبر 2026",
-   "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
   }
  ],
  "ticker": [
@@ -910,6 +910,11 @@
    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
    "date": "22 دجنبر 2026",
    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
+  },
+  {
+   "u": "society-rabat-bar-election-challenge-2026.html",
+   "date": "22 دجنبر 2026",
+   "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني"
   }
  ],
  "stories": [
@@ -1115,16 +1120,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/casablanca-airport-terminal1-2026.jpg",
-    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
-    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة",
+    "img": "https://mawja7.com/courtroom-illustrative-2026.jpg",
+    "u": "society-rabat-bar-election-challenge-2026.html",
+    "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني",
     "whole": false,
     "ar": "",
-    "k": "اقتصاد",
+    "k": "مجتمع",
     "d": "22 دجنبر 2026"
    }
   ]

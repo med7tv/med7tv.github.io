@@ -300,10 +300,11 @@
   },
   "society.html": {
    "groups": [
-    24,
+    25,
     32
    ],
    "order": [
+    "society-rabat-bar-election-challenge-2026.html",
     "society-dgsn-bank-fraud-27-million.html",
     "society-midaoui-student-cost-16000.html",
     "society-dgsn-annual-results-2026.html",
@@ -3371,6 +3372,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|society-rabat-bar-election-challenge-2026.html": {
+   "u": "society-rabat-bar-election-challenge-2026.html",
+   "dek": "الوكيل العام للملك لدى محكمة الاستئناف بالرباط يطعن أمام القضاء الإداري في نتائج انتخاب النقيب برسم الولاية 2027-2029، ويعتبر أن اللجوء إلى دور ثان بعد تحقق النصاب في الدور الأول يثير إشكالا قانونيا",
+   "img": "<img src=\"https://mawja7.com/courtroom-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمقاعد خشبية ومنصة القاضي\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
