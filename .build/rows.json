@@ -44,9 +44,10 @@
   },
   "politics.html": {
    "groups": [
-    17
+    18
    ],
    "order": [
+    "pol-usfp-ambassador-israel-rejection.html",
     "pol-organic-law-078-26-districts-six-cities-2026.html",
     "pol-king-seoul-private-visit-2026.html",
     "pol-pensions-bills-finance-committee-approval.html",
@@ -70,9 +71,10 @@
   },
   "economy.html": {
    "groups": [
-    83
+    84
    ],
    "order": [
+    "eco-cereals-december-rain-deficit.html",
     "eco-pm-questioning-purchasing-power-2026.html",
     "eco-algeciras-tanger-med-trucks-500k-2026.html",
     "eco-inflation-november-2026-tangier-tetouan.html",
@@ -352,9 +354,10 @@
   },
   "health.html": {
    "groups": [
-    38
+    39
    ],
    "order": [
+    "soc-health-reference-tariff-2006.html",
     "health-private-sector-cheques-bijou-2026.html",
     "health-mers-china-who-2026.html",
     "health-cannabis-medical-casablanca-2026.html",
@@ -3227,6 +3230,30 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "economy.html|eco-cereals-december-rain-deficit.html": {
+   "u": "eco-cereals-december-rain-deficit.html",
+   "dek": "عجز التساقطات بلغ 58 في المائة بوسط المملكة منذ فاتح شتنبر، ولم تتلق المنطقة سوى 42 في المائة من معدلها المعتاد بعجز تراكمي قدره 101 مليمتر، في بداية موسم تعد من بين الأجف منذ نحو ثلاثة عقود، بينما تجاوز مخزون السدود 11 مليار متر مكعب بنسبة ملء تفوق 64 في المائة",
+   "img": "<img src=\"https://mawja7.com/tangier-cereal-field-2026bt.jpg\" alt=\"أرض فلاحية جافة في منطقة شمال المغرب\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "health.html|soc-health-reference-tariff-2006.html": {
+   "u": "soc-health-reference-tariff-2006.html",
+   "dek": "الشبكة المغربية للدفاع عن الحق في الصحة تطالب بمراجعة متزامنة للتعريفة الوطنية المرجعية ونسب التعويض، وبسقف لنفقات الأسر، بعد التنبيه الملكي على اختلالات المنظومة الصحية",
+   "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026b.jpg\" alt=\"واجهة مستشفى عمومي بالرباط\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "politics.html|pol-usfp-ambassador-israel-rejection.html": {
+   "u": "pol-usfp-ambassador-israel-rejection.html",
+   "dek": "المكتب السياسي للحزب بعد اجتماعه العادي الأحد بالدار البيضاء يطالب بالتراجع الفوري عن التعيين وبإلغاء الاتفاقية وكل ما ترتب عنها، وينتقد المتابعات القضائية لأعضائه",
+   "img": "<img src=\"https://mawja7.com/parliament-rabat-2026b.jpg\" alt=\"مبنى البرلمان بالرباط\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }
