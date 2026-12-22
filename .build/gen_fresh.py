@@ -141,21 +141,15 @@ def newest_first(order, arts, cl):
 
 
 def fix_img(img, u, arts):
-    """A whole-frame picture stays whole wherever the site repeats it.
+    """Cards never letterbox: Drissi, 21 Dec 2026 (22:23).
 
-    rows.json carries the object-fit:contain style only for stories built by build_article;
-    reimage.py and older registry entries drop it, and the lead then cover-cropped a picture
-    chosen to be shown whole (main, 19 Dec 2026). The article's own data file is the source:
-    when it says fit: full, every card, row and lead gets the style here, whatever the
-    registry happens to say.
+    Until tonight a whole-frame picture kept object-fit:contain on every card, which left a
+    flat panel either side whenever the card's shape was not the picture's. A card now always
+    covers its frame; the article's own figure is where a picture may be shown whole.
     """
-    if not img or 'object-fit' in img:
+    if not img:
         return img
-    a = arts.get(u) or {}
-    if not a.get('whole'):
-        return img
-    return img.replace(' loading="lazy">', ' loading="lazy" style="object-fit:contain">', 1) \
-              if ' loading="lazy">' in img else img.replace('>', ' style="object-fit:contain">', 1)
+    return img.replace(' style="object-fit:contain"', '')
 
 
 def card_thumb(url, kind='t'):
@@ -172,9 +166,8 @@ def card_thumb(url, kind='t'):
 
 def card_img(u, a):
     """A story's card image, carrying the story's own alt text."""
-    return '<img src="%s" alt="%s" loading="lazy"%s>' % (
-        card_thumb(a['img']), html.escape(alts.alt_for(u) or a['title'], quote=True),
-        ' style="object-fit:contain"' if a.get('whole') else '')
+    return '<img src="%s" alt="%s" loading="lazy">' % (
+        card_thumb(a['img']), html.escape(alts.alt_for(u) or a['title'], quote=True))
 
 
 def item(cls, u, arts, row, kind):

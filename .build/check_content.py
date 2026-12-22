@@ -304,42 +304,23 @@ def check_pubdate(problems, warnings):
 
 
 def check_whole_cards(problems):
-    """A picture shown whole on its page must stay whole on every card that repeats it.
+    """No card letterboxes its picture: Drissi, 21 Dec 2026 (22:23).
 
-    gen_fresh and gen_home write the object-fit:contain style from the article's own data
-    file (19 Dec 2026); rows.json used to be the only carrier and reimage.py dropped it, so a
-    renewal quietly cover-cropped a photograph chosen to be shown whole. This reads the pages
-    and the data files, not the registry, so the two cannot drift apart again.
+    He marked two cards where the photograph sat as a strip between two flat panels. A card
+    fills its frame edge to edge, cover cropped, whatever the source picture's shape. The
+    article's own figure is the one place a picture may be shown whole, and it is skipped
+    here. This replaced the 19 Dec rule that a whole-frame picture stay whole on its cards.
     """
-    import glob, json, os
-    whole = {}
-    for f in glob.glob('.build/articles/*.json'):
-        try:
-            d = json.load(open(f, encoding='utf8'))
-        except ValueError:
-            continue
-        if d.get('fit') == 'full' and (d.get('image') or {}).get('url'):
-            whole[d['image']['url'].split('/')[-1].split('?')[0]] = d['slug']
-    if not whole:
-        return
+    import glob, re
     bad = []
     for page in sorted(glob.glob('*.html')):
         s = open(page, encoding='utf8').read()
-        # the article's own figure renders the whole frame with width/height, not object-fit
         s = re.sub(r'<figure class="fig">.*?</figure>', '', s, flags=re.S)
-        # only the large panels - a lead, a feature, a hero - carry class "ph ... big".
-        # A small square thumb is cropped on purpose and is not what this rule protects.
-        for m in re.finditer(r'<div class="ph[^"]*\bbig\b[^"]*"[^>]*>\s*(<img\b[^>]*>)', s):
-            tag = m.group(1)
-            src = re.search(r'src="([^"]+)"', tag)
-            if not src:
-                continue
-            name = src.group(1).split('/')[-1].split('?')[0]
-            name = re.sub(r't\.jpg$', '.jpg', re.sub(r'c\.jpg$', '.jpg', name))
-            if name in whole and 'object-fit:contain' not in tag:
-                bad.append('%s (%s)' % (page, name))
+        for m in re.finditer(r'<img\b[^>]*object-fit:contain[^>]*>', s):
+            src = re.search(r'src="([^"]+)"', m.group(0))
+            bad.append('%s (%s)' % (page, src.group(1).split('/')[-1] if src else '?'))
     if bad:
-        problems.append('picture: %d card image(s) cover-crop a whole-frame picture: %s'
+        problems.append('picture: %d card image(s) letterbox their picture: %s'
                         % (len(bad), ', '.join(sorted(set(bad))[:6])))
 
 
