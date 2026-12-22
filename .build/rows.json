@@ -297,10 +297,11 @@
   },
   "society.html": {
    "groups": [
-    22,
+    23,
     32
    ],
    "order": [
+    "society-midaoui-student-cost-16000.html",
     "society-dgsn-annual-results-2026.html",
     "society-rabat-agdal-signalling-fault.html",
     "soc-rainfall-readings-24h-2026.html",
@@ -3323,6 +3324,14 @@
    "u": "society-dgsn-annual-results-2026.html",
    "dek": "المديرية العامة للأمن الوطني تنشر حصيلتها السنوية في سنة تزامنت مع الذكرى السبعين لتأسيسها، وتتحدث عن 790 ألف قضية معالجة ونسبة استجلاء 94.5 في المائة وافتتاح مقرها الجديد بالرباط",
    "img": "",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-midaoui-student-cost-16000.html": {
+   "u": "society-midaoui-student-cost-16000.html",
+   "dek": "وزير التعليم العالي يوضح أمام لجنة برلمانية أن الكلفة تناهز 10 آلاف درهم دون الخدمات الاجتماعية و16 ألفا معها، مقابل 300 ألف درهم في الجامعات الأوروبية، ويتحدث عن توجه للتخلي عن التكوين المستمر",
+   "img": "<img src=\"https://mawja7.com/soc-midaoui-student-cost-2026t.jpg\" alt=\"طلبة في قسم دراسي\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"

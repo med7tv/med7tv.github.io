@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "society-rabat-agdal-signalling-fault.html",
+     "u": "society-midaoui-student-cost-16000.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/soc-midaoui-student-cost-2026t.jpg\" alt=\"طلبة في قسم دراسي\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "society-rabat-agdal-signalling-fault.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/boraq-tanger-ville-2026b.jpg\" alt=\"رصيف محطة قطارات مع قطارين ومسافرين\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "المكتب الوطني للسكك الحديدية يقول إن العطب وقع بين الثامنة والتاسعة صباحا وأثر على مركز التشوير بالمحطة، وإن فرقه أعادت الحركة إلى طبيعتها، فيما اشتكى مسافرون من التأخر بين القنيطرة والدار البيضاء"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "معطيات المديرية العامة للأرصاد الجوية تضع طنجة الميناء والحاجب في الصدارة بـ24 مليمترا خلال الأربع والعشرين ساعة الماضية، تليهما رباط الخير وتاونات والقصر الكبير بـ22 مليمترا، ومكناس 18 مليمترا وطنجة 17"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-dgsn-medals-294-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/soc-dgsn-medals-294-2026t.jpg\" alt=\"منصة حفل رسمي تحمل شعار المديرية العامة للأمن الوطني وعبارة حفل تسليم الأوسمة الملكية السامية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "أوسمة ملكية لـ294 من أسرة الأمن الوطني: 152 موظفا في الخدمة و142 متقاعدا",
      "date": "20 دجنبر 2026",
-     "dek": "المدير العام للأمن الوطني عبد اللطيف حموشي أشرف بالرباط على مراسم تسليم أوسمة ملكية سامية أنعم بها الملك محمد السادس على 294 من أطر وموظفي ومتقاعدي المديرية العامة، في حفل احتضنه مقرها الجديد."
+     "dek": ""
     },
     {
      "type": "card",
@@ -422,18 +434,6 @@
      "k": "مجتمع",
      "title": "وسط المغرب يسجل ثالث أجف بداية موسم مطري خلال ثلاثين سنة",
      "date": "18 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-eid-livestock-herd-belfkih-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/soc-eid-herd-sheep-aitzer-2026t.jpg\" alt=\"قطيع أغنام يرعى في مرج أخضر قرب أيتزر\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "الناطق الرسمي للحكومة: القطيع بين 5.5 و6 ملايين رأس والحاجة إلى الأضاحي نحو 9 ملايين",
-     "date": "17 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "society-midaoui-student-cost-16000.html",
+   "date": "22 دجنبر 2026",
+   "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا"
+  },
+  {
    "u": "society-dgsn-annual-results-2026.html",
    "date": "22 دجنبر 2026",
    "title": "الأمن الوطني يعالج أزيد من 790 ألف قضية في 2026 بنسبة استجلاء تناهز 94.5 في المائة"
@@ -538,11 +543,6 @@
    "u": "eco-treasury-debt-external-share-69.html",
    "date": "22 دجنبر 2026",
    "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
-  },
-  {
-   "u": "culture-farmati-film-carthage-pro-prize.html",
-   "date": "22 دجنبر 2026",
-   "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
   }
  ],
  "ticker": [
@@ -880,6 +880,11 @@
    "u": "society-dgsn-annual-results-2026.html",
    "date": "22 دجنبر 2026",
    "title": "الأمن الوطني يعالج أزيد من 790 ألف قضية في 2026 بنسبة استجلاء تناهز 94.5 في المائة"
+  },
+  {
+   "u": "society-midaoui-student-cost-16000.html",
+   "date": "22 دجنبر 2026",
+   "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا"
   }
  ],
  "stories": [
@@ -1085,16 +1090,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/eco-igf-audit-abandoned-studies-2026.jpg",
-    "u": "eco-igf-audit-abandoned-project-studies.html",
-    "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة",
+    "img": "https://mawja7.com/soc-midaoui-student-cost-2026.jpg",
+    "u": "society-midaoui-student-cost-16000.html",
+    "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا",
     "whole": false,
     "ar": "",
-    "k": "اقتصاد",
+    "k": "مجتمع",
     "d": "22 دجنبر 2026"
    }
   ]
