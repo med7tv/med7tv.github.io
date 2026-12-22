@@ -525,14 +525,14 @@
  ],
  "tline": [
   {
-   "u": "health-minister-emergency-measures-2026.html",
+   "u": "culture-farmati-film-carthage-pro-prize.html",
    "date": "22 دجنبر 2026",
-   "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار"
+   "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
   },
   {
-   "u": "society-rabat-bar-election-challenge-2026.html",
+   "u": "eco-ancfcc-record-revenue-2026.html",
    "date": "22 دجنبر 2026",
-   "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني"
+   "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
   },
   {
    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
@@ -540,21 +540,16 @@
    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
   },
   {
-   "u": "society-dgsn-bank-fraud-27-million.html",
+   "u": "eco-cereals-december-rain-deficit.html",
    "date": "22 دجنبر 2026",
-   "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات"
+   "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
   }
  ],
  "ticker": [
   {
-   "u": "tan-tanger-region-sorep-company-2026.html",
+   "u": "health-minister-emergency-measures-2026.html",
    "date": "22 دجنبر 2026",
-   "title": "جهة طنجة تطوان الحسيمة تصادق على تحويل وكالتها الجهوية إلى شركة برأسمال مليون درهم"
-  },
-  {
-   "u": "society-dgsn-bank-fraud-27-million.html",
-   "date": "22 دجنبر 2026",
-   "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات"
+   "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار"
   },
   {
    "u": "culture-farmati-film-carthage-pro-prize.html",
@@ -565,6 +560,11 @@
    "u": "eco-ancfcc-record-revenue-2026.html",
    "date": "22 دجنبر 2026",
    "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
+  },
+  {
+   "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+   "date": "22 دجنبر 2026",
+   "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
   },
   {
    "u": "eco-cereals-december-rain-deficit.html",
@@ -612,6 +612,11 @@
    "title": "الأمن الوطني يعالج أزيد من 790 ألف قضية في 2026 بنسبة استجلاء تناهز 94.5 في المائة"
   },
   {
+   "u": "society-dgsn-bank-fraud-27-million.html",
+   "date": "22 دجنبر 2026",
+   "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات"
+  },
+  {
    "u": "society-midaoui-student-cost-16000.html",
    "date": "22 دجنبر 2026",
    "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا"
@@ -620,6 +625,16 @@
    "u": "society-rabat-agdal-signalling-fault.html",
    "date": "22 دجنبر 2026",
    "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
+  },
+  {
+   "u": "society-rabat-bar-election-challenge-2026.html",
+   "date": "22 دجنبر 2026",
+   "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني"
+  },
+  {
+   "u": "tan-tanger-region-sorep-company-2026.html",
+   "date": "22 دجنبر 2026",
+   "title": "جهة طنجة تطوان الحسيمة تصادق على تحويل وكالتها الجهوية إلى شركة برأسمال مليون درهم"
   },
   {
    "u": "sport-raja-wydad-derby-2026.html",
@@ -905,24 +920,17 @@
    "u": "soc-professional-competency-exams-phones-2026.html",
    "date": "17 دجنبر 2026",
    "title": "وزارة التعليم تمنع الهواتف من قاعات امتحانات الكفاءة المهنية وتجمّعها عند المداخل"
-  },
-  {
-   "u": "eco-casablanca-airport-12-million-passengers-2026.html",
-   "date": "22 دجنبر 2026",
-   "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
-  },
-  {
-   "u": "society-rabat-bar-election-challenge-2026.html",
-   "date": "22 دجنبر 2026",
-   "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني"
-  },
-  {
-   "u": "health-minister-emergency-measures-2026.html",
-   "date": "22 دجنبر 2026",
-   "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار"
   }
  ],
  "stories": [
+  {
+   "cls": "c-health",
+   "u": "health-minister-emergency-measures-2026.html",
+   "au": "266",
+   "k": "صحة",
+   "img": "https://mawja7.com/health-parliament-rabat-2026t.jpg",
+   "title": "بجيجو يعلن إجراءات استعجالية للمنظومة الصحية"
+  },
   {
    "cls": "c-culture",
    "u": "cul-mounir-death-2026.html",
@@ -1114,14 +1122,6 @@
    "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
    "k": "حول العالم",
    "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-morocco-india-digital-payments-2026.html",
-   "au": "241",
-   "img": "https://mawja7.com/tech-morocco-india-digital-payments-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "المغرب يطلب خبرة الهند في الأداء الرقمي والهوية"
   }
  ],
  "hero": {
