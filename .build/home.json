@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-moroccan-surgeon-florence-retina.html",
+     "u": "health-minister-emergency-measures-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/health-moroccan-surgeon-florence-2026.jpg\" alt=\"فريق طبي داخل قاعة عمليات مجهزة بشاشة ثلاثية الأبعاد\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/health-parliament-rabat-2026t.jpg\" alt=\"واجهة مقر البرلمان بالرباط خلف سياج حديدي\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا",
+     "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار",
      "date": "22 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "soc-health-reference-tariff-2006.html",
+     "u": "health-moroccan-surgeon-florence-retina.html",
      "wrap": true,
      "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/health-moroccan-surgeon-florence-2026.jpg\" alt=\"فريق طبي داخل قاعة عمليات مجهزة بشاشة ثلاثية الأبعاد\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا",
+     "date": "22 دجنبر 2026",
+     "dek": "الدكتور محمد زيدي، استشاري طب العيون وجراح الشبكية، شارك للمرة الثانية في مؤتمر فلوريتينا بإيطاليا، وكان الطبيب الوحيد من إفريقيا في برنامجه الجراحي المباشر بتقنية ثلاثية الأبعاد"
+    },
+    {
+     "type": "card",
+     "u": "soc-health-reference-tariff-2006.html",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026b.jpg\" alt=\"واجهة مستشفى عمومي بالرباط\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة",
      "date": "22 دجنبر 2026",
-     "dek": "الشبكة المغربية للدفاع عن الحق في الصحة تطالب بمراجعة متزامنة للتعريفة الوطنية المرجعية ونسب التعويض، وبسقف لنفقات الأسر، بعد التنبيه الملكي على اختلالات المنظومة الصحية"
+     "dek": ""
     },
     {
      "type": "card",
@@ -475,18 +487,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "وزير الصحة يتوعد المصحات المخالفة ويعلن بنية إدارية خاصة بالقطاع الصحي الخاص",
-     "date": "21 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-mers-china-who-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/mers-china-quarantine-drill-2015t.jpg\" alt=\"عنصران من الحجر الصحي ببذلتين واقيتين بيضاء وقناعين، يقفان في ميناء قرب حاويات، وأمامهما لوحة زرقاء بالصينية وأكياس صفراء للنفايات\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة",
      "date": "21 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "health-minister-emergency-measures-2026.html",
+   "date": "22 دجنبر 2026",
+   "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار"
+  },
+  {
    "u": "society-rabat-bar-election-challenge-2026.html",
    "date": "22 دجنبر 2026",
    "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني"
@@ -538,11 +543,6 @@
    "u": "society-dgsn-bank-fraud-27-million.html",
    "date": "22 دجنبر 2026",
    "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات"
-  },
-  {
-   "u": "culture-farmati-film-carthage-pro-prize.html",
-   "date": "22 دجنبر 2026",
-   "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
   }
  ],
  "ticker": [
@@ -915,6 +915,11 @@
    "u": "society-rabat-bar-election-challenge-2026.html",
    "date": "22 دجنبر 2026",
    "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني"
+  },
+  {
+   "u": "health-minister-emergency-measures-2026.html",
+   "date": "22 دجنبر 2026",
+   "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار"
   }
  ],
  "stories": [
@@ -1120,16 +1125,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/courtroom-illustrative-2026.jpg",
-    "u": "society-rabat-bar-election-challenge-2026.html",
-    "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني",
+    "img": "https://mawja7.com/health-parliament-rabat-2026.jpg",
+    "u": "health-minister-emergency-measures-2026.html",
+    "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار",
     "whole": false,
     "ar": "",
-    "k": "مجتمع",
+    "k": "صحة",
     "d": "22 دجنبر 2026"
    }
   ]

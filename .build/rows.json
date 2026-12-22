@@ -367,9 +367,10 @@
   },
   "health.html": {
    "groups": [
-    40
+    41
    ],
    "order": [
+    "health-minister-emergency-measures-2026.html",
     "health-moroccan-surgeon-florence-retina.html",
     "soc-health-reference-tariff-2006.html",
     "health-private-sector-cheques-bijou-2026.html",
@@ -3380,6 +3381,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "health.html|health-minister-emergency-measures-2026.html": {
+   "u": "health-minister-emergency-measures-2026.html",
+   "dek": "بجيجو يعترف أمام لجنة القطاعات الاجتماعية بمجلس النواب باستمرار الفجوة بين الموارد المعبأة وأثرها على حياة المواطنين، ويعلن تفتيش المصحات الخاصة وتجديد التجهيزات وتشغيل قاعات العمليات الموقفة",
+   "img": "<img src=\"https://mawja7.com/health-parliament-rabat-2026t.jpg\" alt=\"واجهة مقر البرلمان بالرباط خلف سياج حديدي\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
