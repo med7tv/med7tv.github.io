@@ -146,8 +146,8 @@ def hero_html(hero, tline):
     # inside the hero printed as a navy block at 390; it is a section of its own now, on the
     # page's own background, so it cannot cover the picture. Built from the same registry
     # entries as the layers, so the list and the slider can never disagree.
-    if tline:
-        out += ('<section class="wrap hcline"><div class="tline" id="tline">%s</div></section>' % tline)
+    # Drissi, 22 Dec 2026 (23:42, by voice): the strip of headlines under the slider goes,
+    # all of it. The hero stands alone; the ticker below it is the site's news band.
     return out, []
 
 
