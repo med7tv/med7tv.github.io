@@ -20,14 +20,12 @@ CLS = {'big': 'card big', 'card': 'card', 'row': 'row'}
 
 def item_html(it):
     need = [k for k in ('type', 'u', 'cls', 'label', 'k', 'title', 'date') if not it.get(k)]
-    if it.get('wrap') and not it.get('dek'):
-        need.append('dek')
     if need:
         return None, need
     ph = '<div class="ph %s">%s<span>%s</span></div>' % (it['cls'], it.get('img') or '', it['label'])
     if it.get('wrap'):
-        return ('<a class="%s" href="%s">%s<div><span class="k">%s</span><h3>%s</h3><p>%s</p><small>%s</small></div></a>'
-                % (CLS[it['type']], it['u'], ph, it['k'], it['title'], it['dek'], it['date'])), []
+        return ('<a class="%s" href="%s">%s<div><span class="k">%s</span><h3>%s</h3><small>%s</small></div></a>'
+                % (CLS[it['type']], it['u'], ph, it['k'], it['title'], it['date'])), []
     return ('<a class="%s" href="%s">%s<span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
             % (CLS[it['type']], it['u'], ph, it['k'], it['title'], it['date'])), []
 
@@ -99,7 +97,13 @@ def hero_html(hero, tline):
     captions = []
     # One lead, as the first build had it (Drissi, 19 Dec 2026): the slider that rotated
     # four or five stories is gone. The whole-frame branch below still applies to it.
-    for idx, it in enumerate(hero['layers'][:1]):
+    # Drissi, 22 Dec 2026 (via main, 23:31): the slider moves again, so the builder writes
+    # every slide the registry holds and the page's own script rotates them. A whole-frame
+    # lead (the King's official photo) is never part of a slider: it stays one clean slide.
+    lays = hero['layers']
+    if lays and lays[0].get('whole'):
+        lays = lays[:1]
+    for idx, it in enumerate(lays):
         need = [k for k in ('u', 'title', 'img') if not it.get(k)]
         if need:
             return None, ['hero %s: %s' % (it.get('u'), ','.join(need))]
@@ -127,14 +131,15 @@ def hero_html(hero, tline):
             continue
         layers.append('<div class="hlayer%s" style="background-image:linear-gradient(#0009,#000c),url(%s)">'
                       '<div class="wrap hc"><a href="%s"><h1>%s</h1></a></div></div>'
-                      % (' on' if it.get('on') else '', it['img'], it['u'], it['title']))
+                      % (' on' if idx == 0 else '', it['img'], it['u'], it['title']))
     if not layers:
         return None, ['hero has no layers']
     # .hero is display:flex (a row). For a whole-frame hero the picture, the caption and the
     # headline strip must stack, or they sit side by side and print over each other.
     hero_style = (' style="min-height:0;flex-direction:column;align-items:stretch"'
                   if hero['layers'] and hero['layers'][0].get('whole') else '')
-    out = ('<section class="%s" id="hero"%s>' % (hero['cls'], hero_style)) + ''.join(layers) + \
+    out = ('<section class="%s%s" id="hero"%s>'
+           % (hero['cls'], ' slide' if len(lays) > 1 else '', hero_style)) + ''.join(layers) + \
           ''.join(captions) + '</section>'
     # Main, 16 Dec 23:37 (Drissi, by voice): the slider's stories belong in a list under the
     # picture, the story on screen in blue. The 15:53 removal was right that the strip

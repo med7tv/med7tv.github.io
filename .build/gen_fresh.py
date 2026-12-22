@@ -203,9 +203,9 @@ def row_markup(u, reg, arts):
     base = (r.get('cls') or '').replace(' th', '').strip() or 'c-society'
     label = r.get('k') or r.get('chip') or a['chip']
     return ('<a class="row" href="%s"><div class="ph %s th">%s<span>%s</span></div>'
-            '<div><span class="k">%s</span><h3>%s</h3><p>%s</p><small>%s</small></div></a>'
+            '<div><span class="k">%s</span><h3>%s</h3><small>%s</small></div></a>'
             % (u, base, fix_img(r.get('img') or '', u, arts), label, label, a['title'],
-               r.get('dek') or a['dek'], a['date']))
+               a['date']))
 
 
 def featured_markup(u, rel, reg, arts):
@@ -217,9 +217,9 @@ def featured_markup(u, rel, reg, arts):
     rel_html = ''.join('<a href="%s">%s</a>' % (x, arts[x]['title']) for x in rel)
     return ('<section class="wrap feat"><a class="fi" href="%s"><div class="ph %s big">%s'
             '<span>%s</span></div></a><div><span class="k">%s</span><a href="%s"><h2>%s</h2></a>'
-            '<p>%s</p><div class="frel">%s</div></div></section>'
+            '<div class="frel">%s</div></div></section>'
             % (u, base, fix_img(r.get('img') or '', u, arts), label, label, u, a['title'],
-               r.get('dek') or a['dek'], rel_html))
+               rel_html))
 
 
 def more_markup(us, reg, arts):
@@ -327,17 +327,19 @@ def main():
 
     if 'hero' in home:
         layers = []
-        # Drissi, 19 Dec 2026 (via main): the top of the homepage is the first build's
-        # single lead story, not a slider rotating four or five items. One layer only.
-        for i, old in enumerate(home['hero']['layers'][:1]):
-            u = pictured[i]
+        # Drissi, 22 Dec 2026 (23:31, by voice, via main): the hero slider must move on its
+        # own again. Five slides, in the order the newest pictured stories already sit in,
+        # and the list under the hero carries the same five so the story on screen is marked.
+        # A whole-frame lead (the King's official photo) stays a single clean slide.
+        n = 1 if (pictured and arts[pictured[0]].get('whole')) else 5
+        for i, u in enumerate(pictured[:n]):
             a = arts[u]
-            img = a['img'] or old['img']
-            layers.append({'on': i == 0, 'img': img, 'u': u, 'title': a['title'],
+            layers.append({'on': i == 0, 'img': a['img'], 'u': u, 'title': a['title'],
                            'whole': a.get('whole', False), 'ar': a.get('ar', ''),
                            'k': a.get('chip', ''), 'd': a.get('date', '')})
         if layers != home['hero']['layers']:
-            changes.append('hero: lead now %s (%s)' % (layers[0]['u'], arts[layers[0]['u']]['date']))
+            changes.append('hero: %d slides, lead now %s (%s)'
+                           % (len(layers), layers[0]['u'], arts[layers[0]['u']]['date']))
             home['hero']['layers'] = layers
         # the hero's colour band follows the story now in it
         sec_cls = None
@@ -351,14 +353,21 @@ def main():
             home['hero']['cls'] = 'hero ' + sec_cls
 
     for key in ('tline', 'ticker'):
-        if key not in home or KEEP_TICKER:
+        if key not in home:
+            continue
+        # the ticker is the publisher's curated strip, left alone unless --ticker; the list
+        # under the hero is the slider's own progress list and always follows the slides
+        if key == 'ticker' and KEEP_TICKER:
             continue
         order = pictured if key == 'tline' else all_order
         if key == 'tline':
-            # the strip is the headlines beside the lead, not the lead again: the first build
-            # never printed the lead story twice on the same screen (19 Dec 2026).
-            lead = (home.get('hero') or {}).get('layers', [{}])[0].get('u')
-            order = [u for u in order if u != lead]
+            # the strip under the hero is the slider's own list, in the slider's order, so the
+            # story on screen is the one marked blue (22 Dec 2026). It is also the slider's
+            # progress indicator: the page's script marks the item by slide number.
+            order = [l['u'] for l in (home.get('hero') or {}).get('layers', [])]
+            home['tline'] = [{'u': u, 'date': arts[u]['date'], 'title': arts[u]['title']}
+                             for u in order if u in arts]
+            continue
         keep = len(home[key])
         chosen = list(order[:keep])
         if key == 'ticker':
@@ -429,15 +438,15 @@ def main():
         label = r.get('k') or r.get('chip') or arts[u]['chip']
         if r.get('img'):
             leads[page] = ('<a class="sfeat" href="%s"><div class="ph %s big">%s<span>%s</span></div>'
-                           '<div><h2>%s</h2><p>%s</p><small>%s</small></div></a>'
+                           '<div><h2>%s</h2><small>%s</small></div></a>'
                            % (u, base, fix_img(r.get('img'), u, arts), label,
-                              arts[u]['title'], r.get('dek') or arts[u]['dek'], arts[u]['date']))
+                              arts[u]['title'], arts[u]['date']))
         else:
             # a lead with no picture: the words, the section label above them, a rule that
             # says it is a card, never an empty picture panel
             leads[page] = ('<a class="sfeat nopic" href="%s"><div><span class="k">%s</span>'
-                           '<h2>%s</h2><p>%s</p><small>%s</small></div></a>'
-                           % (u, label, arts[u]['title'], r.get('dek') or arts[u]['dek'], arts[u]['date']))
+                           '<h2>%s</h2><small>%s</small></div></a>'
+                           % (u, label, arts[u]['title'], arts[u]['date']))
 
 
     # ---- 6. the featured story and «المزيد من الأخبار» follow the newest stories too
