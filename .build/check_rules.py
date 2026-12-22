@@ -64,7 +64,18 @@ LIST = {'index.html', 'economy.html', 'society.html', 'tangier.html', 'politics.
         'culture.html', 'world.html', 'video.html', 'health.html', 'tech.html', 'audio.html',
         'radio.html', 'search.html', 'about.html', 'credits.html', 'brief.html', 'published.html'}
 slugs = {os.path.basename(x)[:-5] for x in glob.glob(SITE + '.build/articles/*.json')}
-upscaled, captioned, label, label_legacy, pages = [], [], [], [], 0
+
+# Drissi, 15 Dec 2026: a picture carries no credit and no label, not on it, not under it, not
+# beside it, and a licence that requires attribution cannot be used at all. A <figcaption>
+# test alone missed credits written as <p class="fignote">: on 22 Dec 2026 three pages carried
+# a CC BY or CC BY-SA licence under the picture, all of them live.
+#
+# Only the licence is a build failure. A plain "(صورة: …)" note under a picture is the
+# publisher's convention on 30-odd pages and whether it may stay is Drissi's call, so it is
+# counted and printed, not blocked (main, 22 Dec 2026).
+LICENCE = re.compile(r'CC[ -]?BY|BY-SA|BY-NC|BY-ND|رخصة|Wikimedia|ويكيميديا|©', re.I)
+CREDITNOTE = re.compile(r'\(\s*صورة\s*:|صورة\s*:|\(\s*خريطة\s*:|خريطة\s*:')
+upscaled, captioned, credited, creditnote, label, label_legacy, pages = [], [], [], [], [], [], 0
 for f in sorted(glob.glob(SITE + '*.html')):
     name = os.path.basename(f)
     if name in LIST:
@@ -87,6 +98,12 @@ for f in sorted(glob.glob(SITE + '*.html')):
     block = m.group(1)
     if '<figcaption' in block:
         captioned.append(name)
+    rest = re.sub(r'<span[^>]*>.*?</span>', '', block, flags=re.S)
+    rest = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', rest)).strip()
+    if rest and LICENCE.search(rest):
+        credited.append('%s (%s)' % (name, rest[:70]))
+    elif rest and CREDITNOTE.search(rest):
+        creditnote.append(name)
     img = re.search(r'<img src="([^"]+)"', block)
     if not img:
         continue
@@ -113,6 +130,9 @@ if upscaled:
 if captioned:
     bad.append('picture: %d page(s) carry a <figcaption> under the picture: %s'
                % (len(captioned), ', '.join(captioned[:6])))
+if credited:
+    bad.append('picture: %d page(s) print a licence that requires attribution under the picture: %s'
+               % (len(credited), '; '.join(credited[:6])))
 if label:
     bad.append('words: %d current page(s) carry the forbidden label %r: %s'
                % (len(label), R.FORBIDDEN_LABEL, ', '.join(label[:6])))
@@ -126,6 +146,11 @@ if bad:
 if label_legacy:
     print('warn: %d older page(s) use %r inside alt text (not visible, not blocking)'
           % (len(label_legacy), R.FORBIDDEN_LABEL))
+if creditnote:
+    print('note: %d page(s) print a "(صورة: …)" credit under the picture; the no-credit rule is '
+          'Drissi\'s and the wording is not decided, so this is counted, not blocked'
+          % len(creditnote))
 print('rules ok: %d article pages, every picture at least %dpx wide or capped at its own width, '
-      'no caption or credit under a picture, typography and sticky bar match rules.py'
+      'no <figcaption> and no attribution licence under a picture, typography and sticky bar '
+      'match rules.py'
       % (pages, R.MIN_PICTURE_FILE_WIDTH_PX))

@@ -111,6 +111,10 @@ and the preflight refuses a page that prints it.
 (`.build/legacy_credit.json` lists the pages that predate the rule) and any overlay that names
 a local outlet. `credit_above.py` retires the old captions on those legacy pages when the day
 comes to do it.
+`check_rules.py` fails a licence line under a picture (`CC BY`, `CC BY-SA`, `رخصة`, `Wikimedia`),
+because a licence that requires attribution cannot be used at all under the 15 Dec rule; a plain
+«(صورة: …)» credit is counted and printed, not blocked, because that line is the publisher's
+convention on 30-odd pages and the rule itself is with Drissi (22 Dec 2026).
 Every picture is looked at, pixel by pixel, before it goes up. The item records it:
 `"imagereview": "clean · <who looked> · <YYYY-MM-DD>"`. `article_schema.imagereview_problems`
 refuses a file dated 14 Dec 2026 or later whose review is missing, unreadable, undated or in the
