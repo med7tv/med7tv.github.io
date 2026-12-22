@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "society-midaoui-student-cost-16000.html",
+     "u": "society-dgsn-bank-fraud-27-million.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/soc-dgsn-bank-fraud-2026t.jpg\" alt=\"عملة بيتكوين معدنية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "society-midaoui-student-cost-16000.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/soc-midaoui-student-cost-2026t.jpg\" alt=\"طلبة في قسم دراسي\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "وزير التعليم العالي يوضح أمام لجنة برلمانية أن الكلفة تناهز 10 آلاف درهم دون الخدمات الاجتماعية و16 ألفا معها، مقابل 300 ألف درهم في الجامعات الأوروبية، ويتحدث عن توجه للتخلي عن التكوين المستمر"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "المكتب الوطني للسكك الحديدية يقول إن العطب وقع بين الثامنة والتاسعة صباحا وأثر على مركز التشوير بالمحطة، وإن فرقه أعادت الحركة إلى طبيعتها، فيما اشتكى مسافرون من التأخر بين القنيطرة والدار البيضاء"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-rainfall-readings-24h-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg\" alt=\"شارع مبتل بالمياه تعكس أضواء السيارات، مع سائق دراجة نارية للشرطة على اليمين ومبانٍ في الخلفية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "طنجة الميناء والحاجب يتصدران مقاييس الأمطار خلال الأربع والعشرين ساعة الماضية",
      "date": "20 دجنبر 2026",
-     "dek": "معطيات المديرية العامة للأرصاد الجوية تضع طنجة الميناء والحاجب في الصدارة بـ24 مليمترا خلال الأربع والعشرين ساعة الماضية، تليهما رباط الخير وتاونات والقصر الكبير بـ22 مليمترا، ومكناس 18 مليمترا وطنجة 17"
+     "dek": ""
     },
     {
      "type": "card",
@@ -422,18 +434,6 @@
      "k": "مجتمع",
      "title": "أوسمة ملكية لـ294 من أسرة الأمن الوطني: 152 موظفا في الخدمة و142 متقاعدا",
      "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-drought-third-driest-season-start-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/soc-drought-al-massira-august-2026t.jpg\" alt=\"سد المسيرة في غشت 2026 بمستوى منخفض من الماء وضفة جافة\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "وسط المغرب يسجل ثالث أجف بداية موسم مطري خلال ثلاثين سنة",
-     "date": "18 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "society-dgsn-bank-fraud-27-million.html",
+   "date": "22 دجنبر 2026",
+   "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات"
+  },
+  {
    "u": "eco-ancfcc-record-revenue-2026.html",
    "date": "22 دجنبر 2026",
    "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
@@ -538,11 +543,6 @@
    "u": "society-dgsn-annual-results-2026.html",
    "date": "22 دجنبر 2026",
    "title": "الأمن الوطني يعالج أزيد من 790 ألف قضية في 2026 بنسبة استجلاء تناهز 94.5 في المائة"
-  },
-  {
-   "u": "eco-kenya-morocco-tax-treaty-consultation.html",
-   "date": "22 دجنبر 2026",
-   "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
   }
  ],
  "ticker": [
@@ -890,32 +890,21 @@
    "u": "eco-ancfcc-record-revenue-2026.html",
    "date": "22 دجنبر 2026",
    "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
+  },
+  {
+   "u": "society-dgsn-bank-fraud-27-million.html",
+   "date": "22 دجنبر 2026",
+   "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات"
   }
  ],
  "stories": [
   {
-   "cls": "c-health",
-   "u": "health-mers-china-who-2026.html",
-   "au": "259",
-   "img": "https://mawja7.com/mers-china-quarantine-drill-2015-ct.jpg",
-   "k": "صحة",
-   "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-pm-questioning-purchasing-power-2026.html",
-   "au": "264",
-   "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-private-sector-cheques-bijou-2026.html",
-   "au": "265",
-   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
-   "k": "صحة",
-   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
+   "cls": "c-culture",
+   "u": "cul-mounir-death-2026.html",
+   "au": "258",
+   "img": "https://mawja7.com/cul-mounir-death-2026t.jpg",
+   "k": "ثقافة وفن",
+   "title": "رحيل محمد منير عن 72 سنة"
   },
   {
    "cls": "c-culture",
@@ -926,12 +915,12 @@
    "title": "تابوت الملكة إيزيس نفرت والأمير خع إم واست بجنوب سقارة"
   },
   {
-   "cls": "c-tech",
-   "u": "tech-fez-flood-ai-models-comparison-2026.html",
-   "au": "262",
-   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
+   "cls": "c-economy",
+   "u": "eco-agri-inputs-payment-180-days-2026.html",
+   "au": "257",
+   "img": "",
+   "k": "اقتصاد",
+   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
   },
   {
    "cls": "c-economy",
@@ -950,12 +939,28 @@
    "title": "التضخم 2.9 في المائة في نونبر وطنجة وتطوان فوق المعدل الوطني"
   },
   {
-   "cls": "c-culture",
-   "u": "cul-mounir-death-2026.html",
-   "au": "258",
-   "img": "https://mawja7.com/cul-mounir-death-2026t.jpg",
-   "k": "ثقافة وفن",
-   "title": "رحيل محمد منير عن 72 سنة"
+   "cls": "c-economy",
+   "u": "eco-pm-questioning-purchasing-power-2026.html",
+   "au": "264",
+   "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-mers-china-who-2026.html",
+   "au": "259",
+   "img": "https://mawja7.com/mers-china-quarantine-drill-2015-ct.jpg",
+   "k": "صحة",
+   "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "au": "265",
+   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
+   "k": "صحة",
+   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
   },
   {
    "cls": "c-sports",
@@ -975,67 +980,19 @@
   },
   {
    "cls": "c-tech",
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "au": "262",
+   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
+  },
+  {
+   "cls": "c-tech",
    "u": "tech-moulouya-flood-susceptibility-2026.html",
    "au": "254",
    "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-agri-inputs-payment-180-days-2026.html",
-   "au": "257",
-   "img": "",
-   "k": "اقتصاد",
-   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-rainfall-readings-24h-2026.html",
-   "au": "250",
-   "img": "https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg",
-   "k": "مجتمع",
-   "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-irt-tangier-general-assembly-2026.html",
-   "au": "242",
-   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
-   "k": "رياضة",
-   "title": "أزمة ثقة في اتحاد طنجة"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-rades-mca-fans-stadium-2026.html",
-   "au": "243",
-   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
-   "k": "رياضة",
-   "title": "اقتحام مدرجات رادس وتأخير المباراة"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-webb-hebe-first-stars-2026.html",
-   "au": "246",
-   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-renfe-gls-data-breach-2026.html",
-   "au": "248",
-   "img": "https://mawja7.com/world-renfe-gls-data-breach-2026t.jpg",
-   "k": "حول العالم",
-   "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-storm-diane-spain-2026.html",
-   "au": "253",
-   "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
-   "k": "حول العالم",
-   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
   },
   {
    "cls": "c-economy",
@@ -1086,6 +1043,54 @@
    "title": "سفراء 21 دولة في ورزازات لعرض الرؤية السياحية للإقليم"
   },
   {
+   "cls": "c-society",
+   "u": "soc-rainfall-readings-24h-2026.html",
+   "au": "250",
+   "img": "https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg",
+   "k": "مجتمع",
+   "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-irt-tangier-general-assembly-2026.html",
+   "au": "242",
+   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
+   "k": "رياضة",
+   "title": "أزمة ثقة في اتحاد طنجة"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-rades-mca-fans-stadium-2026.html",
+   "au": "243",
+   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
+   "k": "رياضة",
+   "title": "اقتحام مدرجات رادس وتأخير المباراة"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-webb-hebe-first-stars-2026.html",
+   "au": "246",
+   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-renfe-gls-data-breach-2026.html",
+   "au": "248",
+   "img": "https://mawja7.com/world-renfe-gls-data-breach-2026t.jpg",
+   "k": "حول العالم",
+   "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-storm-diane-spain-2026.html",
+   "au": "253",
+   "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
+   "k": "حول العالم",
+   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
+  },
+  {
    "cls": "c-tech",
    "u": "tech-morocco-india-digital-payments-2026.html",
    "au": "241",
@@ -1095,16 +1100,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/eco-ancfcc-record-revenue-2026.jpg",
-    "u": "eco-ancfcc-record-revenue-2026.html",
-    "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة",
+    "img": "https://mawja7.com/soc-dgsn-bank-fraud-2026.jpg",
+    "u": "society-dgsn-bank-fraud-27-million.html",
+    "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات",
     "whole": false,
     "ar": "",
-    "k": "اقتصاد",
+    "k": "مجتمع",
     "d": "22 دجنبر 2026"
    }
   ]

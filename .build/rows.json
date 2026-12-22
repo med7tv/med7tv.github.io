@@ -298,10 +298,11 @@
   },
   "society.html": {
    "groups": [
-    23,
+    24,
     32
    ],
    "order": [
+    "society-dgsn-bank-fraud-27-million.html",
     "society-midaoui-student-cost-16000.html",
     "society-dgsn-annual-results-2026.html",
     "society-rabat-agdal-signalling-fault.html",
@@ -3344,6 +3345,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|society-dgsn-bank-fraud-27-million.html": {
+   "u": "society-dgsn-bank-fraud-27-million.html",
+   "dek": "التصيد الرقمي والصوتي أسلوبان رئيسيان في الاحتيال البنكي، والمشتبه فيهم يقبلون على العملات المشفرة لتمويه مسار الأموال، مع 995 قضية احتيال بنكي ورقمي و161 قضية تزييف للعملة خلال 2026",
+   "img": "<img src=\"https://mawja7.com/soc-dgsn-bank-fraud-2026t.jpg\" alt=\"عملة بيتكوين معدنية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
