@@ -174,11 +174,11 @@
     16
    ],
    "order": [
+    "sport-raja-wydad-derby-2026.html",
     "sport-ouzale-obituary-2026.html",
     "sport-rades-mca-fans-stadium-2026.html",
     "sport-irt-tangier-general-assembly-2026.html",
     "sport-moroccan-clubs-caf-wins-2026.html",
-    "sport-raja-wydad-derby-2026.html",
     "sport-fifa-council-2030-world-cup-slots-2026.html",
     "sport-regragui-rennes-december.html",
     "sport-frmf-lekjaa-reelected.html",
@@ -2732,14 +2732,6 @@
    "k": "مجتمع",
    "cls": "c-society th"
   },
-  "sports.html|sport-raja-wydad-derby-2026.html": {
-   "u": "sport-raja-wydad-derby-2026.html",
-   "dek": "المباراة مقررة الخميس 24 دجنبر بمركب محمد الخامس برسم الجولة 11، ومصدر من العصبة الوطنية يقول إنه لا توجه لتعديل التاريخ، فيما يواصل الرجاء ترتيب بيع التذاكر.",
-   "img": "<img src=\"https://mawja7.com/stade-mohamed-v-2026t.jpg\" alt=\"صورة واسعة لمركب محمد الخامس بالدار البيضاء ممتلئا بالجماهير\" loading=\"lazy\">",
-   "chip": "رياضة",
-   "k": "رياضة",
-   "cls": "c-sports th"
-  },
   "society.html|society-internet-age-ban-under-12-2026.html": {
    "u": "society-internet-age-ban-under-12-2026.html",
    "dek": "تصور الحكومة، كما شرحه وزير العدل في «نقطة إلى السطر»، يحدد سن الولوج إلى الشبكة: منع تام تحت 12 سنة، وولوج مراقب بين 12 و16 سنة. النص ما زال في مرحلة التشاور ولم ينشر بعد.",
@@ -3362,6 +3354,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "sports.html|sport-raja-wydad-derby-2026.html": {
+   "u": "sport-raja-wydad-derby-2026.html",
+   "dek": "العصبة الوطنية لكرة القدم الاحترافية قررت تخصيص تذاكر ديربي البيضاء لأنصار الفريق المستضيف، على أن يحضر جمهور الوداد لقاء الإياب، والرجاء يطالب بحضور الجماهيرين معا",
+   "img": "<img src=\"https://mawja7.com/sport-raja-wydad-derby-action-2026t.jpg\" alt=\"لاعب من الرجاء وآخر من الوداد في مواجهة سابقة\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }
