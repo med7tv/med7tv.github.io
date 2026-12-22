@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-usfp-ambassador-israel-rejection.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/parliament-rabat-2026b.jpg\" alt=\"مبنى البرلمان بالرباط\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-organic-law-078-26-districts-six-cities-2026.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -117,18 +129,6 @@
      "title": "الخضر الفرنسيون يصوّتون لصالح دعم ميلانشون في رئاسية 2027",
      "date": "13 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-omdh-youth-parliament-2026.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/images/2bd540421at.jpg\" alt=\"صورة توضيحية للعلم المغربي مرفوعا في سماء صافية\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "المنظمة المغربية لحقوق الإنسان: 37 برلمانيا تحت 35 سنة من أصل 395",
-     "date": "12 دجنبر 2026",
-     "dek": ""
     }
    ]
   },
@@ -138,15 +138,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-pm-questioning-purchasing-power-2026.html",
+     "u": "eco-cereals-december-rain-deficit.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/tangier-cereal-field-2026bt.jpg\" alt=\"أرض فلاحية جافة في منطقة شمال المغرب\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-pm-questioning-purchasing-power-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/pm-mansouri-official-2026t.jpg\" alt=\"صورة رسمية لرئيسة الحكومة فاطمة الزهراء المنصوري، امرأة بنظارات ذات إطار أحمر وسترة سوداء، أمام خلفية زرقاء داكنة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة",
      "date": "21 دجنبر 2026",
-     "dek": ""
+     "dek": "رئيسة الحكومة تعرض في مجلس النواب مقاربة على محورين، التحكم في الأسعار وتحسين المداخيل، وتعلن إجراءات استعجالية وثلاثة أوراش هيكلية، وتقول إن الوسطاء يستحوذون على 45 في المائة من السعر النهائي وإن تسقيف المحروقات سيكلف 58 مليار درهم"
     },
     {
      "type": "row",
@@ -161,16 +173,16 @@
      "dek": "إحصائيات نونبر لسلطة ميناء خليج الجزيرة الخضراء تسجل 460 ألفا و219 شاحنة على الخط منذ يناير بزيادة 1.8 في المائة، وتتوقع تجاوز الحاجز في الأيام المقبلة، مع ثلاث شركات وتسع سفن وأكثر من عشرين رحلة يومية في الشتاء"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-inflation-november-2026-tangier-tetouan.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-inflation-november-2026-tangier-tetouant.jpg\" alt=\"سوق مفتوحة تحت خيام قماشية، وأكوام من الخضر والفواكه على الأرض وفي أقفاص بلاستيكية، وناس يتجولون بينها تحت سماء صافية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "التضخم يعود إلى 2.9 في المائة سنويا في نونبر وطنجة وتطوان فوق المعدل الوطني",
      "date": "21 دجنبر 2026",
-     "dek": "مذكرة المندوبية السامية للتخطيط تسجل ارتفاعا شهريا بنسبة 0.4 في المائة مدفوعا بالخضر، ومتوسط سنة كاملة يبلغ 1.5 في المائة بتطوان و1 في المائة بطنجة مقابل 0.7 في المائة وطنيا"
+     "dek": ""
     },
     {
      "type": "card",
@@ -181,18 +193,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "فائض تجاري لصالح المغرب في مبادلاته مع الهند تقترب من أربعة مليارات دولار",
-     "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-newyear-hotels-north-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-newyear-hotels-north-2026t.jpg\" alt=\"فناء داخلي لفندق بجدران بيضاء ومسبح صغير ووسائد وأرائك للاستجمام تحت الشمس\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "فنادق جهة طنجة تطوان الحسيمة تطرح عروضا تنافسية لاستقبال رأس السنة",
      "date": "20 دجنبر 2026",
      "dek": ""
     }
@@ -456,27 +456,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-private-sector-cheques-bijou-2026.html",
+     "u": "soc-health-reference-tariff-2006.html",
      "wrap": false,
      "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026b.jpg\" alt=\"واجهة مستشفى عمومي بالرباط\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة",
+     "date": "22 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-private-sector-cheques-bijou-2026.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/min-bijou-official-2026t.jpg\" alt=\"صورة رسمية لوزير الصحة والحماية الاجتماعية يونس بجيجو، رجل بنظارات وبدلة سوداء وربطة عنق داكنة، وخلفه علم المغرب\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "وزير الصحة يتوعد المصحات المخالفة ويعلن بنية إدارية خاصة بالقطاع الصحي الخاص",
      "date": "21 دجنبر 2026",
-     "dek": ""
+     "dek": "لقاء تشاوري مع الهيئات النقابية والمهنية للقطاع الصحي الخاص ينتهي بالإعلان عن تصد صارم لشيكات الضمان والأداء خارج الفوترة الرسمية، وعن بنية إدارية جديدة بالوزارة وتسريع مراجعة التعريفة الوطنية المرجعية"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-mers-china-who-2026.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/mers-china-quarantine-drill-2015t.jpg\" alt=\"عنصران من الحجر الصحي ببذلتين واقيتين بيضاء وقناعين، يقفان في ميناء قرب حاويات، وأمامهما لوحة زرقاء بالصينية وأكياس صفراء للنفايات\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة",
      "date": "21 دجنبر 2026",
-     "dek": "إشعار منظمة الصحة العالمية يقول إن السلطات الصينية أبلغتها في 18 دجنبر بثلاث حالات مؤكدة في أورومتشي، جميعها فوق الخمسين ولها أمراض مزمنة، مع متابعة 367 مخالطا دون تسجيل إصابات ثانوية حتى الآن"
+     "dek": ""
     },
     {
      "type": "card",
@@ -487,18 +499,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "القنب الهندي الطبي: أربعة تراخيص لتسويق أدوية و177 منتجا مسجلا بعد أربع سنوات من التقنين",
-     "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-uhc-tokyo-forum-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/health-uhc-tokyo-forum-2026t.jpg\" alt=\"قادة ومشاركون في منتدى طوكيو للتغطية الصحية الشاملة\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي",
      "date": "20 دجنبر 2026",
      "dek": ""
     }
@@ -537,36 +537,56 @@
  ],
  "tline": [
   {
+   "u": "soc-health-reference-tariff-2006.html",
+   "date": "22 دجنبر 2026",
+   "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
+  },
+  {
+   "u": "eco-cereals-december-rain-deficit.html",
+   "date": "22 دجنبر 2026",
+   "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+  },
+  {
+   "u": "health-mers-china-who-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
+  },
+  {
    "u": "eco-pm-questioning-purchasing-power-2026.html",
    "date": "21 دجنبر 2026",
    "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
-  },
-  {
-   "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست"
-  },
-  {
-   "u": "tech-fez-flood-ai-models-comparison-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "باحثون بفاس يقارنون نماذج الذكاء الاصطناعي لرسم خرائط الفيضانات: النموذج الأكبر لم يكن الأدق"
-  },
-  {
-   "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة"
   }
  ],
  "ticker": [
   {
-   "u": "health-private-sector-cheques-bijou-2026.html",
+   "u": "pol-usfp-ambassador-israel-rejection.html",
+   "date": "22 دجنبر 2026",
+   "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع"
+  },
+  {
+   "u": "soc-health-reference-tariff-2006.html",
+   "date": "22 دجنبر 2026",
+   "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
+  },
+  {
+   "u": "eco-cereals-december-rain-deficit.html",
+   "date": "22 دجنبر 2026",
+   "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+  },
+  {
+   "u": "health-mers-china-who-2026.html",
    "date": "21 دجنبر 2026",
-   "title": "وزير الصحة يتوعد المصحات المخالفة ويعلن بنية إدارية خاصة بالقطاع الصحي الخاص"
+   "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
   },
   {
    "u": "eco-pm-questioning-purchasing-power-2026.html",
    "date": "21 دجنبر 2026",
    "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+  },
+  {
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "date": "21 دجنبر 2026",
+   "title": "وزير الصحة يتوعد المصحات المخالفة ويعلن بنية إدارية خاصة بالقطاع الصحي الخاص"
   },
   {
    "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
@@ -587,11 +607,6 @@
    "u": "eco-inflation-november-2026-tangier-tetouan.html",
    "date": "21 دجنبر 2026",
    "title": "التضخم يعود إلى 2.9 في المائة سنويا في نونبر وطنجة وتطوان فوق المعدل الوطني"
-  },
-  {
-   "u": "health-mers-china-who-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
   },
   {
    "u": "cul-mounir-death-2026.html",
@@ -842,11 +857,11 @@
  "stories": [
   {
    "cls": "c-health",
-   "u": "health-private-sector-cheques-bijou-2026.html",
-   "au": "265",
-   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
+   "u": "health-mers-china-who-2026.html",
+   "au": "259",
+   "img": "https://mawja7.com/mers-china-quarantine-drill-2015-ct.jpg",
    "k": "صحة",
-   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
+   "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
   },
   {
    "cls": "c-economy",
@@ -855,6 +870,14 @@
    "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026t.jpg",
    "k": "اقتصاد",
    "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "au": "265",
+   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
+   "k": "صحة",
+   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
   },
   {
    "cls": "c-culture",
@@ -887,14 +910,6 @@
    "img": "https://mawja7.com/eco-inflation-november-2026-tangier-tetouant.jpg",
    "k": "اقتصاد",
    "title": "التضخم 2.9 في المائة في نونبر وطنجة وتطوان فوق المعدل الوطني"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-mers-china-who-2026.html",
-   "au": "259",
-   "img": "https://mawja7.com/mers-china-quarantine-drill-2015-ct.jpg",
-   "k": "صحة",
-   "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
   },
   {
    "cls": "c-culture",
@@ -1042,17 +1057,17 @@
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-politics",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/min-bijou-official-2026.jpg",
-    "u": "health-private-sector-cheques-bijou-2026.html",
-    "title": "وزير الصحة يتوعد المصحات المخالفة ويعلن بنية إدارية خاصة بالقطاع الصحي الخاص",
+    "img": "https://mawja7.com/parliament-rabat-2026b.jpg",
+    "u": "pol-usfp-ambassador-israel-rejection.html",
+    "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع",
     "whole": false,
     "ar": "",
-    "k": "صحة",
-    "d": "21 دجنبر 2026"
+    "k": "سياسة",
+    "d": "22 دجنبر 2026"
    }
   ]
  }
