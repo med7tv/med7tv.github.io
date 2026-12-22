@@ -2,266 +2,266 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "pol-usfp-ambassador-israel-rejection.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "1",
-    "k": "سياسة",
-    "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع"
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
-    "u": "soc-health-reference-tariff-2006.html",
+    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
     "n": "2",
-    "k": "صحة",
-    "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
+    "k": "سياسة",
+    "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
    },
    {
-    "u": "eco-cereals-december-rain-deficit.html",
+    "u": "eco-umt-wage-demand-25-30.html",
     "n": "3",
     "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+    "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
    },
    {
-    "u": "health-mers-china-who-2026.html",
+    "u": "society-rabat-agdal-signalling-fault.html",
     "n": "4",
-    "k": "صحة",
-    "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
+    "k": "مجتمع",
+    "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
    },
    {
-    "u": "eco-pm-questioning-purchasing-power-2026.html",
+    "u": "health-moroccan-surgeon-florence-retina.html",
     "n": "5",
-    "k": "اقتصاد",
-    "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+    "k": "صحة",
+    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    }
   ],
   "politics.html": [
    {
-    "u": "soc-health-reference-tariff-2006.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "1",
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
+   },
+   {
+    "u": "eco-umt-wage-demand-25-30.html",
+    "n": "2",
+    "k": "اقتصاد",
+    "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
+   },
+   {
+    "u": "society-rabat-agdal-signalling-fault.html",
+    "n": "3",
+    "k": "مجتمع",
+    "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
+   },
+   {
+    "u": "health-moroccan-surgeon-florence-retina.html",
+    "n": "4",
     "k": "صحة",
-    "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
+    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    },
    {
     "u": "eco-cereals-december-rain-deficit.html",
-    "n": "2",
+    "n": "5",
     "k": "اقتصاد",
     "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
-   },
-   {
-    "u": "health-mers-china-who-2026.html",
-    "n": "3",
-    "k": "صحة",
-    "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
-   },
-   {
-    "u": "eco-pm-questioning-purchasing-power-2026.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
-   },
-   {
-    "u": "health-private-sector-cheques-bijou-2026.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "وزير الصحة يتوعد المصحات المخالفة ويعلن بنية إدارية خاصة بالقطاع الصحي الخاص"
    }
   ],
   "economy.html": [
    {
-    "u": "pol-usfp-ambassador-israel-rejection.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "1",
-    "k": "سياسة",
-    "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع"
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
-    "u": "soc-health-reference-tariff-2006.html",
+    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
     "n": "2",
-    "k": "صحة",
-    "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
+    "k": "سياسة",
+    "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
    },
    {
-    "u": "health-mers-china-who-2026.html",
+    "u": "society-rabat-agdal-signalling-fault.html",
     "n": "3",
-    "k": "صحة",
-    "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
+    "k": "مجتمع",
+    "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
    }
   ],
   "sports.html": [
    {
-    "u": "pol-usfp-ambassador-israel-rejection.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "1",
-    "k": "سياسة",
-    "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع"
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
-    "u": "soc-health-reference-tariff-2006.html",
+    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
     "n": "2",
-    "k": "صحة",
-    "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
+    "k": "سياسة",
+    "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
    },
    {
-    "u": "eco-cereals-december-rain-deficit.html",
+    "u": "eco-umt-wage-demand-25-30.html",
     "n": "3",
     "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+    "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
    },
    {
-    "u": "health-mers-china-who-2026.html",
+    "u": "society-rabat-agdal-signalling-fault.html",
     "n": "4",
-    "k": "صحة",
-    "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
+    "k": "مجتمع",
+    "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
    },
    {
-    "u": "eco-pm-questioning-purchasing-power-2026.html",
+    "u": "health-moroccan-surgeon-florence-retina.html",
     "n": "5",
-    "k": "اقتصاد",
-    "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+    "k": "صحة",
+    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    }
   ],
   "culture.html": [
    {
-    "u": "pol-usfp-ambassador-israel-rejection.html",
+    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
     "n": "1",
     "k": "سياسة",
-    "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع"
+    "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
    },
    {
-    "u": "soc-health-reference-tariff-2006.html",
+    "u": "eco-umt-wage-demand-25-30.html",
     "n": "2",
-    "k": "صحة",
-    "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
-   },
-   {
-    "u": "eco-cereals-december-rain-deficit.html",
-    "n": "3",
     "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+    "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
    },
    {
-    "u": "health-mers-china-who-2026.html",
+    "u": "society-rabat-agdal-signalling-fault.html",
+    "n": "3",
+    "k": "مجتمع",
+    "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
+   },
+   {
+    "u": "health-moroccan-surgeon-florence-retina.html",
     "n": "4",
     "k": "صحة",
-    "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
+    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    }
   ],
   "world.html": [
    {
-    "u": "pol-usfp-ambassador-israel-rejection.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "1",
-    "k": "سياسة",
-    "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع"
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
-    "u": "soc-health-reference-tariff-2006.html",
+    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
     "n": "2",
-    "k": "صحة",
-    "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
+    "k": "سياسة",
+    "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
    },
    {
-    "u": "eco-cereals-december-rain-deficit.html",
+    "u": "eco-umt-wage-demand-25-30.html",
     "n": "3",
     "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+    "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
    },
    {
-    "u": "health-mers-china-who-2026.html",
+    "u": "society-rabat-agdal-signalling-fault.html",
     "n": "4",
-    "k": "صحة",
-    "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
+    "k": "مجتمع",
+    "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
    },
    {
-    "u": "eco-pm-questioning-purchasing-power-2026.html",
+    "u": "health-moroccan-surgeon-florence-retina.html",
     "n": "5",
-    "k": "اقتصاد",
-    "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+    "k": "صحة",
+    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    }
   ],
   "society.html": [
    {
-    "u": "pol-usfp-ambassador-israel-rejection.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "1",
-    "k": "سياسة",
-    "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع"
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
-    "u": "soc-health-reference-tariff-2006.html",
+    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
     "n": "2",
-    "k": "صحة",
-    "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
+    "k": "سياسة",
+    "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
    },
    {
-    "u": "eco-cereals-december-rain-deficit.html",
+    "u": "eco-umt-wage-demand-25-30.html",
     "n": "3",
     "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+    "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
    },
    {
-    "u": "health-mers-china-who-2026.html",
+    "u": "health-moroccan-surgeon-florence-retina.html",
     "n": "4",
     "k": "صحة",
-    "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
+    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    }
   ],
   "health.html": [
    {
-    "u": "pol-usfp-ambassador-israel-rejection.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "1",
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
+   },
+   {
+    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
+    "n": "2",
     "k": "سياسة",
-    "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع"
+    "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
+   },
+   {
+    "u": "eco-umt-wage-demand-25-30.html",
+    "n": "3",
+    "k": "اقتصاد",
+    "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
+   },
+   {
+    "u": "society-rabat-agdal-signalling-fault.html",
+    "n": "4",
+    "k": "مجتمع",
+    "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
    },
    {
     "u": "eco-cereals-december-rain-deficit.html",
-    "n": "2",
+    "n": "5",
     "k": "اقتصاد",
     "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
-   },
-   {
-    "u": "eco-pm-questioning-purchasing-power-2026.html",
-    "n": "3",
-    "k": "اقتصاد",
-    "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
-   },
-   {
-    "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
-    "n": "4",
-    "k": "ثقافة وفن",
-    "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست"
-   },
-   {
-    "u": "tech-fez-flood-ai-models-comparison-2026.html",
-    "n": "5",
-    "k": "علوم وتكنولوجيا",
-    "title": "باحثون بفاس يقارنون نماذج الذكاء الاصطناعي لرسم خرائط الفيضانات: النموذج الأكبر لم يكن الأدق"
    }
   ],
   "tech.html": [
    {
-    "u": "pol-usfp-ambassador-israel-rejection.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "1",
-    "k": "سياسة",
-    "title": "الاشتراكي الموحد يرفض تعيين سفيرة لدى إسرائيل ويطالب بإلغاء اتفاقية التطبيع"
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
-    "u": "soc-health-reference-tariff-2006.html",
+    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
     "n": "2",
-    "k": "صحة",
-    "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
+    "k": "سياسة",
+    "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
    },
    {
-    "u": "eco-cereals-december-rain-deficit.html",
+    "u": "eco-umt-wage-demand-25-30.html",
     "n": "3",
     "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+    "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
    },
    {
-    "u": "health-mers-china-who-2026.html",
+    "u": "society-rabat-agdal-signalling-fault.html",
     "n": "4",
-    "k": "صحة",
-    "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
+    "k": "مجتمع",
+    "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
    },
    {
-    "u": "eco-pm-questioning-purchasing-power-2026.html",
+    "u": "health-moroccan-surgeon-florence-retina.html",
     "n": "5",
-    "k": "اقتصاد",
-    "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+    "k": "صحة",
+    "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
    }
   ]
  }
