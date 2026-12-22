@@ -76,20 +76,30 @@ runs; anything not committed here is temporary.
 
 ## The photograph block
 
-A picture carries no credit and no label. Not on the image, not under it, not beside it:
-only our own mark and the section label stay (Drissi, 15 Dec 2026, voice 142158674). Because
-a credit is impossible, a licence that legally requires attribution cannot be used at all:
-`article_schema.py` refuses CC BY and CC BY-SA pictures, and the only way past it is an
-approved exception recorded in `image.licence_exception` after telling main. Use Pexels,
-public domain, or our own pictures. The «صورة توضيحية» line is retired with the credit:
-`kind` still records event or illustrative for the build, but nothing prints it to the reader.
-Pages built before tonight keep what they have and are listed in
-`.build/legacy_creditlines.json`; the preflight holds everything newer to the rule.
+A picture carries no label on it and nothing of ours beyond the section badge, but the reader
+must be able to see whose photograph it is: the name rides on the picture as a small overlay
+at the corner opposite the badge, built from `credit_line()` and never typed by hand. Three
+things earn one: a photograph from a large outlet, which prints the outlet's own name; a
+licensed picture with a known source, which prints the photographer's name; and a licence that
+requires attribution, which prints the photographer and the licence («تصوير: <name>، رخصة
+CC BY-SA 4.0»). A local paper or a local site is never named, so `credit_line()` drops them.
+Use Pexels, public domain or our own pictures where they exist; where a licence is the only
+way to show the event, the credit is what makes the picture lawful, so it is printed and never
+dropped.
+This is Drissi's 19 Dec 2026 instruction, restated by main on 22 Dec 2026: an outlet's
+photograph is allowed provided the reader can see whose it is. It supersedes the earlier
+reading of his 15 Dec note, which had taken "no signature on the picture" to rule out every
+credit and with it every licence that requires attribution. `check_rules.py` fails a licence
+line printed under a picture, so a licence is never used without anyone noticing, and it
+counts the ordinary «(صورة: …)» notes without blocking them.
+The «صورة توضيحية» line stays retired: `kind` still records event or illustrative for the
+build, but nothing prints that label to the reader.
 
 The picture is the event itself. `image.kind` says which it is: `event` when the photograph
 shows what the story reports, `illustrative` when it is an archive or stock fallback, which is
-allowed only when no event picture exists. An illustrative picture carries the «صورة توضيحية…»
-line under it and the validator refuses the file without it; an event picture refuses the line.
+allowed only when no event picture exists. An illustrative picture says so under the picture, in
+the words «الصورة من أرشيف، وليست من الحدث»; an event picture carries no such line, and
+`check_rules.py` refuses the retired label «صورة توضيحية».
 The build cannot judge a photograph, so the field makes the decision explicit on every item
 instead of letting it be skipped.
 
