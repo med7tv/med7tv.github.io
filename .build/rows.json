@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    33
+    34
    ],
    "order": [
+    "tan-tanger-region-sorep-company-2026.html",
     "tan-wali-private-clinics-meeting-2026.html",
     "tan-health-group-care-pathways-2026.html",
     "tan-tangier-rain-alert-2026.html",
@@ -3353,6 +3354,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "tangier.html|tan-tanger-region-sorep-company-2026.html": {
+   "u": "tan-tanger-region-sorep-company-2026.html",
+   "dek": "دورة استثنائية عقدها مجلس الجهة بطنجة صادقت على مساهمة الجهة بنسبة 51 في المائة في رأسمال الشركة الجهوية لتنفيذ المشاريع، في إطار القانون التنظيمي 031.26، وعلى تشكيلة مجلس إدارتها برئاسة عمر مورو",
+   "img": "<img src=\"https://mawja7.com/tan-region-council-vote-2026t.jpg\" alt=\"أعضاء مجلس جهة طنجة تطوان الحسيمة يصوتون في دورة استثنائية\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
