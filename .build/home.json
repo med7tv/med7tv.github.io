@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-rahou-kellaa-competences-decision-2026.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/documents-desk-illustrative-2026t.jpg\" alt=\"شخص بقميص أبيض يرتب أوراقا على مكتب عليه هاتف وآلة حاسبة\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -104,18 +116,6 @@
      "k": "سياسة",
      "title": "مشروع قانون تنظيمي يضيف ست مدن إلى نظام المقاطعات ويرفع عدد الحواضر إلى اثنتي عشرة",
      "date": "17 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-king-seoul-private-visit-2026.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/king-official-portrait-2026.jpg\" alt=\"الصورة الرسمية لصاحب الجلالة الملك محمد السادس جالسا على كرسي أمام علم المغرب\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "الملك محمد السادس يتوجه إلى سيول في زيارة خاصة تتخللها أنشطة رسمية",
-     "date": "16 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -530,6 +530,11 @@
    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
   },
   {
+   "u": "pol-rahou-kellaa-competences-decision-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
+  },
+  {
    "u": "soc-morocco-drought-return-periods-study-2026.html",
    "date": "23 دجنبر 2026",
    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
@@ -543,11 +548,6 @@
    "u": "tan-grand-stade-tanger-security-tender-2026.html",
    "date": "23 دجنبر 2026",
    "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
-  },
-  {
-   "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
   }
  ],
  "ticker": [
@@ -985,6 +985,11 @@
    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
    "date": "23 دجنبر 2026",
    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
+  },
+  {
+   "u": "pol-rahou-kellaa-competences-decision-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
   }
  ],
  "stories": [
@@ -1204,6 +1209,16 @@
    },
    {
     "on": false,
+    "img": "https://mawja7.com/documents-desk-illustrative-2026.jpg",
+    "u": "pol-rahou-kellaa-competences-decision-2026.html",
+    "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة",
+    "whole": false,
+    "ar": "",
+    "k": "سياسة",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg",
     "u": "soc-morocco-drought-return-periods-study-2026.html",
     "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
@@ -1227,16 +1242,6 @@
     "img": "https://mawja7.com/stadium-night-illustrative-2026.jpg",
     "u": "tan-grand-stade-tanger-security-tender-2026.html",
     "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب",
-    "whole": false,
-    "ar": "",
-    "k": "طنجة",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/olive-grove-illustrative-2026.jpg",
-    "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
-    "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم",
     "whole": false,
     "ar": "",
     "k": "طنجة",
