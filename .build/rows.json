@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    34
+    35
    ],
    "order": [
+    "tan-loukkos-olive-mill-pollution-fines-2026.html",
     "tan-tanger-region-sorep-company-2026.html",
     "tan-wali-private-clinics-meeting-2026.html",
     "tan-health-group-care-pathways-2026.html",
@@ -3471,6 +3472,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "tangier.html|tan-loukkos-olive-mill-pollution-fines-2026.html": {
+   "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
+   "dek": "وكالة الحوض المائي تقول إن تغير لون مياه الوادي مرتبط بالتصريف العشوائي لمادة المرجان من معاصر الزيتون دون معالجة، وإن التدخلات شملت حجز مضخة ورصد أربع آبار غير مرخصة.",
+   "img": "<img src=\"https://mawja7.com/olive-grove-illustrative-2026t.jpg\" alt=\"حقل زيتون شاسع على تلال، أشجار متباعدة وتربة جافة\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
