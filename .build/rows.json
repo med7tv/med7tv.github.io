@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    36
+    37
    ],
    "order": [
+    "tan-tangier-airport-traffic-november-2026.html",
     "tan-grand-stade-tanger-security-tender-2026.html",
     "tan-loukkos-olive-mill-pollution-fines-2026.html",
     "tan-tanger-region-sorep-company-2026.html",
@@ -3507,6 +3508,14 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "tangier.html|tan-tangier-airport-traffic-november-2026.html": {
+   "u": "tan-tangier-airport-traffic-november-2026.html",
+   "dek": "حصيلة المكتب الوطني للمطارات إلى متم نونبر 2026 تسجل مليونين و800 ألف و407 مسافرين مقابل مليونين و585 ألفا و498 في الفترة نفسها من 2025، وارتفاع حركة الطائرات 11,6 في المائة.",
+   "img": "<img src=\"https://mawja7.com/aircraft-tarmac-illustrative-2026t.jpg\" alt=\"مقدمة طائرة مدنية بيضاء على مدرج مطار تحت سماء زرقاء\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
