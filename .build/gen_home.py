@@ -235,7 +235,10 @@ def weather_band():
     t = prayer_times(_dt.date.today())
     rows = ''.join('<div class="wx-r"><span>%s</span><b>%s</b></div>' % (ar, t[k])
                    for k, ar in PRAYER_NAMES)
-    return ('<section class="wrap wxband" id="wx"><div class="wx-h"><b>طنجة</b>'
+    # no id="wx": app.js still carries an old static weather widget that looks for that id
+    # and would overwrite the whole band with «طنجة 15° صافٍ» — which is exactly what it did
+    # (23 Dec 2026). The band is found by its class, and the old widget now finds nothing.
+    return ('<section class="wrap wxband"><div class="wx-h"><b>طنجة</b>'
             '<span>الطقس ومواقيت الصلاة</span></div>'
             '<div class="wx-b"><span class="wx-k">الطقس الآن</span>'
             '<b id="wx-temp">—</b><small id="wx-desc">يُحدَّث عند فتح الصفحة</small></div>'
