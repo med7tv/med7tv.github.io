@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tan-tanger-region-sorep-company-2026.html",
+     "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/olive-grove-illustrative-2026t.jpg\" alt=\"حقل زيتون شاسع على تلال، أشجار متباعدة وتربة جافة\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-tanger-region-sorep-company-2026.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/tan-region-council-vote-2026t.jpg\" alt=\"أعضاء مجلس جهة طنجة تطوان الحسيمة يصوتون في دورة استثنائية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "جهة طنجة تطوان الحسيمة تصادق على تحويل وكالتها الجهوية إلى شركة برأسمال مليون درهم",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "دورة استثنائية عقدها مجلس الجهة بطنجة صادقت على مساهمة الجهة بنسبة 51 في المائة في رأسمال الشركة الجهوية لتنفيذ المشاريع، في إطار القانون التنظيمي 031.26، وعلى تشكيلة مجلس إدارتها برئاسة عمر مورو"
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "الدعوة وجهتها السلطات الولائية إلى مديري المصحات الخاصة والعيادات الطبية بمختلف التخصصات لحضور اجتماع اليوم الاثنين برئاسة الوالي وبحضور المدير العام للمجموعة الصحية الترابية، في إطار تنزيل التعليمات الملكية لإصلاح المنظومة الصحية"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tan-health-group-care-pathways-2026.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"https://mawja7.com/tan-health-group-care-pathways-2026t.jpg\" alt=\"قاعة اجتماع كبيرة بطاولة طويلة يحيط بها أطباء ومسؤولون، بينهم نساء بالوزرات البيضاء، وإلى اليسار صورة للملك محمد السادس معلقة على الحائط\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "المجموعة الصحية بطنجة–تطوان–الحسيمة تجتمع برؤساء المسالك العلاجية لتيسير مسار المرضى",
      "date": "21 دجنبر 2026",
-     "dek": "اجتماع تنسيقي في سياق التعبئة التي أعقبت التنبيه الملكي، يهدف إلى تحسين ظروف استقبال المرضى والتكفل بهم، في وقت تواصل فيه المجموعة تعزيز أطرها الطبية بمناصب جديدة وتعيينات في المستشفيات"
+     "dek": ""
     },
     {
      "type": "card",
@@ -50,18 +62,6 @@
      "k": "طنجة",
      "title": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل",
      "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-chinese-firms-construction-tangier-2026.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/construction-cranes-pexels-2026t.jpg\" alt=\"رافعات في ورش بناء\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "البناء بطنجة يراهن على الشركات الصينية لتعويض خصاص اليد العاملة",
-     "date": "17 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,29 +525,29 @@
  ],
  "tline": [
   {
+   "u": "soc-morocco-drought-return-periods-study-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+  },
+  {
+   "u": "soc-phd-theses-employees-ministry-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+  },
+  {
+   "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
+  },
+  {
+   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
+  },
+  {
    "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
    "date": "23 دجنبر 2026",
    "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
-  },
-  {
-   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
-  },
-  {
-   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-   "date": "23 دجنبر 2026",
-   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
-  },
-  {
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
-  },
-  {
-   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
   }
  ],
  "ticker": [
@@ -970,6 +970,11 @@
    "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
    "date": "23 دجنبر 2026",
    "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
+  },
+  {
+   "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
   }
  ],
  "stories": [
@@ -980,6 +985,46 @@
    "img": "https://mawja7.com/health-parliament-rabat-2026t.jpg",
    "k": "صحة",
    "title": "بجيجو يعلن إجراءات استعجالية للمنظومة الصحية"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-ouzale-obituary-2026.html",
+   "au": "255",
+   "img": "https://mawja7.com/sport-ouzale-obituary-2026t.jpg",
+   "k": "رياضة",
+   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-health-group-care-pathways-2026.html",
+   "au": "256",
+   "img": "https://mawja7.com/tan-health-group-care-pathways-2026t.jpg",
+   "k": "طنجة",
+   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "au": "262",
+   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-moulouya-flood-susceptibility-2026.html",
+   "au": "254",
+   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "au": "265",
+   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
+   "k": "صحة",
+   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
   },
   {
    "cls": "c-culture",
@@ -1038,44 +1083,52 @@
    "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
   },
   {
-   "cls": "c-health",
-   "u": "health-private-sector-cheques-bijou-2026.html",
-   "au": "265",
-   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
-   "k": "صحة",
-   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
+   "cls": "c-society",
+   "u": "soc-rainfall-readings-24h-2026.html",
+   "au": "250",
+   "img": "https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg",
+   "k": "مجتمع",
+   "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
   },
   {
    "cls": "c-sports",
-   "u": "sport-ouzale-obituary-2026.html",
-   "au": "255",
-   "img": "https://mawja7.com/sport-ouzale-obituary-2026t.jpg",
+   "u": "sport-irt-tangier-general-assembly-2026.html",
+   "au": "242",
+   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
    "k": "رياضة",
-   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
+   "title": "أزمة ثقة في اتحاد طنجة"
   },
   {
-   "cls": "c-tangier",
-   "u": "tan-health-group-care-pathways-2026.html",
-   "au": "256",
-   "img": "https://mawja7.com/tan-health-group-care-pathways-2026t.jpg",
-   "k": "طنجة",
-   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-fez-flood-ai-models-comparison-2026.html",
-   "au": "262",
-   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
+   "cls": "c-sports",
+   "u": "sport-rades-mca-fans-stadium-2026.html",
+   "au": "243",
+   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
+   "k": "رياضة",
+   "title": "اقتحام مدرجات رادس وتأخير المباراة"
   },
   {
    "cls": "c-tech",
-   "u": "tech-moulouya-flood-susceptibility-2026.html",
-   "au": "254",
-   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
+   "u": "tech-webb-hebe-first-stars-2026.html",
+   "au": "246",
+   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
    "k": "علوم وتكنولوجيا",
-   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
+   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-renfe-gls-data-breach-2026.html",
+   "au": "248",
+   "img": "https://mawja7.com/world-renfe-gls-data-breach-2026t.jpg",
+   "k": "حول العالم",
+   "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-storm-diane-spain-2026.html",
+   "au": "253",
+   "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
+   "k": "حول العالم",
+   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
   },
   {
    "cls": "c-economy",
@@ -1124,107 +1177,59 @@
    "img": "https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026t.jpg",
    "k": "اقتصاد",
    "title": "سفراء 21 دولة في ورزازات لعرض الرؤية السياحية للإقليم"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-rainfall-readings-24h-2026.html",
-   "au": "250",
-   "img": "https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg",
-   "k": "مجتمع",
-   "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-irt-tangier-general-assembly-2026.html",
-   "au": "242",
-   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
-   "k": "رياضة",
-   "title": "أزمة ثقة في اتحاد طنجة"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-rades-mca-fans-stadium-2026.html",
-   "au": "243",
-   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
-   "k": "رياضة",
-   "title": "اقتحام مدرجات رادس وتأخير المباراة"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-webb-hebe-first-stars-2026.html",
-   "au": "246",
-   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-renfe-gls-data-breach-2026.html",
-   "au": "248",
-   "img": "https://mawja7.com/world-renfe-gls-data-breach-2026t.jpg",
-   "k": "حول العالم",
-   "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-storm-diane-spain-2026.html",
-   "au": "253",
-   "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
-   "k": "حول العالم",
-   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/phd-thesis-library-pexels-2026.jpg",
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/olive-grove-illustrative-2026.jpg",
+    "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
+    "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم",
+    "whole": false,
+    "ar": "",
+    "k": "طنجة",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg",
+    "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+    "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/beirut-street-illustrative-2026.jpg",
     "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
     "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار",
     "whole": false,
     "ar": "",
     "k": "حول العالم",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/images/9fb2150412.jpg",
-    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/housing-construction-illustrative-2026.jpg",
-    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026.jpg",
-    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "23 دجنبر 2026"
    }
   ]
