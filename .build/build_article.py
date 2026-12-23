@@ -175,6 +175,12 @@ def build_page(d, date_ar, next_row, rel_rows):
     # headline on every new page. The bar shows THIS page's headline (audit, 16 Dec).
     rep(r'(<div class="stick" id="stick"><div class="wrap"><span>).*?(</span>)',
         lambda m: m.group(1) + title + m.group(2), 'sticky bar')
+    # the sidebar list is the newest stories of THIS page's section, filled by sec.js
+    # from the page's own data-sec. The template is another section's article, so the
+    # section has to be repointed; a template older than the list has no box to repoint.
+    if 'class="relsec"' in s:
+        rep(r'<div class="relsec" data-sec="[^"]*"',
+            lambda m: '<div class="relsec" data-sec="%s"' % sec_page, 'relsec section')
     for pat, val, what in (
             (r'<meta name="description" content="[^"]*">',
              '<meta name="description" content="%s">' % dek, 'description'),
