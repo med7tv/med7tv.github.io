@@ -583,23 +583,11 @@ def check_credit_registry(problems, warnings):
             problems.append(msg + ' - a picture nobody can attribute')
 
 
-# main, 23 Dec 2026 (08:54): an outlet name hid in a figure note while the credit row looked
-# clean, and the picture-side rule could not see it. So the page text itself is swept, not the
-# credit rows: body, caption, figure note, alt text, the three description metas and the
-# JSON-LD. Names that are also ordinary Arabic words are matched only next to an attribution
-# verb, so «العمق» as depth or «الصباح» as morning never counts.
-OUTLET_NAMES = ['هسبريس', 'hespress', 'le360', 'زوايا 24', 'zawaya24', 'اليوم 24', 'alyaoum24',
-                'لوماتان', 'lematin', 'طنجة 24', 'tanja24', 'الجزيرة نت', 'ميديا 24', 'medias24',
-                'كفا بريس', 'بيان اليوم', 'febrayer', 'le12', 'h24info', 'barlamane',
-                'telquel', 'lavieeco', 'hibapress', 'menara', 'yabiladi', 'bladi', 'chouftv',
-                'snrt', '2m.ma', 'oujdacity', 'marocdip', 'العمق المغربي']
-OUTLET_WORDS = ['العمق', 'أخبار', 'الصباح', 'المساء', 'الأحداث', 'المنتخب', 'medias', 'map', 'ماب']
-# main, 23 Dec 2026 (08:57): «فبراير» is the month far more often than the outlet, so it is
-# not swept at all; and the bare words below need a real attribution verb beside them - a plain
-# «عن» or «حسب» alone drags in half the corpus.
-ATTRIB_VERB = ('أوردت', 'أوردته', 'نقلت', 'نقلته', 'تصريح', 'حوار', 'أفادت', 'ذكرت',
-               'نشرت', 'بحسب ما', 'وفق ما')
-NOT_SWEPT = ('credits.html', 'about.html')
+# The list lives in .build/outlet_names.py so the guard, the desk and the count cannot drift
+# apart (main, 23 Dec 2026, 09:09).
+import outlet_names as ON
+OUTLET_NAMES, OUTLET_WORDS = ON.NAMES, ON.WORDS
+ATTRIB_VERB, NOT_SWEPT = ON.ATTRIB_VERB, ON.NOT_SWEPT
 
 
 def page_text_regions(s):
@@ -815,7 +803,11 @@ def main():
         for p in problems:
             print('FAIL', p)
         print(f'{len(problems)} problem(s): nothing may be uploaded until these are fixed')
+        pub = sum(1 for x in problems if x.startswith('pubdate'))
+        print(f'check_content: FAILED, {len(problems)} failures ({pub} of them the pubdate class, '
+              f'{len(problems) - pub} other)')
         return 1
+    print('check_content: OK, 0 failures')
     print('preflight ok: rows, summaries, key points and photographs are each their own story'
           + (f'; {page} passes the shape rules' if page else ''))
     return 0
