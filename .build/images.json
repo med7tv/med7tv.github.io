@@ -497,6 +497,12 @@
   "source": "https://mawja7.com/images/6f8b53aac5.jpg",
   "thumb_bytes": 11097
  },
+ "32266781": {
+  "bytes": 117958,
+  "file": "2f0cc0e621",
+  "source": "https://mawja7.com/images/2f0cc0e621.jpg",
+  "thumb_bytes": 15983
+ },
  "32544952": {
   "bytes": 325333,
   "file": "4a9522dde2",
@@ -820,6 +826,12 @@
   "file": "c195afac9c",
   "source": "https://mawja7.com/images/c195afac9c.jpg",
   "thumb_bytes": 25949
+ },
+ "38861615": {
+  "bytes": 127304,
+  "file": "901f7643a1",
+  "source": "https://mawja7.com/images/901f7643a1.jpg",
+  "thumb_bytes": 21494
  },
  "38902032": {
   "bytes": 193345,
@@ -1690,12 +1702,16 @@
   "file": "empty-lecture-hall-pexels-2026.jpg",
   "source": "https://www.pexels.com/photo/39134581/"
  },
- "https://www.pexels.com/photo/29439869/": {
-  "file": "small-goal-net-pitch-pexels-2026.jpg",
-  "source": "https://www.pexels.com/photo/29439869/"
+ "https://www.pexels.com/photo/32266769/": {
+  "file": "empty-legislative-chamber-pexels-2026.jpg",
+  "source": "https://www.pexels.com/photo/32266769/"
  },
- "https://www.pexels.com/photo/29378219/": {
-  "file": "empty-meeting-table-pexels-2026.jpg",
-  "source": "https://www.pexels.com/photo/29378219/"
+ "https://www.pexels.com/photo/37882789/": {
+  "file": "empty-classroom-desks-pexels-2026.jpg",
+  "source": "https://www.pexels.com/photo/37882789/"
+ },
+ "https://www.pexels.com/photo/27496744/": {
+  "file": "wheelchair-symbol-ground-pexels-2026.jpg",
+  "source": "https://www.pexels.com/photo/27496744/"
  }
 }
