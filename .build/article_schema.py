@@ -270,9 +270,14 @@ def validate(data, site=SITE):
             if not isinstance(s, dict):
                 errors.append('sources %d: not an object' % n)
                 continue
-            for f in ('name', 'url', 'date'):
+            # main, 23 Dec 2026 (07:42): the sources block names the institution and the
+            # occasion with its date, and carries a link only when that link is the official
+            # document itself. So a source without a url is valid; name and date are not.
+            for f in ('name', 'date'):
                 if not isinstance(s.get(f), str) or not norm(s.get(f)):
                     errors.append('sources %d: %s missing' % (n, f))
+            if 'url' in s and (not isinstance(s.get('url'), str) or not norm(s.get('url'))):
+                errors.append('sources %d: url is empty' % n)
             if isinstance(s.get('url'), str) and not re.match(r'^https?://', s['url']):
                 errors.append('sources %d: url is not http(s)' % n)
             if isinstance(s.get('date'), str) and not re.match(r'^\d{4}-\d{2}-\d{2}$', s['date']):
