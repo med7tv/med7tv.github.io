@@ -87,7 +87,7 @@
      "u": "pol-organic-law-078-26-districts-six-cities-2026.html",
      "wrap": false,
      "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/king-council-ministers-districts-2026.jpg\" alt=\"الملك محمد السادس يترأس اجتماع المجلس الوزاري الذي صادق على مشروع القانون التنظيمي 078.26\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/pol-council-chamber-pexels-2026t.jpg\" alt=\"قاعة مجلس بمقاعد خضراء وطاولات خشبية وميكروفونات، صورة توضيحية\" loading=\"lazy\">",
      "label": "سياسة",
      "k": "سياسة",
      "title": "مشروع قانون تنظيمي يضيف ست مدن إلى نظام المقاطعات ويرفع عدد الحواضر إلى اثنتي عشرة",
@@ -141,7 +141,7 @@
      "u": "eco-ancfcc-record-revenue-2026.html",
      "wrap": true,
      "cls": "c-economy th",
-     "img": "<img src=\"https://mawja7.com/eco-ancfcc-record-revenue-2026t.jpg\" alt=\"اجتماع المجلس الإداري للوكالة الوطنية للمحافظة العقارية بالرباط\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/ancfcc-land-parcels-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لطريق سريع يقطع حقولا وأراضي غير مبنية ومبان صناعية، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة",
@@ -249,7 +249,7 @@
      "u": "culture-farmati-film-carthage-pro-prize.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/culture-farmati-carthage-2026t.jpg\" alt=\"تسليم جائزة في منصة قرطاج برو\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/carthage-pro-cinema-hall-pexels-2026t.jpg\" alt=\"قاعة سينما بمقاعد حمراء وجمهور يتوافد قبل بدء العرض، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو",
@@ -545,9 +545,9 @@
    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
   },
   {
-   "u": "soc-health-reference-tariff-2006.html",
+   "u": "eco-cereals-december-rain-deficit.html",
    "date": "22 دجنبر 2026",
-   "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
+   "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
   }
  ],
  "ticker": [
@@ -959,6 +959,14 @@
   },
   {
    "cls": "c-economy",
+   "u": "eco-agri-inputs-payment-180-days-2026.html",
+   "au": "257",
+   "img": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
+  },
+  {
+   "cls": "c-economy",
    "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
    "au": "261",
    "img": "https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026t.jpg",
@@ -974,12 +982,28 @@
    "title": "التضخم 2.9 في المائة في نونبر وطنجة وتطوان فوق المعدل الوطني"
   },
   {
+   "cls": "c-economy",
+   "u": "eco-pm-questioning-purchasing-power-2026.html",
+   "au": "264",
+   "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+  },
+  {
    "cls": "c-health",
    "u": "health-mers-china-who-2026.html",
    "au": "259",
    "img": "https://mawja7.com/mers-china-quarantine-drill-2015-ct.jpg",
    "k": "صحة",
    "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "au": "265",
+   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
+   "k": "صحة",
+   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
   },
   {
    "cls": "c-sports",
@@ -999,43 +1023,19 @@
   },
   {
    "cls": "c-tech",
-   "u": "tech-moulouya-flood-susceptibility-2026.html",
-   "au": "254",
-   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-agri-inputs-payment-180-days-2026.html",
-   "au": "257",
-   "img": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-pm-questioning-purchasing-power-2026.html",
-   "au": "264",
-   "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-private-sector-cheques-bijou-2026.html",
-   "au": "265",
-   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
-   "k": "صحة",
-   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
-  },
-  {
-   "cls": "c-tech",
    "u": "tech-fez-flood-ai-models-comparison-2026.html",
    "au": "262",
    "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-moulouya-flood-susceptibility-2026.html",
+   "au": "254",
+   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
   },
   {
    "cls": "c-economy",
@@ -1060,14 +1060,6 @@
    "img": "https://mawja7.com/eco-made-in-europe-cars-morocco-2026t.jpg",
    "k": "اقتصاد",
    "title": "«صنع في أوروبا» يُبقي المغرب خارج امتيازات السيارات"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-morocco-india-trade-surplus-2026.html",
-   "au": "252",
-   "img": "https://mawja7.com/eco-morocco-india-trade-surplus-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "المغرب يسجل فائضا تجاريا مع الهند"
   },
   {
    "cls": "c-economy",
@@ -1102,12 +1094,12 @@
    "title": "اقتحام مدرجات رادس وتأخير المباراة"
   },
   {
-   "cls": "c-tech",
-   "u": "tech-webb-hebe-first-stars-2026.html",
-   "au": "246",
-   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
+   "cls": "c-economy",
+   "u": "eco-morocco-india-trade-surplus-2026.html",
+   "au": "252",
+   "img": "https://mawja7.com/eco-morocco-india-trade-surplus-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "المغرب يسجل فائضا تجاريا مع الهند"
   },
   {
    "cls": "c-world",
@@ -1124,6 +1116,14 @@
    "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
    "k": "حول العالم",
    "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-webb-hebe-first-stars-2026.html",
+   "au": "246",
+   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
   },
   {
    "cls": "c-sports",
@@ -1149,7 +1149,7 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/culture-farmati-carthage-2026.jpg",
+    "img": "https://mawja7.com/carthage-pro-cinema-hall-pexels-2026.jpg",
     "u": "culture-farmati-film-carthage-pro-prize.html",
     "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو",
     "whole": false,
@@ -1159,7 +1159,7 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/eco-ancfcc-record-revenue-2026.jpg",
+    "img": "https://mawja7.com/ancfcc-land-parcels-aerial-pexels-2026.jpg",
     "u": "eco-ancfcc-record-revenue-2026.html",
     "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة",
     "whole": false,
@@ -1179,12 +1179,12 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026b.jpg",
-    "u": "soc-health-reference-tariff-2006.html",
-    "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة",
+    "img": "https://mawja7.com/tangier-cereal-field-2026b.jpg",
+    "u": "eco-cereals-december-rain-deficit.html",
+    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب",
     "whole": false,
     "ar": "",
-    "k": "صحة",
+    "k": "اقتصاد",
     "d": "22 دجنبر 2026"
    }
   ]
