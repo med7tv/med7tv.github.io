@@ -133,7 +133,7 @@ def section_rows(page, cls):
     s = rd(page)
     pat = (r'<a class="row" href="([^"]+)"><div class="ph ' + cls + r' th">'
            r'<img src="([^"]*)" alt="([^"]*)"[^>]*><span>[^<]*</span></div>'
-           r'<div><span class="k">[^<]*</span><h3>(.*?)</h3><p>.*?</p><small>([^<]*)</small>')
+           r'<div><span class="k">[^<]*</span><h3>(.*?)</h3>(?:<p>.*?</p>)?<small>([^<]*)</small>')
     return [{'u': m.group(1), 'img': m.group(2), 'alt': m.group(3),
              'title': m.group(4), 'date': m.group(5)}
             for m in re.finditer(pat, s, re.S)]
@@ -252,8 +252,13 @@ def build_page(d, date_ar, next_row, rel_rows):
         '<p class="also" dir="auto" style="font-size:15px;padding:8px 0 0">'
         'اقرأ أيضا: <a href="%s">%s</a></p>' % (x['u'], x['t'])
         for x in _also)
-    rep(r'(?:<p class="srcs" dir="auto">.*?</p>\s*)+',
-        lambda m: srcs + also, 'sources line')
+    # Drissi 23 Dec 01:09: no page prints a source line any more, so the template may not
+    # carry one. Replace it where it exists; otherwise drop «اقرأ أيضا» in after the body.
+    if re.search(r'<p class="srcs" dir="auto">', s):
+        rep(r'(?:<p class="srcs" dir="auto">.*?</p>\s*)+',
+            lambda m: srcs + also, 'sources line')
+    elif also:
+        rep(r'(</div>\s*(?:<div class="also")?)', lambda m: also + m.group(1), 'also line')
     # The WhatsApp channel line ends every article (21 Dec 2026). It is injected here as
     # well as site-wide by gen_social.py so a page built from an older template still
     # carries it.
