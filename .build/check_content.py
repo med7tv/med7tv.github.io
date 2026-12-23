@@ -502,7 +502,10 @@ def check_body_figure(problems, warnings):
     without a figure when the rule was written; each leaves the list as it gets its picture.
     """
     try:
-        grand = set(json.load(open('.build/bodyfig_grandfathered.json', encoding='utf8')))
+        data = json.load(open('.build/bodyfig_grandfathered.json', encoding='utf8'))
+        # the file is a list of slugs; it also accepts {"pages": [...], "_note": "..."} so the
+        # reason it is empty can live in the file itself
+        grand = set(data) if isinstance(data, list) else set(data.get('pages') or [])
     except FileNotFoundError:
         grand = set()
     for f in sorted(glob.glob('*.html')):
