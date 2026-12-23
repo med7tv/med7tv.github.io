@@ -333,6 +333,8 @@ def check_fit(problems):
         d = json.load(open(f, encoding='utf8'))
         if d.get('fit') != 'full':
             continue
+        if not os.path.exists(d['slug'] + '.html'):
+            continue
         page = d['slug'] + '.html'
         if not os.path.exists(page):
             continue
@@ -441,6 +443,11 @@ def check_sources(problems):
     import glob, json
     for f in glob.glob('.build/articles/*.json'):
         d = json.load(open(f, encoding='utf8'))
+        # a data file without a slug used to crash the whole guard; a guard that dies must never
+        # read as green, so the file is named and skipped instead (main, 23 Dec 2026, 09:09)
+        if not d.get('slug'):
+            problems.append('sources: %s has no slug, skipped' % os.path.basename(f))
+            continue
         page = d['slug'] + '.html'
         if not os.path.exists(page):
             continue
