@@ -59,12 +59,14 @@ def main():
     out = {}
     for s, items in by_sec.items():
         items.sort(key=lambda x: (x['d'], x['u']), reverse=True)
-        out[s] = items[:5]
+        out[s] = items[:6]   # six, so five still show after the page being read is dropped
     js = ['/* built by .build/gen_sections.py - the newest five of each section, from the pages */',
           'window.MED7_SEC=' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';',
-          "(function(){var b=document.querySelectorAll('[data-sec]');"
-          "for(var i=0;i<b.length;i++){var x=b[i],l=(window.MED7_SEC||{})[x.getAttribute('data-sec')]||[];"
-          "if(l.length<3)continue;"
+          "(function(){var here=(location.pathname.split('/').pop()||'index.html');"
+          "var b=document.querySelectorAll('[data-sec]');"
+          "for(var i=0;i<b.length;i++){var x=b[i],a=(window.MED7_SEC||{})[x.getAttribute('data-sec')]||[],l=[];"
+          "for(var q=0;q<a.length;q++){if(a[q].u!==here)l.push(a[q]);}"
+          "if(l.length<3)continue;if(l.length>5)l=l.slice(0,5);"
           "var h='<div class=\"stt sm\"><h2>آخر ما نشرناه</h2></div>';"
           "for(var j=0;j<l.length;j++){var it=l[j];"
           "h+='<a class=\"pk\" href=\"'+it.u+'\"><b>'+(j+1)+'</b><div><span class=\"k\">'+it.k+'</span>'+it.t+'</div></a>';}"
