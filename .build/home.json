@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-phd-theses-employees-ministry-2026.html",
+     "u": "soc-morocco-drought-return-periods-study-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg\" alt=\"أرض طينية متشققة وجافة عن قرب، صورة توضيحية عن الجفاف\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-phd-theses-employees-ministry-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/phd-thesis-library-pexels-2026t.jpg\" alt=\"متخرجة بقبعة وروب تحمل شهادة مطوية بشريط أحمر أمام رفوف كتب\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
      "date": "23 دجنبر 2026",
-     "dek": ""
+     "dek": "وزارة التعليم العالي قدمت الأرقام أمام لجنة التعليم والثقافة والاتصال بمجلس النواب، ودافعت عن شبكة رسوم التوقيت الميسر (5000 درهم للإجازة و15000 للماستر و20000 للدكتوراه) مع تأكيد أن التكوين العادي يبقى مجانيا"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "الوكيل العام للملك لدى محكمة الاستئناف بالرباط يطعن أمام القضاء الإداري في نتائج انتخاب النقيب برسم الولاية 2027-2029، ويعتبر أن اللجوء إلى دور ثان بعد تحقق النصاب في الدور الأول يثير إشكالا قانونيا"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "society-dgsn-bank-fraud-27-million.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/soc-dgsn-bank-fraud-2026t.jpg\" alt=\"عملة بيتكوين معدنية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات",
      "date": "22 دجنبر 2026",
-     "dek": "التصيد الرقمي والصوتي أسلوبان رئيسيان في الاحتيال البنكي، والمشتبه فيهم يقبلون على العملات المشفرة لتمويه مسار الأموال، مع 995 قضية احتيال بنكي ورقمي و161 قضية تزييف للعملة خلال 2026"
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا",
-     "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "society-dgsn-annual-results-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/dgsn-security-camera-pexels-2026t.jpg\" alt=\"كاميرا مراقبة على واجهة مبنى، صورة بالأبيض والأسود\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "الأمن الوطني يعالج أزيد من 790 ألف قضية في 2026 بنسبة استجلاء تناهز 94.5 في المائة",
      "date": "22 دجنبر 2026",
      "dek": ""
     }
@@ -525,14 +525,14 @@
  ],
  "tline": [
   {
+   "u": "soc-morocco-drought-return-periods-study-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+  },
+  {
    "u": "soc-phd-theses-employees-ministry-2026.html",
    "date": "23 دجنبر 2026",
    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
-  },
-  {
-   "u": "culture-farmati-film-carthage-pro-prize.html",
-   "date": "22 دجنبر 2026",
-   "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
   },
   {
    "u": "eco-ancfcc-record-revenue-2026.html",
@@ -540,14 +540,14 @@
    "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
   },
   {
+   "u": "culture-farmati-film-carthage-pro-prize.html",
+   "date": "22 دجنبر 2026",
+   "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
+  },
+  {
    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
    "date": "22 دجنبر 2026",
    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
-  },
-  {
-   "u": "eco-cereals-december-rain-deficit.html",
-   "date": "22 دجنبر 2026",
-   "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
   }
  ],
  "ticker": [
@@ -930,6 +930,11 @@
    "u": "soc-phd-theses-employees-ministry-2026.html",
    "date": "23 دجنبر 2026",
    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+  },
+  {
+   "u": "soc-morocco-drought-return-periods-study-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
   }
  ],
  "stories": [
@@ -1139,9 +1144,9 @@
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/phd-thesis-library-pexels-2026.jpg",
-    "u": "soc-phd-theses-employees-ministry-2026.html",
-    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
+    "img": "https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
     "whole": false,
     "ar": "",
     "k": "مجتمع",
@@ -1149,13 +1154,13 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/carthage-pro-cinema-hall-pexels-2026.jpg",
-    "u": "culture-farmati-film-carthage-pro-prize.html",
-    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو",
+    "img": "https://mawja7.com/phd-thesis-library-pexels-2026.jpg",
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
     "whole": false,
     "ar": "",
-    "k": "ثقافة وفن",
-    "d": "22 دجنبر 2026"
+    "k": "مجتمع",
+    "d": "23 دجنبر 2026"
    },
    {
     "on": false,
@@ -1169,19 +1174,19 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/casablanca-airport-terminal1-2026.jpg",
-    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
-    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة",
+    "img": "https://mawja7.com/carthage-pro-cinema-hall-pexels-2026.jpg",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو",
     "whole": false,
     "ar": "",
-    "k": "اقتصاد",
+    "k": "ثقافة وفن",
     "d": "22 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/tangier-cereal-field-2026b.jpg",
-    "u": "eco-cereals-december-rain-deficit.html",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب",
+    "img": "https://mawja7.com/casablanca-airport-terminal1-2026.jpg",
+    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",

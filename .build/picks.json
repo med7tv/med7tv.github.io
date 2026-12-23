@@ -2,16 +2,16 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
     "n": "1",
     "k": "مجتمع",
-    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    },
    {
-    "u": "culture-farmati-film-carthage-pro-prize.html",
+    "u": "soc-phd-theses-employees-ministry-2026.html",
     "n": "2",
-    "k": "ثقافة وفن",
-    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
    },
    {
     "u": "eco-ancfcc-record-revenue-2026.html",
@@ -20,30 +20,30 @@
     "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
    },
    {
-    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "4",
-    "k": "اقتصاد",
-    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
-    "u": "eco-cereals-december-rain-deficit.html",
+    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
     "n": "5",
     "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
    }
   ],
   "politics.html": [
    {
-    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
     "n": "1",
     "k": "مجتمع",
-    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    },
    {
-    "u": "culture-farmati-film-carthage-pro-prize.html",
+    "u": "soc-phd-theses-employees-ministry-2026.html",
     "n": "2",
-    "k": "ثقافة وفن",
-    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
    },
    {
     "u": "eco-ancfcc-record-revenue-2026.html",
@@ -52,50 +52,50 @@
     "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
    },
    {
-    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "4",
-    "k": "اقتصاد",
-    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
-    "u": "eco-cereals-december-rain-deficit.html",
+    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
     "n": "5",
     "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
    }
   ],
   "economy.html": [
    {
-    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
     "n": "1",
+    "k": "مجتمع",
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+   },
+   {
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "n": "2",
     "k": "مجتمع",
     "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
    },
    {
     "u": "culture-farmati-film-carthage-pro-prize.html",
-    "n": "2",
+    "n": "3",
     "k": "ثقافة وفن",
     "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
-   },
-   {
-    "u": "health-minister-emergency-measures-2026.html",
-    "n": "3",
-    "k": "صحة",
-    "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار"
    }
   ],
   "sports.html": [
    {
-    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
     "n": "1",
     "k": "مجتمع",
-    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    },
    {
-    "u": "culture-farmati-film-carthage-pro-prize.html",
+    "u": "soc-phd-theses-employees-ministry-2026.html",
     "n": "2",
-    "k": "ثقافة وفن",
-    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
    },
    {
     "u": "eco-ancfcc-record-revenue-2026.html",
@@ -104,56 +104,56 @@
     "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
    },
    {
-    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "4",
-    "k": "اقتصاد",
-    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
-    "u": "eco-cereals-december-rain-deficit.html",
+    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
     "n": "5",
     "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
    }
   ],
   "culture.html": [
    {
-    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
     "n": "1",
+    "k": "مجتمع",
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+   },
+   {
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "n": "2",
     "k": "مجتمع",
     "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
    },
    {
     "u": "eco-ancfcc-record-revenue-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
    },
    {
     "u": "eco-casablanca-airport-12-million-passengers-2026.html",
-    "n": "3",
-    "k": "اقتصاد",
-    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
-   },
-   {
-    "u": "eco-cereals-december-rain-deficit.html",
     "n": "4",
     "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
    }
   ],
   "world.html": [
    {
-    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
     "n": "1",
     "k": "مجتمع",
-    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    },
    {
-    "u": "culture-farmati-film-carthage-pro-prize.html",
+    "u": "soc-phd-theses-employees-ministry-2026.html",
     "n": "2",
-    "k": "ثقافة وفن",
-    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
    },
    {
     "u": "eco-ancfcc-record-revenue-2026.html",
@@ -162,30 +162,30 @@
     "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
    },
    {
-    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
-   },
-   {
-    "u": "eco-cereals-december-rain-deficit.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
-   }
-  ],
-  "society.html": [
-   {
     "u": "culture-farmati-film-carthage-pro-prize.html",
-    "n": "1",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
+    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+    "n": "5",
+    "k": "اقتصاد",
+    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
+   }
+  ],
+  "society.html": [
+   {
     "u": "eco-ancfcc-record-revenue-2026.html",
-    "n": "2",
+    "n": "1",
     "k": "اقتصاد",
     "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
+   },
+   {
+    "u": "culture-farmati-film-carthage-pro-prize.html",
+    "n": "2",
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
     "u": "eco-casablanca-airport-12-million-passengers-2026.html",
@@ -202,16 +202,16 @@
   ],
   "health.html": [
    {
-    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
     "n": "1",
     "k": "مجتمع",
-    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    },
    {
-    "u": "culture-farmati-film-carthage-pro-prize.html",
+    "u": "soc-phd-theses-employees-ministry-2026.html",
     "n": "2",
-    "k": "ثقافة وفن",
-    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
    },
    {
     "u": "eco-ancfcc-record-revenue-2026.html",
@@ -220,30 +220,30 @@
     "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
    },
    {
-    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "4",
-    "k": "اقتصاد",
-    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
-    "u": "eco-cereals-december-rain-deficit.html",
+    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
     "n": "5",
     "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
    }
   ],
   "tech.html": [
    {
-    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
     "n": "1",
     "k": "مجتمع",
-    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    },
    {
-    "u": "culture-farmati-film-carthage-pro-prize.html",
+    "u": "soc-phd-theses-employees-ministry-2026.html",
     "n": "2",
-    "k": "ثقافة وفن",
-    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
    },
    {
     "u": "eco-ancfcc-record-revenue-2026.html",
@@ -252,16 +252,16 @@
     "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
    },
    {
-    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+    "u": "culture-farmati-film-carthage-pro-prize.html",
     "n": "4",
-    "k": "اقتصاد",
-    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
+    "k": "ثقافة وفن",
+    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
    },
    {
-    "u": "eco-cereals-december-rain-deficit.html",
+    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
     "n": "5",
     "k": "اقتصاد",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
    }
   ]
  }
