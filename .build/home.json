@@ -45,7 +45,7 @@
      "u": "tan-tangier-rain-alert-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/tan-tangier-rain-alert-2026t.jpg\" alt=\"شارع غمرته مياه الأمطار وسط أشجار النخيل\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/flooded-street-pexels-2026t.jpg\" alt=\"شارع غمرته مياه الأمطار، صورة توضيحية ليست من صباح اليوم\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل",
@@ -75,7 +75,7 @@
      "u": "pol-mansouri-fuel-subsidy-58-billion.html",
      "wrap": false,
      "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/pol-mansouri-fuel-subsidy-2026t.jpg\" alt=\"رئيسة الحكومة تتحدث من منصة برلمانية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/fuel-pump-refueling-pexels-2026t.jpg\" alt=\"خرطوم مضخة وقود يملأ خزان سيارة، صورة توضيحية\" loading=\"lazy\">",
      "label": "سياسة",
      "k": "سياسة",
      "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم",
@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+     "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لأقفاص استزراع سمكي عائمة في البحر، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/casablanca-airport-terminal1-2026t.jpg\" alt=\"ممر داخل المحطة الأولى بمطار محمد الخامس بالدار البيضاء\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "مطارات المغرب تقول إن المطار تجاوز حجره كامل حركة سنة 2025 التي بلغت 11,4 مليون مسافر، بنمو يزيد على 14 في المائة في سنتين، في إطار استراتيجية «مطارات 2030»"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "المجلس الإداري للوكالة الوطنية للمحافظة العقارية والمسح العقاري والخرائطية صادق على حصيلة 2026: نمو رقم المعاملات بـ12 في المائة، وتحفيظ 1,2 مليون هكتار، وإحداث 453 ألف رسم عقاري، مع 165 ألف رسم بالعالم القروي"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-igf-audit-abandoned-project-studies.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/eco-igf-audit-abandoned-studies-2026t.jpg\" alt=\"اجتماع حكومي في قاعة مجلس بالرباط\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة",
      "date": "22 دجنبر 2026",
-     "dek": "هسبريس نقلت عن مصادر وصفتها بالمطلعة أن المفتشية العامة للمالية تدقق في إدراج تكاليف دراسات تقنية وهندسية ضمن أصول مشاريع تخلت عنها مؤسسات ومقاولات عمومية، بقيمة تقديرية تناهز 73 مليون درهم في عينة من تسع مؤسسات، ولم تنشر المفتشية أي تقرير بهذه المعطيات"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب",
-     "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-treasury-debt-external-share-69.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026b.jpg\" alt=\"واجهة مؤسسة مالية بالرباط\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة",
      "date": "22 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
+  },
+  {
    "u": "soc-morocco-drought-return-periods-study-2026.html",
    "date": "23 دجنبر 2026",
    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
@@ -543,11 +548,6 @@
    "u": "culture-farmati-film-carthage-pro-prize.html",
    "date": "22 دجنبر 2026",
    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
-  },
-  {
-   "u": "eco-casablanca-airport-12-million-passengers-2026.html",
-   "date": "22 دجنبر 2026",
-   "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
   }
  ],
  "ticker": [
@@ -935,6 +935,11 @@
    "u": "soc-marine-warning-waves-seven-metres-2026.html",
    "date": "17 دجنبر 2026",
    "title": "تحذير من اضطرابات بحرية قوية وأمواج تصل إلى سبعة أمتار بين العرائش وطرفاية"
+  },
+  {
+   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
   }
  ],
  "stories": [
@@ -1044,19 +1049,19 @@
   },
   {
    "cls": "c-economy",
-   "u": "eco-cndp-ai-procurement-data-2026.html",
-   "au": "247",
-   "img": "https://mawja7.com/eco-cndp-ai-procurement-data-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "مخاطر الذكاء الاصطناعي في المشتريات على المعطيات الشخصية"
-  },
-  {
-   "cls": "c-economy",
    "u": "eco-holdings-tax-groups-lekjaa-2026.html",
    "au": "249",
-   "img": "https://mawja7.com/holdings-tax-calculator-pexels-2026t.jpg",
+   "img": "https://mawja7.com/eco-holdings-tax-groups-lekjaa-2026t.jpg",
    "k": "اقتصاد",
    "title": "إرجاء الضريبة على رساميل المجموعات إلى حين توزيع الأرباح"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-rades-mca-fans-stadium-2026.html",
+   "au": "243",
+   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
+   "k": "رياضة",
+   "title": "اقتحام مدرجات رادس وتأخير المباراة"
   },
   {
    "cls": "c-economy",
@@ -1091,12 +1096,12 @@
    "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
   },
   {
-   "cls": "c-sports",
-   "u": "sport-rades-mca-fans-stadium-2026.html",
-   "au": "243",
-   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
-   "k": "رياضة",
-   "title": "اقتحام مدرجات رادس وتأخير المباراة"
+   "cls": "c-economy",
+   "u": "eco-cndp-ai-procurement-data-2026.html",
+   "au": "247",
+   "img": "https://mawja7.com/eco-cndp-ai-procurement-data-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "مخاطر الذكاء الاصطناعي في المشتريات على المعطيات الشخصية"
   },
   {
    "cls": "c-economy",
@@ -1140,10 +1145,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026.jpg",
+    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg",
     "u": "soc-morocco-drought-return-periods-study-2026.html",
     "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
@@ -1180,16 +1195,6 @@
     "whole": false,
     "ar": "",
     "k": "ثقافة وفن",
-    "d": "22 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/casablanca-airport-terminal1-2026.jpg",
-    "u": "eco-casablanca-airport-12-million-passengers-2026.html",
-    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "22 دجنبر 2026"
    }
   ]
