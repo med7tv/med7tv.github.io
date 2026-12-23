@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    35
+    36
    ],
    "order": [
+    "tan-grand-stade-tanger-security-tender-2026.html",
     "tan-loukkos-olive-mill-pollution-fines-2026.html",
     "tan-tanger-region-sorep-company-2026.html",
     "tan-wali-private-clinics-meeting-2026.html",
@@ -3477,6 +3478,14 @@
    "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
    "dek": "وكالة الحوض المائي تقول إن تغير لون مياه الوادي مرتبط بالتصريف العشوائي لمادة المرجان من معاصر الزيتون دون معالجة، وإن التدخلات شملت حجز مضخة ورصد أربع آبار غير مرخصة.",
    "img": "<img src=\"https://mawja7.com/olive-grove-illustrative-2026t.jpg\" alt=\"حقل زيتون شاسع على تلال، أشجار متباعدة وتربة جافة\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
+  },
+  "tangier.html|tan-grand-stade-tanger-security-tender-2026.html": {
+   "u": "tan-grand-stade-tanger-security-tender-2026.html",
+   "dek": "طلب عروض مفتوح لخدمات الحراسة والمراقبة بالملعب الكبير لطنجة ومرافقه وثلاثة ملاعب تدريب ملحقة، بكلفة سنوية تقديرية 5.203.560 درهما وضمان مؤقت 70 ألف درهم.",
+   "img": "<img src=\"https://mawja7.com/stadium-night-illustrative-2026t.jpg\" alt=\"ملعب رياضي ليلا تحت أضواء الكشافات ومدرجاته فارغة\" loading=\"lazy\">",
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
