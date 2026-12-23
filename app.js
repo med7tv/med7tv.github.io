@@ -165,10 +165,9 @@ window.MED7_RADIO_PLAY=start;window.MED7_RADIO_LIST=function(){return window.MED
     if(!document.querySelector('meta[name=theme-color]')){
       var m=document.createElement('meta');m.name='theme-color';m.content='#1543BB';document.head.appendChild(m);
     }
-    if('serviceWorker' in navigator){
-      window.addEventListener('load',function(){
-        navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(function(){});
-      });
-    }
+    /* 23 Dec 2026: the site registers no service worker. The worker served the front page
+       from its cache, so a reader could be shown a homepage from before the last deploy —
+       the worst failure a news site can have. Offline support is a separate job, and until
+       it can be done without touching pages, there is no worker at all. */
   }catch(e){}
 })();
