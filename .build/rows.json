@@ -72,9 +72,10 @@
   },
   "economy.html": {
    "groups": [
-    91
+    92
    ],
    "order": [
+    "eco-grand-stade-marrakech-elevators-tender-2027.html",
     "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
     "eco-casablanca-airport-12-million-passengers-2026.html",
     "eco-ancfcc-record-revenue-2026.html",
@@ -3269,7 +3270,7 @@
   "society.html|society-rabat-agdal-signalling-fault.html": {
    "u": "society-rabat-agdal-signalling-fault.html",
    "dek": "المكتب الوطني للسكك الحديدية يقول إن العطب وقع بين الثامنة والتاسعة صباحا وأثر على مركز التشوير بالمحطة، وإن فرقه أعادت الحركة إلى طبيعتها، فيما اشتكى مسافرون من التأخر بين القنيطرة والدار البيضاء",
-   "img": "<img src=\"https://mawja7.com/boraq-tanger-ville-2026b.jpg\" alt=\"رصيف محطة قطارات مع قطارين ومسافرين\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/society-rabat-agdal-signalling-fault-pexels-35825580t.jpg\" alt=\"سكة حديد وحصى البالاست عن قرب، بلا أي كتابة أو لافتة\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -3301,7 +3302,7 @@
   "economy.html|eco-treasury-debt-external-share-69.html": {
    "u": "eco-treasury-debt-external-share-69.html",
    "dek": "معطيات مديرية الخزينة والمالية الخارجية برسم نونبر تظهر ارتفاع الدين الخارجي بـ13.7 في المائة مقابل 2.2 في المائة للدين الداخلي، وبلوغ رصيد مديونية الخزينة 1204 مليارات و500 مليون درهم",
-   "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026b.jpg\" alt=\"واجهة مؤسسة مالية بالرباط\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/eco-treasury-debt-external-share-69-pexels-38808615t.jpg\" alt=\"واجهة مبنى إسمنتي حديث بنوافذ مستطيلة، بلا أي كتابة أو لافتة\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3309,7 +3310,7 @@
   "economy.html|eco-kenya-morocco-tax-treaty-consultation.html": {
    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
    "dek": "الخزانة الكينية تدعو الشركات والمستثمرين والمهنيين إلى تقديم ملاحظاتهم حول مشروع اتفاقية لتجنب الازدواج الضريبي حتى 8 فبراير 2027، والاتفاقية لم تدخل حيز التنفيذ بعد",
-   "img": "<img src=\"https://mawja7.com/eco-kenya-tax-treaty-2026t.jpg\" alt=\"إطار من أرشيف موجة 7 عن الملف الضريبي\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/eco-kenya-morocco-tax-treaty-consultation-pexels-8730969t.jpg\" alt=\"ثلاثة أشخاص حول طاولة يتفحصون وثائق في قاعة اجتماعات\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3317,7 +3318,7 @@
   "economy.html|eco-igf-audit-abandoned-project-studies.html": {
    "u": "eco-igf-audit-abandoned-project-studies.html",
    "dek": "هسبريس نقلت عن مصادر وصفتها بالمطلعة أن المفتشية العامة للمالية تدقق في إدراج تكاليف دراسات تقنية وهندسية ضمن أصول مشاريع تخلت عنها مؤسسات ومقاولات عمومية، بقيمة تقديرية تناهز 73 مليون درهم في عينة من تسع مؤسسات، ولم تنشر المفتشية أي تقرير بهذه المعطيات",
-   "img": "<img src=\"https://mawja7.com/eco-igf-audit-abandoned-studies-2026t.jpg\" alt=\"اجتماع حكومي في قاعة مجلس بالرباط\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/eco-igf-audit-abandoned-project-studies-pexels-8296970t.jpg\" alt=\"أيد تعمل على وثائق وآلة حاسبة وملفات على مكتب\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3333,7 +3334,7 @@
   "society.html|society-midaoui-student-cost-16000.html": {
    "u": "society-midaoui-student-cost-16000.html",
    "dek": "وزير التعليم العالي يوضح أمام لجنة برلمانية أن الكلفة تناهز 10 آلاف درهم دون الخدمات الاجتماعية و16 ألفا معها، مقابل 300 ألف درهم في الجامعات الأوروبية، ويتحدث عن توجه للتخلي عن التكوين المستمر",
-   "img": "<img src=\"https://mawja7.com/soc-midaoui-student-cost-2026t.jpg\" alt=\"طلبة في قسم دراسي\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/society-midaoui-student-cost-16000-pexels-8199165t.jpg\" alt=\"طلبة في قاعة درس بطاولات وحواسيب محمولة\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -3349,7 +3350,7 @@
   "society.html|society-dgsn-bank-fraud-27-million.html": {
    "u": "society-dgsn-bank-fraud-27-million.html",
    "dek": "التصيد الرقمي والصوتي أسلوبان رئيسيان في الاحتيال البنكي، والمشتبه فيهم يقبلون على العملات المشفرة لتمويه مسار الأموال، مع 995 قضية احتيال بنكي ورقمي و161 قضية تزييف للعملة خلال 2026",
-   "img": "<img src=\"https://mawja7.com/soc-dgsn-bank-fraud-2026t.jpg\" alt=\"عملة بيتكوين معدنية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/society-dgsn-bank-fraud-27-million-pexels-15256343t.jpg\" alt=\"قاعة بنك قديمة بشبابيك خشبية ومصابيح، بلا لافتات مقروءة\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -3389,7 +3390,7 @@
   "health.html|health-minister-emergency-measures-2026.html": {
    "u": "health-minister-emergency-measures-2026.html",
    "dek": "بجيجو يعترف أمام لجنة القطاعات الاجتماعية بمجلس النواب باستمرار الفجوة بين الموارد المعبأة وأثرها على حياة المواطنين، ويعلن تفتيش المصحات الخاصة وتجديد التجهيزات وتشغيل قاعات العمليات الموقفة",
-   "img": "<img src=\"https://mawja7.com/health-parliament-rabat-2026t.jpg\" alt=\"واجهة مقر البرلمان بالرباط خلف سياج حديدي\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/health-minister-emergency-measures-2026-pexels-14555548t.jpg\" alt=\"واجهة مبنى حكومي بنوافذ منتظمة، صورة توضيحية\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
@@ -3405,7 +3406,7 @@
   "society.html|soc-morocco-drought-return-periods-study-2026.html": {
    "u": "soc-morocco-drought-return-periods-study-2026.html",
    "dek": "بحث منشور في Scientific Reports خلص إلى أن فترات العودة المقدَّرة تاريخيا قد تنقص بنحو 66 إلى 72 في المائة بحلول نهاية القرن في سيناريو انبعاثات مرتفعة، واعتمد ثلاث محاكاة مناخية إقليمية",
-   "img": "<img src=\"https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg\" alt=\"أرض طينية متشققة وجافة عن قرب، صورة توضيحية عن الجفاف\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/morocco-drought-cracked-soil-pexels-2026t.jpg\" alt=\"أرض طينية متشققة وجافة عن قرب، صورة توضيحية عن الجفاف\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -3414,6 +3415,14 @@
    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
    "dek": "ثمانية أقفاص قطرها 29 مترا على مساحة بحرية تبلغ 375 هكتارا، وطاقة إنتاج مرتقبة تبلغ 2,790 طنا سنويا مع أول حصاد في مارس 2028، وشركة تقول إن رأسمالها مغربي بالكامل",
    "img": "<img src=\"https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لأقفاص استزراع سمكي عائمة في البحر، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-grand-stade-marrakech-elevators-tender-2027.html": {
+   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+   "dek": "القطاع الخامس في أشغال التأهيل يشمل 28 مصعدا و10 رافعات حمولة و4 منصات، وفتح الأظرفة يوم 20 يناير 2027 استعدادا لمونديال 2030.",
+   "img": "<img src=\"https://mawja7.com/empty-stadium-pexels-2026.jpg\" alt=\"مدرجات وملعب كرة قدم فارغان، صورة توضيحية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
