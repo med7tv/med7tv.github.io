@@ -300,10 +300,11 @@
   },
   "society.html": {
    "groups": [
-    26,
+    27,
     32
    ],
    "order": [
+    "soc-morocco-drought-return-periods-study-2026.html",
     "soc-phd-theses-employees-ministry-2026.html",
     "society-rabat-bar-election-challenge-2026.html",
     "society-dgsn-bank-fraud-27-million.html",
@@ -3396,6 +3397,14 @@
    "u": "soc-phd-theses-employees-ministry-2026.html",
    "dek": "وزارة التعليم العالي قدمت الأرقام أمام لجنة التعليم والثقافة والاتصال بمجلس النواب، ودافعت عن شبكة رسوم التوقيت الميسر (5000 درهم للإجازة و15000 للماستر و20000 للدكتوراه) مع تأكيد أن التكوين العادي يبقى مجانيا",
    "img": "<img src=\"https://mawja7.com/phd-thesis-library-pexels-2026t.jpg\" alt=\"متخرجة بقبعة وروب تحمل شهادة مطوية بشريط أحمر أمام رفوف كتب\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-morocco-drought-return-periods-study-2026.html": {
+   "u": "soc-morocco-drought-return-periods-study-2026.html",
+   "dek": "بحث منشور في Scientific Reports خلص إلى أن فترات العودة المقدَّرة تاريخيا قد تنقص بنحو 66 إلى 72 في المائة بحلول نهاية القرن في سيناريو انبعاثات مرتفعة، واعتمد ثلاث محاكاة مناخية إقليمية",
+   "img": "<img src=\"https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg\" alt=\"أرض طينية متشققة وجافة عن قرب، صورة توضيحية عن الجفاف\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
