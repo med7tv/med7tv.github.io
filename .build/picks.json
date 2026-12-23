@@ -2,74 +2,74 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
     "n": "1",
-    "k": "اقتصاد",
-    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
-   },
-   {
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-    "n": "2",
-    "k": "اقتصاد",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
-   },
-   {
-    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-    "n": "3",
-    "k": "اقتصاد",
-    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
-   },
-   {
-    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
+    "k": "سياسة",
+    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
    },
    {
     "u": "soc-morocco-drought-return-periods-study-2026.html",
-    "n": "5",
+    "n": "2",
     "k": "مجتمع",
     "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+   },
+   {
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "n": "3",
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+   },
+   {
+    "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+    "n": "4",
+    "k": "علوم وتكنولوجيا",
+    "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
+   },
+   {
+    "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+    "n": "5",
+    "k": "حول العالم",
+    "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
    }
   ],
   "politics.html": [
    {
-    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
     "n": "1",
+    "k": "مجتمع",
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+   },
+   {
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "n": "2",
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+   },
+   {
+    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "n": "3",
     "k": "طنجة",
     "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
    },
    {
-    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-    "n": "2",
-    "k": "اقتصاد",
-    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
-   },
-   {
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-    "n": "3",
-    "k": "اقتصاد",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
-   },
-   {
-    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+    "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
     "n": "4",
-    "k": "اقتصاد",
-    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
+    "k": "طنجة",
+    "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
    },
    {
-    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+    "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
     "n": "5",
-    "k": "اقتصاد",
-    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
+    "k": "علوم وتكنولوجيا",
+    "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
    }
   ],
   "economy.html": [
    {
-    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
     "n": "1",
-    "k": "طنجة",
-    "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
+    "k": "سياسة",
+    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
    },
    {
     "u": "soc-morocco-drought-return-periods-study-2026.html",
@@ -86,182 +86,182 @@
   ],
   "sports.html": [
    {
-    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
+   },
+   {
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
+    "n": "2",
+    "k": "مجتمع",
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+   },
+   {
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "n": "3",
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+   },
+   {
+    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "n": "4",
     "k": "طنجة",
     "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
    },
    {
-    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-    "n": "2",
-    "k": "اقتصاد",
-    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
-   },
-   {
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-    "n": "3",
-    "k": "اقتصاد",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
-   },
-   {
-    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
-   },
-   {
-    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+    "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
     "n": "5",
-    "k": "اقتصاد",
-    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
+    "k": "طنجة",
+    "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
    }
   ],
   "culture.html": [
    {
-    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
+   },
+   {
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
+    "n": "2",
+    "k": "مجتمع",
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+   },
+   {
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "n": "3",
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+   },
+   {
+    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "n": "4",
     "k": "طنجة",
     "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
-   },
-   {
-    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-    "n": "2",
-    "k": "اقتصاد",
-    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
-   },
-   {
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-    "n": "3",
-    "k": "اقتصاد",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
-   },
-   {
-    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
    }
   ],
   "world.html": [
    {
-    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
+   },
+   {
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
+    "n": "2",
+    "k": "مجتمع",
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+   },
+   {
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "n": "3",
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+   },
+   {
+    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "n": "4",
     "k": "طنجة",
     "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
    },
    {
-    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-    "n": "2",
-    "k": "اقتصاد",
-    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
-   },
-   {
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-    "n": "3",
-    "k": "اقتصاد",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
-   },
-   {
-    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
-   },
-   {
-    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+    "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
     "n": "5",
-    "k": "اقتصاد",
-    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
+    "k": "طنجة",
+    "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
    }
   ],
   "society.html": [
    {
-    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
+   },
+   {
+    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
    },
    {
-    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-    "n": "2",
-    "k": "اقتصاد",
-    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
-   },
-   {
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+    "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
     "n": "3",
-    "k": "اقتصاد",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
+    "k": "طنجة",
+    "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
    },
    {
-    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+    "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
     "n": "4",
-    "k": "اقتصاد",
-    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
+    "k": "علوم وتكنولوجيا",
+    "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
    }
   ],
   "health.html": [
    {
-    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
+   },
+   {
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
+    "n": "2",
+    "k": "مجتمع",
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+   },
+   {
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "n": "3",
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+   },
+   {
+    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "n": "4",
     "k": "طنجة",
     "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
    },
    {
-    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-    "n": "2",
-    "k": "اقتصاد",
-    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
-   },
-   {
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-    "n": "3",
-    "k": "اقتصاد",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
-   },
-   {
-    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
-   },
-   {
-    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+    "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
     "n": "5",
-    "k": "اقتصاد",
-    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
+    "k": "طنجة",
+    "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
    }
   ],
   "tech.html": [
    {
-    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
+   },
+   {
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
+    "n": "2",
+    "k": "مجتمع",
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+   },
+   {
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "n": "3",
+    "k": "مجتمع",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+   },
+   {
+    "u": "tan-grand-stade-tanger-security-tender-2026.html",
+    "n": "4",
     "k": "طنجة",
     "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
    },
    {
-    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-    "n": "2",
-    "k": "اقتصاد",
-    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
-   },
-   {
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-    "n": "3",
-    "k": "اقتصاد",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
-   },
-   {
-    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
-   },
-   {
-    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+    "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
     "n": "5",
-    "k": "اقتصاد",
-    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
+    "k": "طنجة",
+    "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
    }
   ]
  }
