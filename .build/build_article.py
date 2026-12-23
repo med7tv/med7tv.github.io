@@ -152,10 +152,10 @@ def build_page(d, date_ar, next_row, rel_rows):
     alt = (d.get('alt') or '').strip()
     credit = credit_line(pic) if pic else ''
     minutes = max(1, round(len(' '.join(d['body']).split()) / 100))
-    # One readable line per source; the URL is the link behind the name, never printed.
-    # Plain text only: the reader is never sent off the page (main, 17 Dec 2026).
-    srcs = '\n    '.join('<p class="srcs" dir="auto">المصدر: %s</p>'
-                         % s['name'].strip() for s in d['sources'])
+    # No source line is printed (Drissi, 22 Dec 2026, 01:09): a page may not show another
+    # outlet as its source. The data file keeps its sources for the record; the page does
+    # not print them, and the build strips any that an older template still carries.
+    srcs = ''
 
     tpl = newest_article()
     s = rd(tpl)

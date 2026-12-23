@@ -446,13 +446,15 @@ def check_sources(problems):
             continue
         # The outlet's name in plain text, no link (main, 17 Dec 2026): the reader can
         # read where a fact came from and is never sent off the page.
-        want = [x['name'].strip() for x in d.get('sources', [])]
+        # Drissi, 22 Dec 2026 (01:09): a page may not show another outlet as its source.
+        # The data file keeps its sources for the record; the page must print none. This
+        # check is inverted on purpose, so a rebuild from an older template cannot bring
+        # a «المصدر: ...» line back.
         html = open(page, encoding='utf8').read()
-        got = [txt(m.group(1)).replace('المصدر:', '').replace('المصادر:', '').strip()
-               for m in SRC_BLOCK.finditer(html)]
-        if got != want:
-            problems.append(f'sources: {page}: {len(got)} source line(s) on the page, '
-                            f'{len(want)} in its data file')
+        got = [txt(m.group(1)) for m in SRC_BLOCK.finditer(html)]
+        if got:
+            problems.append(f'sources: {page}: {len(got)} source line(s) still printed on '
+                            f'the page, first {got[0][:40]!r}')
         out = OUTBOUND.findall(html)
         if out:
             problems.append(f'sources: {page}: {len(out)} outbound link(s) to another site, '
