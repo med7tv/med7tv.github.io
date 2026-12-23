@@ -72,9 +72,10 @@
   },
   "economy.html": {
    "groups": [
-    90
+    91
    ],
    "order": [
+    "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
     "eco-casablanca-airport-12-million-passengers-2026.html",
     "eco-ancfcc-record-revenue-2026.html",
     "eco-igf-audit-abandoned-project-studies.html",
@@ -916,7 +917,7 @@
   "economy.html|eco-livestock-registration-bill.html": {
    "u": "eco-livestock-registration-bill.html",
    "dek": "مشروع يفرض تسجيل الضيعات وتعريف كل رأس برقم وطني، مع مهلة 36 شهرا للتأقلم. وهو مشروع وليس قانونا نافذا.",
-   "img": "<img src=\"https://mawja7.com/images/6601a86cc1t.jpg\" alt=\"قطيع أغنام في مرعى أخضر\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/sheep-hillside-pexels-2026t.jpg\" alt=\"قطيع أغنام يرعى على مرتفع عشبي أخضر، صورة توضيحية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3020,7 +3021,7 @@
   "tangier.html|tan-tangier-rain-alert-2026.html": {
    "u": "tan-tangier-rain-alert-2026.html",
    "dek": "السلطات المحلية والمجلس الجماعي عبّأا المصالح المعنية، مع تركيز على النقاط السوداء، ونائب العمدة يقول إن الأوضاع «عادية ولا تدعو إلى القلق».",
-   "img": "<img src=\"https://mawja7.com/tan-tangier-rain-alert-2026t.jpg\" alt=\"شارع غمرته مياه الأمطار وسط أشجار النخيل\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/flooded-street-pexels-2026t.jpg\" alt=\"شارع غمرته مياه الأمطار، صورة توضيحية ليست من صباح اليوم\" loading=\"lazy\">",
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
@@ -3284,7 +3285,7 @@
   "politics.html|pol-mansouri-fuel-subsidy-58-billion.html": {
    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
    "dek": "رئيسة الحكومة تعرض بمجلس النواب الخيارات التي درسها المجلس التنفيذي في ملف المحروقات، وتقول إن خيار صندوق المقاصة كان سيفرض التراجع عن برامج الدعم الاجتماعي",
-   "img": "<img src=\"https://mawja7.com/pol-mansouri-fuel-subsidy-2026t.jpg\" alt=\"رئيسة الحكومة تتحدث من منصة برلمانية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/fuel-pump-refueling-pexels-2026t.jpg\" alt=\"خرطوم مضخة وقود يملأ خزان سيارة، صورة توضيحية\" loading=\"lazy\">",
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
@@ -3408,6 +3409,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "economy.html|eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html": {
+   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+   "dek": "ثمانية أقفاص قطرها 29 مترا على مساحة بحرية تبلغ 375 هكتارا، وطاقة إنتاج مرتقبة تبلغ 2,790 طنا سنويا مع أول حصاد في مارس 2028، وشركة تقول إن رأسمالها مغربي بالكامل",
+   "img": "<img src=\"https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لأقفاص استزراع سمكي عائمة في البحر، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
