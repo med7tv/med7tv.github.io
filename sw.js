@@ -8,11 +8,14 @@
      long;
    - a version bump drops the previous caches on activate.
    Only same-origin GETs are touched. Nothing is cached that the reader did not open. */
-/* 18 Dec 2026: every page on the site now asks for style.css?v=87 and app.js?v=72, one
+/* 23 Dec 2026: v9. Every reader's cached copy is dropped on the next visit, because a stale
+   shell is what shows a page without the panel at the foot of the homepage. Bump this
+   whenever a change must reach readers whose browser still holds yesterday's copy.
+   18 Dec 2026: every page on the site now asks for style.css?v=87 and app.js?v=72, one
    version string everywhere, so a change to either file is picked up by bumping those two
    numbers across the pages. This worker's own version only has to change when the shell
    itself changes. */
-const VERSION = 'mawja7-v8';
+const VERSION = 'mawja7-v9';
 const SHELL = ['/', '/index.html', '/style.css', '/app.js', '/logo-600.png', '/favicon.svg', '/offline.html'];
 
 self.addEventListener('install', function (e) {
