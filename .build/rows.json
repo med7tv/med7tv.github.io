@@ -180,10 +180,11 @@
   },
   "sports.html": {
    "groups": [
-    12,
+    13,
     16
    ],
    "order": [
+    "sport-irt-tanger-spokesperson-hachoumi-2026.html",
     "sport-raja-wydad-derby-2026.html",
     "sport-ouzale-obituary-2026.html",
     "sport-rades-mca-fans-stadium-2026.html",
@@ -3516,6 +3517,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "sports.html|sport-irt-tanger-spokesperson-hachoumi-2026.html": {
+   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+   "dek": "بلاغ النادي يقول إن التعيين يأتي في إطار إعادة الهيكلة الإدارية وتعزيز التواصل المؤسساتي، بعد أسابيع من الاستقالة والتراجع عنها في الجمع العام العادي.",
+   "img": "<img src=\"https://mawja7.com/football-pitch-illustrative-2026t.jpg\" alt=\"عشب ملعب كرة قدم أخضر وخط أبيض على أرضية الميدان\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }
