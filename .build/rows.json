@@ -6,8 +6,8 @@
    ],
    "order": [
     "tan-tangier-airport-traffic-november-2026.html",
-    "tan-grand-stade-tanger-security-tender-2026.html",
     "tan-loukkos-olive-mill-pollution-fines-2026.html",
+    "tan-grand-stade-tanger-security-tender-2026.html",
     "tan-tanger-region-sorep-company-2026.html",
     "tan-wali-private-clinics-meeting-2026.html",
     "tan-health-group-care-pathways-2026.html",
@@ -81,9 +81,9 @@
    ],
    "order": [
     "eco-housing-direct-support-137709-beneficiaries-2026.html",
-    "eco-afd-water-southern-provinces-50-million-2026.html",
-    "eco-grand-stade-marrakech-elevators-tender-2027.html",
     "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+    "eco-grand-stade-marrakech-elevators-tender-2027.html",
+    "eco-afd-water-southern-provinces-50-million-2026.html",
     "eco-casablanca-airport-12-million-passengers-2026.html",
     "eco-ancfcc-record-revenue-2026.html",
     "eco-igf-audit-abandoned-project-studies.html",
@@ -265,8 +265,8 @@
     42
    ],
    "order": [
-    "world-beirut-roads-closure-hezbollah-2026-12-23.html",
     "world-philippines-sotto-vice-president-2026.html",
+    "world-beirut-roads-closure-hezbollah-2026-12-23.html",
     "world-storm-diane-spain-2026.html",
     "world-renfe-gls-data-breach-2026.html",
     "world-hormuz-tankers-mines-2026.html",
@@ -317,8 +317,8 @@
     32
    ],
    "order": [
-    "soc-morocco-drought-return-periods-study-2026.html",
     "soc-phd-theses-employees-ministry-2026.html",
+    "soc-morocco-drought-return-periods-study-2026.html",
     "society-rabat-bar-election-challenge-2026.html",
     "society-dgsn-bank-fraud-27-million.html",
     "society-midaoui-student-cost-16000.html",
@@ -3408,14 +3408,6 @@
    "k": "صحة",
    "cls": "c-health th"
   },
-  "society.html|soc-phd-theses-employees-ministry-2026.html": {
-   "u": "soc-phd-theses-employees-ministry-2026.html",
-   "dek": "وزارة التعليم العالي قدمت الأرقام أمام لجنة التعليم والثقافة والاتصال بمجلس النواب، ودافعت عن شبكة رسوم التوقيت الميسر (5000 درهم للإجازة و15000 للماستر و20000 للدكتوراه) مع تأكيد أن التكوين العادي يبقى مجانيا",
-   "img": "<img src=\"https://mawja7.com/phd-thesis-library-pexels-2026t.jpg\" alt=\"متخرجة بقبعة وروب تحمل شهادة مطوية بشريط أحمر أمام رفوف كتب\" loading=\"lazy\">",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
-  },
   "society.html|soc-morocco-drought-return-periods-study-2026.html": {
    "u": "soc-morocco-drought-return-periods-study-2026.html",
    "dek": "بحث منشور في Scientific Reports خلص إلى أن فترات العودة المقدَّرة تاريخيا قد تنقص بنحو 66 إلى 72 في المائة بحلول نهاية القرن في سيناريو انبعاثات مرتفعة، واعتمد ثلاث محاكاة مناخية إقليمية",
@@ -3424,10 +3416,18 @@
    "k": "مجتمع",
    "cls": "c-society th"
   },
-  "economy.html|eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html": {
-   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-   "dek": "ثمانية أقفاص قطرها 29 مترا على مساحة بحرية تبلغ 375 هكتارا، وطاقة إنتاج مرتقبة تبلغ 2,790 طنا سنويا مع أول حصاد في مارس 2028، وشركة تقول إن رأسمالها مغربي بالكامل",
-   "img": "<img src=\"https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لأقفاص استزراع سمكي عائمة في البحر، صورة توضيحية\" loading=\"lazy\">",
+  "health.html|health-blood-agency-platelet-device-2026.html": {
+   "u": "health-blood-agency-platelet-device-2026.html",
+   "dek": "الوكالة المغربية للدم ومشتقاته والمدرسة الوطنية العليا للفنون والمهن بحرم الرباط توقعان اتفاقية إطار تطلق مشروع تصميم وتصنيع الجهاز، وتنظمان في اليوم نفسه حملة للتبرع بالدم لفائدة الطلبة.",
+   "img": "<img src=\"https://mawja7.com/lab-bench-illustrative-2026t.jpg\" alt=\"أدوات مختبر طبي على طاولة بيضاء بينها أنابيب وقرص وقطارة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "economy.html|eco-afd-water-southern-provinces-50-million-2026.html": {
+   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+   "dek": "برنامج بكلفة إجمالية 68,5 مليون أورو يستهدف أزيد من 580 ألف شخص في جهتي العيون الساقية الحمراء والداخلة وادي الذهب، بتمويل من قرضين ومنحتين ومساهمة ذاتية محلية.",
+   "img": "<img src=\"https://mawja7.com/images/9fb2150412t.jpg\" alt=\"صورة جوية لسد وبحيرة بين تلال وأشجار\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3440,13 +3440,21 @@
    "k": "اقتصاد",
    "cls": "c-economy th"
   },
-  "economy.html|eco-afd-water-southern-provinces-50-million-2026.html": {
-   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-   "dek": "برنامج بكلفة إجمالية 68,5 مليون أورو يستهدف أزيد من 580 ألف شخص في جهتي العيون الساقية الحمراء والداخلة وادي الذهب، بتمويل من قرضين ومنحتين ومساهمة ذاتية محلية.",
-   "img": "<img src=\"https://mawja7.com/images/9fb2150412t.jpg\" alt=\"صورة جوية لسد وبحيرة بين تلال وأشجار\" loading=\"lazy\">",
+  "economy.html|eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html": {
+   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+   "dek": "ثمانية أقفاص قطرها 29 مترا على مساحة بحرية تبلغ 375 هكتارا، وطاقة إنتاج مرتقبة تبلغ 2,790 طنا سنويا مع أول حصاد في مارس 2028، وشركة تقول إن رأسمالها مغربي بالكامل",
+   "img": "<img src=\"https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لأقفاص استزراع سمكي عائمة في البحر، صورة توضيحية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|soc-phd-theses-employees-ministry-2026.html": {
+   "u": "soc-phd-theses-employees-ministry-2026.html",
+   "dek": "وزارة التعليم العالي قدمت الأرقام أمام لجنة التعليم والثقافة والاتصال بمجلس النواب، ودافعت عن شبكة رسوم التوقيت الميسر (5000 درهم للإجازة و15000 للماستر و20000 للدكتوراه) مع تأكيد أن التكوين العادي يبقى مجانيا",
+   "img": "<img src=\"https://mawja7.com/phd-thesis-library-pexels-2026t.jpg\" alt=\"متخرجة بقبعة وروب تحمل شهادة مطوية بشريط أحمر أمام رفوف كتب\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   },
   "tech.html|tech-maroc-telecom-dataprotect-acquisition-2026.html": {
    "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
@@ -3456,22 +3464,6 @@
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
   },
-  "economy.html|eco-housing-direct-support-137709-beneficiaries-2026.html": {
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-   "dek": "الوزيرة المكلفة بالإسكان قالت بمجلس المستشارين إن الطلبات بلغت 276 ألفا و844، وإن النساء شكلن 48 في المائة من المستفيدين والشباب دون الأربعين 52 في المائة.",
-   "img": "<img src=\"https://mawja7.com/housing-construction-illustrative-2026t.jpg\" alt=\"صف منازل قيد البناء بسقالات معدنية تحت سماء صافية\" loading=\"lazy\">",
-   "chip": "اقتصاد",
-   "k": "اقتصاد",
-   "cls": "c-economy th"
-  },
-  "world.html|world-philippines-sotto-vice-president-2026.html": {
-   "u": "world-philippines-sotto-vice-president-2026.html",
-   "dek": "السناتور البالغ 78 سنة، والممثل الكوميدي السابق، رشحه الرئيس ماركوس الابن يوم الاثنين وصادق عليه المجلسان الأربعاء، وسيخدم ما تبقى من ولاية سلفه حتى يونيو 2028.",
-   "img": "<img src=\"https://mawja7.com/empty-parliament-hall-illustrative-2026t.jpg\" alt=\"قاعة برلمانية فارغة بمقاعد خشبية وميكروفونات وجدار برتقالي منقوش\" loading=\"lazy\">",
-   "chip": "حول العالم",
-   "k": "حول العالم",
-   "cls": "c-world th"
-  },
   "world.html|world-beirut-roads-closure-hezbollah-2026-12-23.html": {
    "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
    "dek": "مناصرو حزب الله أغلقت طرقات بحرق الإطارات والنفايات، وفتح الجيش بعضها قبل أن يبدأ المناصرون مغادرة المناطق المغلقة مع انتهاء التحرك رسميا عند منتصف النهار.",
@@ -3480,21 +3472,13 @@
    "k": "حول العالم",
    "cls": "c-world th"
   },
-  "tangier.html|tan-loukkos-olive-mill-pollution-fines-2026.html": {
-   "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
-   "dek": "وكالة الحوض المائي تقول إن تغير لون مياه الوادي مرتبط بالتصريف العشوائي لمادة المرجان من معاصر الزيتون دون معالجة، وإن التدخلات شملت حجز مضخة ورصد أربع آبار غير مرخصة.",
-   "img": "<img src=\"https://mawja7.com/olive-grove-illustrative-2026t.jpg\" alt=\"حقل زيتون شاسع على تلال، أشجار متباعدة وتربة جافة\" loading=\"lazy\">",
-   "chip": "طنجة",
-   "k": "طنجة",
-   "cls": "c-tangier th"
-  },
-  "tangier.html|tan-grand-stade-tanger-security-tender-2026.html": {
-   "u": "tan-grand-stade-tanger-security-tender-2026.html",
-   "dek": "طلب عروض مفتوح لخدمات الحراسة والمراقبة بالملعب الكبير لطنجة ومرافقه وثلاثة ملاعب تدريب ملحقة، بكلفة سنوية تقديرية 5.203.560 درهما وضمان مؤقت 70 ألف درهم.",
-   "img": "<img src=\"https://mawja7.com/stadium-night-illustrative-2026t.jpg\" alt=\"ملعب رياضي ليلا تحت أضواء الكشافات ومدرجاته فارغة\" loading=\"lazy\">",
-   "chip": "طنجة",
-   "k": "طنجة",
-   "cls": "c-tangier th"
+  "economy.html|eco-housing-direct-support-137709-beneficiaries-2026.html": {
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+   "dek": "الوزيرة المكلفة بالإسكان قالت بمجلس المستشارين إن الطلبات بلغت 276 ألفا و844، وإن النساء شكلن 48 في المائة من المستفيدين والشباب دون الأربعين 52 في المائة.",
+   "img": "<img src=\"https://mawja7.com/housing-construction-illustrative-2026t.jpg\" alt=\"صف منازل قيد البناء بسقالات معدنية تحت سماء صافية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   },
   "politics.html|pol-hamouchi-kuwait-state-security-cooperation-2026.html": {
    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
@@ -3512,14 +3496,6 @@
    "k": "سياسة",
    "cls": "c-politics th"
   },
-  "tangier.html|tan-tangier-airport-traffic-november-2026.html": {
-   "u": "tan-tangier-airport-traffic-november-2026.html",
-   "dek": "حصيلة المكتب الوطني للمطارات إلى متم نونبر 2026 تسجل مليونين و800 ألف و407 مسافرين مقابل مليونين و585 ألفا و498 في الفترة نفسها من 2025، وارتفاع حركة الطائرات 11,6 في المائة.",
-   "img": "<img src=\"https://mawja7.com/aircraft-tarmac-illustrative-2026t.jpg\" alt=\"مقدمة طائرة مدنية بيضاء على مدرج مطار تحت سماء زرقاء\" loading=\"lazy\">",
-   "chip": "طنجة",
-   "k": "طنجة",
-   "cls": "c-tangier th"
-  },
   "sports.html|sport-irt-tanger-spokesperson-hachoumi-2026.html": {
    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
    "dek": "بلاغ النادي يقول إن التعيين يأتي في إطار إعادة الهيكلة الإدارية وتعزيز التواصل المؤسساتي، بعد أسابيع من الاستقالة والتراجع عنها في الجمع العام العادي.",
@@ -3536,13 +3512,37 @@
    "k": "رياضة",
    "cls": "c-sports th"
   },
-  "health.html|health-blood-agency-platelet-device-2026.html": {
-   "u": "health-blood-agency-platelet-device-2026.html",
-   "dek": "الوكالة المغربية للدم ومشتقاته والمدرسة الوطنية العليا للفنون والمهن بحرم الرباط توقعان اتفاقية إطار تطلق مشروع تصميم وتصنيع الجهاز، وتنظمان في اليوم نفسه حملة للتبرع بالدم لفائدة الطلبة.",
-   "img": "<img src=\"https://mawja7.com/lab-bench-illustrative-2026t.jpg\" alt=\"أدوات مختبر طبي على طاولة بيضاء بينها أنابيب وقرص وقطارة\" loading=\"lazy\">",
-   "chip": "صحة",
-   "k": "صحة",
-   "cls": "c-health th"
+  "tangier.html|tan-grand-stade-tanger-security-tender-2026.html": {
+   "u": "tan-grand-stade-tanger-security-tender-2026.html",
+   "dek": "طلب عروض مفتوح لخدمات الحراسة والمراقبة بالملعب الكبير لطنجة ومرافقه وثلاثة ملاعب تدريب ملحقة، بكلفة سنوية تقديرية 5.203.560 درهما وضمان مؤقت 70 ألف درهم.",
+   "img": "<img src=\"https://mawja7.com/stadium-night-illustrative-2026t.jpg\" alt=\"ملعب رياضي ليلا تحت أضواء الكشافات ومدرجاته فارغة\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
+  },
+  "tangier.html|tan-loukkos-olive-mill-pollution-fines-2026.html": {
+   "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
+   "dek": "وكالة الحوض المائي تقول إن تغير لون مياه الوادي مرتبط بالتصريف العشوائي لمادة المرجان من معاصر الزيتون دون معالجة، وإن التدخلات شملت حجز مضخة ورصد أربع آبار غير مرخصة.",
+   "img": "<img src=\"https://mawja7.com/olive-grove-illustrative-2026t.jpg\" alt=\"حقل زيتون شاسع على تلال، أشجار متباعدة وتربة جافة\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
+  },
+  "tangier.html|tan-tangier-airport-traffic-november-2026.html": {
+   "u": "tan-tangier-airport-traffic-november-2026.html",
+   "dek": "حصيلة المكتب الوطني للمطارات إلى متم نونبر 2026 تسجل مليونين و800 ألف و407 مسافرين مقابل مليونين و585 ألفا و498 في الفترة نفسها من 2025، وارتفاع حركة الطائرات 11,6 في المائة.",
+   "img": "<img src=\"https://mawja7.com/aircraft-tarmac-illustrative-2026t.jpg\" alt=\"مقدمة طائرة مدنية بيضاء على مدرج مطار تحت سماء زرقاء\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
+  },
+  "world.html|world-philippines-sotto-vice-president-2026.html": {
+   "u": "world-philippines-sotto-vice-president-2026.html",
+   "dek": "السناتور البالغ 78 سنة، والممثل الكوميدي السابق، رشحه الرئيس ماركوس الابن يوم الاثنين وصادق عليه المجلسان الأربعاء، وسيخدم ما تبقى من ولاية سلفه حتى يونيو 2028.",
+   "img": "<img src=\"https://mawja7.com/empty-parliament-hall-illustrative-2026t.jpg\" alt=\"قاعة برلمانية فارغة بمقاعد خشبية وميكروفونات وجدار برتقالي منقوش\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
   }
  }
 }
