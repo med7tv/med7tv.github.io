@@ -72,9 +72,10 @@
   },
   "economy.html": {
    "groups": [
-    93
+    94
    ],
    "order": [
+    "eco-housing-direct-support-137709-beneficiaries-2026.html",
     "eco-afd-water-southern-provinces-50-million-2026.html",
     "eco-grand-stade-marrakech-elevators-tender-2027.html",
     "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
@@ -3444,6 +3445,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "economy.html|eco-housing-direct-support-137709-beneficiaries-2026.html": {
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+   "dek": "الوزيرة المكلفة بالإسكان قالت بمجلس المستشارين إن الطلبات بلغت 276 ألفا و844، وإن النساء شكلن 48 في المائة من المستفيدين والشباب دون الأربعين 52 في المائة.",
+   "img": "<img src=\"https://mawja7.com/housing-construction-illustrative-2026t.jpg\" alt=\"صف منازل قيد البناء بسقالات معدنية تحت سماء صافية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

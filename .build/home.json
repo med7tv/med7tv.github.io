@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+     "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/housing-construction-illustrative-2026t.jpg\" alt=\"صف منازل قيد البناء بسقالات معدنية تحت سماء صافية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/images/9fb2150412t.jpg\" alt=\"صورة جوية لسد وبحيرة بين تلال وأشجار\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره",
      "date": "23 دجنبر 2026",
-     "dek": ""
+     "dek": "برنامج بكلفة إجمالية 68,5 مليون أورو يستهدف أزيد من 580 ألف شخص في جهتي العيون الساقية الحمراء والداخلة وادي الذهب، بتمويل من قرضين ومنحتين ومساهمة ذاتية محلية."
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "القطاع الخامس في أشغال التأهيل يشمل 28 مصعدا و10 رافعات حمولة و4 منصات، وفتح الأظرفة يوم 20 يناير 2027 استعدادا لمونديال 2030."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لأقفاص استزراع سمكي عائمة في البحر، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
      "date": "23 دجنبر 2026",
-     "dek": "ثمانية أقفاص قطرها 29 مترا على مساحة بحرية تبلغ 375 هكتارا، وطاقة إنتاج مرتقبة تبلغ 2,790 طنا سنويا مع أول حصاد في مارس 2028، وشركة تقول إن رأسمالها مغربي بالكامل"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة",
-     "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-ancfcc-record-revenue-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/ancfcc-land-parcels-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لطريق سريع يقطع حقولا وأراضي غير مبنية ومبان صناعية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة",
      "date": "22 دجنبر 2026",
      "dek": ""
     }
@@ -525,14 +525,19 @@
  ],
  "tline": [
   {
-   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
    "date": "23 دجنبر 2026",
-   "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
+   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
   },
   {
    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
    "date": "23 دجنبر 2026",
    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
+  },
+  {
+   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
   },
   {
    "u": "soc-morocco-drought-return-periods-study-2026.html",
@@ -543,11 +548,6 @@
    "u": "soc-phd-theses-employees-ministry-2026.html",
    "date": "23 دجنبر 2026",
    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
-  },
-  {
-   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-   "date": "23 دجنبر 2026",
-   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
   }
  ],
  "ticker": [
@@ -955,6 +955,11 @@
    "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
    "date": "23 دجنبر 2026",
    "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
+  },
+  {
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
   }
  ],
  "stories": [
@@ -1160,16 +1165,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg",
-    "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
-    "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني",
+    "img": "https://mawja7.com/housing-construction-illustrative-2026.jpg",
+    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
     "whole": false,
     "ar": "",
-    "k": "علوم وتكنولوجيا",
+    "k": "اقتصاد",
     "d": "23 دجنبر 2026"
    },
    {
@@ -1180,6 +1185,16 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg",
+    "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+    "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
     "d": "23 دجنبر 2026"
    },
    {
@@ -1200,16 +1215,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "23 دجنبر 2026"
    }
   ]
