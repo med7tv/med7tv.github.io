@@ -1468,10 +1468,10 @@
   "file": "pol-mansouri-fuel-subsidy-2026",
   "source": "https://mawja7.com/pol-mansouri-fuel-subsidy-2026.jpg"
  },
- "https://mawja7.com/culture-farmati-carthage-2026.jpg": {
+ "https://mawja7.com/carthage-pro-cinema-hall-pexels-2026.jpg": {
   "bytes": 151343,
   "file": "culture-farmati-carthage-2026",
-  "source": "https://mawja7.com/culture-farmati-carthage-2026.jpg"
+  "source": "https://mawja7.com/carthage-pro-cinema-hall-pexels-2026.jpg"
  },
  "https://mawja7.com/bam-rabat-facade-2026b.jpg": {
   "bytes": 153743,
@@ -1495,10 +1495,10 @@
   "source": "https://mawja7.com/soc-midaoui-student-cost-2026.jpg",
   "thumb_bytes": 17835
  },
- "https://mawja7.com/eco-ancfcc-record-revenue-2026.jpg": {
+ "https://mawja7.com/ancfcc-land-parcels-aerial-pexels-2026.jpg": {
   "bytes": 154057,
   "file": "eco-ancfcc-record-revenue-2026",
-  "source": "https://mawja7.com/eco-ancfcc-record-revenue-2026.jpg",
+  "source": "https://mawja7.com/ancfcc-land-parcels-aerial-pexels-2026.jpg",
   "thumb_bytes": 23573
  },
  "https://mawja7.com/soc-dgsn-bank-fraud-2026.jpg": {
@@ -1616,5 +1616,21 @@
  "https://www.pexels.com/photo/15030654/": {
   "file": "nador-youth-training-table-pexels-2026.jpg",
   "source": "https://www.pexels.com/photo/15030654/"
+ },
+ "https://www.pexels.com/photo/32266781/": {
+  "file": "pol-council-chamber-pexels-2026.jpg",
+  "source": "https://www.pexels.com/photo/32266781/"
+ },
+ "https://www.pexels.com/photo/34490803/": {
+  "file": "ancfcc-land-parcels-aerial-pexels-2026.jpg",
+  "source": "https://www.pexels.com/photo/34490803/"
+ },
+ "https://www.pexels.com/photo/8344905/": {
+  "file": "cndp-panel-discussion-pexels-2026.jpg",
+  "source": "https://www.pexels.com/photo/8344905/"
+ },
+ "https://www.pexels.com/photo/7991475/": {
+  "file": "carthage-pro-cinema-hall-pexels-2026.jpg",
+  "source": "https://www.pexels.com/photo/7991475/"
  }
 }
