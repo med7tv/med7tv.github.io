@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+     "u": "eco-afd-water-southern-provinces-50-million-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/images/9fb2150412t.jpg\" alt=\"صورة جوية لسد وبحيرة بين تلال وأشجار\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/empty-stadium-pexels-2026.jpg\" alt=\"مدرجات وملعب كرة قدم فارغان، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
      "date": "23 دجنبر 2026",
-     "dek": ""
+     "dek": "القطاع الخامس في أشغال التأهيل يشمل 28 مصعدا و10 رافعات حمولة و4 منصات، وفتح الأظرفة يوم 20 يناير 2027 استعدادا لمونديال 2030."
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "ثمانية أقفاص قطرها 29 مترا على مساحة بحرية تبلغ 375 هكتارا، وطاقة إنتاج مرتقبة تبلغ 2,790 طنا سنويا مع أول حصاد في مارس 2028، وشركة تقول إن رأسمالها مغربي بالكامل"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-casablanca-airport-12-million-passengers-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/casablanca-airport-terminal1-2026t.jpg\" alt=\"ممر داخل المحطة الأولى بمطار محمد الخامس بالدار البيضاء\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة",
      "date": "22 دجنبر 2026",
-     "dek": "مطارات المغرب تقول إن المطار تجاوز حجره كامل حركة سنة 2025 التي بلغت 11,4 مليون مسافر، بنمو يزيد على 14 في المائة في سنتين، في إطار استراتيجية «مطارات 2030»"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة",
-     "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-igf-audit-abandoned-project-studies.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-igf-audit-abandoned-project-studies-pexels-8296970t.jpg\" alt=\"أيد تعمل على وثائق وآلة حاسبة وملفات على مكتب\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة",
      "date": "22 دجنبر 2026",
      "dek": ""
     }
@@ -525,14 +525,9 @@
  ],
  "tline": [
   {
-   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
    "date": "23 دجنبر 2026",
-   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
-  },
-  {
-   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
+   "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
   },
   {
    "u": "soc-morocco-drought-return-periods-study-2026.html",
@@ -545,9 +540,14 @@
    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
   },
   {
-   "u": "pol-mansouri-fuel-subsidy-58-billion.html",
-   "date": "22 دجنبر 2026",
-   "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
+   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+   "date": "23 دجنبر 2026",
+   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
+  },
+  {
+   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
   }
  ],
  "ticker": [
@@ -945,6 +945,11 @@
    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
    "date": "23 دجنبر 2026",
    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
+  },
+  {
+   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
   }
  ],
  "stories": [
@@ -957,12 +962,36 @@
    "title": "بجيجو يعلن إجراءات استعجالية للمنظومة الصحية"
   },
   {
-   "cls": "c-economy",
-   "u": "eco-agri-inputs-payment-180-days-2026.html",
-   "au": "257",
-   "img": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
+   "cls": "c-sports",
+   "u": "sport-ouzale-obituary-2026.html",
+   "au": "255",
+   "img": "https://mawja7.com/sport-ouzale-obituary-2026t.jpg",
+   "k": "رياضة",
+   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-health-group-care-pathways-2026.html",
+   "au": "256",
+   "img": "https://mawja7.com/tan-health-group-care-pathways-2026t.jpg",
+   "k": "طنجة",
+   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "au": "262",
+   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-moulouya-flood-susceptibility-2026.html",
+   "au": "254",
+   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
   },
   {
    "cls": "c-culture",
@@ -979,6 +1008,14 @@
    "img": "https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026t.jpg",
    "k": "ثقافة وفن",
    "title": "تابوت الملكة إيزيس نفرت والأمير خع إم واست بجنوب سقارة"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-agri-inputs-payment-180-days-2026.html",
+   "au": "257",
+   "img": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
   },
   {
    "cls": "c-economy",
@@ -1021,44 +1058,20 @@
    "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
   },
   {
+   "cls": "c-society",
+   "u": "soc-rainfall-readings-24h-2026.html",
+   "au": "250",
+   "img": "https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg",
+   "k": "مجتمع",
+   "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
+  },
+  {
    "cls": "c-sports",
-   "u": "sport-ouzale-obituary-2026.html",
-   "au": "255",
-   "img": "https://mawja7.com/sport-ouzale-obituary-2026t.jpg",
+   "u": "sport-irt-tangier-general-assembly-2026.html",
+   "au": "242",
+   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
    "k": "رياضة",
-   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-health-group-care-pathways-2026.html",
-   "au": "256",
-   "img": "https://mawja7.com/tan-health-group-care-pathways-2026t.jpg",
-   "k": "طنجة",
-   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-fez-flood-ai-models-comparison-2026.html",
-   "au": "262",
-   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-moulouya-flood-susceptibility-2026.html",
-   "au": "254",
-   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-holdings-tax-groups-lekjaa-2026.html",
-   "au": "249",
-   "img": "https://mawja7.com/eco-holdings-tax-groups-lekjaa-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "إرجاء الضريبة على رساميل المجموعات إلى حين توزيع الأرباح"
+   "title": "أزمة ثقة في اتحاد طنجة"
   },
   {
    "cls": "c-sports",
@@ -1069,52 +1082,12 @@
    "title": "اقتحام مدرجات رادس وتأخير المباراة"
   },
   {
-   "cls": "c-economy",
-   "u": "eco-made-in-europe-cars-morocco-2026.html",
-   "au": "245",
-   "img": "https://mawja7.com/eco-made-in-europe-cars-morocco-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "«صنع في أوروبا» يُبقي المغرب خارج امتيازات السيارات"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-newyear-hotels-north-2026.html",
-   "au": "251",
-   "img": "https://mawja7.com/eco-newyear-hotels-north-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "عروض رأس السنة بفنادق شمال المغرب"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
-   "au": "244",
-   "img": "https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "سفراء 21 دولة في ورزازات لعرض الرؤية السياحية للإقليم"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-rainfall-readings-24h-2026.html",
-   "au": "250",
-   "img": "https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg",
-   "k": "مجتمع",
-   "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-cndp-ai-procurement-data-2026.html",
-   "au": "247",
-   "img": "https://mawja7.com/eco-cndp-ai-procurement-data-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "مخاطر الذكاء الاصطناعي في المشتريات على المعطيات الشخصية"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-morocco-india-trade-surplus-2026.html",
-   "au": "252",
-   "img": "https://mawja7.com/eco-morocco-india-trade-surplus-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "المغرب يسجل فائضا تجاريا مع الهند"
+   "cls": "c-tech",
+   "u": "tech-webb-hebe-first-stars-2026.html",
+   "au": "246",
+   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
   },
   {
    "cls": "c-world",
@@ -1133,20 +1106,52 @@
    "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
   },
   {
-   "cls": "c-tech",
-   "u": "tech-webb-hebe-first-stars-2026.html",
-   "au": "246",
-   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
+   "cls": "c-economy",
+   "u": "eco-cndp-ai-procurement-data-2026.html",
+   "au": "247",
+   "img": "https://mawja7.com/eco-cndp-ai-procurement-data-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "مخاطر الذكاء الاصطناعي في المشتريات على المعطيات الشخصية"
   },
   {
-   "cls": "c-sports",
-   "u": "sport-irt-tangier-general-assembly-2026.html",
-   "au": "242",
-   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
-   "k": "رياضة",
-   "title": "أزمة ثقة في اتحاد طنجة"
+   "cls": "c-economy",
+   "u": "eco-holdings-tax-groups-lekjaa-2026.html",
+   "au": "249",
+   "img": "https://mawja7.com/eco-holdings-tax-groups-lekjaa-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "إرجاء الضريبة على رساميل المجموعات إلى حين توزيع الأرباح"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-made-in-europe-cars-morocco-2026.html",
+   "au": "245",
+   "img": "https://mawja7.com/eco-made-in-europe-cars-morocco-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "«صنع في أوروبا» يُبقي المغرب خارج امتيازات السيارات"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-morocco-india-trade-surplus-2026.html",
+   "au": "252",
+   "img": "https://mawja7.com/eco-morocco-india-trade-surplus-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "المغرب يسجل فائضا تجاريا مع الهند"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-newyear-hotels-north-2026.html",
+   "au": "251",
+   "img": "https://mawja7.com/eco-newyear-hotels-north-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "عروض رأس السنة بفنادق شمال المغرب"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
+   "au": "244",
+   "img": "https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "سفراء 21 دولة في ورزازات لعرض الرؤية السياحية للإقليم"
   }
  ],
  "hero": {
@@ -1154,19 +1159,9 @@
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026.jpg",
-    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
+    "img": "https://mawja7.com/images/9fb2150412.jpg",
+    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
@@ -1194,13 +1189,23 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/fuel-pump-refueling-pexels-2026.jpg",
-    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
-    "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم",
+    "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
+    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
     "whole": false,
     "ar": "",
-    "k": "سياسة",
-    "d": "22 دجنبر 2026"
+    "k": "اقتصاد",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026.jpg",
+    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "23 دجنبر 2026"
    }
   ]
  }
