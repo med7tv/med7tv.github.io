@@ -72,9 +72,10 @@
   },
   "economy.html": {
    "groups": [
-    92
+    93
    ],
    "order": [
+    "eco-afd-water-southern-provinces-50-million-2026.html",
     "eco-grand-stade-marrakech-elevators-tender-2027.html",
     "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
     "eco-casablanca-airport-12-million-passengers-2026.html",
@@ -3423,6 +3424,14 @@
    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
    "dek": "القطاع الخامس في أشغال التأهيل يشمل 28 مصعدا و10 رافعات حمولة و4 منصات، وفتح الأظرفة يوم 20 يناير 2027 استعدادا لمونديال 2030.",
    "img": "<img src=\"https://mawja7.com/empty-stadium-pexels-2026.jpg\" alt=\"مدرجات وملعب كرة قدم فارغان، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-afd-water-southern-provinces-50-million-2026.html": {
+   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+   "dek": "برنامج بكلفة إجمالية 68,5 مليون أورو يستهدف أزيد من 580 ألف شخص في جهتي العيون الساقية الحمراء والداخلة وادي الذهب، بتمويل من قرضين ومنحتين ومساهمة ذاتية محلية.",
+   "img": "<img src=\"https://mawja7.com/images/9fb2150412t.jpg\" alt=\"صورة جوية لسد وبحيرة بين تلال وأشجار\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
