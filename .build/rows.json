@@ -255,9 +255,10 @@
   },
   "world.html": {
    "groups": [
-    41
+    42
    ],
    "order": [
+    "world-beirut-roads-closure-hezbollah-2026-12-23.html",
     "world-philippines-sotto-vice-president-2026.html",
     "world-storm-diane-spain-2026.html",
     "world-renfe-gls-data-breach-2026.html",
@@ -3459,6 +3460,14 @@
    "u": "world-philippines-sotto-vice-president-2026.html",
    "dek": "السناتور البالغ 78 سنة، والممثل الكوميدي السابق، رشحه الرئيس ماركوس الابن يوم الاثنين وصادق عليه المجلسان الأربعاء، وسيخدم ما تبقى من ولاية سلفه حتى يونيو 2028.",
    "img": "<img src=\"https://mawja7.com/empty-parliament-hall-illustrative-2026t.jpg\" alt=\"قاعة برلمانية فارغة بمقاعد خشبية وميكروفونات وجدار برتقالي منقوش\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
+  },
+  "world.html|world-beirut-roads-closure-hezbollah-2026-12-23.html": {
+   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+   "dek": "مناصرو حزب الله أغلقت طرقات بحرق الإطارات والنفايات، وفتح الجيش بعضها قبل أن يبدأ المناصرون مغادرة المناطق المغلقة مع انتهاء التحرك رسميا عند منتصف النهار.",
+   "img": "<img src=\"https://mawja7.com/beirut-street-illustrative-2026t.jpg\" alt=\"شارع في وسط بيروت بسيارات ومبان تقليدية ومئذنة وبرج كنيسة في الخلفية\" loading=\"lazy\">",
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
