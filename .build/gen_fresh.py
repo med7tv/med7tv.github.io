@@ -369,6 +369,11 @@ def main():
                              for u in order if u in arts]
             continue
         keep = len(home[key])
+        # main, 23 Dec 08:05: the strip is a news band and must read newest-first. It used to
+        # take the first `keep` stories in insertion order, which left the newest day at the
+        # tail (19 rows of 22 دجنبر, then today's stories at the end). Sort by date, then keep
+        # the same number of rows so the band's height does not change.
+        order = sorted(order, key=lambda u: (arts[u]['dt'], arts[u]['u']), reverse=True)
         chosen = list(order[:keep])
         if key == 'ticker':
             # The ticker is the only surface a story with no picture and no clip can reach.
