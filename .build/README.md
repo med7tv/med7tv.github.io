@@ -58,6 +58,14 @@ runs; anything not committed here is temporary.
   page as a template.
 - `chunk_upload.py` — cuts files into chunks the browser can carry to the
   GitHub upload page.
+- `pieces.py` — how many browser pieces a file needs, computed from its size, never chosen by
+  hand. On 23 Dec 2026 `idx.js` reached origin truncated twice in one afternoon because the
+  piece count was picked by hand and picked short. The rule now: run `pieces.py` on every file
+  you are about to carry, and use the number it prints.
+- `verify_upload.py` — compares each uploaded file byte for byte with `origin/main` and exits
+  non-zero if anything is missing or short. **This is a gate, not a report: it runs after the
+  upload and before the build.** A short `idx.js` that nobody noticed is a search box that
+  returns half the site.
 - `version_sweep.py` — keeps `style.css?v=` and `app.js?v=` the same on every
   page, and fails loudly when pages disagree.
 
