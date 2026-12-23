@@ -172,3 +172,5 @@ window.MED7_RADIO_PLAY=start;window.MED7_RADIO_LIST=function(){return window.MED
     }
   }catch(e){}
 })();
+/* the credits page carries every picture attribution; it has to be reachable from the footer */
+(function(){var ft=document.querySelector("footer.ft");if(!ft)return;var cols=ft.querySelectorAll(".fg > div");var c=cols[cols.length-1];if(!c||c.querySelector('a[href="credits.html"]'))return;var a=document.createElement("a");a.href="credits.html";a.textContent="\u062d\u0642\u0648\u0642 \u0627\u0644\u0635\u0648\u0631";c.appendChild(a)})();
