@@ -723,12 +723,6 @@
   "licence": "ملك عام (NASA)",
   "source": "https://commons.wikimedia.org/wiki/File:ISS-46_Gulf_of_Oman_with_Strait_of_Hormuz_at_night.jpg"
  },
- "tan-tangier-rain-alert-2026.jpg": {
-  "file": "tan-tangier-rain-alert-2026.jpg",
-  "photographer": "هسبريس",
-  "licence": "Hespress، صورة منبر واحد",
-  "source": "https://i1.hespress.com/wp-content/uploads/2026/02/Inondations64.jpg"
- },
  "health-uhc-tokyo-forum-2026.jpg": {
   "file": "health-uhc-tokyo-forum-2026.jpg",
   "photographer": "منظمة الصحة العالمية",
@@ -953,12 +947,6 @@
   "photographer": "",
   "licence": "Journal24",
   "source": "https://mawja7.com/eco-umt-wage-demand-2026.jpg"
- },
- "pol-mansouri-fuel-subsidy-2026.jpg": {
-  "file": "pol-mansouri-fuel-subsidy-2026.jpg",
-  "photographer": "",
-  "licence": "Febrayer",
-  "source": "https://mawja7.com/pol-mansouri-fuel-subsidy-2026.jpg"
  },
  "culture-farmati-carthage-2026.jpg": {
   "file": "culture-farmati-carthage-2026.jpg",
@@ -1256,5 +1244,35 @@
   "photographer": "Pexels",
   "licence": "Pexels",
   "source": "https://www.pexels.com/photo/7688365/"
+ },
+ "flooded-street-pexels-2026.jpg": {
+  "file": "flooded-street-pexels-2026.jpg",
+  "photographer": "Pexels",
+  "licence": "Pexels",
+  "source": "https://www.pexels.com/photo/29333189/"
+ },
+ "sea-fish-farms-aerial-pexels-2026.jpg": {
+  "file": "sea-fish-farms-aerial-pexels-2026.jpg",
+  "photographer": "Pexels",
+  "licence": "Pexels",
+  "source": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026.jpg"
+ },
+ "fuel-pump-refueling-pexels-2026.jpg": {
+  "file": "fuel-pump-refueling-pexels-2026.jpg",
+  "photographer": "Pexels",
+  "licence": "Pexels",
+  "source": "https://www.pexels.com/photo/29370541/"
+ },
+ "sheep-hillside-pexels-2026.jpg": {
+  "file": "sheep-hillside-pexels-2026.jpg",
+  "photographer": "Pexels",
+  "licence": "Pexels",
+  "source": "https://www.pexels.com/photo/12232535/"
+ },
+ "truck-queue-motorway-pexels-2026.jpg": {
+  "file": "truck-queue-motorway-pexels-2026.jpg",
+  "photographer": "Pexels",
+  "licence": "Pexels",
+  "source": "https://www.pexels.com/photo/13008068/"
  }
 }
