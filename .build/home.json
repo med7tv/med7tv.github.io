@@ -540,14 +540,14 @@
    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
   },
   {
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
+  },
+  {
    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
    "date": "23 دجنبر 2026",
    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
-  },
-  {
-   "u": "soc-morocco-drought-return-periods-study-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
   }
  ],
  "ticker": [
@@ -1015,6 +1015,14 @@
  "stories": [
   {
    "cls": "c-health",
+   "u": "health-blood-agency-platelet-device-2026.html",
+   "au": "267",
+   "img": "https://mawja7.com/lab-bench-illustrative-2026t.jpg",
+   "k": "صحة",
+   "title": "جهاز مغربي لتحريك أكياس الصفائح"
+  },
+  {
+   "cls": "c-health",
    "u": "health-minister-emergency-measures-2026.html",
    "au": "266",
    "img": "https://mawja7.com/health-parliament-rabat-2026t.jpg",
@@ -1070,6 +1078,22 @@
    "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
   },
   {
+   "cls": "c-health",
+   "u": "health-mers-china-who-2026.html",
+   "au": "259",
+   "img": "https://mawja7.com/mers-china-quarantine-drill-2015-ct.jpg",
+   "k": "صحة",
+   "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "au": "265",
+   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
+   "k": "صحة",
+   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
+  },
+  {
    "cls": "c-sports",
    "u": "sport-ouzale-obituary-2026.html",
    "au": "255",
@@ -1100,22 +1124,6 @@
    "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-mers-china-who-2026.html",
-   "au": "259",
-   "img": "https://mawja7.com/mers-china-quarantine-drill-2015-ct.jpg",
-   "k": "صحة",
-   "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-private-sector-cheques-bijou-2026.html",
-   "au": "265",
-   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
-   "k": "صحة",
-   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
   },
   {
    "cls": "c-economy",
@@ -1204,14 +1212,6 @@
    "img": "https://mawja7.com/world-renfe-gls-data-breach-2026t.jpg",
    "k": "حول العالم",
    "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-storm-diane-spain-2026.html",
-   "au": "253",
-   "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
-   "k": "حول العالم",
-   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
   }
  ],
  "hero": {
@@ -1249,9 +1249,9 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026.jpg",
-    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
+    "img": "https://mawja7.com/housing-construction-illustrative-2026.jpg",
+    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
@@ -1259,12 +1259,12 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg",
-    "u": "soc-morocco-drought-return-periods-study-2026.html",
-    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
+    "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026.jpg",
+    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
     "whole": false,
     "ar": "",
-    "k": "مجتمع",
+    "k": "اقتصاد",
     "d": "23 دجنبر 2026"
    }
   ]
