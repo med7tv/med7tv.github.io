@@ -180,10 +180,11 @@
   },
   "sports.html": {
    "groups": [
-    13,
+    14,
     16
    ],
    "order": [
+    "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
     "sport-irt-tanger-spokesperson-hachoumi-2026.html",
     "sport-raja-wydad-derby-2026.html",
     "sport-ouzale-obituary-2026.html",
@@ -3522,6 +3523,14 @@
    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
    "dek": "بلاغ النادي يقول إن التعيين يأتي في إطار إعادة الهيكلة الإدارية وتعزيز التواصل المؤسساتي، بعد أسابيع من الاستقالة والتراجع عنها في الجمع العام العادي.",
    "img": "<img src=\"https://mawja7.com/football-pitch-illustrative-2026t.jpg\" alt=\"عشب ملعب كرة قدم أخضر وخط أبيض على أرضية الميدان\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html": {
+   "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
+   "dek": "مركب محمد السادس لكرة القدم يستقبل يوم 26 فبراير 2027 ثلاث مباريات في يوم واحد تحدد المنتخبات الثلاثة الأخيرة المتأهلة إلى نهائيات البرازيل، بينها فنزويلا وجنوب إفريقيا والنمسا وغانا.",
+   "img": "<img src=\"https://mawja7.com/stadium-bowl-illustrative-2026t.jpg\" alt=\"مدرجات ملعب كرة قدم فارغة باللون الأزرق وعشب أخضر في يوم غائم\" loading=\"lazy\">",
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
