@@ -312,6 +312,18 @@
    "items": [
     {
      "type": "big",
+     "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://mawja7.com/beirut-street-illustrative-2026t.jpg\" alt=\"شارع في وسط بيروت بسيارات ومبان تقليدية ومئذنة وبرج كنيسة في الخلفية\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-philippines-sotto-vice-president-2026.html",
      "wrap": false,
      "cls": "c-world ",
@@ -356,18 +368,6 @@
      "k": "حول العالم",
      "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز",
      "date": "19 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-bitcoin-2026-halves-crypto-losses.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/market-screen-pexels-2026t.jpg\" alt=\"شاشة تغيرات سوق مالية بالأخضر والأحمر، صورة توضيحية\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "بيتكوين تتجه لإنهاء 2026 بنحو نصف قيمتها وخسائر سوق العملات المشفرة تتجاوز 1.3 تريليون دولار",
-     "date": "16 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,14 +525,9 @@
  ],
  "tline": [
   {
-   "u": "world-philippines-sotto-vice-president-2026.html",
+   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
    "date": "23 دجنبر 2026",
-   "title": "الكونغرس الفلبيني يصادق على تعيين فيسنتي سوتو نائبا للرئيس خلفا لسارة دوتيرتي"
-  },
-  {
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
+   "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
   },
   {
    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
@@ -540,14 +535,19 @@
    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
   },
   {
-   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
    "date": "23 دجنبر 2026",
-   "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
+   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
   },
   {
-   "u": "soc-morocco-drought-return-periods-study-2026.html",
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
    "date": "23 دجنبر 2026",
-   "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
+  },
+  {
+   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
   }
  ],
  "ticker": [
@@ -965,6 +965,11 @@
    "u": "world-philippines-sotto-vice-president-2026.html",
    "date": "23 دجنبر 2026",
    "title": "الكونغرس الفلبيني يصادق على تعيين فيسنتي سوتو نائبا للرئيس خلفا لسارة دوتيرتي"
+  },
+  {
+   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+   "date": "23 دجنبر 2026",
+   "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
   }
  ],
  "stories": [
@@ -975,38 +980,6 @@
    "img": "https://mawja7.com/health-parliament-rabat-2026t.jpg",
    "k": "صحة",
    "title": "بجيجو يعلن إجراءات استعجالية للمنظومة الصحية"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-ouzale-obituary-2026.html",
-   "au": "255",
-   "img": "https://mawja7.com/sport-ouzale-obituary-2026t.jpg",
-   "k": "رياضة",
-   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-health-group-care-pathways-2026.html",
-   "au": "256",
-   "img": "https://mawja7.com/tan-health-group-care-pathways-2026t.jpg",
-   "k": "طنجة",
-   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-fez-flood-ai-models-comparison-2026.html",
-   "au": "262",
-   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-moulouya-flood-susceptibility-2026.html",
-   "au": "254",
-   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
   },
   {
    "cls": "c-culture",
@@ -1073,52 +1046,36 @@
    "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
   },
   {
-   "cls": "c-society",
-   "u": "soc-rainfall-readings-24h-2026.html",
-   "au": "250",
-   "img": "https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg",
-   "k": "مجتمع",
-   "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
+   "cls": "c-sports",
+   "u": "sport-ouzale-obituary-2026.html",
+   "au": "255",
+   "img": "https://mawja7.com/sport-ouzale-obituary-2026t.jpg",
+   "k": "رياضة",
+   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
   },
   {
-   "cls": "c-sports",
-   "u": "sport-irt-tangier-general-assembly-2026.html",
-   "au": "242",
-   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
-   "k": "رياضة",
-   "title": "أزمة ثقة في اتحاد طنجة"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-rades-mca-fans-stadium-2026.html",
-   "au": "243",
-   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
-   "k": "رياضة",
-   "title": "اقتحام مدرجات رادس وتأخير المباراة"
+   "cls": "c-tangier",
+   "u": "tan-health-group-care-pathways-2026.html",
+   "au": "256",
+   "img": "https://mawja7.com/tan-health-group-care-pathways-2026t.jpg",
+   "k": "طنجة",
+   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
   },
   {
    "cls": "c-tech",
-   "u": "tech-webb-hebe-first-stars-2026.html",
-   "au": "246",
-   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "au": "262",
+   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
    "k": "علوم وتكنولوجيا",
-   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
+   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
   },
   {
-   "cls": "c-world",
-   "u": "world-renfe-gls-data-breach-2026.html",
-   "au": "248",
-   "img": "https://mawja7.com/world-renfe-gls-data-breach-2026t.jpg",
-   "k": "حول العالم",
-   "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-storm-diane-spain-2026.html",
-   "au": "253",
-   "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
-   "k": "حول العالم",
-   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
+   "cls": "c-tech",
+   "u": "tech-moulouya-flood-susceptibility-2026.html",
+   "au": "254",
+   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
   },
   {
    "cls": "c-economy",
@@ -1167,6 +1124,54 @@
    "img": "https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026t.jpg",
    "k": "اقتصاد",
    "title": "سفراء 21 دولة في ورزازات لعرض الرؤية السياحية للإقليم"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-rainfall-readings-24h-2026.html",
+   "au": "250",
+   "img": "https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg",
+   "k": "مجتمع",
+   "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-irt-tangier-general-assembly-2026.html",
+   "au": "242",
+   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
+   "k": "رياضة",
+   "title": "أزمة ثقة في اتحاد طنجة"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-rades-mca-fans-stadium-2026.html",
+   "au": "243",
+   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
+   "k": "رياضة",
+   "title": "اقتحام مدرجات رادس وتأخير المباراة"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-webb-hebe-first-stars-2026.html",
+   "au": "246",
+   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-renfe-gls-data-breach-2026.html",
+   "au": "248",
+   "img": "https://mawja7.com/world-renfe-gls-data-breach-2026t.jpg",
+   "k": "حول العالم",
+   "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-storm-diane-spain-2026.html",
+   "au": "253",
+   "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
+   "k": "حول العالم",
+   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
   }
  ],
  "hero": {
@@ -1174,22 +1179,12 @@
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/empty-parliament-hall-illustrative-2026.jpg",
-    "u": "world-philippines-sotto-vice-president-2026.html",
-    "title": "الكونغرس الفلبيني يصادق على تعيين فيسنتي سوتو نائبا للرئيس خلفا لسارة دوتيرتي",
+    "img": "https://mawja7.com/beirut-street-illustrative-2026.jpg",
+    "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+    "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار",
     "whole": false,
     "ar": "",
     "k": "حول العالم",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/housing-construction-illustrative-2026.jpg",
-    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "23 دجنبر 2026"
    },
    {
@@ -1204,22 +1199,32 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg",
-    "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
-    "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني",
+    "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
+    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
     "whole": false,
     "ar": "",
-    "k": "علوم وتكنولوجيا",
+    "k": "اقتصاد",
     "d": "23 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg",
-    "u": "soc-morocco-drought-return-periods-study-2026.html",
-    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
+    "img": "https://mawja7.com/housing-construction-illustrative-2026.jpg",
+    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
     "whole": false,
     "ar": "",
-    "k": "مجتمع",
+    "k": "اقتصاد",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026.jpg",
+    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
     "d": "23 دجنبر 2026"
    }
   ]
