@@ -192,15 +192,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-raja-wydad-derby-2026.html",
+     "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/football-pitch-illustrative-2026t.jpg\" alt=\"عشب ملعب كرة قدم أخضر وخط أبيض على أرضية الميدان\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-raja-wydad-derby-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/sport-raja-wydad-derby-action-2026t.jpg\" alt=\"لاعب من الرجاء وآخر من الوداد في مواجهة سابقة\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "العصبة الوطنية لكرة القدم الاحترافية قررت تخصيص تذاكر ديربي البيضاء لأنصار الفريق المستضيف، على أن يحضر جمهور الوداد لقاء الإياب، والرجاء يطالب بحضور الجماهيرين معا"
     },
     {
      "type": "row",
@@ -215,26 +227,14 @@
      "dek": "توفي اليوم الأحد عن أربعة وثمانين سنة بعد مسار بدأ داخل مكتب الرجاء سنة 1972 وقاده إلى رئاسة النادي بين 1989 و1992، ثم إلى رئاسة الجامعة الملكية لألعاب القوى بين 2000 و2006"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-rades-mca-fans-stadium-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/stadium-seats-pexels-2026t.jpg\" alt=\"مدرجات ملعب رادس ممتلئة بالآلاف من أنصار الفريق الجزائري\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة",
-     "date": "20 دجنبر 2026",
-     "dek": "آلاف من أنصار مولودية الجزائر دخلوا ملعب حمادي العقربي برادس صباح السبت قبل ساعات من مواجهة النادي الإفريقي، دون تذاكر ولا تفتيش، ما دفع السلطات التونسية إلى تعزيز حضورها الأمني ومطالبتهم بالخروج، وأجّل الاتحاد الإفريقي انطلاق المباراة التي انتهت بفوز المولودية بهدف."
-    },
-    {
-     "type": "card",
-     "u": "sport-irt-tangier-general-assembly-2026.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg\" alt=\"أعضاء مكتب اتحاد طنجة حول طاولة الجمع العام أمام شاشة تحمل عنوان الاجتماع\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "اتحاد طنجة: جمع عام ساخن يفتح ملف أموال الدعم والشركة الرياضية ويثير أزمة ثقة في الرئيس",
      "date": "20 دجنبر 2026",
      "dek": ""
     }
@@ -525,29 +525,29 @@
  ],
  "tline": [
   {
-   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
-  },
-  {
-   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-   "date": "23 دجنبر 2026",
-   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
-  },
-  {
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
-  },
-  {
-   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
-  },
-  {
    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
    "date": "23 دجنبر 2026",
    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
+  },
+  {
+   "u": "pol-rahou-kellaa-competences-decision-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
+  },
+  {
+   "u": "soc-morocco-drought-return-periods-study-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+  },
+  {
+   "u": "soc-phd-theses-employees-ministry-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+  },
+  {
+   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
   }
  ],
  "ticker": [
@@ -995,6 +995,11 @@
    "u": "tan-tangier-airport-traffic-november-2026.html",
    "date": "23 دجنبر 2026",
    "title": "مطار طنجة يقترب من ثلاثة ملايين مسافر بعد ارتفاع الحركة 8,3 في المائة"
+  },
+  {
+   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
   }
  ],
  "stories": [
@@ -1005,6 +1010,38 @@
    "img": "https://mawja7.com/health-parliament-rabat-2026t.jpg",
    "k": "صحة",
    "title": "بجيجو يعلن إجراءات استعجالية للمنظومة الصحية"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-ouzale-obituary-2026.html",
+   "au": "255",
+   "img": "https://mawja7.com/sport-ouzale-obituary-2026t.jpg",
+   "k": "رياضة",
+   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-health-group-care-pathways-2026.html",
+   "au": "256",
+   "img": "https://mawja7.com/tan-health-group-care-pathways-2026t.jpg",
+   "k": "طنجة",
+   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "au": "262",
+   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-moulouya-flood-susceptibility-2026.html",
+   "au": "254",
+   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
   },
   {
    "cls": "c-culture",
@@ -1071,36 +1108,52 @@
    "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
   },
   {
+   "cls": "c-society",
+   "u": "soc-rainfall-readings-24h-2026.html",
+   "au": "250",
+   "img": "https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg",
+   "k": "مجتمع",
+   "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
+  },
+  {
    "cls": "c-sports",
-   "u": "sport-ouzale-obituary-2026.html",
-   "au": "255",
-   "img": "https://mawja7.com/sport-ouzale-obituary-2026t.jpg",
+   "u": "sport-irt-tangier-general-assembly-2026.html",
+   "au": "242",
+   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
    "k": "رياضة",
-   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
+   "title": "أزمة ثقة في اتحاد طنجة"
   },
   {
-   "cls": "c-tangier",
-   "u": "tan-health-group-care-pathways-2026.html",
-   "au": "256",
-   "img": "https://mawja7.com/tan-health-group-care-pathways-2026t.jpg",
-   "k": "طنجة",
-   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-fez-flood-ai-models-comparison-2026.html",
-   "au": "262",
-   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
+   "cls": "c-sports",
+   "u": "sport-rades-mca-fans-stadium-2026.html",
+   "au": "243",
+   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
+   "k": "رياضة",
+   "title": "اقتحام مدرجات رادس وتأخير المباراة"
   },
   {
    "cls": "c-tech",
-   "u": "tech-moulouya-flood-susceptibility-2026.html",
-   "au": "254",
-   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
+   "u": "tech-webb-hebe-first-stars-2026.html",
+   "au": "246",
+   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
    "k": "علوم وتكنولوجيا",
-   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
+   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-renfe-gls-data-breach-2026.html",
+   "au": "248",
+   "img": "https://mawja7.com/world-renfe-gls-data-breach-2026t.jpg",
+   "k": "حول العالم",
+   "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-storm-diane-spain-2026.html",
+   "au": "253",
+   "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
+   "k": "حول العالم",
+   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
   },
   {
    "cls": "c-economy",
@@ -1149,107 +1202,59 @@
    "img": "https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026t.jpg",
    "k": "اقتصاد",
    "title": "سفراء 21 دولة في ورزازات لعرض الرؤية السياحية للإقليم"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-rainfall-readings-24h-2026.html",
-   "au": "250",
-   "img": "https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg",
-   "k": "مجتمع",
-   "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-irt-tangier-general-assembly-2026.html",
-   "au": "242",
-   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
-   "k": "رياضة",
-   "title": "أزمة ثقة في اتحاد طنجة"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-rades-mca-fans-stadium-2026.html",
-   "au": "243",
-   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
-   "k": "رياضة",
-   "title": "اقتحام مدرجات رادس وتأخير المباراة"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-webb-hebe-first-stars-2026.html",
-   "au": "246",
-   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-renfe-gls-data-breach-2026.html",
-   "au": "248",
-   "img": "https://mawja7.com/world-renfe-gls-data-breach-2026t.jpg",
-   "k": "حول العالم",
-   "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-storm-diane-spain-2026.html",
-   "au": "253",
-   "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
-   "k": "حول العالم",
-   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-politics",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/images/9fb2150412.jpg",
-    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/housing-construction-illustrative-2026.jpg",
-    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026.jpg",
-    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
     "img": "https://mawja7.com/rabat-architecture-illustrative-2026.jpg",
     "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
     "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب",
     "whole": false,
     "ar": "",
     "k": "سياسة",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/documents-desk-illustrative-2026.jpg",
+    "u": "pol-rahou-kellaa-competences-decision-2026.html",
+    "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة",
+    "whole": false,
+    "ar": "",
+    "k": "سياسة",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/phd-thesis-library-pexels-2026.jpg",
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/football-pitch-illustrative-2026.jpg",
+    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+    "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل",
+    "whole": false,
+    "ar": "",
+    "k": "رياضة",
     "d": "23 دجنبر 2026"
    }
   ]
