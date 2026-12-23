@@ -583,6 +583,66 @@ def check_credit_registry(problems, warnings):
             problems.append(msg + ' - a picture nobody can attribute')
 
 
+# main, 23 Dec 2026 (08:54): an outlet name hid in a figure note while the credit row looked
+# clean, and the picture-side rule could not see it. So the page text itself is swept, not the
+# credit rows: body, caption, figure note, alt text, the three description metas and the
+# JSON-LD. Names that are also ordinary Arabic words are matched only next to an attribution
+# verb, so «العمق» as depth or «الصباح» as morning never counts.
+OUTLET_NAMES = ['هسبريس', 'hespress', 'le360', 'زوايا 24', 'zawaya24', 'اليوم 24', 'alyaoum24',
+                'لوماتان', 'lematin', 'طنجة 24', 'tanja24', 'الجزيرة نت', 'ميديا 24', 'medias24',
+                'كفا بريس', 'بيان اليوم', 'febrayer', 'le12', 'h24info', 'barlamane',
+                'telquel', 'lavieeco', 'hibapress', 'menara', 'yabiladi', 'bladi', 'chouftv',
+                'snrt', '2m.ma', 'oujdacity', 'marocdip', 'العمق المغربي']
+OUTLET_WORDS = ['العمق', 'أخبار', 'الصباح', 'المساء', 'الأحداث', 'المنتخب', 'medias', 'map', 'ماب']
+# main, 23 Dec 2026 (08:57): «فبراير» is the month far more often than the outlet, so it is
+# not swept at all; and the bare words below need a real attribution verb beside them - a plain
+# «عن» or «حسب» alone drags in half the corpus.
+ATTRIB_VERB = ('أوردت', 'أوردته', 'نقلت', 'نقلته', 'تصريح', 'حوار', 'أفادت', 'ذكرت',
+               'نشرت', 'بحسب ما', 'وفق ما')
+NOT_SWEPT = ('credits.html', 'about.html')
+
+
+def page_text_regions(s):
+    """The parts of a page a reader, a crawler or a screen reader actually reads."""
+    body = re.sub(r'<script(?! type="application/ld\+json").*?</script>', ' ', s, flags=re.S)
+    body = re.sub(r'<style.*?</style>', ' ', body, flags=re.S)
+    ld = ' '.join(re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S))
+    alts = ' '.join(re.findall(r'alt="([^"]*)"', s))
+    metas = ' '.join(re.findall(r'<meta (?:name|property)="(?:description|og:description|twitter:description)" content="([^"]*)"', s))
+    vis = re.sub(r'<[^>]+>', ' ', body)
+    vis = re.sub(r'&[a-z]+;', ' ', vis)
+    return re.sub(r'\s+', ' ', vis + ' ' + alts + ' ' + metas + ' ' + ld)
+
+
+def outlet_in_text(txt):
+    low = txt.lower()
+    for n in OUTLET_NAMES:
+        if n.lower() in low:
+            return n
+    for n in OUTLET_WORDS:
+        for m in re.finditer(re.escape(n), txt):
+            around = txt[max(0, m.start() - 70):m.end() + 40]
+            if any(v in around for v in ATTRIB_VERB):
+                return n
+    return ''
+
+
+def check_outlet_names(warnings):
+    """No page may name another outlet anywhere a reader can see it.
+
+    Counted, not blocking: this is a work list the desk rewrites page by page, and a guard that
+    refuses every publish until 56 bodies are rewritten would stop the news for a day. The hard
+    stop stays on outlet pictures, which is about what we publish from now on.
+    """
+    for f in sorted(glob.glob('*.html')):
+        if f in NOT_SWEPT:
+            continue
+        s = open(f, encoding='utf-8').read()
+        hit = outlet_in_text(page_text_regions(s))
+        if hit:
+            warnings.append('outlet name: %s names %s on the page itself' % (f, hit))
+
+
 def check_local_assets(problems):
     """Every asset a page points at on our own host must exist in the checkout.
 
@@ -741,6 +801,7 @@ def main():
     check_fit(problems)
     check_whole_cards(problems)
     check_local_assets(problems)
+    check_outlet_names(warnings)
     check_pubdate(problems, warnings)
     check_sources(problems)
     check_alts(problems)
