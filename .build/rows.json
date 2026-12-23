@@ -422,9 +422,10 @@
   },
   "tech.html": {
    "groups": [
-    18
+    19
    ],
    "order": [
+    "tech-maroc-telecom-dataprotect-acquisition-2026.html",
     "tech-fez-flood-ai-models-comparison-2026.html",
     "tech-moulouya-flood-susceptibility-2026.html",
     "tech-webb-hebe-first-stars-2026.html",
@@ -3435,6 +3436,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "tech.html|tech-maroc-telecom-dataprotect-acquisition-2026.html": {
+   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+   "dek": "اتفاق على 100 في المائة من رأسمال الشركة: 75 في المائة عند الإتمام و25 في المائة خلال خمس سنوات، مع بقاء مؤسسها على رأسها، وقيمة الصفقة غير معلنة.",
+   "img": "<img src=\"https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg\" alt=\"مسؤولان يتبادلان مصافحة فوق ملف أحمر أثناء توقيع اتفاق، وأمامهما علم المغرب\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }
