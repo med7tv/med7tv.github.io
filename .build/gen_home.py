@@ -66,8 +66,6 @@ def block_html(b):
     # small card is where that space is, so the panel goes there, as a second cell of the
     # same column: the two share the column's height and nothing is left empty.
     body = ''.join(rest)
-    if len(items) == 2:
-        body += WEATHER_PANEL
     return head + '<div class="bg">' + big + '<div class="bs">' + body + '</div></div></section>', []
 
 
@@ -171,6 +169,90 @@ def hero_html(hero, tline):
     return out, []
 
 
+
+# ---- the weather and prayer band at the foot of the homepage -------------------------
+# Drissi, 22-23 Dec 2026: the empty space at the bottom of the page is filled with the
+# weather and the prayer times for Tangier. The times are computed here for the build day
+# and recomputed in the reader's browser for their own day, so the page never shows a stale
+# or invented time: the method is the Moroccan one (Fajr 19 degrees, Isha 17 degrees, Asr
+# standard), the place is Tangier, and the clock is Africa/Casablanca, which the tz database
+# switches between +1 and +0 around Ramadan without anyone editing the page.
+import math
+from datetime import datetime, timedelta
+try:
+    from zoneinfo import ZoneInfo
+except ImportError:  # pragma: no cover
+    ZoneInfo = None
+
+TANGIER = (35.7595, -5.834)
+PRAYER_NAMES = [('Fajr', 'الفجر'), ('Sunrise', 'الشروق'), ('Dhuhr', 'الظهر'),
+                ('Asr', 'العصر'), ('Maghrib', 'المغرب'), ('Isha', 'العشاء')]
+
+
+def _sun(jd):
+    D = jd - 2451545.0
+    g = math.radians(357.529 + 0.98560028 * D)
+    q = 280.459 + 0.98564736 * D
+    L = math.radians(q + 1.915 * math.sin(g) + 0.020 * math.sin(2 * g))
+    e = math.radians(23.439 - 0.00000036 * D)
+    dec = math.asin(math.sin(e) * math.sin(L))
+    ra = math.degrees(math.atan2(math.cos(e) * math.sin(L), math.cos(L))) % 360
+    return math.degrees(dec), ((q - ra + 180 + 360) % 360) - 180
+
+
+def prayer_times(day, lat=TANGIER[0], lon=TANGIER[1]):
+    """UTC times for one day: the sun's altitude decides each prayer, no lookup table."""
+    y, m, d = day.year, day.month, day.day
+    if m <= 2:
+        y, m = y - 1, m + 12
+    A = y // 100
+    jd = (int(365.25 * (y + 4716)) + int(30.6001 * (m + 1)) + d
+          + (2 - A + A // 4) - 1524.5) - lon / (15 * 24)
+    dec, eqt = _sun(jd)
+    noon = 12 - lon / 15 - eqt / 60
+
+    def hour_angle(alt):
+        cos_h = ((math.sin(math.radians(alt)) - math.sin(math.radians(lat)) * math.sin(math.radians(dec)))
+                 / (math.cos(math.radians(lat)) * math.cos(math.radians(dec))))
+        return math.degrees(math.acos(max(-1.0, min(1.0, cos_h)))) / 15
+
+    asr_alt = math.degrees(math.atan(1 / (1 + math.tan(math.radians(abs(lat - dec))))))
+    utc = {'Fajr': noon - hour_angle(-19), 'Sunrise': noon - hour_angle(-0.833),
+           'Dhuhr': noon + 0.03, 'Asr': noon + hour_angle(asr_alt),
+           'Maghrib': noon + hour_angle(-0.833), 'Isha': noon + hour_angle(-17)}
+    out = {}
+    zone = ZoneInfo('Africa/Casablanca') if ZoneInfo else None
+    for k, hours in utc.items():
+        t = datetime(day.year, day.month, day.day) + timedelta(hours=hours)
+        if zone:
+            t = t.replace(tzinfo=ZoneInfo('UTC')).astimezone(zone)
+        out[k] = t.strftime('%H:%M')
+    return out
+
+
+def weather_band():
+    import datetime as _dt
+    t = prayer_times(_dt.date.today())
+    rows = ''.join('<div class="wx-r"><span>%s</span><b>%s</b></div>' % (ar, t[k])
+                   for k, ar in PRAYER_NAMES)
+    return ('<section class="wrap wxband" id="wx"><div class="wx-h"><b>طنجة</b>'
+            '<span>الطقس ومواقيت الصلاة</span></div>'
+            '<div class="wx-b"><span class="wx-k">الطقس الآن</span>'
+            '<b id="wx-temp">—</b><small id="wx-desc">يُحدَّث عند فتح الصفحة</small></div>'
+            '<div class="wx-p" id="wx-prayer">%s</div>'
+            '<small class="wx-s">المواقيت محسوبة لطنجة على طريقة وزارة الأوقاف المغربية '
+            '(الفجر 19°، العشاء 17°) بتوقيت المغرب · الطقس: Open-Meteo</small>'
+            '</section>' % rows)
+
+
+def apply_weather_band(page):
+    page = re.sub(r'<section class="wrap wxband".*?</section>', '', page, flags=re.S)
+    i = page.find('<footer')
+    if i < 0:
+        return page
+    return page[:i] + weather_band() + page[i:]
+
+
 def main():
     reg = json.load(open(REG, encoding='utf8'))
     s = open('index.html', encoding='utf8').read()
@@ -257,6 +339,7 @@ def main():
             return 1
         print('homepage blocks match the registry')
         return 0
+    out = apply_weather_band(out)
     if out != s:
         open('index.html', 'w', encoding='utf8').write(out)
         print('index.html rewritten from the registry')
