@@ -382,9 +382,10 @@
   },
   "health.html": {
    "groups": [
-    41
+    42
    ],
    "order": [
+    "health-blood-agency-platelet-device-2026.html",
     "health-minister-emergency-measures-2026.html",
     "health-moroccan-surgeon-florence-retina.html",
     "soc-health-reference-tariff-2006.html",
@@ -3534,6 +3535,14 @@
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "health.html|health-blood-agency-platelet-device-2026.html": {
+   "u": "health-blood-agency-platelet-device-2026.html",
+   "dek": "الوكالة المغربية للدم ومشتقاته والمدرسة الوطنية العليا للفنون والمهن بحرم الرباط توقعان اتفاقية إطار تطلق مشروع تصميم وتصنيع الجهاز، وتنظمان في اليوم نفسه حملة للتبرع بالدم لفائدة الطلبة.",
+   "img": "<img src=\"https://mawja7.com/lab-bench-illustrative-2026t.jpg\" alt=\"أدوات مختبر طبي على طاولة بيضاء بينها أنابيب وقرص وقطارة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }

@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-minister-emergency-measures-2026.html",
+     "u": "health-blood-agency-platelet-device-2026.html",
      "wrap": false,
      "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/lab-bench-illustrative-2026t.jpg\" alt=\"أدوات مختبر طبي على طاولة بيضاء بينها أنابيب وقرص وقطارة\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "اتفاقية بين وكالة الدم ومدرسة للهندسة لتصنيع أول جهاز مغربي لتحريك أكياس الصفائح الدموية",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-minister-emergency-measures-2026.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/health-minister-emergency-measures-2026-pexels-14555548t.jpg\" alt=\"واجهة مبنى حكومي بنوافذ منتظمة، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "بجيجو يعترف أمام لجنة القطاعات الاجتماعية بمجلس النواب باستمرار الفجوة بين الموارد المعبأة وأثرها على حياة المواطنين، ويعلن تفتيش المصحات الخاصة وتجديد التجهيزات وتشغيل قاعات العمليات الموقفة"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-moroccan-surgeon-florence-retina.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/health-moroccan-surgeon-florence-2026t.jpg\" alt=\"فريق طبي داخل قاعة عمليات مجهزة بشاشة ثلاثية الأبعاد\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا",
      "date": "22 دجنبر 2026",
-     "dek": "الدكتور محمد زيدي، استشاري طب العيون وجراح الشبكية، شارك للمرة الثانية في مؤتمر فلوريتينا بإيطاليا، وكان الطبيب الوحيد من إفريقيا في برنامجه الجراحي المباشر بتقنية ثلاثية الأبعاد"
+     "dek": ""
     },
     {
      "type": "card",
@@ -476,18 +488,6 @@
      "k": "صحة",
      "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة",
      "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-private-sector-cheques-bijou-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/min-bijou-official-2026t.jpg\" alt=\"صورة رسمية لوزير الصحة والحماية الاجتماعية يونس بجيجو، رجل بنظارات وبدلة سوداء وربطة عنق داكنة، وخلفه علم المغرب\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "وزير الصحة يتوعد المصحات المخالفة ويعلن بنية إدارية خاصة بالقطاع الصحي الخاص",
-     "date": "21 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,29 +525,29 @@
  ],
  "tline": [
   {
-   "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
+   "u": "health-blood-agency-platelet-device-2026.html",
    "date": "23 دجنبر 2026",
-   "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
+   "title": "اتفاقية بين وكالة الدم ومدرسة للهندسة لتصنيع أول جهاز مغربي لتحريك أكياس الصفائح الدموية"
   },
   {
-   "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
    "date": "23 دجنبر 2026",
-   "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
+   "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
   },
   {
-   "u": "pol-rahou-kellaa-competences-decision-2026.html",
+   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
    "date": "23 دجنبر 2026",
-   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
+   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
+  },
+  {
+   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
   },
   {
    "u": "soc-morocco-drought-return-periods-study-2026.html",
    "date": "23 دجنبر 2026",
    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
-  },
-  {
-   "u": "soc-phd-theses-employees-ministry-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
   }
  ],
  "ticker": [
@@ -1005,6 +1005,11 @@
    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
    "date": "23 دجنبر 2026",
    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
+  },
+  {
+   "u": "health-blood-agency-platelet-device-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "اتفاقية بين وكالة الدم ومدرسة للهندسة لتصنيع أول جهاز مغربي لتحريك أكياس الصفائح الدموية"
   }
  ],
  "stories": [
@@ -1015,38 +1020,6 @@
    "img": "https://mawja7.com/health-parliament-rabat-2026t.jpg",
    "k": "صحة",
    "title": "بجيجو يعلن إجراءات استعجالية للمنظومة الصحية"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-ouzale-obituary-2026.html",
-   "au": "255",
-   "img": "https://mawja7.com/sport-ouzale-obituary-2026t.jpg",
-   "k": "رياضة",
-   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-health-group-care-pathways-2026.html",
-   "au": "256",
-   "img": "https://mawja7.com/tan-health-group-care-pathways-2026t.jpg",
-   "k": "طنجة",
-   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-fez-flood-ai-models-comparison-2026.html",
-   "au": "262",
-   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-moulouya-flood-susceptibility-2026.html",
-   "au": "254",
-   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
   },
   {
    "cls": "c-culture",
@@ -1097,6 +1070,38 @@
    "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
   },
   {
+   "cls": "c-sports",
+   "u": "sport-ouzale-obituary-2026.html",
+   "au": "255",
+   "img": "https://mawja7.com/sport-ouzale-obituary-2026t.jpg",
+   "k": "رياضة",
+   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-health-group-care-pathways-2026.html",
+   "au": "256",
+   "img": "https://mawja7.com/tan-health-group-care-pathways-2026t.jpg",
+   "k": "طنجة",
+   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "au": "262",
+   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-moulouya-flood-susceptibility-2026.html",
+   "au": "254",
+   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
+  },
+  {
    "cls": "c-health",
    "u": "health-mers-china-who-2026.html",
    "au": "259",
@@ -1111,54 +1116,6 @@
    "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
    "k": "صحة",
    "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-rainfall-readings-24h-2026.html",
-   "au": "250",
-   "img": "https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg",
-   "k": "مجتمع",
-   "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-irt-tangier-general-assembly-2026.html",
-   "au": "242",
-   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
-   "k": "رياضة",
-   "title": "أزمة ثقة في اتحاد طنجة"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-rades-mca-fans-stadium-2026.html",
-   "au": "243",
-   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
-   "k": "رياضة",
-   "title": "اقتحام مدرجات رادس وتأخير المباراة"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-webb-hebe-first-stars-2026.html",
-   "au": "246",
-   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-renfe-gls-data-breach-2026.html",
-   "au": "248",
-   "img": "https://mawja7.com/world-renfe-gls-data-breach-2026t.jpg",
-   "k": "حول العالم",
-   "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-storm-diane-spain-2026.html",
-   "au": "253",
-   "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
-   "k": "حول العالم",
-   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
   },
   {
    "cls": "c-economy",
@@ -1207,39 +1164,97 @@
    "img": "https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026t.jpg",
    "k": "اقتصاد",
    "title": "سفراء 21 دولة في ورزازات لعرض الرؤية السياحية للإقليم"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-rainfall-readings-24h-2026.html",
+   "au": "250",
+   "img": "https://mawja7.com/soc-rainfall-readings-24h-2026t.jpg",
+   "k": "مجتمع",
+   "title": "طنجة الميناء والحاجب في صدارة مقاييس الأمطار"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-irt-tangier-general-assembly-2026.html",
+   "au": "242",
+   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
+   "k": "رياضة",
+   "title": "أزمة ثقة في اتحاد طنجة"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-rades-mca-fans-stadium-2026.html",
+   "au": "243",
+   "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
+   "k": "رياضة",
+   "title": "اقتحام مدرجات رادس وتأخير المباراة"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-webb-hebe-first-stars-2026.html",
+   "au": "246",
+   "img": "https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "أول دليل رصدي على نجوم الجيل الأول في مجرة «هيبي»"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-renfe-gls-data-breach-2026.html",
+   "au": "248",
+   "img": "https://mawja7.com/world-renfe-gls-data-breach-2026t.jpg",
+   "k": "حول العالم",
+   "title": "تسريب بيانات عملاء «رينفي» وشركة طرود إسبانية"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-storm-diane-spain-2026.html",
+   "au": "253",
+   "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
+   "k": "حول العالم",
+   "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
   }
  ],
  "hero": {
-  "cls": "hero c-sports",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/stadium-bowl-illustrative-2026.jpg",
-    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
-    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات",
+    "img": "https://mawja7.com/lab-bench-illustrative-2026.jpg",
+    "u": "health-blood-agency-platelet-device-2026.html",
+    "title": "اتفاقية بين وكالة الدم ومدرسة للهندسة لتصنيع أول جهاز مغربي لتحريك أكياس الصفائح الدموية",
     "whole": false,
     "ar": "",
-    "k": "رياضة",
+    "k": "صحة",
     "d": "23 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/rabat-architecture-illustrative-2026.jpg",
-    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
-    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب",
+    "img": "https://mawja7.com/images/9fb2150412.jpg",
+    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره",
     "whole": false,
     "ar": "",
-    "k": "سياسة",
+    "k": "اقتصاد",
     "d": "23 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/documents-desk-illustrative-2026.jpg",
-    "u": "pol-rahou-kellaa-competences-decision-2026.html",
-    "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة",
+    "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
+    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
     "whole": false,
     "ar": "",
-    "k": "سياسة",
+    "k": "اقتصاد",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026.jpg",
+    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
     "d": "23 دجنبر 2026"
    },
    {
@@ -1247,16 +1262,6 @@
     "img": "https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg",
     "u": "soc-morocco-drought-return-periods-study-2026.html",
     "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/phd-thesis-library-pexels-2026.jpg",
-    "u": "soc-phd-theses-employees-ministry-2026.html",
-    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
     "whole": false,
     "ar": "",
     "k": "مجتمع",
