@@ -2,86 +2,86 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
     "n": "1",
+    "k": "رياضة",
+    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
+   },
+   {
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
    },
    {
     "u": "pol-rahou-kellaa-competences-decision-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
    },
    {
     "u": "soc-morocco-drought-return-periods-study-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "مجتمع",
     "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    },
    {
     "u": "soc-phd-theses-employees-ministry-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
-   },
-   {
-    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
    }
   ],
   "politics.html": [
    {
-    "u": "soc-morocco-drought-return-periods-study-2026.html",
+    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
     "n": "1",
+    "k": "رياضة",
+    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
+   },
+   {
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
+    "n": "2",
     "k": "مجتمع",
     "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    },
    {
     "u": "soc-phd-theses-employees-ministry-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "مجتمع",
     "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
    },
    {
     "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "رياضة",
     "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
    },
    {
     "u": "tan-grand-stade-tanger-security-tender-2026.html",
-    "n": "4",
-    "k": "طنجة",
-    "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
-   },
-   {
-    "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
     "n": "5",
     "k": "طنجة",
-    "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
+    "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
    }
   ],
   "economy.html": [
    {
-    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
     "n": "1",
+    "k": "رياضة",
+    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
+   },
+   {
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
    },
    {
     "u": "pol-rahou-kellaa-competences-decision-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
-   },
-   {
-    "u": "soc-morocco-drought-return-periods-study-2026.html",
-    "n": "3",
-    "k": "مجتمع",
-    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    }
   ],
   "sports.html": [
@@ -118,150 +118,150 @@
   ],
   "culture.html": [
    {
-    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
     "n": "1",
+    "k": "رياضة",
+    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
+   },
+   {
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
    },
    {
     "u": "pol-rahou-kellaa-competences-decision-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
    },
    {
     "u": "soc-morocco-drought-return-periods-study-2026.html",
-    "n": "3",
-    "k": "مجتمع",
-    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
-   },
-   {
-    "u": "soc-phd-theses-employees-ministry-2026.html",
     "n": "4",
     "k": "مجتمع",
-    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    }
   ],
   "world.html": [
    {
-    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
     "n": "1",
+    "k": "رياضة",
+    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
+   },
+   {
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
    },
    {
     "u": "pol-rahou-kellaa-competences-decision-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
    },
    {
     "u": "soc-morocco-drought-return-periods-study-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "مجتمع",
     "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    },
    {
     "u": "soc-phd-theses-employees-ministry-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
-   },
-   {
-    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
    }
   ],
   "society.html": [
    {
-    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
     "n": "1",
+    "k": "رياضة",
+    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
+   },
+   {
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
    },
    {
     "u": "pol-rahou-kellaa-competences-decision-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
    },
    {
     "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "رياضة",
     "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
-   },
-   {
-    "u": "tan-grand-stade-tanger-security-tender-2026.html",
-    "n": "4",
-    "k": "طنجة",
-    "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
    }
   ],
   "health.html": [
    {
-    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
     "n": "1",
+    "k": "رياضة",
+    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
+   },
+   {
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
    },
    {
     "u": "pol-rahou-kellaa-competences-decision-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
    },
    {
     "u": "soc-morocco-drought-return-periods-study-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "مجتمع",
     "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    },
    {
     "u": "soc-phd-theses-employees-ministry-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
-   },
-   {
-    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
    }
   ],
   "tech.html": [
    {
-    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
     "n": "1",
+    "k": "رياضة",
+    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
+   },
+   {
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
    },
    {
     "u": "pol-rahou-kellaa-competences-decision-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
    },
    {
     "u": "soc-morocco-drought-return-periods-study-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "مجتمع",
     "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
    },
    {
     "u": "soc-phd-theses-employees-ministry-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
-   },
-   {
-    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
    }
   ]
  }

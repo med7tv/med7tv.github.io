@@ -192,15 +192,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+     "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/stadium-bowl-illustrative-2026t.jpg\" alt=\"مدرجات ملعب كرة قدم فارغة باللون الأزرق وعشب أخضر في يوم غائم\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/football-pitch-illustrative-2026t.jpg\" alt=\"عشب ملعب كرة قدم أخضر وخط أبيض على أرضية الميدان\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل",
      "date": "23 دجنبر 2026",
-     "dek": ""
+     "dek": "بلاغ النادي يقول إن التعيين يأتي في إطار إعادة الهيكلة الإدارية وتعزيز التواصل المؤسساتي، بعد أسابيع من الاستقالة والتراجع عنها في الجمع العام العادي."
     },
     {
      "type": "row",
@@ -215,27 +227,15 @@
      "dek": "العصبة الوطنية لكرة القدم الاحترافية قررت تخصيص تذاكر ديربي البيضاء لأنصار الفريق المستضيف، على أن يحضر جمهور الوداد لقاء الإياب، والرجاء يطالب بحضور الجماهيرين معا"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-ouzale-obituary-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/sport-ouzale-obituary-2026t.jpg\" alt=\"رجل مسن بشعر رمادي ونظارة يتحدث في ميكروفون وهو يرتدي معطفا أسود ووشاحا داكنا، وخلفه خلفية بيضاء\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "رحيل امحمد أوزال، الرئيس الأسبق للرجاء وصاحب أول لقب قاري في تاريخه",
      "date": "21 دجنبر 2026",
-     "dek": "توفي اليوم الأحد عن أربعة وثمانين سنة بعد مسار بدأ داخل مكتب الرجاء سنة 1972 وقاده إلى رئاسة النادي بين 1989 و1992، ثم إلى رئاسة الجامعة الملكية لألعاب القوى بين 2000 و2006"
-    },
-    {
-     "type": "card",
-     "u": "sport-rades-mca-fans-stadium-2026.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/stadium-seats-pexels-2026t.jpg\" alt=\"مدرجات ملعب رادس ممتلئة بالآلاف من أنصار الفريق الجزائري\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة",
-     "date": "20 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
+  },
+  {
    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
    "date": "23 دجنبر 2026",
    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
@@ -543,11 +548,6 @@
    "u": "soc-phd-theses-employees-ministry-2026.html",
    "date": "23 دجنبر 2026",
    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
-  },
-  {
-   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
   }
  ],
  "ticker": [
@@ -1000,6 +1000,11 @@
    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
    "date": "23 دجنبر 2026",
    "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
+  },
+  {
+   "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
   }
  ],
  "stories": [
@@ -1205,10 +1210,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-politics",
+  "cls": "hero c-sports",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/stadium-bowl-illustrative-2026.jpg",
+    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
+    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات",
+    "whole": false,
+    "ar": "",
+    "k": "رياضة",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/rabat-architecture-illustrative-2026.jpg",
     "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
     "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب",
@@ -1245,16 +1260,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/football-pitch-illustrative-2026.jpg",
-    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-    "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل",
-    "whole": false,
-    "ar": "",
-    "k": "رياضة",
     "d": "23 دجنبر 2026"
    }
   ]
