@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+     "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/empty-stadium-pexels-2026.jpg\" alt=\"مدرجات وملعب كرة قدم فارغان، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لأقفاص استزراع سمكي عائمة في البحر، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
      "date": "23 دجنبر 2026",
-     "dek": ""
+     "dek": "ثمانية أقفاص قطرها 29 مترا على مساحة بحرية تبلغ 375 هكتارا، وطاقة إنتاج مرتقبة تبلغ 2,790 طنا سنويا مع أول حصاد في مارس 2028، وشركة تقول إن رأسمالها مغربي بالكامل"
     },
     {
      "type": "row",
@@ -149,38 +161,26 @@
      "dek": "مطارات المغرب تقول إن المطار تجاوز حجره كامل حركة سنة 2025 التي بلغت 11,4 مليون مسافر، بنمو يزيد على 14 في المائة في سنتين، في إطار استراتيجية «مطارات 2030»"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-ancfcc-record-revenue-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/ancfcc-land-parcels-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لطريق سريع يقطع حقولا وأراضي غير مبنية ومبان صناعية، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة",
      "date": "22 دجنبر 2026",
-     "dek": "المجلس الإداري للوكالة الوطنية للمحافظة العقارية والمسح العقاري والخرائطية صادق على حصيلة 2026: نمو رقم المعاملات بـ12 في المائة، وتحفيظ 1,2 مليون هكتار، وإحداث 453 ألف رسم عقاري، مع 165 ألف رسم بالعالم القروي"
+     "dek": ""
     },
     {
      "type": "card",
      "u": "eco-igf-audit-abandoned-project-studies.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-igf-audit-abandoned-studies-2026t.jpg\" alt=\"اجتماع حكومي في قاعة مجلس بالرباط\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/eco-igf-audit-abandoned-project-studies-pexels-8296970t.jpg\" alt=\"أيد تعمل على وثائق وآلة حاسبة وملفات على مكتب\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة",
-     "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-kenya-morocco-tax-treaty-consultation.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/eco-kenya-tax-treaty-2026t.jpg\" alt=\"إطار من أرشيف موجة 7 عن الملف الضريبي\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب",
      "date": "22 دجنبر 2026",
      "dek": ""
     }
@@ -381,7 +381,7 @@
      "u": "soc-morocco-drought-return-periods-study-2026.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg\" alt=\"أرض طينية متشققة وجافة عن قرب، صورة توضيحية عن الجفاف\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/morocco-drought-cracked-soil-pexels-2026t.jpg\" alt=\"أرض طينية متشققة وجافة عن قرب، صورة توضيحية عن الجفاف\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
@@ -417,7 +417,7 @@
      "u": "society-dgsn-bank-fraud-27-million.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/soc-dgsn-bank-fraud-2026t.jpg\" alt=\"عملة بيتكوين معدنية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/society-dgsn-bank-fraud-27-million-pexels-15256343t.jpg\" alt=\"قاعة بنك قديمة بشبابيك خشبية ومصابيح، بلا لافتات مقروءة\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات",
@@ -429,7 +429,7 @@
      "u": "society-midaoui-student-cost-16000.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/soc-midaoui-student-cost-2026t.jpg\" alt=\"طلبة في قسم دراسي\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/society-midaoui-student-cost-16000-pexels-8199165t.jpg\" alt=\"طلبة في قاعة درس بطاولات وحواسيب محمولة\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا",
@@ -447,7 +447,7 @@
      "u": "health-minister-emergency-measures-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/health-parliament-rabat-2026t.jpg\" alt=\"واجهة مقر البرلمان بالرباط خلف سياج حديدي\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/health-minister-emergency-measures-2026-pexels-14555548t.jpg\" alt=\"واجهة مبنى حكومي بنوافذ منتظمة، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار",
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+   "date": "23 دجنبر 2026",
+   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
+  },
+  {
    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
    "date": "23 دجنبر 2026",
    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
@@ -540,14 +545,9 @@
    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
   },
   {
-   "u": "eco-ancfcc-record-revenue-2026.html",
+   "u": "pol-mansouri-fuel-subsidy-58-billion.html",
    "date": "22 دجنبر 2026",
-   "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
-  },
-  {
-   "u": "culture-farmati-film-carthage-pro-prize.html",
-   "date": "22 دجنبر 2026",
-   "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
+   "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
   }
  ],
  "ticker": [
@@ -940,6 +940,11 @@
    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
    "date": "23 دجنبر 2026",
    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
+  },
+  {
+   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+   "date": "23 دجنبر 2026",
+   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
   }
  ],
  "stories": [
@@ -950,6 +955,14 @@
    "img": "https://mawja7.com/health-parliament-rabat-2026t.jpg",
    "k": "صحة",
    "title": "بجيجو يعلن إجراءات استعجالية للمنظومة الصحية"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-agri-inputs-payment-180-days-2026.html",
+   "au": "257",
+   "img": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
   },
   {
    "cls": "c-culture",
@@ -966,14 +979,6 @@
    "img": "https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026t.jpg",
    "k": "ثقافة وفن",
    "title": "تابوت الملكة إيزيس نفرت والأمير خع إم واست بجنوب سقارة"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-agri-inputs-payment-180-days-2026.html",
-   "au": "257",
-   "img": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
   },
   {
    "cls": "c-economy",
@@ -1149,6 +1154,16 @@
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
+    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026.jpg",
     "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
     "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
@@ -1179,22 +1194,12 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/ancfcc-land-parcels-aerial-pexels-2026.jpg",
-    "u": "eco-ancfcc-record-revenue-2026.html",
-    "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة",
+    "img": "https://mawja7.com/fuel-pump-refueling-pexels-2026.jpg",
+    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
+    "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم",
     "whole": false,
     "ar": "",
-    "k": "اقتصاد",
-    "d": "22 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/carthage-pro-cinema-hall-pexels-2026.jpg",
-    "u": "culture-farmati-film-carthage-pro-prize.html",
-    "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو",
-    "whole": false,
-    "ar": "",
-    "k": "ثقافة وفن",
+    "k": "سياسة",
     "d": "22 دجنبر 2026"
    }
   ]
