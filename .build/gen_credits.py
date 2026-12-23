@@ -58,8 +58,8 @@ def rows_html(rows):
             src = '<a href="%s" rel="nofollow noopener" target="_blank">المصدر</a>' % html.escape(r['source'])
         else:
             src = ''
-        out.append('<li style="padding:8px 0;border-bottom:1px solid var(--line)">'
-                   '<b>%s</b> — %s %s</li>' % (who, lic, src))
+        out.append('<li data-file="%s" style="padding:8px 0;border-bottom:1px solid var(--line)">'
+                   '<b>%s</b> — %s %s</li>' % (html.escape(r['file']), who, lic, src))
     return '\n'.join(out)
 
 

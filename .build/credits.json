@@ -847,25 +847,25 @@
  },
  "tan-wali-private-clinics-meeting-2026.jpg": {
   "file": "tan-wali-private-clinics-meeting-2026.jpg",
-  "photographer": "",
+  "photographer": "طنجة نيوز",
   "licence": "Tanger News، صورة صحافية، الإشارة إلى المصدر",
   "source": "https://mawja7.com/tan-wali-private-clinics-meeting-2026.jpg"
  },
  "cul-mounir-death-2026.jpg": {
   "file": "cul-mounir-death-2026.jpg",
-  "photographer": "",
+  "photographer": "الحساب الرسمي للفنان محمد منير على فيسبوك",
   "licence": "Al Jazeera Net، صورة من الحساب الرسمي للفنان، تنشر مع الإشارة إلى المصدر",
   "source": "https://mawja7.com/cul-mounir-death-2026.jpg"
  },
  "eco-inflation-november-2026-tangier-tetouan.jpg": {
   "file": "eco-inflation-november-2026-tangier-tetouan.jpg",
-  "photographer": "",
+  "photographer": "طنجة 24",
   "licence": "All rights reserved، صورة «طنجة 24» نشرتها مع تقريرها وتنشر مع الإشارة إلى المصدر",
   "source": "https://mawja7.com/eco-inflation-november-2026-tangier-tetouan.jpg"
  },
  "eco-algeciras-tanger-med-trucks-500k-2026.jpg": {
   "file": "eco-algeciras-tanger-med-trucks-500k-2026.jpg",
-  "photographer": "",
+  "photographer": "إل إستريتشو ديخيتال",
   "licence": "All rights reserved، صورة «إل إستريتشو ديخيتال» نشرت مع خبرها وتنشر مع الإشارة إلى المصدر",
   "source": "https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026.jpg"
  },
@@ -952,7 +952,7 @@
  },
  "culture-farmati-carthage-2026.jpg": {
   "file": "culture-farmati-carthage-2026.jpg",
-  "photographer": "",
+  "photographer": "Zawaya24",
   "licence": "Zawaya24",
   "source": "https://mawja7.com/culture-farmati-carthage-2026.jpg"
  },
@@ -1120,5 +1120,17 @@
    "tech-ump-dla-1-pristine-galaxy-2026.html"
   ],
   "source": "https://www.pexels.com/photo/16566110/"
+ },
+ "phd-thesis-library-pexels-2026.jpg": {
+  "file": "phd-thesis-library-pexels-2026.jpg",
+  "photographer": "",
+  "licence": "Pexels",
+  "source": "https://mawja7.com/phd-thesis-library-pexels-2026.jpg"
+ },
+ "nador-youth-training-table-pexels-2026.jpg": {
+  "file": "nador-youth-training-table-pexels-2026.jpg",
+  "photographer": "Pexels",
+  "licence": "Pexels",
+  "source": "https://www.pexels.com/photo/15030654/"
  }
 }

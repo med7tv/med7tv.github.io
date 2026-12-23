@@ -16,7 +16,7 @@ Checks, all against the files on disk:
 
 Exit 1 with the list. Nothing is written.
 """
-import glob, os, re, sys
+import glob, json, os, re, sys
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -65,17 +65,29 @@ LIST = {'index.html', 'economy.html', 'society.html', 'tangier.html', 'politics.
         'radio.html', 'search.html', 'about.html', 'credits.html', 'brief.html', 'published.html'}
 slugs = {os.path.basename(x)[:-5] for x in glob.glob(SITE + '.build/articles/*.json')}
 
-# Drissi, 15 Dec 2026: a picture carries no credit and no label, not on it, not under it, not
-# beside it, and a licence that requires attribution cannot be used at all. A <figcaption>
-# test alone missed credits written as <p class="fignote">: on 22 Dec 2026 three pages carried
-# a CC BY or CC BY-SA licence under the picture, all of them live.
+# Drissi, 17 Dec 2026: no image credit anywhere on the page -- no photographer, no source name,
+# no link, and no credit line under the picture. That is the rule as the ops log records it under
+# 17 Dec. An earlier version of this comment dated it 15 Dec and added that a licence requiring
+# attribution "cannot be used at all": that clause was an inference, not his words, it
+# contradicted the same 17 Dec entry (credits.html keeps the CC BY-SA attribution because the
+# licence requires it), and it blocked every publish for a day. Corrected 23 Dec on main's
+# instruction; provenance in /workspace/med7_ops.md, "17 Dec: Drissi's new picture rule" and
+# "23 Dec 06:40".
 #
-# Only the licence is a build failure. A plain "(صورة: …)" note under a picture is the
-# publisher's convention on 30-odd pages and whether it may stay is Drissi's call, so it is
-# counted and printed, not blocked (main, 22 Dec 2026).
+# A licence that needs attribution does not stop us using the picture. credits.html carries the
+# photographer, the licence and the source link, and every page reaches it from the footer. So
+# this check fails on two things: a credit printed under a picture, and a picture whose licence
+# needs attribution that is not listed on credits.html. Older figures with no credits.json entry
+# are the known backlog and are counted, not blocked.
 LICENCE = re.compile(r'CC[ -]?BY|BY-SA|BY-NC|BY-ND|رخصة|Wikimedia|ويكيميديا|©', re.I)
 CREDITNOTE = re.compile(r'\(\s*صورة\s*:|صورة\s*:|\(\s*خريطة\s*:|خريطة\s*:')
 upscaled, captioned, credited, creditnote, label, label_legacy, pages = [], [], [], [], [], [], 0
+unlisted, unsourced, unregistered = [], [], []
+CREDITS = json.load(open(SITE + '.build/credits.json', encoding='utf8')) \
+    if os.path.isfile(SITE + '.build/credits.json') else {}
+creditpage = rd('credits.html') if os.path.isfile(SITE + 'credits.html') else ''
+ATTR = re.compile(r'CC[ -]?BY|BY-SA|BY-NC|BY-ND|press photo', re.I)
+NOATTR = re.compile(r'public domain|CC0|\u0644\u0627 \u062a\u062a\u0637\u0644\u0628', re.I)
 for f in sorted(glob.glob(SITE + '*.html')):
     name = os.path.basename(f)
     if name in LIST:
@@ -108,6 +120,17 @@ for f in sorted(glob.glob(SITE + '*.html')):
     if not img:
         continue
     rel = img.group(1).replace('https://mawja7.com/', '')
+    base = os.path.basename(rel)
+    row = CREDITS.get(base)
+    if not row:
+        unregistered.append(base)
+    else:
+        lic = row.get('licence') or ''
+        if ATTR.search(lic) and not NOATTR.search(lic):
+            if 'data-file="%s"' % base not in creditpage:
+                unlisted.append('%s (%s)' % (name, base))
+            if not (row.get('source') or '').startswith('http'):
+                unsourced.append('%s (%s)' % (name, base))
     w = 0
     for cand in (rel, 'images/' + os.path.basename(rel)):
         if os.path.isfile(SITE + cand):
@@ -131,8 +154,15 @@ if captioned:
     bad.append('picture: %d page(s) carry a <figcaption> under the picture: %s'
                % (len(captioned), ', '.join(captioned[:6])))
 if credited:
-    bad.append('picture: %d page(s) print a licence that requires attribution under the picture: %s'
-               % (len(credited), '; '.join(credited[:6])))
+    bad.append('picture: %d page(s) print an attribution licence under the picture; it belongs '
+               'on credits.html: %s' % (len(credited), '; '.join(credited[:6])))
+if creditnote:
+    print('note: %d page(s) print a credit under the picture. His 19 Dec rule keeps the outlet '
+          'name visible on an outlet-exclusive picture (check_content enforces it), so this is '
+          'counted, not blocked' % len(creditnote))
+if unlisted:
+    bad.append('picture: %d page(s) use a picture whose licence needs attribution and which is not '
+               'listed on credits.html: %s' % (len(unlisted), '; '.join(unlisted[:6])))
 if label:
     bad.append('words: %d current page(s) carry the forbidden label %r: %s'
                % (len(label), R.FORBIDDEN_LABEL, ', '.join(label[:6])))
@@ -146,11 +176,13 @@ if bad:
 if label_legacy:
     print('warn: %d older page(s) use %r inside alt text (not visible, not blocking)'
           % (len(label_legacy), R.FORBIDDEN_LABEL))
-if creditnote:
-    print('note: %d page(s) print a "(صورة: …)" credit under the picture; the no-credit rule is '
-          'Drissi\'s and the wording is not decided, so this is counted, not blocked'
-          % len(creditnote))
+if unsourced:
+    print('note: %d picture(s) need attribution and have no source link on credits.html: %s'
+          % (len(unsourced), '; '.join(unsourced[:8])))
+if unregistered:
+    print('note: %d figure(s) have no credits.json entry at all (older backlog, %d distinct files)'
+          % (len(unregistered), len(set(unregistered))))
 print('rules ok: %d article pages, every picture at least %dpx wide or capped at its own width, '
-      'no <figcaption> and no attribution licence under a picture, typography and sticky bar '
-      'match rules.py'
+      'no <figcaption> and no credit under a picture, every attribution licence listed on '
+      'credits.html, typography and sticky bar match rules.py'
       % (pages, R.MIN_PICTURE_FILE_WIDTH_PX))

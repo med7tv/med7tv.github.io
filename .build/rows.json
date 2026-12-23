@@ -300,10 +300,11 @@
   },
   "society.html": {
    "groups": [
-    25,
+    26,
     32
    ],
    "order": [
+    "soc-phd-theses-employees-ministry-2026.html",
     "society-rabat-bar-election-challenge-2026.html",
     "society-dgsn-bank-fraud-27-million.html",
     "society-midaoui-student-cost-16000.html",
@@ -2946,7 +2947,7 @@
   "society.html|soc-youth-support-programmes-review-nador-2026.html": {
    "u": "soc-youth-support-programmes-review-nador-2026.html",
    "dek": "الوزير المنتدب المكلف بالشباب قال إن المرحلة المقبلة ستشهد مراجعة البرامج التي لم تحقق نتائجها، والانتقال من البرامج الموحدة إلى مسارات تراعي مؤهلات كل شاب.",
-   "img": "<img src=\"https://mawja7.com/nador-youth-training-pexels-2026t.jpg\" alt=\"مؤطرة تقدم عرضا أمام لوح ورقي في ورشة تكوينية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/nador-youth-training-table-pexels-2026t.jpg\" alt=\"طاولة نقاش حول برامج دعم الشباب، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -3390,6 +3391,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "society.html|soc-phd-theses-employees-ministry-2026.html": {
+   "u": "soc-phd-theses-employees-ministry-2026.html",
+   "dek": "وزارة التعليم العالي قدمت الأرقام أمام لجنة التعليم والثقافة والاتصال بمجلس النواب، ودافعت عن شبكة رسوم التوقيت الميسر (5000 درهم للإجازة و15000 للماستر و20000 للدكتوراه) مع تأكيد أن التكوين العادي يبقى مجانيا",
+   "img": "<img src=\"https://mawja7.com/phd-thesis-library-pexels-2026t.jpg\" alt=\"متخرجة بقبعة وروب تحمل شهادة مطوية بشريط أحمر أمام رفوف كتب\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

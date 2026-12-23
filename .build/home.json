@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "society-rabat-bar-election-challenge-2026.html",
+     "u": "soc-phd-theses-employees-ministry-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/phd-thesis-library-pexels-2026t.jpg\" alt=\"متخرجة بقبعة وروب تحمل شهادة مطوية بشريط أحمر أمام رفوف كتب\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "society-rabat-bar-election-challenge-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/courtroom-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمقاعد خشبية ومنصة القاضي\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "الوكيل العام للملك لدى محكمة الاستئناف بالرباط يطعن أمام القضاء الإداري في نتائج انتخاب النقيب برسم الولاية 2027-2029، ويعتبر أن اللجوء إلى دور ثان بعد تحقق النصاب في الدور الأول يثير إشكالا قانونيا"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "التصيد الرقمي والصوتي أسلوبان رئيسيان في الاحتيال البنكي، والمشتبه فيهم يقبلون على العملات المشفرة لتمويه مسار الأموال، مع 995 قضية احتيال بنكي ورقمي و161 قضية تزييف للعملة خلال 2026"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "society-midaoui-student-cost-16000.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/soc-midaoui-student-cost-2026t.jpg\" alt=\"طلبة في قسم دراسي\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا",
      "date": "22 دجنبر 2026",
-     "dek": "وزير التعليم العالي يوضح أمام لجنة برلمانية أن الكلفة تناهز 10 آلاف درهم دون الخدمات الاجتماعية و16 ألفا معها، مقابل 300 ألف درهم في الجامعات الأوروبية، ويتحدث عن توجه للتخلي عن التكوين المستمر"
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الأمن الوطني يعالج أزيد من 790 ألف قضية في 2026 بنسبة استجلاء تناهز 94.5 في المائة",
-     "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "society-rabat-agdal-signalling-fault.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/boraq-tanger-ville-2026b.jpg\" alt=\"رصيف محطة قطارات مع قطارين ومسافرين\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات",
      "date": "22 دجنبر 2026",
      "dek": ""
     }
@@ -525,9 +525,9 @@
  ],
  "tline": [
   {
-   "u": "health-minister-emergency-measures-2026.html",
-   "date": "22 دجنبر 2026",
-   "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار"
+   "u": "soc-phd-theses-employees-ministry-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
   },
   {
    "u": "culture-farmati-film-carthage-pro-prize.html",
@@ -545,9 +545,9 @@
    "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
   },
   {
-   "u": "eco-cereals-december-rain-deficit.html",
+   "u": "soc-health-reference-tariff-2006.html",
    "date": "22 دجنبر 2026",
-   "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
+   "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
   }
  ],
  "ticker": [
@@ -925,6 +925,11 @@
    "u": "soc-professional-competency-exams-phones-2026.html",
    "date": "17 دجنبر 2026",
    "title": "وزارة التعليم تمنع الهواتف من قاعات امتحانات الكفاءة المهنية وتجمّعها عند المداخل"
+  },
+  {
+   "u": "soc-phd-theses-employees-ministry-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
   }
  ],
  "stories": [
@@ -954,14 +959,6 @@
   },
   {
    "cls": "c-economy",
-   "u": "eco-agri-inputs-payment-180-days-2026.html",
-   "au": "257",
-   "img": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
-  },
-  {
-   "cls": "c-economy",
    "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
    "au": "261",
    "img": "https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026t.jpg",
@@ -977,28 +974,12 @@
    "title": "التضخم 2.9 في المائة في نونبر وطنجة وتطوان فوق المعدل الوطني"
   },
   {
-   "cls": "c-economy",
-   "u": "eco-pm-questioning-purchasing-power-2026.html",
-   "au": "264",
-   "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
-  },
-  {
    "cls": "c-health",
    "u": "health-mers-china-who-2026.html",
    "au": "259",
    "img": "https://mawja7.com/mers-china-quarantine-drill-2015-ct.jpg",
    "k": "صحة",
    "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-private-sector-cheques-bijou-2026.html",
-   "au": "265",
-   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
-   "k": "صحة",
-   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
   },
   {
    "cls": "c-sports",
@@ -1018,19 +999,43 @@
   },
   {
    "cls": "c-tech",
-   "u": "tech-fez-flood-ai-models-comparison-2026.html",
-   "au": "262",
-   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
-  },
-  {
-   "cls": "c-tech",
    "u": "tech-moulouya-flood-susceptibility-2026.html",
    "au": "254",
    "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-agri-inputs-payment-180-days-2026.html",
+   "au": "257",
+   "img": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-pm-questioning-purchasing-power-2026.html",
+   "au": "264",
+   "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "au": "265",
+   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
+   "k": "صحة",
+   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "au": "262",
+   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
   },
   {
    "cls": "c-economy",
@@ -1090,14 +1095,6 @@
   },
   {
    "cls": "c-sports",
-   "u": "sport-irt-tangier-general-assembly-2026.html",
-   "au": "242",
-   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
-   "k": "رياضة",
-   "title": "أزمة ثقة في اتحاد طنجة"
-  },
-  {
-   "cls": "c-sports",
    "u": "sport-rades-mca-fans-stadium-2026.html",
    "au": "243",
    "img": "https://mawja7.com/sport-rades-mca-fans-stadium-2026t.jpg",
@@ -1127,20 +1124,28 @@
    "img": "https://mawja7.com/world-storm-diane-spain-2026t.jpg",
    "k": "حول العالم",
    "title": "العاصفة ديان تضرب شمال إسبانيا وتحذير أحمر على الساحل"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-irt-tangier-general-assembly-2026.html",
+   "au": "242",
+   "img": "https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg",
+   "k": "رياضة",
+   "title": "أزمة ثقة في اتحاد طنجة"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/health-parliament-rabat-2026.jpg",
-    "u": "health-minister-emergency-measures-2026.html",
-    "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار",
+    "img": "https://mawja7.com/phd-thesis-library-pexels-2026.jpg",
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
     "whole": false,
     "ar": "",
-    "k": "صحة",
-    "d": "22 دجنبر 2026"
+    "k": "مجتمع",
+    "d": "23 دجنبر 2026"
    },
    {
     "on": false,
@@ -1174,12 +1179,12 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/tangier-cereal-field-2026b.jpg",
-    "u": "eco-cereals-december-rain-deficit.html",
-    "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب",
+    "img": "https://mawja7.com/hospital-moulay-youssef-rabat-2026b.jpg",
+    "u": "soc-health-reference-tariff-2006.html",
+    "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة",
     "whole": false,
     "ar": "",
-    "k": "اقتصاد",
+    "k": "صحة",
     "d": "22 دجنبر 2026"
    }
   ]
