@@ -2764,12 +2764,13 @@
    "dek": "نرى مجرة «UMP-DLA-1» كما كانت قبل نحو 12.6 مليار سنة، حين كان عمر الكون 1.1 مليار سنة، واستدل الفريق على تركيب غازها من ضوء كوازار يقع خلفها.",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
-   "cls": "c-tech th"
+   "cls": "c-tech th",
+   "img": "<img src=\"https://mawja7.com/ump-dla1-milky-way-pexels-2026t.jpg\" alt=\"مجرة درب التبانة في سماء ليلية\" loading=\"lazy\">"
   },
   "culture.html|culture-unesco-stamp-70-years-2026.html": {
    "u": "culture-unesco-stamp-70-years-2026.html",
    "dek": "حفل الكشف عن الإصدار أقيم بمتحف بريد المغرب بالرباط يوم 17 دجنبر، والذكرى السبعون للانضمام كانت في 7 نونبر 2026.",
-   "img": "",
+   "img": "<img src=\"https://mawja7.com/unesco-70-stamp-2026t.jpg\" alt=\"طابع بريدي تذكاري بمناسبة 70 سنة من شراكة اليونسكو والمغرب\" loading=\"lazy\">",
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
@@ -2889,7 +2890,7 @@
   "economy.html|eco-afdb-morocco-2026-financing-940-million.html": {
    "u": "eco-afdb-morocco-2026-financing-940-million.html",
    "dek": "الممثل المقيم للبنك يقول إن الالتزامات تجاوزت 5 مليارات أورو في خمس سنوات، وإن 2026 تكرّس مستوى يقترب من مليار أورو سنويا.",
-   "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026t.jpg\" alt=\"الواجهة الكاملة لمبنى بنك المغرب بالرباط\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/afdb-financing-works-pexels-2026t.jpg\" alt=\"ورش بناء فوق الماء بعمال\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2897,7 +2898,7 @@
   "economy.html|eco-cour-des-comptes-public-revenues-84.html": {
    "u": "eco-cour-des-comptes-public-revenues-84.html",
    "dek": "التقرير السنوي للمجلس برسم 2025-2026 يسجل ارتفاع هذه العائدات من 9,6 مليارات درهم سنة 2020 إلى 20,6 مليارات درهم سنة 2025، مع تحفظ على ارتباطها بأداء عدد محدود من المؤسسات.",
-   "img": "<img src=\"https://mawja7.com/mauritania-livestock-market-2026t.jpg\" alt=\"أغنام وماعز في سوق للمواشي في نواكشوط بموريتانيا\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/audit-calculator-documents-pexels-2026t.jpg\" alt=\"آلة حاسبة وملفات على مكتب\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2913,7 +2914,7 @@
   "health.html|health-minister-circular-47-measures-2026.html": {
    "u": "health-minister-circular-47-measures-2026.html",
    "dek": "بجيجو وجّه الدورية إلى الإدارة المركزية ومديري المجموعات الصحية الترابية ووكالتي الدم والأدوية، وتنص على إعادة تشغيل التجهيزات المتوقفة داخل 30 يوما وبرنامج تنفيذ داخل سبعة أيام.",
-   "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg\" alt=\"واجهة المركز الاستشفائي مولاي يوسف بالرباط عند المغرب، مبنى أبيض بواجهة زخرفية وعلم المغرب فوق السطح\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/health-circular-medical-imaging-pexels-2026t.jpg\" alt=\"جهاز تصوير طبي داخل قاعة مستشفى\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
@@ -2929,7 +2930,7 @@
   "society.html|soc-rabat-declaration-disability-2026.html": {
    "u": "soc-rabat-declaration-disability-2026.html",
    "dek": "ممثلو جمعيات من 35 بلدا إفريقيا وقعوا الإعلان على هامش المنتدى الإفريقي للطفولة في وضعية إعاقة ذهنية، الذي احتضنته جامعة محمد السادس متعددة التخصصات التقنية بالرباط.",
-   "img": "<img src=\"https://mawja7.com/parliament-rabat-2026t.jpg\" alt=\"واجهة مبنى البرلمان بالرباط خلف سياج حديدي وأشجار\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/rabat-disability-parking-symbol-pexels-2026t.jpg\" alt=\"رمز المقعد المخصص لذوي الاحتياجات على الإسفلت\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2945,7 +2946,7 @@
   "society.html|soc-youth-support-programmes-review-nador-2026.html": {
    "u": "soc-youth-support-programmes-review-nador-2026.html",
    "dek": "الوزير المنتدب المكلف بالشباب قال إن المرحلة المقبلة ستشهد مراجعة البرامج التي لم تحقق نتائجها، والانتقال من البرامج الموحدة إلى مسارات تراعي مؤهلات كل شاب.",
-   "img": "<img src=\"https://mawja7.com/child-internet-age-2026t.jpg\" alt=\"طفل صغير يحمل هاتفا ذكيا بيديه وأحد والديه جالس إلى جانبه\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/nador-youth-training-pexels-2026t.jpg\" alt=\"مؤطرة تقدم عرضا أمام لوح ورقي في ورشة تكوينية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2953,7 +2954,7 @@
   "tangier.html|tan-chinese-firms-construction-tangier-2026.html": {
    "u": "tan-chinese-firms-construction-tangier-2026.html",
    "dek": "منعشون عقاريون يقولون إن شركات صينية بدأت تتكفل بأوراش وتسلمها في الآجال، وإن حضورها يتركز حاليا في المناطق الحرة والصناعية، مع تطلع إلى فتح مجال السكن أمامها.",
-   "img": "",
+   "img": "<img src=\"https://mawja7.com/construction-cranes-pexels-2026t.jpg\" alt=\"رافعات في ورش بناء\" loading=\"lazy\">",
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
@@ -2961,7 +2962,7 @@
   "tangier.html|tan-tangier-airport-rail-final-lots-2026.html": {
    "u": "tan-tangier-airport-rail-final-lots-2026.html",
    "dek": "قيم الأشطر الثلاثة صارت معروفة: 397.31 مليون درهم للشركة الصينية، و636.39 مليونا للفرنسية، و1.619 مليار للمغربية، على خط مزدوج مكهرب بطول 22.5 كيلومتر.",
-   "img": "<img src=\"https://mawja7.com/images/535ff5dff5t.jpg\" alt=\"منظر جوي لميناء طنجة المتوسط من البحر، مع الأرصفة والرافعات والمياه المحيطة\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/tangier-rail-junction-pexels-2026t.jpg\" alt=\"تقاطع سككي وقاطرات على خط حديدي\" loading=\"lazy\">",
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
@@ -3161,7 +3162,7 @@
   "economy.html|eco-agri-inputs-payment-180-days-2026.html": {
    "u": "eco-agri-inputs-payment-180-days-2026.html",
    "dek": "رئيسة الحكومة فاطمة الزهراء المنصوري أحالت مشروع مرسوم يحدد أجلا استثنائيا للأداء لا يتجاوز 180 يوما لمهنيي استيراد وتوزيع وبيع المدخلات الفلاحية على مجلس المنافسة لإبداء الرأي، قبل إحالته على المصادقة",
-   "img": "<img src=\"https://mawja7.com/eco-agri-inputs-payment-180-days-2026.jpg\" alt=\"جرار أخضر يوزع الأسمدة على أرض فلاحية محروثة\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/eco-agri-inputs-payment-180-days-2026t.jpg\" alt=\"جرار أخضر يوزع الأسمدة على أرض فلاحية محروثة\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3257,7 +3258,7 @@
   "health.html|health-moroccan-surgeon-florence-retina.html": {
    "u": "health-moroccan-surgeon-florence-retina.html",
    "dek": "الدكتور محمد زيدي، استشاري طب العيون وجراح الشبكية، شارك للمرة الثانية في مؤتمر فلوريتينا بإيطاليا، وكان الطبيب الوحيد من إفريقيا في برنامجه الجراحي المباشر بتقنية ثلاثية الأبعاد",
-   "img": "<img src=\"https://mawja7.com/health-moroccan-surgeon-florence-2026.jpg\" alt=\"فريق طبي داخل قاعة عمليات مجهزة بشاشة ثلاثية الأبعاد\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/health-moroccan-surgeon-florence-2026t.jpg\" alt=\"فريق طبي داخل قاعة عمليات مجهزة بشاشة ثلاثية الأبعاد\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
@@ -3273,7 +3274,7 @@
   "economy.html|eco-umt-wage-demand-25-30.html": {
    "u": "eco-umt-wage-demand-25-30.html",
    "dek": "النقابة تطالب بزيادة عامة في القطاعين العام والخاص، وبربط الأجور بالأسعار، ورفع المعاشات والحد الأدنى إلى نحو خمسة آلاف درهم، في دورة مجلسها الوطني ببوزنيقة",
-   "img": "<img src=\"https://mawja7.com/eco-umt-wage-demand-2026.jpg\" alt=\"متحدث نقابي في ندوة صحفية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/eco-umt-wage-demand-2026t.jpg\" alt=\"متحدث نقابي في ندوة صحفية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3281,7 +3282,7 @@
   "politics.html|pol-mansouri-fuel-subsidy-58-billion.html": {
    "u": "pol-mansouri-fuel-subsidy-58-billion.html",
    "dek": "رئيسة الحكومة تعرض بمجلس النواب الخيارات التي درسها المجلس التنفيذي في ملف المحروقات، وتقول إن خيار صندوق المقاصة كان سيفرض التراجع عن برامج الدعم الاجتماعي",
-   "img": "<img src=\"https://mawja7.com/pol-mansouri-fuel-subsidy-2026.jpg\" alt=\"رئيسة الحكومة تتحدث من منصة برلمانية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/pol-mansouri-fuel-subsidy-2026t.jpg\" alt=\"رئيسة الحكومة تتحدث من منصة برلمانية\" loading=\"lazy\">",
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
@@ -3289,7 +3290,7 @@
   "culture.html|culture-farmati-film-carthage-pro-prize.html": {
    "u": "culture-farmati-film-carthage-pro-prize.html",
    "dek": "مشروع الفيلم المغربي «ثلاثون سنة بعد» لمصطفى فرماتي يفوز بجائزة في ورشة تكميل، ضمن الدورة السابعة والثلاثين لأيام قرطاج السينمائية التي تختتم السبت بتونس",
-   "img": "<img src=\"https://mawja7.com/culture-farmati-carthage-2026.jpg\" alt=\"تسليم جائزة في منصة قرطاج برو\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/culture-farmati-carthage-2026t.jpg\" alt=\"تسليم جائزة في منصة قرطاج برو\" loading=\"lazy\">",
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
@@ -3305,7 +3306,7 @@
   "economy.html|eco-kenya-morocco-tax-treaty-consultation.html": {
    "u": "eco-kenya-morocco-tax-treaty-consultation.html",
    "dek": "الخزانة الكينية تدعو الشركات والمستثمرين والمهنيين إلى تقديم ملاحظاتهم حول مشروع اتفاقية لتجنب الازدواج الضريبي حتى 8 فبراير 2027، والاتفاقية لم تدخل حيز التنفيذ بعد",
-   "img": "<img src=\"https://mawja7.com/eco-kenya-tax-treaty-2026.jpg\" alt=\"إطار من أرشيف موجة 7 عن الملف الضريبي\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/eco-kenya-tax-treaty-2026t.jpg\" alt=\"إطار من أرشيف موجة 7 عن الملف الضريبي\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3321,7 +3322,7 @@
   "society.html|society-dgsn-annual-results-2026.html": {
    "u": "society-dgsn-annual-results-2026.html",
    "dek": "المديرية العامة للأمن الوطني تنشر حصيلتها السنوية في سنة تزامنت مع الذكرى السبعين لتأسيسها، وتتحدث عن 790 ألف قضية معالجة ونسبة استجلاء 94.5 في المائة وافتتاح مقرها الجديد بالرباط",
-   "img": "",
+   "img": "<img src=\"https://mawja7.com/dgsn-security-camera-pexels-2026t.jpg\" alt=\"كاميرا مراقبة على واجهة مبنى، صورة بالأبيض والأسود\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
