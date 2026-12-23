@@ -1800,5 +1800,17 @@
   "bytes": 70858,
   "file": "maroc-telecom-dataprotect-signing-2026",
   "source": "https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg"
+ },
+ "https://mawja7.com/housing-construction-illustrative-2026.jpg": {
+  "bytes": 84699,
+  "file": "housing-construction-illustrative-2026",
+  "source": "https://mawja7.com/housing-construction-illustrative-2026.jpg",
+  "thumb_bytes": 15582
+ },
+ "https://mawja7.com/empty-parliament-hall-illustrative-2026.jpg": {
+  "bytes": 92242,
+  "file": "empty-parliament-hall-illustrative-2026",
+  "source": "https://mawja7.com/empty-parliament-hall-illustrative-2026.jpg",
+  "thumb_bytes": 19592
  }
 }
