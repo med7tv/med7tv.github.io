@@ -498,6 +498,18 @@
    "items": [
     {
      "type": "big",
+     "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg\" alt=\"مسؤولان يتبادلان مصافحة فوق ملف أحمر أثناء توقيع اتفاق، وأمامهما علم المغرب\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني",
+     "date": "23 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "tech-fez-flood-ai-models-comparison-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -507,23 +519,16 @@
      "title": "باحثون بفاس يقارنون نماذج الذكاء الاصطناعي لرسم خرائط الفيضانات: النموذج الأكبر لم يكن الأدق",
      "date": "21 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tech-moulouya-flood-susceptibility-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg\" alt=\"خريطة ملونة لحوض ملوية تظهر باللون الأحمر الفاتح مناطق عالية القابلية للفيضان على طول الأودية والسفوح، وباللون الأزرق مناطق منخفضة القابلية، مع أسماء مدن مثل إيتزر وبومية وتونفيت\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "دراسة: 277 دوارا و37 ألف هكتار من الأراضي المسقية مهددة بالفيضانات بحوض ملوية",
-     "date": "21 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
+  },
   {
    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
    "date": "23 دجنبر 2026",
@@ -543,11 +548,6 @@
    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
    "date": "23 دجنبر 2026",
    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
-  },
-  {
-   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
   }
  ],
  "ticker": [
@@ -950,6 +950,11 @@
    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
    "date": "23 دجنبر 2026",
    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
+  },
+  {
+   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
   }
  ],
  "stories": [
@@ -1155,10 +1160,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg",
+    "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+    "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
+    "d": "23 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/images/9fb2150412.jpg",
     "u": "eco-afd-water-southern-provinces-50-million-2026.html",
     "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره",
@@ -1192,16 +1207,6 @@
     "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
     "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
     "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026.jpg",
-    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
