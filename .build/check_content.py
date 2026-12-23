@@ -566,10 +566,14 @@ def check_credit_registry(problems, warnings):
         # which would demand the Latin spelling on an Arabic page
         names = [n for n in (outlet_named(row.get('photographer') or ''),
                              outlet_named(row.get('licence') or '')) if n]
-        if names and not missing:
-            note = ' '.join(re.findall(r'<p class="fignote"[^>]*>([^<]*)</p>', s))
-            if not any(n in note for n in names):
-                missing.append('outlet picture with no visible credit to %s' % names[0])
+        # main, 23 Dec 2026 (08:27): an outlet's own picture may not be on a page at all.
+        # The 19 Dec rule ("allowed while the credit is visible") is superseded: a visible
+        # credit still names another outlet on a live page, which Drissi ordered removed at
+        # 01:09. So the picture itself fails, and the fix is a clean replacement frame -
+        # never a credit line, never a blank figure.
+        if names:
+            missing.append('outlet picture (%s): another outlet\'s frame may not appear on a '
+                           'page, replace the picture' % names[0])
         if not missing:
             continue
         msg = 'credit: %s: %s (%s)' % (f, ', '.join(missing), name)

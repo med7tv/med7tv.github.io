@@ -571,7 +571,7 @@ def main(argv):
     else:
         print('picture             ', 'none: the page carries no figure and no panel')
     print('last body para kept ', d['body'][-1][:40] in p)
-    print('sources             ', sum(p.count(s['url']) for s in d['sources']), 'of', len(d['sources']))
+    print('sources             ', sum(p.count(s.get('url') or '\0') for s in d['sources']), 'of', len(d['sources']))
     print('reading minutes     ', re.search(r'دقائق القراءة: (\d+)', p).group(1))
     print('stories             ', rd('index.html').count('<a class="story '), '| card au=%d' % n,
           ('data-au="%d"' % n) in rd('index.html'))
