@@ -674,6 +674,126 @@
  ],
  "stories": [
   {
+   "cls": "c-sports",
+   "u": "sport-raja-wydad-derby-result-2026.html",
+   "au": "297",
+   "k": "رياضة",
+   "img": "https://mawja7.com/football-goal-net-illustrative-2026t.jpg",
+   "title": "الرجاء يفوز على الوداد بثلاثة أهداف لهدفين"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-maternal-mortality-survey-seventh-2026.html",
+   "au": "296",
+   "k": "صحة",
+   "img": "https://mawja7.com/pregnancy-maternity-illustrative-2026t.jpg",
+   "title": "وفيات الأمهات تنزل إلى تسع وأربعين لكل مائة ألف"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
+   "au": "295",
+   "k": "رياضة",
+   "img": "https://mawja7.com/football-pitch-night-illustrative-2026t.jpg",
+   "title": "حكيمي في المركز الخامس عشر عالميا"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-blood-agency-donor-centre-tender-2026.html",
+   "au": "294",
+   "k": "صحة",
+   "img": "https://mawja7.com/blood-donor-arm-illustrative-2026t.jpg",
+   "title": "صفقة لرقمنة سلسلة تدبير الدم"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-btr-tender-us-export-rules-2026.html",
+   "au": "293",
+   "k": "طنجة",
+   "img": "https://mawja7.com/tanger-tech-cranes-illustrative-2026t.jpg",
+   "title": "شرط أمريكي في صفقة معدات مصنع البطاريات بطنجة"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-dgsn-remote-id-renewal-2026.html",
+   "au": "292",
+   "k": "علوم وتكنولوجيا",
+   "img": "https://mawja7.com/remote-id-renewal-phone-illustrative-2026t.jpg",
+   "title": "تجديد البطاقة الوطنية عن بعد يقترب من الإطلاق"
+  },
+  {
+   "cls": "c-society",
+   "u": "society-cndh-ceuta-crossing-report-2026.html",
+   "au": "291",
+   "k": "مجتمع",
+   "img": "https://mawja7.com/ceuta-report-fence-illustrative-2026t.jpg",
+   "title": "تقرير حقوقي عن أحداث العبور إلى سبتة"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
+   "au": "290",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/bam-cyber-illustrative-2026t.jpg",
+   "title": "اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+   "au": "289",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/glass-tower-illustrative-2026t.jpg",
+   "title": "سقف الاستثمار بالخارج يرتفع إلى مئتي مليون"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-45-primary-health-facilities-four-regions-2026.html",
+   "au": "288",
+   "k": "صحة",
+   "img": "https://mawja7.com/hospital-block-illustrative-2026t.jpg",
+   "title": "خمسة وأربعون مؤسسة صحية تدخل الخدمة"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+   "au": "287",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/gid-fournisseurs-desk-illustrative-2026t.jpg",
+   "title": "منصة الأداءات متوقفة والمقاولات تنتظر"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-un-caretaker-secretary-general-pollard-2026.html",
+   "au": "286",
+   "k": "حول العالم",
+   "img": "https://mawja7.com/gov-facade-2-illustrative-2026t.jpg",
+   "title": "أول امرأة تقود الأمم المتحدة بالنيابة"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-olive-oil-eu-petition-2026.html",
+   "au": "285",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/gov-stairs-illustrative-2026t.jpg",
+   "title": "عريضة إسبانية ضد زيت الزيتون المغربي"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
+   "au": "284",
+   "k": "طنجة",
+   "img": "https://mawja7.com/sea-surface-illustrative-2026t.jpg",
+   "title": "استنفار أمني قرب سبتة"
+  },
+  {
+   "cls": "c-politics",
+   "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
+   "au": "283",
+   "k": "سياسة",
+   "img": "https://mawja7.com/diplomatic-building-illustrative-2026t.jpg",
+   "title": "سفارة إسرائيل بالرباط في غشت"
+  },
+  {
    "cls": "c-economy",
    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
    "au": "268",
@@ -752,126 +872,6 @@
    "img": "https://mawja7.com/stadium-bowl-illustrative-2026t.jpg",
    "k": "رياضة",
    "title": "الرباط تحتضن ملحق مونديال السيدات"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-grand-stade-tanger-security-tender-2026.html",
-   "au": "279",
-   "img": "sport-stand-empty-pexels-2026t.jpg",
-   "k": "طنجة",
-   "title": "5 ملايين درهم سنويا لتأمين ملعب طنجة الكبير"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
-   "au": "280",
-   "img": "olive-mill-intake-illustrative-2026t.jpg",
-   "k": "طنجة",
-   "title": "تلوث وادي اللكوس: 14 محضرا ضد معاصر الزيتون"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-tangier-airport-traffic-november-2026.html",
-   "au": "281",
-   "img": "tan-tangier-airport-terminal-illustrative-2026t.jpg",
-   "k": "طنجة",
-   "title": "مطار طنجة يقترب من ثلاثة ملايين مسافر"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
-   "au": "272",
-   "img": "https://mawja7.com/maroc-telecom-dataprotect-signing-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» للأمن السيبراني"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
-   "au": "273",
-   "img": "road-closure-barriers-illustrative-2026t.jpg",
-   "k": "حول العالم",
-   "title": "إغلاق طرقات بيروت صباحا وفتحها قبل الظهر"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-philippines-sotto-vice-president-2026.html",
-   "au": "282",
-   "img": "https://mawja7.com/empty-parliament-hall-illustrative-2026t.jpg",
-   "k": "حول العالم",
-   "title": "سوتو نائبا لرئيس الفلبين خلفا لدوتيرتي"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-minister-emergency-measures-2026.html",
-   "au": "266",
-   "img": "https://mawja7.com/health-parliament-rabat-2026t.jpg",
-   "k": "صحة",
-   "title": "بجيجو يعلن إجراءات استعجالية للمنظومة الصحية"
-  },
-  {
-   "cls": "c-culture",
-   "u": "cul-mounir-death-2026.html",
-   "au": "258",
-   "img": "https://mawja7.com/cul-mounir-death-2026t.jpg",
-   "k": "ثقافة وفن",
-   "title": "رحيل محمد منير عن 72 سنة"
-  },
-  {
-   "cls": "c-culture",
-   "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
-   "au": "263",
-   "img": "https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026t.jpg",
-   "k": "ثقافة وفن",
-   "title": "تابوت الملكة إيزيس نفرت والأمير خع إم واست بجنوب سقارة"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-agri-inputs-payment-180-days-2026.html",
-   "au": "257",
-   "img": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "أجل أداء استثنائي لموردي المدخلات الفلاحية"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
-   "au": "261",
-   "img": "https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-inflation-november-2026-tangier-tetouan.html",
-   "au": "260",
-   "img": "https://mawja7.com/eco-inflation-november-2026-tangier-tetouant.jpg",
-   "k": "اقتصاد",
-   "title": "التضخم 2.9 في المائة في نونبر وطنجة وتطوان فوق المعدل الوطني"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-pm-questioning-purchasing-power-2026.html",
-   "au": "264",
-   "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-mers-china-who-2026.html",
-   "au": "259",
-   "img": "https://mawja7.com/mers-china-quarantine-drill-2015-ct.jpg",
-   "k": "صحة",
-   "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-private-sector-cheques-bijou-2026.html",
-   "au": "265",
-   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
-   "k": "صحة",
-   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
   }
  ],
  "hero": {
