@@ -5,9 +5,11 @@ Usage:
     python3 .build/gen_brief.py            # write the page
     python3 .build/gen_brief.py --check    # report whether it is on the newest briefs
 
-The homepage's brief cards and this page are the same list: the newest items in
-.build/clips.json. The page is rebuilt on every publish so «بالمختصر» never shows a
-week-old strip.
+The list is the newest stories on the site, read from the article pages themselves,
+not from the clip registry: a story with no audio is still a brief, and tying the page
+to clips.json meant «بالمختصر» could not move until an MP3 arrived (main, 24 Dec). The
+page is rebuilt on every publish. --from-clips restores the old behaviour, and a run
+that must leave the page alone skips the step with --no-brief.
 """
 import datetime
 import json
@@ -41,18 +43,64 @@ def meta(u):
     return chip, 'c-society'
 
 
+LIST_PAGES = {'index.html', 'brief.html', 'radio.html', 'audio.html', 'video.html',
+              'search.html', 'published.html', 'credits.html', 'about.html',
+              'tangier.html', 'politics.html', 'economy.html', 'sports.html',
+              'culture.html', 'world.html', 'society.html', 'health.html', 'tech.html'}
+MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز', 'غشت',
+          'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
+
+
+def story_rows():
+    """The newest stories, read from the pages themselves."""
+    rows = json.load(open(SITE + '.build/rows.json', encoding='utf8'))['rows']
+    img = {}
+    for r in rows.values():
+        img.setdefault(r['u'], r.get('img') or '')
+    out = []
+    for f in os.listdir(SITE):
+        if not f.endswith('.html') or f in LIST_PAGES:
+            continue
+        t = open(SITE + f, encoding='utf8').read()
+        if 'class="isart"' not in t:
+            continue
+        h1 = re.search(r'<h1>(.*?)</h1>', t, re.S)
+        m = re.search(r'<div class="dates"><b>نُشر:</b>\s*(\d{1,2})\s+(\S+)\s+(\d{4})', t)
+        if not h1 or not m or m.group(2) not in MONTHS:
+            continue
+        iso = '%04d-%02d-%02d' % (int(m.group(3)), MONTHS.index(m.group(2)) + 1, int(m.group(1)))
+        chip = re.search(r'<span class="chip">([^<]*)</span>', t)
+        out.append({'u': f, 't': re.sub(r'\s+', ' ', h1.group(1)).strip(),
+                    'd': '%s %s %s' % (m.group(1), m.group(2), m.group(3)),
+                    'iso': iso, 'img': img.get(f, ''),
+                    'chip': (chip.group(1).strip() if chip else '')})
+    out.sort(key=lambda c: (c['iso'], c['u']), reverse=True)
+    return out
+
+
 def build():
-    clips = [c for c in json.load(open(SITE + '.build/clips.json', encoding='utf8'))
-             if not c.get('hidden')]
-    clips.sort(key=lambda c: -c['n'])
+    if '--from-clips' in sys.argv:
+        clips = [c for c in json.load(open(SITE + '.build/clips.json', encoding='utf8'))
+                 if not c.get('hidden')]
+        clips.sort(key=lambda c: -c['n'])
+        for c in clips:
+            c['chip'] = ''
+    else:
+        clips = story_rows()
     cards = []
     for c in clips[:LIMIT]:
         name, cls = meta(c['u'])
         if c.get('img'):
-            cards.append('<a class="card" href="%s"><div class="ph %s "><img src="%s" alt="%s" loading="lazy">'
-                         '<span>%s</span></div><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
-                         % (c['u'], cls, c['img'], html.escape(alts.alt_for(c['u']) or c['t'], quote=True),
-                            name, name, c['t'], c['d']))
+            im = c['img']
+            if im.lstrip().startswith('<img'):
+                cards.append('<a class="card" href="%s"><div class="ph %s ">%s'
+                             '<span>%s</span></div><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
+                             % (c['u'], cls, im, name, name, c['t'], c['d']))
+            else:
+                cards.append('<a class="card" href="%s"><div class="ph %s "><img src="%s" alt="%s" loading="lazy">'
+                             '<span>%s</span></div><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
+                             % (c['u'], cls, im, html.escape(alts.alt_for(c['u']) or c['t'], quote=True),
+                                name, name, c['t'], c['d']))
         else:
             cards.append('<a class="card nopic" href="%s"><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
                          % (c['u'], name, c['t'], c['d']))

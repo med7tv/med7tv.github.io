@@ -535,7 +535,11 @@ def main():
     for c in changes:
         print('changed   ', c)
 
-    for cmd in ('gen_rows.py', 'gen_home.py', 'gen_picks.py', 'gen_brief.py'):
+    steps = ['gen_rows.py', 'gen_home.py', 'gen_picks.py', 'gen_brief.py']
+    # --no-brief: a run that must leave «بالمختصر» exactly as it is skips its generator
+    if '--no-brief' in sys.argv:
+        steps = [x for x in steps if x != 'gen_brief.py']
+    for cmd in steps:
         rc = subprocess.run([sys.executable, SITE + '.build/' + cmd]).returncode
         print('%-14s exit %d' % (cmd, rc))
         if rc != 0:
