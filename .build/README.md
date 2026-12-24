@@ -209,3 +209,23 @@ somewhere harmless, the real file is left stale, and the commit still comes back
 committed" — the same empty-looking success either way. So: check the folder in the URL
 before you stage, and after the commit read the file back from origin. A commit click is not
 a write.
+
+## Known junk in this folder (24 Dec 2026)
+
+These files are article data that was uploaded while the browser was standing in `.build` instead of
+`.build/articles`. Nothing reads them, nothing serves them (`.build` is not published), and they are
+harmless — but they are the fingerprint of the folder mistake, so they stay listed here until the
+delete route works or someone deletes them by hand:
+
+- `.build/cul-caftan-zellige-santiago-arabic-day-2026.json`
+- `.build/cul-chef-mohamed-ouach-michelin-tarragona-2026.json`
+- `.build/eco-housing-direct-support-137709-beneficiaries-2026.json`
+- `.build/eco-olive-oil-eu-petition-2026.json`
+- `.build/eco-pm-questioning-purchasing-power-2026.json`
+- `.build/pol-hamouchi-kuwait-state-security-cooperation-2026.json`
+- `.build/pol-israel-embassy-rabat-dakhla-consulate-2027.json`
+- `.build/sport-irt-tanger-spokesperson-hachoumi-2026.json`
+- `.build/sport-raja-wydad-derby-2026.json`
+- `.build/tan-fnideq-ceuta-border-security-new-year-2026.json`
+- `.build/tan-grand-stade-tanger-security-tender-2026.json`
+- `.build/world-beirut-roads-closure-hezbollah-2026-12-23.json`
