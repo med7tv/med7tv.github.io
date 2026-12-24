@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    38
+    39
    ],
    "order": [
+    "tan-btr-tender-us-export-rules-2026.html",
     "tan-fnideq-ceuta-border-security-new-year-2026.html",
     "tan-tangier-airport-traffic-november-2026.html",
     "tan-loukkos-olive-mill-pollution-fines-2026.html",
@@ -3633,6 +3634,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "tangier.html|tan-btr-tender-us-export-rules-2026.html": {
+   "u": "tan-btr-tender-us-export-rules-2026.html",
+   "dek": "الشركة الصينية المكلفة بالأشغال تقول إنها مدرجة على قائمة رقابة تجارية أمريكية وتطلب من الموردين ضمان ألا تكون منتجاتهم وبرمجياتهم خاضعة لتلك القواعد، في مشروع بمدينة محمد السادس طنجة تيك.",
+   "img": "<img src=\"https://mawja7.com/tanger-tech-cranes-illustrative-2026t.jpg\" alt=\"رافعات برجية صفراء في سماء زرقاء صافية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }

@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
+     "u": "tan-btr-tender-us-export-rules-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/tanger-tech-cranes-illustrative-2026b.jpg\" alt=\"رافعات برجية صفراء في سماء زرقاء صافية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية",
+     "date": "24 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/sea-surface-illustrative-2026t.jpg\" alt=\"سطح ماء أزرق متموج تحت ضوء النهار، صورة توضيحية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة",
      "date": "24 دجنبر 2026",
-     "dek": ""
+     "dek": "القوات العمومية تعزز انتشارها على المسالك الحدودية بين معبر باب سبتة ومنطقة بليونش، والفنيدق تحتضن اجتماعا أمنيا رفيع المستوى، دون إعلان رسمي عن الحصيلة أو الأعداد."
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "حصيلة المكتب الوطني للمطارات إلى متم نونبر 2026 تسجل مليونين و800 ألف و407 مسافرين مقابل مليونين و585 ألفا و498 في الفترة نفسها من 2025، وارتفاع حركة الطائرات 11,6 في المائة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"olive-mill-intake-illustrative-2026t.jpg\" alt=\"كمية كبيرة من حبوب الزيتون الأخضر والأسود مكوَّمة في حاوية استقبال معدنية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم",
      "date": "23 دجنبر 2026",
-     "dek": "وكالة الحوض المائي تقول إن تغير لون مياه الوادي مرتبط بالتصريف العشوائي لمادة المرجان من معاصر الزيتون دون معالجة، وإن التدخلات شملت حجز مضخة ورصد أربع آبار غير مرخصة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -50,18 +62,6 @@
      "k": "طنجة",
      "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب",
      "date": "23 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-tanger-region-sorep-company-2026.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/tan-region-council-vote-2026t.jpg\" alt=\"أعضاء مجلس جهة طنجة تطوان الحسيمة يصوتون في دورة استثنائية\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "جهة طنجة تطوان الحسيمة تصادق على تحويل وكالتها الجهوية إلى شركة برأسمال مليون درهم",
-     "date": "22 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -501,7 +501,7 @@
      "u": "tech-dgsn-remote-id-renewal-2026.html",
      "wrap": false,
      "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/remote-id-renewal-phone-illustrative-2026b.jpg\" alt=\"يد تحمل هاتفا ذكيا بشاشة سوداء فارغة على خلفية ضبابية، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/remote-id-renewal-phone-illustrative-2026t.jpg\" alt=\"يد تحمل هاتفا ذكيا بشاشة سوداء فارغة على خلفية ضبابية، صورة توضيحية\" loading=\"lazy\">",
      "label": "علوم وتكنولوجيا",
      "k": "علوم وتكنولوجيا",
      "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا",
@@ -525,9 +525,9 @@
  ],
  "tline": [
   {
-   "u": "tech-dgsn-remote-id-renewal-2026.html",
+   "u": "tan-btr-tender-us-export-rules-2026.html",
    "date": "24 دجنبر 2026",
-   "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا"
+   "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية"
   },
   {
    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
@@ -540,14 +540,14 @@
    "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة"
   },
   {
+   "u": "tech-dgsn-remote-id-renewal-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا"
+  },
+  {
    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
    "date": "24 دجنبر 2026",
    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
-  },
-  {
-   "u": "health-45-primary-health-facilities-four-regions-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
   }
  ],
  "ticker": [
@@ -565,6 +565,11 @@
    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
    "date": "24 دجنبر 2026",
    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
+  },
+  {
+   "u": "tan-btr-tender-us-export-rules-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية"
   },
   {
    "u": "sport-raja-wydad-derby-2026.html",
@@ -665,11 +670,6 @@
    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
    "date": "23 دجنبر 2026",
    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
-  },
-  {
-   "u": "health-blood-agency-platelet-device-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "اتفاقية بين وكالة الدم ومدرسة للهندسة لتصنيع أول جهاز مغربي لتحريك أكياس الصفائح الدموية"
   }
  ],
  "stories": [
@@ -875,16 +875,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-tangier",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/remote-id-renewal-phone-illustrative-2026.jpg",
-    "u": "tech-dgsn-remote-id-renewal-2026.html",
-    "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا",
+    "img": "https://mawja7.com/tanger-tech-cranes-illustrative-2026.jpg",
+    "u": "tan-btr-tender-us-export-rules-2026.html",
+    "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية",
     "whole": false,
     "ar": "",
-    "k": "علوم وتكنولوجيا",
+    "k": "طنجة",
     "d": "24 دجنبر 2026"
    },
    {
@@ -909,22 +909,22 @@
    },
    {
     "on": false,
+    "img": "https://mawja7.com/remote-id-renewal-phone-illustrative-2026.jpg",
+    "u": "tech-dgsn-remote-id-renewal-2026.html",
+    "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
+    "d": "24 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/glass-tower-illustrative-2026.jpg",
     "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
     "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "24 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/hospital-block-illustrative-2026.jpg",
-    "u": "health-45-primary-health-facilities-four-regions-2026.html",
-    "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات",
-    "whole": false,
-    "ar": "",
-    "k": "صحة",
     "d": "24 دجنبر 2026"
    }
   ]
