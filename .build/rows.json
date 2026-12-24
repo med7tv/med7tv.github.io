@@ -187,10 +187,11 @@
   },
   "sports.html": {
    "groups": [
-    15,
+    16,
     16
    ],
    "order": [
+    "sport-raja-wydad-derby-result-2026.html",
     "sport-hakimi-top100-ranking-fifteenth-2026.html",
     "sport-raja-wydad-derby-2026.html",
     "sport-irt-tanger-spokesperson-hachoumi-2026.html",
@@ -3669,6 +3670,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "sports.html|sport-raja-wydad-derby-result-2026.html": {
+   "u": "sport-raja-wydad-derby-result-2026.html",
+   "dek": "أيوب العملود سجل هدف الفوز من ضربة جزاء في الدقيقة الأولى من الوقت بدل الضائع، بعد مباراة شهدت خمسة أهداف وثلاث ضربات جزاء، وجرت في غياب لافت لأنصار الفريق الضيف.",
+   "img": "<img src=\"https://mawja7.com/football-goal-net-illustrative-2026t.jpg\" alt=\"شبكة مرمى كرة قدم في المقدمة ومدرجات ملعب غير واضحة في الخلفية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }

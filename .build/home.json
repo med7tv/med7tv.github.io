@@ -192,15 +192,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
+     "u": "sport-raja-wydad-derby-result-2026.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/football-goal-net-illustrative-2026t.jpg\" alt=\"شبكة مرمى كرة قدم في المقدمة ومدرجات ملعب غير واضحة في الخلفية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع",
+     "date": "24 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/football-pitch-night-illustrative-2026t.jpg\" alt=\"ملعب كرة قدم بالعشب الطبيعي ليلا مع مرمى في الخلفية، صورة توضيحية\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم",
      "date": "24 دجنبر 2026",
-     "dek": ""
+     "dek": "قائمة سنوية تصدرها صحيفة بريطانية وضعت ظهير باريس سان جيرمان وقائد المنتخب المغربي في المرتبة الخامسة عشرة، بعد هاري كين ولامين يامال وكيليان مبابي في المراكز الثلاثة الأولى."
     },
     {
      "type": "row",
@@ -215,26 +227,14 @@
      "dek": "العصبة الوطنية لكرة القدم الاحترافية قررت تخصيص تذاكر ديربي البيضاء لأنصار الفريق المستضيف، على أن يحضر جمهور الوداد لقاء الإياب، والرجاء يطالب بحضور الجماهيرين معا"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/sport-dugout-empty-pexels-2026t.jpg\" alt=\"مقعد بديل فارغ تحت مظلة صفراء على حافة ملعب كرة قدم\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل",
-     "date": "23 دجنبر 2026",
-     "dek": "بلاغ النادي يقول إن التعيين يأتي في إطار إعادة الهيكلة الإدارية وتعزيز التواصل المؤسساتي، بعد أسابيع من الاستقالة والتراجع عنها في الجمع العام العادي."
-    },
-    {
-     "type": "card",
-     "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/stadium-bowl-illustrative-2026t.jpg\" alt=\"مدرجات ملعب كرة قدم فارغة باللون الأزرق وعشب أخضر في يوم غائم\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات",
      "date": "23 دجنبر 2026",
      "dek": ""
     }
@@ -447,7 +447,7 @@
      "u": "health-maternal-mortality-survey-seventh-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/pregnancy-maternity-illustrative-2026b.jpg\" alt=\"امرأة حامل بفستان برتقالي تضع يدها على بطنها، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/pregnancy-maternity-illustrative-2026t.jpg\" alt=\"امرأة حامل بفستان برتقالي تضع يدها على بطنها، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية",
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "sport-raja-wydad-derby-result-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع"
+  },
+  {
    "u": "health-maternal-mortality-survey-seventh-2026.html",
    "date": "24 دجنبر 2026",
    "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية"
@@ -543,11 +548,6 @@
    "u": "tan-btr-tender-us-export-rules-2026.html",
    "date": "24 دجنبر 2026",
    "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية"
-  },
-  {
-   "u": "tech-dgsn-remote-id-renewal-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا"
   }
  ],
  "ticker": [
@@ -570,6 +570,11 @@
    "u": "tan-btr-tender-us-export-rules-2026.html",
    "date": "24 دجنبر 2026",
    "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية"
+  },
+  {
+   "u": "sport-raja-wydad-derby-result-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع"
   },
   {
    "u": "sport-raja-wydad-derby-2026.html",
@@ -665,11 +670,6 @@
    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
    "date": "23 دجنبر 2026",
    "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
-  },
-  {
-   "u": "soc-phd-theses-employees-ministry-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-sports",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/football-goal-net-illustrative-2026.jpg",
+    "u": "sport-raja-wydad-derby-result-2026.html",
+    "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع",
+    "whole": false,
+    "ar": "",
+    "k": "رياضة",
+    "d": "24 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/pregnancy-maternity-illustrative-2026.jpg",
     "u": "health-maternal-mortality-survey-seventh-2026.html",
     "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "طنجة",
-    "d": "24 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/remote-id-renewal-phone-illustrative-2026.jpg",
-    "u": "tech-dgsn-remote-id-renewal-2026.html",
-    "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا",
-    "whole": false,
-    "ar": "",
-    "k": "علوم وتكنولوجيا",
     "d": "24 دجنبر 2026"
    }
   ]
