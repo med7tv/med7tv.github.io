@@ -465,7 +465,18 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
     # A note under the picture, when the data file carries one: the words a reader needs to
     # read the frame honestly ("the picture is from the archive, not from the event").
     # Rendered here so a note cannot be forgotten on the story where it matters (19 Dec).
-    note = FIGNOTE % d['fignote'].strip() if (d.get('fignote') or '').strip() else ''
+    # 24 Dec 2026: the desk's data files carry the note as image.note, not as a top-level
+    # fignote, so three stories published today with no note under the picture at all while
+    # everyone believed it was there. Take whichever is present; the note is not optional
+    # for an illustrative frame.
+    _note = (d.get('fignote') or '').strip() or ((d.get('image') or {}).get('note') or '').strip()
+    # The desk's notes carry production asides meant for us, not for a reader: a local file
+    # path ('نسخة محلية: /downloads/lib/...') and the reel line ('أفقية ولا تحمل 1080x1920').
+    # They must never reach the page, so drop those clauses and keep the reader's words.
+    _note = re.sub(r'\s*[،,]?\s*نسخة محلية:[^،]*', '', _note)
+    _note = re.sub(r'\s*[،,]?\s*[^،]*1080x1920[^،]*', '', _note)
+    _note = re.sub(r'^\s*\d{3,4}\s*[x×]\s*\d{3,4}\s*[،,]\s*', '', _note).strip()
+    note = FIGNOTE % _note if _note else ''
     return ('<figure class="fig">'
             '<div class="ph %s big"%s><img src="%s" alt="%s" loading="lazy"%s>%s<span%s>%s</span></div>%s</figure>'
             % (sec_cls, ph_style, img,
