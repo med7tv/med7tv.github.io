@@ -51,6 +51,13 @@ MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'ي�
           'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
 
 
+def stamps():
+    try:
+        return json.load(open(SITE + '.build/published_at.json', encoding='utf8'))
+    except Exception:
+        return {}
+
+
 def story_rows():
     """The newest stories, read from the pages themselves."""
     rows = json.load(open(SITE + '.build/rows.json', encoding='utf8'))['rows']
@@ -74,7 +81,9 @@ def story_rows():
                     'd': '%s %s %s' % (m.group(1), m.group(2), m.group(3)),
                     'iso': iso, 'img': img.get(f, ''),
                     'chip': (chip.group(1).strip() if chip else '')})
-    out.sort(key=lambda c: (c['iso'], c['u']), reverse=True)
+    pub = stamps()
+    # publication time, not the file name: inside one day the name order was alphabetical
+    out.sort(key=lambda c: (pub.get(c['u'], 0), c['iso'], c['u']), reverse=True)
     return out
 
 

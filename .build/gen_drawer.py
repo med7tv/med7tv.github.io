@@ -68,7 +68,8 @@ def newest():
         if not h1 or not m or m.group(2) not in MONTHS:
             continue
         iso = '%04d-%02d-%02d' % (int(m.group(3)), MONTHS.index(m.group(2)) + 1, int(m.group(1)))
-        out.append(((pub.get(f, 0), iso, f), f, bl.get(f) or re.sub(r'\s+', ' ', h1.group(1)).strip(),
+        stamp = pub.get(f) or int(os.path.getmtime(SITE + f))
+        out.append(((stamp, iso, f), f, bl.get(f) or re.sub(r'\s+', ' ', h1.group(1)).strip(),
                     '%s %s %s' % (m.group(1), m.group(2), m.group(3))))
     out.sort(reverse=True)
     return out[:KEEP]
