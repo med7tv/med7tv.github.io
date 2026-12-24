@@ -657,7 +657,11 @@ def main(argv):
     # publish_list writes published.html, and gen_fresh takes the hero and the strips from
     # that order, so the list has to be written first (20 Dec 2026: a story built a minute
     # after another was not the hero because gen_fresh ran before the list was rewritten).
-    for cmd in (['.build/gen_clips.py', 'write'], ['.build/publish_list.py'],
+    # 24 Dec 2026: gen_published_at must run before anything rewrites pages. Every page it
+    # does not already know gets its file mtime as the stamp, and gen_drawer rewrites all of
+    # them, so running it after a renewal stamps the whole site with one time and the strip
+    # falls back to alphabetical order inside the day.
+    for cmd in (['.build/gen_published_at.py'], ['.build/gen_clips.py', 'write'], ['.build/publish_list.py'],
                 ['.build/gen_fresh.py'], ['.build/gen_brief.py'],
                 ['.build/gen_credits.py'], ['.build/gen_related.py'], ['.build/gen_topics.py'],
                 ['.build/apply_structured.py'], ['.build/check_structured.py'],
