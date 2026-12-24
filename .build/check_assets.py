@@ -57,7 +57,10 @@ def main():
     refs = set()
     for f in glob.glob(SITE + '*.html'):
         s = open(f, encoding='utf8').read()
-        refs |= set(re.findall(r'https://mawja7\.com/(images/[A-Za-z0-9._-]+)', s))
+        # every picture a page asks the host for, wherever it lives: the legacy images/
+        # folder and the root-level pool frames alike. The root frames were invisible to
+        # this check until 24 Dec 2026, and a story went live whose hero was a 404.
+        refs |= set(re.findall(r'https://mawja7\.com/((?:images/)?[A-Za-z0-9._-]+\.jpg)', s))
     refs = sorted(refs)
     with ThreadPoolExecutor(12) as ex:
         res = list(ex.map(status, refs))
