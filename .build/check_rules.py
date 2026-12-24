@@ -99,11 +99,19 @@ for f in sorted(glob.glob(SITE + '*.html')):
     # the ban is on what a reader sees. alt text is a description for a screen reader, not
     # a label on the page, so it is counted separately (78 older pages describe their
     # picture that way) and never blocks.
-    visible = re.sub(r'<[^>]+>', ' ', s)
-    if R.FORBIDDEN_LABEL in visible:
-        # pages this build writes cannot carry it (article_schema fails the file); the old
-        # ones can, and main has them on tomorrow's list, so they are counted, not blocked
-        (label if name[:-5] in slugs else label_legacy).append(name)
+    # Main, 24 Dec 2026: the ban was on the bare label, not on the word. «صورة توضيحية»
+    # inside a sentence that describes the frame and says what it is not is the standard
+    # Arabic term and says more than a negation alone. What fails now is a note that is
+    # only a label: strip the label phrases from the fignote and see what is left.
+    _notes = re.findall(r'<p class="fignote"[^>]*>(.*?)</p>', s, re.S)
+    for _n in _notes:
+        _n = re.sub(r'<[^>]+>', ' ', _n)
+        _bare = _n
+        for _lab in ('صورة توضيحية', 'صورة أرشيفية', 'صورة من الأرشيف', 'صورة تعبيرية'):
+            _bare = _bare.replace(_lab, '')
+        if len(re.sub(r'[\s.,،؛:—–\-()]+', '', _bare)) < 8:
+            (label if name[:-5] in slugs else label_legacy).append(name)
+            break
     m = re.search(r'<figure class="fig">(.*?)</figure>', s, re.S)
     if not m:
         continue

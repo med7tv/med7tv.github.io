@@ -312,6 +312,18 @@
    "items": [
     {
      "type": "big",
+     "u": "world-un-caretaker-secretary-general-pollard-2026.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://mawja7.com/gov-facade-2-illustrative-2026t.jpg\" alt=\"واجهة مبنى إداري من الزجاج والفولاذ مقابل سماء زرقاء، صورة توضيحية\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة",
+     "date": "24 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-philippines-sotto-vice-president-2026.html",
      "wrap": false,
      "cls": "c-world ",
@@ -356,18 +368,6 @@
      "k": "حول العالم",
      "title": "هجوم سيبراني يسرب بيانات عملاء «رينفي» وشركة طرود في إسبانيا",
      "date": "20 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-hormuz-tankers-mines-2026.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/world-hormuz-tankers-mines-2026t.jpg\" alt=\"مضيق هرمز وخليج عمان ليلا من مدار الأرض، وأضواء المدن على الساحلين\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز",
-     "date": "19 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,14 +525,14 @@
  ],
  "tline": [
   {
+   "u": "world-un-caretaker-secretary-general-pollard-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
+  },
+  {
    "u": "eco-olive-oil-eu-petition-2026.html",
    "date": "24 دجنبر 2026",
    "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
-  },
-  {
-   "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
   },
   {
    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
@@ -540,17 +540,22 @@
    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
   },
   {
+   "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
+  },
+  {
    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
    "date": "23 دجنبر 2026",
    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
-  },
-  {
-   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-   "date": "23 دجنبر 2026",
-   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
   }
  ],
  "ticker": [
+  {
+   "u": "world-un-caretaker-secretary-general-pollard-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
+  },
   {
    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
    "date": "24 دجنبر 2026",
@@ -665,11 +670,6 @@
    "u": "society-rabat-bar-election-challenge-2026.html",
    "date": "22 دجنبر 2026",
    "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني"
-  },
-  {
-   "u": "society-rabat-agdal-signalling-fault.html",
-   "date": "22 دجنبر 2026",
-   "title": "عطب تقني بمحطة الرباط أكدال يربك حركة القطارات"
   }
  ],
  "stories": [
@@ -875,26 +875,26 @@
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-world",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/gov-facade-2-illustrative-2026.jpg",
+    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
+    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة",
+    "whole": false,
+    "ar": "",
+    "k": "حول العالم",
+    "d": "24 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/gov-stairs-illustrative-2026.jpg",
     "u": "eco-olive-oil-eu-petition-2026.html",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "24 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/sea-surface-illustrative-2026.jpg",
-    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
-    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة",
-    "whole": false,
-    "ar": "",
-    "k": "طنجة",
     "d": "24 دجنبر 2026"
    },
    {
@@ -909,19 +909,19 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/images/9fb2150412.jpg",
-    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره",
+    "img": "https://mawja7.com/sea-surface-illustrative-2026.jpg",
+    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
+    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة",
     "whole": false,
     "ar": "",
-    "k": "اقتصاد",
-    "d": "23 دجنبر 2026"
+    "k": "طنجة",
+    "d": "24 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
-    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
+    "img": "https://mawja7.com/images/9fb2150412.jpg",
+    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",

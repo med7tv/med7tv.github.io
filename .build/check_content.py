@@ -761,10 +761,16 @@ def check_credit(problems):
             if '<b class="cred"' in s:
                 problems.append(f'credit: {f}: the picture still carries a credit overlay; '
                                 f'a picture carries no credit any more')
+            # Main, 24 Dec 2026: the ban was on the bare label, not the word. Inside a
+            # sentence that describes the frame and says what it is not, «صورة توضيحية» is
+            # the standard Arabic term. What fails is a note that is only a label.
             for m in re.finditer(r'<p class="fignote"[^>]*>([^<]*)</p>', s):
-                if 'صورة توضيحية' in m.group(1):
-                    problems.append(f'credit: {f}: the «صورة توضيحية» line is retired; '
-                                    f'a picture carries no label')
+                _bare = m.group(1)
+                for _lab in ('صورة توضيحية', 'صورة أرشيفية', 'صورة من الأرشيف', 'صورة تعبيرية'):
+                    _bare = _bare.replace(_lab, '')
+                if len(re.sub(r'[\s.,،؛:—–\-()]+', '', _bare)) < 8:
+                    problems.append(f'credit: {f}: the note under the picture is only a label; '
+                                    f'it must say what is actually in the frame')
         for m in re.finditer(r'<b class="cred"[^>]*>(.*?)</b>', s, re.S):
             t = txt(m.group(1))
             if not t.startswith('تصوير: '):

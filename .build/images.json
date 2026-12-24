@@ -2019,6 +2019,13 @@
   "bytes": 312474,
   "file": "gov-stairs-illustrative-2026",
   "source": "https://mawja7.com/gov-stairs-illustrative-2026.jpg",
-  "thumb_bytes": 14232
+  "thumb_bytes": 14232,
+  "licence": "Pexels"
+ },
+ "https://mawja7.com/gov-facade-2-illustrative-2026.jpg": {
+  "bytes": 69159,
+  "file": "gov-facade-2-illustrative-2026",
+  "source": "https://mawja7.com/gov-facade-2-illustrative-2026.jpg",
+  "thumb_bytes": 13877
  }
 }
