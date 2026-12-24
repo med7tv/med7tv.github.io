@@ -87,11 +87,11 @@
      "u": "pol-rahou-kellaa-competences-decision-2026.html",
      "wrap": false,
      "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/documents-desk-illustrative-2026t.jpg\" alt=\"شخص بقميص أبيض يرتب أوراقا على مكتب عليه هاتف وآلة حاسبة\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/gov-facade-3-illustrative-2026t.jpg\" alt=\"واجهة مبنى أبيض بزوايا هندسية تحت سماء زرقاء\" loading=\"lazy\">",
      "label": "سياسة",
      "k": "سياسة",
      "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة",
-     "date": "23 دجنبر 2026",
+     "date": "24 دجنبر 2026",
      "dek": ""
     },
     {
@@ -545,9 +545,9 @@
    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
   },
   {
-   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+   "u": "pol-rahou-kellaa-competences-decision-2026.html",
    "date": "24 دجنبر 2026",
-   "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
+   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
   }
  ],
  "ticker": [
@@ -570,6 +570,11 @@
    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
    "date": "24 دجنبر 2026",
    "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
+  },
+  {
+   "u": "pol-rahou-kellaa-competences-decision-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
   },
   {
    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
@@ -627,11 +632,6 @@
    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
   },
   {
-   "u": "pol-rahou-kellaa-competences-decision-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
-  },
-  {
    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
    "date": "23 دجنبر 2026",
    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
@@ -673,6 +673,14 @@
   }
  ],
  "stories": [
+  {
+   "cls": "c-politics",
+   "u": "pol-rahou-kellaa-competences-decision-2026.html",
+   "au": "276",
+   "img": "https://mawja7.com/gov-facade-3-illustrative-2026t.jpg",
+   "k": "سياسة",
+   "title": "قرار رسمي يحدد صلاحيات رحو والكلاع"
+  },
   {
    "cls": "c-sports",
    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
@@ -728,14 +736,6 @@
    "img": "https://mawja7.com/rabat-architecture-illustrative-2026t.jpg",
    "k": "سياسة",
    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-rahou-kellaa-competences-decision-2026.html",
-   "au": "276",
-   "img": "https://mawja7.com/documents-desk-illustrative-2026t.jpg",
-   "k": "سياسة",
-   "title": "قرار رسمي يحدد صلاحيات رحو والكلاع"
   },
   {
    "cls": "c-society",
@@ -919,12 +919,12 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/sport-dugout-empty-pexels-2026.jpg",
-    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-    "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل",
+    "img": "https://mawja7.com/gov-facade-3-illustrative-2026.jpg",
+    "u": "pol-rahou-kellaa-competences-decision-2026.html",
+    "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة",
     "whole": false,
     "ar": "",
-    "k": "رياضة",
+    "k": "سياسة",
     "d": "24 دجنبر 2026"
    }
   ]
