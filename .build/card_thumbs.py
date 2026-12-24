@@ -20,6 +20,11 @@ SIZES = {'t': (400, 207), 'b': (800, 415)}
 # never cropped: a story whose data file sets "fit": "full" (the King's official photo,
 # an infographic) keeps its whole frame everywhere, so it gets no card variant at all.
 WHOLE = {'king-official-portrait-2026.jpg', 'king-council-ministers-districts-2026.jpg'}
+# Frames whose subject sits low enough that a top crop cuts it; cropped from the vertical
+# centre instead. Empty on 24 Dec 2026: the hand-and-phone frame was tried here and the
+# top crop turned out to be the better one, so the set stays empty as the hook for the
+# next frame that needs it.
+CROP_MID = set()
 
 made = 0
 switched = 0
@@ -56,7 +61,8 @@ def make(url, kind):
     iw, ih = im.size
     cw, ch = min(w, iw), min(h, ih)
     left = (iw - cw) // 2
-    im.crop((left, 0, left + cw, ch)).save(dst, 'JPEG', quality=78, optimize=True, progressive=True)
+    top = (ih - ch) // 2 if rel in CROP_MID else 0
+    im.crop((left, top, left + cw, top + ch)).save(dst, 'JPEG', quality=78, optimize=True, progressive=True)
     return 1
 
 
