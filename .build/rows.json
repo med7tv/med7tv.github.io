@@ -387,9 +387,10 @@
   },
   "health.html": {
    "groups": [
-    42
+    43
    ],
    "order": [
+    "health-45-primary-health-facilities-four-regions-2026.html",
     "health-blood-agency-platelet-device-2026.html",
     "health-minister-emergency-measures-2026.html",
     "health-moroccan-surgeon-florence-retina.html",
@@ -3588,6 +3589,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "health.html|health-45-primary-health-facilities-four-regions-2026.html": {
+   "u": "health-45-primary-health-facilities-four-regions-2026.html",
+   "dek": "خمس وعشرون منشأة بفاس-مكناس وأربعة عشر بسوس-ماسة وخمس ببني ملال-خنيفرة وواحدة بالرباط-سلا-القنيطرة دخلت الخدمة بعد إعادة التأهيل والتجهيز، مع تفقد أشغال المستشفيين الجهوي والجامعي ببني ملال.",
+   "img": "<img src=\"https://mawja7.com/hospital-block-illustrative-2026.jpg\" alt=\"واجهة مبنى مؤسساتي حديث بصفائح بيضاء ونوافذ شريطية وحديقة صغيرة أمامه، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
