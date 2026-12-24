@@ -177,3 +177,25 @@ above a flag or the ceiling above a classroom.
 7. Leads and lists are derived, never typed. A section's lead and its homepage block follow
    the newest story in `.build/rows.json`; the picks box and the brief page follow the newest
    stories site-wide. `gen_fresh.py --check` is the test that they still do.
+
+## Rebuilding a page that already exists (24 Dec 2026)
+
+`build_article.py` builds a new story. It cannot rebuild one: `article_schema.py` refuses a slug
+whose `.html` is already there ("already exists; a new item needs its own name"), and if you
+delete the page first to get past that, the build then trips
+
+    assert page not in sec['order'], 'that article is already in the section order'
+
+at the very end — after it has already written the page. So on a rebuild the script exits 1
+having done its job, and its generators never run. The exit code means nothing there.
+
+To rebuild a page on purpose: delete the `.html`, run `build_article.py`, then run
+`gen_fresh.py` and `gen_related.py` by hand, and check the diff against the old page (the only
+difference should be the change you meant). Do not read the exit code as a verdict.
+
+## An upload batch that keeps returning HTTP 400 (24 Dec 2026)
+
+Suspect the tab before the payload. A tab that has staged a batch and then errored keeps
+erroring on every later commit, with the same file list that worked a minute earlier. Open a
+fresh tab (`create-tab`), navigate to the upload page again, and run the same batch: it goes
+through first time. Three consecutive 400s on a 16-file batch became one clean commit that way.

@@ -496,6 +496,15 @@ def main(argv):
     errors, warnings = schema.validate(d)
     for w in warnings:
         print('warn:', w)
+    # 24 Dec 2026, main's ruling: a picture without a note is not a finished page. Three
+    # stories went up today with a picture and no words under it because the note lived in
+    # image.note and nothing required it. A frame that genuinely needs no note says so in
+    # the data file ("fignote": "none"), and that is the only way past this.
+    _img = (d.get('image') or {}).get('url') or ''
+    _note = (d.get('fignote') or '').strip() or ((d.get('image') or {}).get('note') or '').strip()
+    if _img and not _note and (d.get('fignote') or '').strip().lower() != 'none':
+        errors.append('fignote: the page carries a picture and no note under it; write one, '
+                      'or set "fignote": "none" if this frame genuinely needs none')
     if errors:
         for e in errors:
             print('FAIL:', e)
