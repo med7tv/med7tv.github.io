@@ -505,6 +505,34 @@ def main(argv):
     if _img and not _note and (d.get('fignote') or '').strip().lower() != 'none':
         errors.append('fignote: the page carries a picture and no note under it; write one, '
                       'or set "fignote": "none" if this frame genuinely needs none')
+    # 24 Dec 2026, the desk's pool rules (the institutional frames, and every illustrative
+    # frame with them): the note says the picture is illustrative, the credit stays empty,
+    # and the alt describes what is actually in the frame. A frame may not be captioned as a
+    # place it does not show.
+    _kind = ((d.get('image') or {}).get('kind') or '').strip().lower()
+    if _img and (_kind == 'illustrative' or '-illustrative-' in _img) and _note:
+        if ((d.get('image') or {}).get('credit') or '').strip():
+            errors.append('image.credit: an illustrative frame keeps its credit empty; the '
+                          'licence and the photo page live in credits.json')
+        if not (d.get('alt') or '').strip():
+            errors.append('alt: an illustrative frame still needs an alt that describes what '
+                          'is actually in the picture')
+        # A frame may not be captioned as a place or an institution it does not show. A
+        # mention is allowed only when it is denied ("وليست للبرلمان"), so the check looks
+        # for a negation just before the word rather than banning the word outright.
+        for _w in ('الرباط', 'الدار البيضاء', 'طنجة', 'فنيدق', 'سبتة', 'وزارة', 'عمالة',
+                   'ولاية', 'البرلمان', 'مقر', 'قصر'):
+            _start = 0
+            while True:
+                _i = _note.find(_w, _start)
+                if _i < 0:
+                    break
+                _before = _note[max(0, _i - 25):_i]
+                if not any(_n in _before for _n in ('ليست', 'ليس', 'لا ', 'غير', 'دون')):
+                    errors.append('fignote: an illustrative frame is captioned as %r, which it '
+                                  'does not show; deny it ("وليست ...") or drop the word' % _w)
+                    break
+                _start = _i + len(_w)
     if errors:
         for e in errors:
             print('FAIL:', e)
