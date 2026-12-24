@@ -91,7 +91,7 @@
      "label": "سياسة",
      "k": "سياسة",
      "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة",
-     "date": "24 دجنبر 2026",
+     "date": "23 دجنبر 2026",
      "dek": ""
     },
     {
@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-olive-oil-eu-petition-2026.html",
+     "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/gid-fournisseurs-desk-illustrative-2026.jpg\" alt=\"مكتب خال عليه حاسوب محمول شاشته مطفأة وأكواب زجاجية مقابل نافذة كبيرة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة",
+     "date": "24 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-olive-oil-eu-petition-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/gov-stairs-illustrative-2026t.jpg\" alt=\"درج خرساني فارغ بمقبض معدني وضوء عصر، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي",
      "date": "24 دجنبر 2026",
-     "dek": ""
+     "dek": "محام إسباني تقدم بعريضة في غشت تطالب بالتحقيق في واردات الزيتون وزيت الزيتون من المغرب على مدى عشر سنوات، ولجنة العرائض تحدد لها جلسة في الثامن والعشرين من يناير، في وقت تقول أرقام التجارة الإسبانية إن الواردات من المغرب انتقلت إلى أكثر من اثنين وعشرين ألف طن."
     },
     {
      "type": "row",
@@ -145,20 +157,20 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
-     "date": "24 دجنبر 2026",
+     "date": "23 دجنبر 2026",
      "dek": "الوزيرة المكلفة بالإسكان قالت بمجلس المستشارين إن الطلبات بلغت 276 ألفا و844، وإن النساء شكلن 48 في المائة من المستفيدين والشباب دون الأربعين 52 في المائة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لأقفاص استزراع سمكي عائمة في البحر، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
      "date": "23 دجنبر 2026",
-     "dek": "ثمانية أقفاص قطرها 29 مترا على مساحة بحرية تبلغ 375 هكتارا، وطاقة إنتاج مرتقبة تبلغ 2,790 طنا سنويا مع أول حصاد في مارس 2028، وشركة تقول إن رأسمالها مغربي بالكامل"
+     "dek": ""
     },
     {
      "type": "card",
@@ -171,18 +183,6 @@
      "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
      "date": "23 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/images/9fb2150412t.jpg\" alt=\"صورة جوية لسد وبحيرة بين تلال وأشجار\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره",
-     "date": "23 دجنبر 2026",
-     "dek": ""
     }
    ]
   },
@@ -192,27 +192,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+     "u": "sport-raja-wydad-derby-2026.html",
      "wrap": false,
      "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/sport-dugout-empty-pexels-2026t.jpg\" alt=\"مقعد بديل فارغ تحت مظلة صفراء على حافة ملعب كرة قدم\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل",
-     "date": "24 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "row",
-     "u": "sport-raja-wydad-derby-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/sport-seats-yellow-pexels-2026t.jpg\" alt=\"مقاعد صفراء مرقّمة فارغة في مدرجات ملعب\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار",
      "date": "24 دجنبر 2026",
-     "dek": "العصبة الوطنية لكرة القدم الاحترافية قررت تخصيص تذاكر ديربي البيضاء لأنصار الفريق المستضيف، على أن يحضر جمهور الوداد لقاء الإياب، والرجاء يطالب بحضور الجماهيرين معا"
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
+     "img": "<img src=\"https://mawja7.com/sport-dugout-empty-pexels-2026t.jpg\" alt=\"مقعد بديل فارغ تحت مظلة صفراء على حافة ملعب كرة قدم\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل",
+     "date": "23 دجنبر 2026",
+     "dek": "بلاغ النادي يقول إن التعيين يأتي في إطار إعادة الهيكلة الإدارية وتعزيز التواصل المؤسساتي، بعد أسابيع من الاستقالة والتراجع عنها في الجمع العام العادي."
     },
     {
      "type": "row",
@@ -331,7 +331,7 @@
      "label": "حول العالم",
      "k": "حول العالم",
      "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار",
-     "date": "24 دجنبر 2026",
+     "date": "23 دجنبر 2026",
      "dek": ""
     },
     {
@@ -525,14 +525,19 @@
  ],
  "tline": [
   {
-   "u": "world-un-caretaker-secretary-general-pollard-2026.html",
+   "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
    "date": "24 دجنبر 2026",
-   "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
+   "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
   },
   {
    "u": "eco-olive-oil-eu-petition-2026.html",
    "date": "24 دجنبر 2026",
    "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
+  },
+  {
+   "u": "world-un-caretaker-secretary-general-pollard-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
   },
   {
    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
@@ -543,11 +548,6 @@
    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
    "date": "24 دجنبر 2026",
    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
-  },
-  {
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
   }
  ],
  "ticker": [
@@ -555,11 +555,6 @@
    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
    "date": "24 دجنبر 2026",
    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
-  },
-  {
-   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
-   "date": "24 دجنبر 2026",
-   "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
   },
   {
    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
@@ -572,16 +567,6 @@
    "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار"
   },
   {
-   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
-  },
-  {
-   "u": "pol-rahou-kellaa-competences-decision-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
-  },
-  {
    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
    "date": "24 دجنبر 2026",
    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
@@ -592,14 +577,19 @@
    "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
   },
   {
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+   "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
    "date": "24 دجنبر 2026",
-   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
+   "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
   },
   {
    "u": "world-philippines-sotto-vice-president-2026.html",
    "date": "23 دجنبر 2026",
    "title": "الكونغرس الفلبيني يصادق على تعيين فيسنتي سوتو نائبا للرئيس خلفا لسارة دوتيرتي"
+  },
+  {
+   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+   "date": "23 دجنبر 2026",
+   "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
   },
   {
    "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
@@ -627,6 +617,11 @@
    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
   },
   {
+   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
+  },
+  {
    "u": "soc-phd-theses-employees-ministry-2026.html",
    "date": "23 دجنبر 2026",
    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
@@ -635,6 +630,11 @@
    "u": "soc-morocco-drought-return-periods-study-2026.html",
    "date": "23 دجنبر 2026",
    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+  },
+  {
+   "u": "pol-rahou-kellaa-competences-decision-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
   },
   {
    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
@@ -652,6 +652,11 @@
    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
   },
   {
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
+  },
+  {
    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
    "date": "23 دجنبر 2026",
    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
@@ -665,11 +670,6 @@
    "u": "tan-tanger-region-sorep-company-2026.html",
    "date": "22 دجنبر 2026",
    "title": "جهة طنجة تطوان الحسيمة تصادق على تحويل وكالتها الجهوية إلى شركة برأسمال مليون درهم"
-  },
-  {
-   "u": "society-rabat-bar-election-challenge-2026.html",
-   "date": "22 دجنبر 2026",
-   "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني"
   }
  ],
  "stories": [
@@ -680,6 +680,14 @@
    "img": "eco-housing-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "137 ألف مستفيد من الدعم المباشر للسكن"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+   "au": "273",
+   "img": "road-closure-barriers-illustrative-2026t.jpg",
+   "k": "حول العالم",
+   "title": "إغلاق طرقات بيروت صباحا وفتحها قبل الظهر"
   },
   {
    "cls": "c-politics",
@@ -698,22 +706,6 @@
    "title": "الهشومي ناطقا رسميا باسم اتحاد طنجة"
   },
   {
-   "cls": "c-world",
-   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
-   "au": "273",
-   "img": "road-closure-barriers-illustrative-2026t.jpg",
-   "k": "حول العالم",
-   "title": "إغلاق طرقات بيروت صباحا وفتحها قبل الظهر"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-   "au": "268",
-   "img": "https://mawja7.com/images/9fb2150412t.jpg",
-   "k": "اقتصاد",
-   "title": "50,5 مليون أورو فرنسية لماء الأقاليم الجنوبية"
-  },
-  {
    "cls": "c-economy",
    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
    "au": "269",
@@ -728,6 +720,22 @@
    "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg",
    "k": "اقتصاد",
    "title": "مزرعة سمكية بحرية تجريبية قبالة رأس الماء"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
+   "au": "278",
+   "img": "https://mawja7.com/stadium-bowl-illustrative-2026t.jpg",
+   "k": "رياضة",
+   "title": "الرباط تحتضن ملحق مونديال السيدات"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+   "au": "268",
+   "img": "https://mawja7.com/images/9fb2150412t.jpg",
+   "k": "اقتصاد",
+   "title": "50,5 مليون أورو فرنسية لماء الأقاليم الجنوبية"
   },
   {
    "cls": "c-health",
@@ -752,14 +760,6 @@
    "img": "https://mawja7.com/phd-thesis-library-pexels-2026t.jpg",
    "k": "مجتمع",
    "title": "1300 من 2200 أطروحة دكتوراه أنجزها موظفون وأجراء"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
-   "au": "278",
-   "img": "https://mawja7.com/stadium-bowl-illustrative-2026t.jpg",
-   "k": "رياضة",
-   "title": "الرباط تحتضن ملحق مونديال السيدات"
   },
   {
    "cls": "c-tangier",
@@ -827,6 +827,14 @@
   },
   {
    "cls": "c-economy",
+   "u": "eco-pm-questioning-purchasing-power-2026.html",
+   "au": "264",
+   "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+  },
+  {
+   "cls": "c-economy",
    "u": "eco-agri-inputs-payment-180-days-2026.html",
    "au": "257",
    "img": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026t.jpg",
@@ -850,14 +858,6 @@
    "title": "التضخم 2.9 في المائة في نونبر وطنجة وتطوان فوق المعدل الوطني"
   },
   {
-   "cls": "c-economy",
-   "u": "eco-pm-questioning-purchasing-power-2026.html",
-   "au": "264",
-   "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
-  },
-  {
    "cls": "c-health",
    "u": "health-mers-china-who-2026.html",
    "au": "259",
@@ -875,16 +875,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/gov-facade-2-illustrative-2026.jpg",
-    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
-    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة",
+    "img": "https://mawja7.com/gid-fournisseurs-desk-illustrative-2026.jpg",
+    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة",
     "whole": false,
     "ar": "",
-    "k": "حول العالم",
+    "k": "اقتصاد",
     "d": "24 دجنبر 2026"
    },
    {
@@ -895,6 +895,16 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
+    "d": "24 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/gov-facade-2-illustrative-2026.jpg",
+    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
+    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة",
+    "whole": false,
+    "ar": "",
+    "k": "حول العالم",
     "d": "24 دجنبر 2026"
    },
    {
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "طنجة",
-    "d": "24 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/eco-housing-illustrative-2026.jpg",
-    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "24 دجنبر 2026"
    }
   ]

@@ -79,9 +79,10 @@
   },
   "economy.html": {
    "groups": [
-    95
+    96
    ],
    "order": [
+    "eco-gid-fournisseurs-outage-contractors-2026.html",
     "eco-olive-oil-eu-petition-2026.html",
     "eco-housing-direct-support-137709-beneficiaries-2026.html",
     "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
@@ -187,8 +188,8 @@
     16
    ],
    "order": [
-    "sport-irt-tanger-spokesperson-hachoumi-2026.html",
     "sport-raja-wydad-derby-2026.html",
+    "sport-irt-tanger-spokesperson-hachoumi-2026.html",
     "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
     "sport-ouzale-obituary-2026.html",
     "sport-rades-mca-fans-stadium-2026.html",
@@ -3579,6 +3580,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "economy.html|eco-gid-fournisseurs-outage-contractors-2026.html": {
+   "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+   "dek": "مصادر من المقاولات تقول إن منصة «جيد الموردين» التابعة للخزينة العامة متوقفة عن العمل منذ أكثر من خمسة أيام، ما يمنع إيداع حوالات الأداء والفواتير ومعالجتها، في وقت تستعد فيه الشركات لإقفال السنة المالية، من دون توضيح رسمي للأسباب أو لموعد عودة الخدمة.",
+   "img": "<img src=\"https://mawja7.com/gid-fournisseurs-desk-illustrative-2026.jpg\" alt=\"مكتب خال عليه حاسوب محمول شاشته مطفأة وأكواب زجاجية مقابل نافذة كبيرة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
