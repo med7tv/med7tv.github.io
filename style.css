@@ -206,3 +206,7 @@ body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
    Type sizes are the shared ones. Picture cards and their wrappers keep their own
    height at every width, and the section rows are untouched: they use .row.nopic. */
 @media(max-width:520px){.stories>.story.nopic{flex:0 0 100%;align-self:stretch;justify-content:flex-start;padding-bottom:0}.stories>.story.nopic>b{margin:auto 0}.stories>.sw:has(>.story.nopic){align-self:stretch}.stories>.sw:has(>.story.nopic)>.story{flex:1 1 auto;height:auto;justify-content:flex-start;padding-bottom:0}.stories>.sw:has(>.story.nopic)>.story>b{margin:auto 0}}
+/* 24 Dec 2026, main: the circles row is a scroller and the next circle peeks at the left
+   edge (RTL). Its label was cut mid-word and read as a stray character, so the last 12px
+   fade instead of cutting: the peek stays, the half-word does not. */
+.tcs{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 12px),transparent 100%);mask-image:linear-gradient(to left,#000 calc(100% - 12px),transparent 100%)}
