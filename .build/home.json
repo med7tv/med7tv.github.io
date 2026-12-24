@@ -9,7 +9,7 @@
      "u": "tan-btr-tender-us-export-rules-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/tanger-tech-cranes-illustrative-2026b.jpg\" alt=\"رافعات برجية صفراء في سماء زرقاء صافية، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/tanger-tech-cranes-illustrative-2026t.jpg\" alt=\"رافعات برجية صفراء في سماء زرقاء صافية، صورة توضيحية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية",
@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-45-primary-health-facilities-four-regions-2026.html",
+     "u": "health-blood-agency-donor-centre-tender-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/hospital-block-illustrative-2026t.jpg\" alt=\"واجهة مبنى مؤسساتي حديث بصفائح بيضاء ونوافذ شريطية وحديقة صغيرة أمامه، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/blood-donor-arm-illustrative-2026b.jpg\" alt=\"ذراع متبرع بالدم وأنبوب سحب على مسند، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات",
+     "title": "الوكالة المغربية للدم تطلق صفقة لمركز نداء وطني ومنظومة رقمية للمتبرعين",
      "date": "24 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "health-blood-agency-platelet-device-2026.html",
+     "u": "health-45-primary-health-facilities-four-regions-2026.html",
      "wrap": true,
      "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/hospital-block-illustrative-2026t.jpg\" alt=\"واجهة مبنى مؤسساتي حديث بصفائح بيضاء ونوافذ شريطية وحديقة صغيرة أمامه، صورة توضيحية\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات",
+     "date": "24 دجنبر 2026",
+     "dek": "خمس وعشرون منشأة بفاس-مكناس وأربعة عشر بسوس-ماسة وخمس ببني ملال-خنيفرة وواحدة بالرباط-سلا-القنيطرة دخلت الخدمة بعد إعادة التأهيل والتجهيز، مع تفقد أشغال المستشفيين الجهوي والجامعي ببني ملال."
+    },
+    {
+     "type": "card",
+     "u": "health-blood-agency-platelet-device-2026.html",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/lab-bench-illustrative-2026t.jpg\" alt=\"أدوات مختبر طبي على طاولة بيضاء بينها أنابيب وقرص وقطارة\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "اتفاقية بين وكالة الدم ومدرسة للهندسة لتصنيع أول جهاز مغربي لتحريك أكياس الصفائح الدموية",
      "date": "23 دجنبر 2026",
-     "dek": "الوكالة المغربية للدم ومشتقاته والمدرسة الوطنية العليا للفنون والمهن بحرم الرباط توقعان اتفاقية إطار تطلق مشروع تصميم وتصنيع الجهاز، وتنظمان في اليوم نفسه حملة للتبرع بالدم لفائدة الطلبة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -475,18 +487,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار",
-     "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-moroccan-surgeon-florence-retina.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/health-moroccan-surgeon-florence-2026t.jpg\" alt=\"فريق طبي داخل قاعة عمليات مجهزة بشاشة ثلاثية الأبعاد\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا",
      "date": "22 دجنبر 2026",
      "dek": ""
     }
@@ -525,9 +525,9 @@
  ],
  "tline": [
   {
-   "u": "tan-btr-tender-us-export-rules-2026.html",
+   "u": "health-blood-agency-donor-centre-tender-2026.html",
    "date": "24 دجنبر 2026",
-   "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية"
+   "title": "الوكالة المغربية للدم تطلق صفقة لمركز نداء وطني ومنظومة رقمية للمتبرعين"
   },
   {
    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
@@ -540,14 +540,14 @@
    "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة"
   },
   {
+   "u": "tan-btr-tender-us-export-rules-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية"
+  },
+  {
    "u": "tech-dgsn-remote-id-renewal-2026.html",
    "date": "24 دجنبر 2026",
    "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا"
-  },
-  {
-   "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
   }
  ],
  "ticker": [
@@ -585,6 +585,11 @@
    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
    "date": "24 دجنبر 2026",
    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
+  },
+  {
+   "u": "health-blood-agency-donor-centre-tender-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "الوكالة المغربية للدم تطلق صفقة لمركز نداء وطني ومنظومة رقمية للمتبرعين"
   },
   {
    "u": "health-45-primary-health-facilities-four-regions-2026.html",
@@ -665,11 +670,6 @@
    "u": "pol-rahou-kellaa-competences-decision-2026.html",
    "date": "23 دجنبر 2026",
    "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
-  },
-  {
-   "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
   }
  ],
  "stories": [
@@ -875,16 +875,16 @@
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/tanger-tech-cranes-illustrative-2026.jpg",
-    "u": "tan-btr-tender-us-export-rules-2026.html",
-    "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية",
+    "img": "https://mawja7.com/blood-donor-arm-illustrative-2026.jpg",
+    "u": "health-blood-agency-donor-centre-tender-2026.html",
+    "title": "الوكالة المغربية للدم تطلق صفقة لمركز نداء وطني ومنظومة رقمية للمتبرعين",
     "whole": false,
     "ar": "",
-    "k": "طنجة",
+    "k": "صحة",
     "d": "24 دجنبر 2026"
    },
    {
@@ -909,22 +909,22 @@
    },
    {
     "on": false,
+    "img": "https://mawja7.com/tanger-tech-cranes-illustrative-2026.jpg",
+    "u": "tan-btr-tender-us-export-rules-2026.html",
+    "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية",
+    "whole": false,
+    "ar": "",
+    "k": "طنجة",
+    "d": "24 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/remote-id-renewal-phone-illustrative-2026.jpg",
     "u": "tech-dgsn-remote-id-renewal-2026.html",
     "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا",
     "whole": false,
     "ar": "",
     "k": "علوم وتكنولوجيا",
-    "d": "24 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/glass-tower-illustrative-2026.jpg",
-    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
-    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "24 دجنبر 2026"
    }
   ]
