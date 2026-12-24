@@ -26,6 +26,14 @@ runs; anything not committed here is temporary.
   (400x207 thumbnail), rewrites every reference in the pages and registries, and records the
   source in `.build/images.json`. `--scan` lists what is still off-site. After it runs,
   `check_content.py` refuses any page that points at another host.
+- `check_content.py` — the preflight over every page in the checkout: two stories must not share
+  a summary or a key point, rows run newest first, no photograph appears on two stories, no
+  picture slot is empty, the attribution rides on the picture, every item dated 14 Dec 2026 or
+  later carries its `imagereview` record, and no page is dated before the day it first existed.
+  That last class asks git when the page was added, so it is skipped in a shallow clone with a
+  printed line saying so: on a shallow clone its failures are the truncated history, not the
+  site, and `git fetch --unshallow` gives the real answer. `--page NEWFILE` makes the shape rules
+  fatal for the page under test.
 - `check_assets.py` — asks the live host for every photograph the pages name and every audio
   part the clip manifest says exists, and checks that clips.json and MED7_PARTS agree. A blank
   picture or a silent player is the failure this catches; both daily checks run it.
@@ -44,15 +52,24 @@ runs; anything not committed here is temporary.
   first, because a dead link reaches a reader before it reaches us.
 - `check_clips_agree.py` — proves the clip registry and every surface built from it agree, both
   ways: clip files on disk against registry rows, one clip per story, no blank date, the audio
-  rows, the radio list, the brief page's lead, the parts manifest, the footer panel in
-  `related.js`, and every clip date against the «نُشر» line on its own page. Reads only.
-- `check_brief.py` — the «بالمختصر» surfaces the registry check reads only for dates: the footer
-  panel's order and duplicates, an entry that points at a story with no clip or no page, a
-  missing panel, and the date printed on each `brief.html` card. The panel is built by
-  `gen_related.py` and the cards by `gen_brief.py`, so a renewal that runs one and not the other
-  leaves a list or a date behind.
-- `gen_brief.py` — builds `brief.html`, the «بالمختصر» page, from the newest items in
-  `clips.json`. The homepage's brief cards and this page are one list.
+  rows, the radio list, the brief page's lead, the parts manifest, and every clip date against
+  the «نُشر» line on its own page. The footer drawer is no longer clip-fed, so it is not this
+  check's business: `check_brief.py` owns it. Reads only.
+- `check_brief.py` — the «الأخبار باختصار» drawer, and the dates on the «بالمختصر» page. It
+  reads `#briefp` out of `index.html` and proves every one of the 386 pages carries the same
+  drawer: same rows in the same order, no duplicate, every entry pointing at a story that has a
+  page, and each entry's date matching the «نُشر» line on that story's own page. It also checks
+  the date printed on each `brief.html` card. The drawer is written by the page builder and
+  `related.js` no longer refills it from the clip list, so the page HTML is the one source; the
+  rendered DOM is where a second source would show up. The drawer renews on the daily run, not on
+  every publish, so a story published today may be missing from it until that run: the check
+  prints that as a note. It fails only when an older day leads the drawer while the newest story
+  is absent from it entirely.
+- `gen_brief.py` — builds `brief.html`, the «بالمختصر» page, from the newest stories on the site,
+  read from the article pages rather than from `clips.json`: a story with no audio is still a
+  brief, and a page tied to the clip registry could not move until an MP3 arrived. `--check`
+  reports whether it is on the newest stories, `--from-clips` restores the old behaviour, and a
+  run that must leave the page alone skips the step with `--no-brief`.
 - `build_article.py` — builds an article page and its placements (homepage card,
   ticker, section row, audio row, search index, sitemap) from the newest article
   page as a template.
