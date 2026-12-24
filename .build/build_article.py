@@ -517,6 +517,18 @@ def main(argv):
         if not (d.get('alt') or '').strip():
             errors.append('alt: an illustrative frame still needs an alt that describes what '
                           'is actually in the picture')
+        # Main, 24 Dec 2026: an illustrative frame must also carry a negation clause naming
+        # what it is not ("وليست للبرلمان الأوروبي"), not just a description.
+        if not re.search(r'ليست|ليس|و?لا\s|غير|دون', _note):
+            errors.append('fignote: an illustrative frame must say what it is not '
+                          '("وليست ...") as well as what is in the frame')
+        # ...and a note that is only a label is not a note (main, 24 Dec).
+        _bare = _note
+        for _lab in ('صورة توضيحية', 'صورة أرشيفية', 'صورة من الأرشيف', 'صورة تعبيرية'):
+            _bare = _bare.replace(_lab, '')
+        if len(re.sub(r'[\s.,،؛:—–\-()]+', '', _bare)) < 8:
+            errors.append('fignote: the note is only a label; it must say what is actually in '
+                          'the frame')
         # A frame may not be captioned as a place or an institution it does not show. A
         # mention is allowed only when it is denied ("وليست للبرلمان"), so the check looks
         # for a negation just before the word rather than banning the word outright.

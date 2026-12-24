@@ -307,9 +307,19 @@ def validate(data, site=SITE):
                           '"illustrative" (an archive or stock fallback); got %r' % kind)
         note = data.get('fignote') if isinstance(data.get('fignote'), str) else ''
         # Drissi, 15 Dec 2026 (voice 142158674): no label on the picture and none under it.
-        if 'صورة توضيحية' in note:
-            errors.append('image: the «صورة توضيحية» line is retired; a picture carries no '
-                          'label. Take it out of fignote')
+        # Main, 24 Dec 2026: that was aimed at the bare label, not at the word. Inside a
+        # sentence «صورة توضيحية» is the standard Arabic term for an illustrative frame and
+        # says more than a bare negation, so the blanket ban became a test for a label that
+        # carries nothing else: strip the label phrases and see whether anything is left.
+        if note.strip():
+            _bare = note
+            for _lab in ('صورة توضيحية', 'صورة أرشيفية', 'صورة من الأرشيف', 'صورة تعبيرية',
+                         'صورة توضيحية من الأرشيف'):
+                _bare = _bare.replace(_lab, '')
+            _bare = re.sub(r'[\s.,،؛:—–\-()]+', '', _bare)
+            if len(_bare) < 8:
+                errors.append('image: the note is only a label (%r); it must say what is '
+                              'actually in the frame' % note.strip()[:40])
         # Drissi, 15 Dec 2026: nothing prints on the picture, so a licence that requires
         # attribution is satisfied on the credits page instead (credits.html). That page is
         # built from this data, so a picture under such a licence must carry the photographer
