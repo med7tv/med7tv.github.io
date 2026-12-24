@@ -141,11 +141,11 @@
      "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
      "wrap": true,
      "cls": "c-economy th",
-     "img": "<img src=\"https://mawja7.com/housing-construction-illustrative-2026t.jpg\" alt=\"صف منازل قيد البناء بسقالات معدنية تحت سماء صافية\" loading=\"lazy\">",
+     "img": "<img src=\"eco-housing-illustrative-2026t.jpg\" alt=\"سقالات وقوالب خشبية في بناء تحت الإنشاء\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
-     "date": "23 دجنبر 2026",
+     "date": "24 دجنبر 2026",
      "dek": "الوزيرة المكلفة بالإسكان قالت بمجلس المستشارين إن الطلبات بلغت 276 ألفا و844، وإن النساء شكلن 48 في المائة من المستفيدين والشباب دون الأربعين 52 في المائة."
     },
     {
@@ -285,10 +285,10 @@
      "u": "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/cul-chef-michelin-tarragona-2026t.jpg\" alt=\"الطاهي محمد قواش يحمل كأس نجمة ميشلان\" loading=\"lazy\">",
+     "img": "<img src=\"cul-chef-plate-illustrative-2026t.jpg\" alt=\"الطاهي محمد قواش يحمل كأس نجمة ميشلان\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
-     "title": "الطاهي المغربي محمد قواش ينال نجمة ميشلان في إسبانيا",
+     "title": "طبق حلويات صغير على طاولة خشبية ينال نجمة ميشلان في إسبانيا",
      "date": "18 دجنبر 2026",
      "dek": ""
     },
@@ -297,7 +297,7 @@
      "u": "cul-caftan-zellige-santiago-arabic-day-2026.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/cul-caftan-zellige-2026t.jpg\" alt=\"قفطان أخضر معروض إلى جانب لوحات زليج في رواق بسانتياغو\" loading=\"lazy\">",
+     "img": "<img src=\"cul-caftan-zellige-illustrative-2026t.jpg\" alt=\"قفطان أخضر معروض إلى جانب لوحات زليج في رواق بسانتياغو\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "القفطان والزليج المغربيان في سانتياغو بمناسبة اليوم العالمي للغة العربية",
@@ -324,6 +324,18 @@
     },
     {
      "type": "card",
+     "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"road-closure-barriers-illustrative-2026t.jpg\" alt=\"حواجز خرسانية صفراء تعترض ممرا للراجلين على طريق خالٍ.\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار",
+     "date": "24 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-philippines-sotto-vice-president-2026.html",
      "wrap": false,
      "cls": "c-world ",
@@ -331,18 +343,6 @@
      "label": "حول العالم",
      "k": "حول العالم",
      "title": "الكونغرس الفلبيني يصادق على تعيين فيسنتي سوتو نائبا للرئيس خلفا لسارة دوتيرتي",
-     "date": "23 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/beirut-street-illustrative-2026t.jpg\" alt=\"شارع في وسط بيروت بسيارات ومبان تقليدية ومئذنة وبرج كنيسة في الخلفية\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار",
      "date": "23 دجنبر 2026",
      "dek": ""
     },
@@ -545,9 +545,9 @@
    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
   },
   {
-   "u": "pol-rahou-kellaa-competences-decision-2026.html",
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
    "date": "24 دجنبر 2026",
-   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
+   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
   }
  ],
  "ticker": [
@@ -555,6 +555,11 @@
    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
    "date": "24 دجنبر 2026",
    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
+  },
+  {
+   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+   "date": "24 دجنبر 2026",
+   "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
   },
   {
    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
@@ -587,14 +592,14 @@
    "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
   },
   {
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
+  },
+  {
    "u": "world-philippines-sotto-vice-president-2026.html",
    "date": "23 دجنبر 2026",
    "title": "الكونغرس الفلبيني يصادق على تعيين فيسنتي سوتو نائبا للرئيس خلفا لسارة دوتيرتي"
-  },
-  {
-   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
-   "date": "23 دجنبر 2026",
-   "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
   },
   {
    "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
@@ -647,11 +652,6 @@
    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
   },
   {
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
-  },
-  {
    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
    "date": "23 دجنبر 2026",
    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
@@ -674,6 +674,14 @@
  ],
  "stories": [
   {
+   "cls": "c-economy",
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+   "au": "274",
+   "img": "eco-housing-illustrative-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "137 ألف مستفيد من الدعم المباشر للسكن"
+  },
+  {
    "cls": "c-politics",
    "u": "pol-rahou-kellaa-competences-decision-2026.html",
    "au": "276",
@@ -690,6 +698,14 @@
    "title": "الهشومي ناطقا رسميا باسم اتحاد طنجة"
   },
   {
+   "cls": "c-world",
+   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+   "au": "273",
+   "img": "road-closure-barriers-illustrative-2026t.jpg",
+   "k": "حول العالم",
+   "title": "إغلاق طرقات بيروت صباحا وفتحها قبل الظهر"
+  },
+  {
    "cls": "c-economy",
    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
    "au": "268",
@@ -704,14 +720,6 @@
    "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
    "k": "اقتصاد",
    "title": "طلب عروض لـ42 تجهيز تنقل عمودي بملعب مراكش"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-   "au": "274",
-   "img": "https://mawja7.com/housing-construction-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "137 ألف مستفيد من الدعم المباشر للسكن"
   },
   {
    "cls": "c-economy",
@@ -784,14 +792,6 @@
    "img": "https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» للأمن السيبراني"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
-   "au": "273",
-   "img": "https://mawja7.com/beirut-street-illustrative-2026t.jpg",
-   "k": "حول العالم",
-   "title": "إغلاق طرقات بيروت صباحا وفتحها قبل الظهر"
   },
   {
    "cls": "c-world",
@@ -919,12 +919,12 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/gov-facade-3-illustrative-2026.jpg",
-    "u": "pol-rahou-kellaa-competences-decision-2026.html",
-    "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة",
+    "img": "https://mawja7.com/eco-housing-illustrative-2026.jpg",
+    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
     "whole": false,
     "ar": "",
-    "k": "سياسة",
+    "k": "اقتصاد",
     "d": "24 دجنبر 2026"
    }
   ]

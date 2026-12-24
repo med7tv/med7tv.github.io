@@ -269,8 +269,8 @@
    ],
    "order": [
     "world-un-caretaker-secretary-general-pollard-2026.html",
-    "world-philippines-sotto-vice-president-2026.html",
     "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+    "world-philippines-sotto-vice-president-2026.html",
     "world-storm-diane-spain-2026.html",
     "world-renfe-gls-data-breach-2026.html",
     "world-hormuz-tankers-mines-2026.html",
@@ -2879,7 +2879,7 @@
   "culture.html|cul-caftan-zellige-santiago-arabic-day-2026.html": {
    "u": "cul-caftan-zellige-santiago-arabic-day-2026.html",
    "dek": "رواق مغربي افتتحته سفيرة المغرب في الشيلي كنزة الغالي، بتنظيم من المكتب الإقليمي لليونسكو وبمشاركة سفارات عربية، تحت شعار «من الخوارزمي إلى الذكاء الاصطناعي».",
-   "img": "<img src=\"https://mawja7.com/cul-caftan-zellige-2026t.jpg\" alt=\"قفطان أخضر معروض إلى جانب لوحات زليج في رواق بسانتياغو\" loading=\"lazy\">",
+   "img": "<img src=\"cul-caftan-zellige-illustrative-2026t.jpg\" alt=\"قفطان أخضر معروض إلى جانب لوحات زليج في رواق بسانتياغو\" loading=\"lazy\">",
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
@@ -2903,7 +2903,7 @@
   "culture.html|cul-chef-mohamed-ouach-michelin-tarragona-2026.html": {
    "u": "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
    "dek": "ابن إقليم الناظور، المزداد سنة 1990، توج على رأس مطعم «إل تيرات» بمدينة تاراغونا، بعد مسار بدأ من غسل الأواني في مطعم شاطئي.",
-   "img": "<img src=\"https://mawja7.com/cul-chef-michelin-tarragona-2026t.jpg\" alt=\"الطاهي محمد قواش يحمل كأس نجمة ميشلان\" loading=\"lazy\">",
+   "img": "<img src=\"cul-chef-plate-illustrative-2026t.jpg\" alt=\"الطاهي محمد قواش يحمل كأس نجمة ميشلان\" loading=\"lazy\">",
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
@@ -3247,7 +3247,7 @@
   "economy.html|eco-pm-questioning-purchasing-power-2026.html": {
    "u": "eco-pm-questioning-purchasing-power-2026.html",
    "dek": "رئيسة الحكومة تعرض في مجلس النواب مقاربة على محورين، التحكم في الأسعار وتحسين المداخيل، وتعلن إجراءات استعجالية وثلاثة أوراش هيكلية، وتقول إن الوسطاء يستحوذون على 45 في المائة من السعر النهائي وإن تسقيف المحروقات سيكلف 58 مليار درهم",
-   "img": "<img src=\"https://mawja7.com/pm-mansouri-official-2026t.jpg\" alt=\"صورة رسمية لرئيسة الحكومة فاطمة الزهراء المنصوري، امرأة بنظارات ذات إطار أحمر وسترة سوداء، أمام خلفية زرقاء داكنة\" loading=\"lazy\">",
+   "img": "<img src=\"pol-market-illustrative-2026t.jpg\" alt=\"صورة رسمية لرئيسة الحكومة فاطمة الزهراء المنصوري، امرأة بنظارات ذات إطار أحمر وسترة سوداء، أمام خلفية زرقاء داكنة\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3471,7 +3471,7 @@
   "world.html|world-beirut-roads-closure-hezbollah-2026-12-23.html": {
    "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
    "dek": "مناصرو حزب الله أغلقت طرقات بحرق الإطارات والنفايات، وفتح الجيش بعضها قبل أن يبدأ المناصرون مغادرة المناطق المغلقة مع انتهاء التحرك رسميا عند منتصف النهار.",
-   "img": "<img src=\"https://mawja7.com/beirut-street-illustrative-2026t.jpg\" alt=\"شارع في وسط بيروت بسيارات ومبان تقليدية ومئذنة وبرج كنيسة في الخلفية\" loading=\"lazy\">",
+   "img": "<img src=\"road-closure-barriers-illustrative-2026t.jpg\" alt=\"حواجز خرسانية صفراء تعترض ممرا للراجلين على طريق خالٍ.\" loading=\"lazy\">",
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
@@ -3479,7 +3479,7 @@
   "economy.html|eco-housing-direct-support-137709-beneficiaries-2026.html": {
    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
    "dek": "الوزيرة المكلفة بالإسكان قالت بمجلس المستشارين إن الطلبات بلغت 276 ألفا و844، وإن النساء شكلن 48 في المائة من المستفيدين والشباب دون الأربعين 52 في المائة.",
-   "img": "<img src=\"https://mawja7.com/housing-construction-illustrative-2026t.jpg\" alt=\"صف منازل قيد البناء بسقالات معدنية تحت سماء صافية\" loading=\"lazy\">",
+   "img": "<img src=\"eco-housing-illustrative-2026t.jpg\" alt=\"سقالات وقوالب خشبية في بناء تحت الإنشاء\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
