@@ -1857,19 +1857,19 @@
   "thumb_bytes": 22785
  },
  "https://mawja7.com/stadium-bowl-illustrative-2026.jpg": {
-  "bytes": 110608,
+  "bytes": 161696,
   "file": "stadium-bowl-illustrative-2026",
   "source": "https://mawja7.com/stadium-bowl-illustrative-2026.jpg",
   "thumb_bytes": 20214
  },
  "https://mawja7.com/lab-bench-illustrative-2026.jpg": {
-  "bytes": 51304,
+  "bytes": 94711,
   "file": "lab-bench-illustrative-2026",
   "source": "https://mawja7.com/lab-bench-illustrative-2026.jpg",
   "thumb_bytes": 12805
  },
  "https://mawja7.com/diplomatic-building-illustrative-2026.jpg": {
-  "bytes": 86175,
+  "bytes": 173244,
   "file": "diplomatic-building-illustrative-2026",
   "source": "https://mawja7.com/diplomatic-building-illustrative-2026.jpg",
   "thumb_bytes": 16694
@@ -2010,7 +2010,7 @@
   "licence": "Pexels"
  },
  "https://mawja7.com/sea-surface-illustrative-2026.jpg": {
-  "bytes": 137411,
+  "bytes": 281980,
   "file": "sea-surface-illustrative-2026",
   "source": "https://mawja7.com/sea-surface-illustrative-2026.jpg",
   "thumb_bytes": 22871
@@ -2030,5 +2030,64 @@
   "thumb_bytes": 13877,
   "pexels_page": "https://www.pexels.com/photo/9712067/",
   "licence": "Pexels"
+ },
+ "https://mawja7.com/gid-fournisseurs-desk-illustrative-2026.jpg": {
+  "bytes": 0,
+  "file": "gid-fournisseurs-desk-illustrative-2026",
+  "source": "https://mawja7.com/gid-fournisseurs-desk-illustrative-2026.jpg"
+ },
+ "https://mawja7.com/cul-caftan-zellige-illustrative-2026.jpg": {
+  "bytes": 921550,
+  "file": "cul-caftan-zellige-illustrative-2026",
+  "source": "https://mawja7.com/cul-caftan-zellige-illustrative-2026.jpg",
+  "thumb_bytes": 23840
+ },
+ "https://mawja7.com/cul-chef-plate-illustrative-2026.jpg": {
+  "bytes": 656695,
+  "file": "cul-chef-plate-illustrative-2026",
+  "source": "https://mawja7.com/cul-chef-plate-illustrative-2026.jpg",
+  "thumb_bytes": 22613
+ },
+ "https://mawja7.com/eco-housing-illustrative-2026.jpg": {
+  "bytes": 731549,
+  "file": "eco-housing-illustrative-2026",
+  "source": "https://mawja7.com/eco-housing-illustrative-2026.jpg",
+  "thumb_bytes": 29008
+ },
+ "https://mawja7.com/pol-market-illustrative-2026.jpg": {
+  "bytes": 728375,
+  "file": "pol-market-illustrative-2026",
+  "source": "https://mawja7.com/pol-market-illustrative-2026.jpg",
+  "thumb_bytes": 30651
+ },
+ "https://mawja7.com/road-closure-barriers-illustrative-2026.jpg": {
+  "bytes": 637875,
+  "file": "road-closure-barriers-illustrative-2026",
+  "source": "https://mawja7.com/road-closure-barriers-illustrative-2026.jpg",
+  "thumb_bytes": 16398
+ },
+ "https://mawja7.com/tan-tangier-airport-terminal-illustrative-2026.jpg": {
+  "bytes": 444132,
+  "file": "tan-tangier-airport-terminal-illustrative-2026",
+  "source": "https://mawja7.com/tan-tangier-airport-terminal-illustrative-2026.jpg",
+  "thumb_bytes": 17976
+ },
+ "https://mawja7.com/olive-mill-intake-illustrative-2026.jpg": {
+  "bytes": 666376,
+  "file": "olive-mill-intake-illustrative-2026",
+  "source": "https://mawja7.com/olive-mill-intake-illustrative-2026.jpg",
+  "thumb_bytes": 31176
+ },
+ "https://mawja7.com/dataprotect-server-illustrative-2026.jpg": {
+  "bytes": 179120,
+  "file": "dataprotect-server-illustrative-2026",
+  "source": "https://mawja7.com/dataprotect-server-illustrative-2026.jpg",
+  "thumb_bytes": 10989
+ },
+ "https://mawja7.com/gov-facade-3-illustrative-2026.jpg": {
+  "bytes": 1081156,
+  "file": "gov-facade-3-illustrative-2026",
+  "source": "https://mawja7.com/gov-facade-3-illustrative-2026.jpg",
+  "thumb_bytes": 5554
  }
 }
