@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    37
+    38
    ],
    "order": [
+    "tan-fnideq-ceuta-border-security-new-year-2026.html",
     "tan-tangier-airport-traffic-november-2026.html",
     "tan-loukkos-olive-mill-pollution-fines-2026.html",
     "tan-grand-stade-tanger-security-tender-2026.html",
@@ -3552,6 +3553,14 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "tangier.html|tan-fnideq-ceuta-border-security-new-year-2026.html": {
+   "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
+   "dek": "القوات العمومية تعزز انتشارها على المسالك الحدودية بين معبر باب سبتة ومنطقة بليونش، والفنيدق تحتضن اجتماعا أمنيا رفيع المستوى، دون إعلان رسمي عن الحصيلة أو الأعداد.",
+   "img": "<img src=\"https://mawja7.com/sea-surface-illustrative-2026t.jpg\" alt=\"سطح ماء أزرق متموج تحت ضوء النهار، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }

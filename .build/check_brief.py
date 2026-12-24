@@ -77,10 +77,21 @@ else:
 
 for u, d in cards:
     c = reg.get(u)
-    if c is None:
-        problems.append('brief.html shows %s, which carries no clip' % u)
-    elif norm(d) != norm(c.get('d')):
-        problems.append('brief.html dates %s %r; the registry says %r' % (u, d, c.get('d')))
+    if c is not None:
+        if norm(d) != norm(c.get('d')):
+            problems.append('brief.html dates %s %r; the registry says %r' % (u, d, c.get('d')))
+        continue
+    # 24 Dec 2026: brief.html is built from the article pages, not from clips.json, so a
+    # pictured story without audio belongs there. Its card date must still match the page
+    # it links to.
+    page = SITE + u
+    if not os.path.exists(page):
+        problems.append('brief.html shows %s, which does not exist' % u)
+        continue
+    m = re.search(r'<b>نُشر:</b>\s*(\d{1,2}\s+[^\s<]+\s+\d{4})',
+                  open(page, encoding='utf8').read())
+    if m and norm(d) != norm(m.group(1)):
+        problems.append('brief.html dates %s %r; its page prints %r' % (u, d, m.group(1)))
 
 if problems:
     print('FAIL: the brief surfaces disagree with the registry (%d)' % len(problems))

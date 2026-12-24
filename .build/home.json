@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tan-tangier-airport-traffic-november-2026.html",
+     "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/sea-surface-illustrative-2026t.jpg\" alt=\"سطح ماء أزرق متموج تحت ضوء النهار، صورة توضيحية\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة",
+     "date": "24 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-tangier-airport-traffic-november-2026.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/aircraft-tarmac-illustrative-2026t.jpg\" alt=\"مقدمة طائرة مدنية بيضاء على مدرج مطار تحت سماء زرقاء\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "مطار طنجة يقترب من ثلاثة ملايين مسافر بعد ارتفاع الحركة 8,3 في المائة",
      "date": "23 دجنبر 2026",
-     "dek": ""
+     "dek": "حصيلة المكتب الوطني للمطارات إلى متم نونبر 2026 تسجل مليونين و800 ألف و407 مسافرين مقابل مليونين و585 ألفا و498 في الفترة نفسها من 2025، وارتفاع حركة الطائرات 11,6 في المائة."
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "وكالة الحوض المائي تقول إن تغير لون مياه الوادي مرتبط بالتصريف العشوائي لمادة المرجان من معاصر الزيتون دون معالجة، وإن التدخلات شملت حجز مضخة ورصد أربع آبار غير مرخصة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tan-grand-stade-tanger-security-tender-2026.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"https://mawja7.com/stadium-night-illustrative-2026t.jpg\" alt=\"ملعب رياضي ليلا تحت أضواء الكشافات ومدرجاته فارغة\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب",
      "date": "23 دجنبر 2026",
-     "dek": "طلب عروض مفتوح لخدمات الحراسة والمراقبة بالملعب الكبير لطنجة ومرافقه وثلاثة ملاعب تدريب ملحقة، بكلفة سنوية تقديرية 5.203.560 درهما وضمان مؤقت 70 ألف درهم."
+     "dek": ""
     },
     {
      "type": "card",
@@ -50,18 +62,6 @@
      "k": "طنجة",
      "title": "جهة طنجة تطوان الحسيمة تصادق على تحويل وكالتها الجهوية إلى شركة برأسمال مليون درهم",
      "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-wali-private-clinics-meeting-2026.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/tan-wali-private-clinics-meeting-2026t.jpg\" alt=\"واجهة مقر ولاية جهة طنجة تطوان الحسيمة وعلم المغرب مرفوع فوقه، وساحة أمامية بالممرات\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "والي جهة طنجة يستدعي مديري المصحات والعيادات الخاصة إلى اجتماع موسع بمقر الولاية",
-     "date": "21 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,32 +525,37 @@
  ],
  "tline": [
   {
+   "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
+  },
+  {
    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
    "date": "24 دجنبر 2026",
    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
   },
   {
-   "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
    "date": "23 دجنبر 2026",
-   "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
+   "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
   },
   {
-   "u": "pol-rahou-kellaa-competences-decision-2026.html",
+   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
    "date": "23 دجنبر 2026",
-   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
+   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
   },
   {
-   "u": "soc-morocco-drought-return-periods-study-2026.html",
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
    "date": "23 دجنبر 2026",
-   "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
-  },
-  {
-   "u": "soc-phd-theses-employees-ministry-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
   }
  ],
  "ticker": [
+  {
+   "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
+  },
   {
    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
    "date": "24 دجنبر 2026",
@@ -665,14 +670,49 @@
    "u": "society-midaoui-student-cost-16000.html",
    "date": "22 دجنبر 2026",
    "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا"
-  },
-  {
-   "u": "society-dgsn-bank-fraud-27-million.html",
-   "date": "22 دجنبر 2026",
-   "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+   "au": "268",
+   "img": "https://mawja7.com/images/9fb2150412t.jpg",
+   "k": "اقتصاد",
+   "title": "50,5 مليون أورو فرنسية لماء الأقاليم الجنوبية"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+   "au": "269",
+   "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
+   "k": "اقتصاد",
+   "title": "طلب عروض لـ42 تجهيز تنقل عمودي بملعب مراكش"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+   "au": "274",
+   "img": "https://mawja7.com/housing-construction-illustrative-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "137 ألف مستفيد من الدعم المباشر للسكن"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+   "au": "270",
+   "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "مزرعة سمكية بحرية تجريبية قبالة رأس الماء"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-blood-agency-platelet-device-2026.html",
+   "au": "267",
+   "img": "https://mawja7.com/lab-bench-illustrative-2026t.jpg",
+   "k": "صحة",
+   "title": "جهاز مغربي لتحريك أكياس الصفائح"
+  },
   {
    "cls": "c-politics",
    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
@@ -762,84 +802,12 @@
    "title": "سوتو نائبا لرئيس الفلبين خلفا لدوتيرتي"
   },
   {
-   "cls": "c-economy",
-   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-   "au": "268",
-   "img": "https://mawja7.com/images/9fb2150412t.jpg",
-   "k": "اقتصاد",
-   "title": "50,5 مليون أورو فرنسية لماء الأقاليم الجنوبية"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-   "au": "269",
-   "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
-   "k": "اقتصاد",
-   "title": "طلب عروض لـ42 تجهيز تنقل عمودي بملعب مراكش"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-   "au": "274",
-   "img": "https://mawja7.com/housing-construction-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "137 ألف مستفيد من الدعم المباشر للسكن"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-   "au": "270",
-   "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "مزرعة سمكية بحرية تجريبية قبالة رأس الماء"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-blood-agency-platelet-device-2026.html",
-   "au": "267",
-   "img": "https://mawja7.com/lab-bench-illustrative-2026t.jpg",
-   "k": "صحة",
-   "title": "جهاز مغربي لتحريك أكياس الصفائح"
-  },
-  {
    "cls": "c-health",
    "u": "health-minister-emergency-measures-2026.html",
    "au": "266",
    "img": "https://mawja7.com/health-parliament-rabat-2026t.jpg",
    "k": "صحة",
    "title": "بجيجو يعلن إجراءات استعجالية للمنظومة الصحية"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-ouzale-obituary-2026.html",
-   "au": "255",
-   "img": "https://mawja7.com/sport-ouzale-obituary-2026t.jpg",
-   "k": "رياضة",
-   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-health-group-care-pathways-2026.html",
-   "au": "256",
-   "img": "https://mawja7.com/tan-health-group-care-pathways-2026t.jpg",
-   "k": "طنجة",
-   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-fez-flood-ai-models-comparison-2026.html",
-   "au": "262",
-   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-moulouya-flood-susceptibility-2026.html",
-   "au": "254",
-   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
   },
   {
    "cls": "c-culture",
@@ -872,13 +840,55 @@
    "img": "https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026t.jpg",
    "k": "اقتصاد",
    "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-inflation-november-2026-tangier-tetouan.html",
+   "au": "260",
+   "img": "https://mawja7.com/eco-inflation-november-2026-tangier-tetouant.jpg",
+   "k": "اقتصاد",
+   "title": "التضخم 2.9 في المائة في نونبر وطنجة وتطوان فوق المعدل الوطني"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-pm-questioning-purchasing-power-2026.html",
+   "au": "264",
+   "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-mers-china-who-2026.html",
+   "au": "259",
+   "img": "https://mawja7.com/mers-china-quarantine-drill-2015-ct.jpg",
+   "k": "صحة",
+   "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "au": "265",
+   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
+   "k": "صحة",
+   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
   }
  ],
  "hero": {
-  "cls": "hero c-politics",
+  "cls": "hero c-tangier",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/sea-surface-illustrative-2026.jpg",
+    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
+    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة",
+    "whole": false,
+    "ar": "",
+    "k": "طنجة",
+    "d": "24 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/diplomatic-building-illustrative-2026.jpg",
     "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
     "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027",
@@ -889,42 +899,32 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/rabat-architecture-illustrative-2026.jpg",
-    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
-    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب",
+    "img": "https://mawja7.com/images/9fb2150412.jpg",
+    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره",
     "whole": false,
     "ar": "",
-    "k": "سياسة",
+    "k": "اقتصاد",
     "d": "23 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/documents-desk-illustrative-2026.jpg",
-    "u": "pol-rahou-kellaa-competences-decision-2026.html",
-    "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة",
+    "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
+    "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+    "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم",
     "whole": false,
     "ar": "",
-    "k": "سياسة",
+    "k": "اقتصاد",
     "d": "23 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg",
-    "u": "soc-morocco-drought-return-periods-study-2026.html",
-    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
+    "img": "https://mawja7.com/housing-construction-illustrative-2026.jpg",
+    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
     "whole": false,
     "ar": "",
-    "k": "مجتمع",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/phd-thesis-library-pexels-2026.jpg",
-    "u": "soc-phd-theses-employees-ministry-2026.html",
-    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
+    "k": "اقتصاد",
     "d": "23 دجنبر 2026"
    }
   ]

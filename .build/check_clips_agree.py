@@ -161,14 +161,40 @@ dups = {u for u in cards if cards.count(u) > 1}
 if dups:
     bad.append('brief.html shows the same story twice: %s' % sorted(dups))
 if cards:
-    # A story may run without a picture (main, 21 Dec 2026: an archive frame that is not the
-    # subject does not ship). The brief panel is cards, so it can only carry pictured clips:
-    # the newest *pictured* clip must lead, not simply the newest clip.
+    # 24 Dec 2026: brief.html is built from the article pages, not from clips.json, so a
+    # story with no audio can lead it. The lead check is therefore about the panel being
+    # fresh, not about clips: the first card must carry the newest date on the panel, and
+    # every pictured clip must still appear somewhere in it.
+    MONTHS_AR = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز', 'غشت',
+                 'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
+
+    def _iso(u):
+        p = SITE + u
+        if not os.path.exists(p):
+            return ''
+        m = re.search(r'<b>نُشر:</b>\s*(\d{1,2})\s+(\S+)\s+(\d{4})',
+                      open(p, encoding='utf8').read())
+        if not m or m.group(2) not in MONTHS_AR:
+            return ''
+        return '%04d-%02d-%02d' % (int(m.group(3)), MONTHS_AR.index(m.group(2)) + 1,
+                                   int(m.group(1)))
+
+    for u in cards:
+        if not os.path.exists(SITE + u):
+            bad.append('brief.html links to a page that does not exist: %s' % u)
+    dated = {u: _iso(u) for u in cards}
+    if dated.get(cards[0]):
+        newest_on_panel = max(d for d in dated.values() if d)
+        if dated[cards[0]] != newest_on_panel:
+            worse = [u for u, d in dated.items() if d == newest_on_panel][0]
+            bad.append('brief.html leads with %s dated %s; the newest story on the panel is '
+                       '%s dated %s' % (cards[0], dated[cards[0]], worse, newest_on_panel))
     pictured = [r for r in visible if (r.get('img') or '').strip()] or visible
-    newest = max(pictured, key=lambda r: r['n'])
-    if cards[0] != newest['u']:
-        bad.append('brief.html leads with %s; the newest clip %d belongs to %s'
-                   % (cards[0], newest['n'], newest['u']))
+    if pictured:
+        newest = max(pictured, key=lambda r: r['n'])
+        if newest['u'] not in cards:
+            bad.append('brief.html does not carry the newest pictured clip %d (%s)'
+                       % (newest['n'], newest['u']))
 
 # 9. Every clip carries the same date its story page prints (21 Dec 2026: clips.json kept
 # 20 دجنبر for three stories that had been re-dated to 21, so the registry, the listen page
