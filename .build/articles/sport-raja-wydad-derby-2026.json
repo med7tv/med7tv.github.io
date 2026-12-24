@@ -31,16 +31,17 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/sport-raja-wydad-derby-action-2026.jpg",
-  "kind": "event",
-  "credit": "فبراير",
-  "licence": "Febrayer",
-  "note": "1000x563، لقطة من مواجهة سابقة بين الرجاء والوداد، نسخة مستضافة عندنا",
-  "source_url": "https://febrayer.com/1173982.html"
+  "url": "https://mawja7.com/sport-seats-yellow-pexels-2026.jpg",
+  "kind": "illustrative",
+  "credit": "",
+  "licence": "",
+  "note": "مقاعد صفراء مرقّمة فارغة في مدرجات ملعب، صورة توضيحية وليست من مباراة الرجاء والوداد",
+  "source_url": "https://www.pexels.com/photo/13030348/"
  },
- "imagereview": "clean · desk looked at the pixels at 1:1 · 2026-12-22",
- "alt": "مدرجات ممتلئة بالجماهير في ملعب خلال مباراة ليلية",
+ "imagereview": "clean · 1200x800 host frame, empty numbered yellow seats on concrete steps, numbers only, no crest, no lettering, checked at 1:1 · illustrative, not the derby · 2026-12-24",
+ "alt": "مقاعد صفراء مرقّمة فارغة في مدرجات ملعب",
  "short": "ديربي البيضاء الخميس بجماهير الرجاء فقط",
- "fignote": "لقطة من مواجهة سابقة بين الرجاء والوداد. صورة: فبراير",
- "date": ""
+ "fignote": "مقاعد فارغة في مدرجات ملعب. الصورة من أرشيف، وليست من مباراة الرجاء والوداد.",
+ "date": "",
+ "aspect": "3/2"
 }
