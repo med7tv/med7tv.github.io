@@ -14,7 +14,7 @@ import re, os, sys, json, glob
 
 ART = re.compile(r'^(tan|pol|eco|sport|cul|world|health|soc|tech|live)-')
 UTIL = {'index.html', 'about.html', 'audio.html', 'brief.html', 'credits.html', 'published.html',
-        'radio.html', 'search.html', 'video.html'}
+        'radio.html', 'search.html', 'video.html', '404.html'}
 MONTHS = {'يناير': 1, 'فبراير': 2, 'مارس': 3, 'أبريل': 4, 'ماي': 5, 'يونيو': 6, 'يوليوز': 7,
           'غشت': 8, 'شتنبر': 9, 'أكتوبر': 10, 'نونبر': 11, 'دجنبر': 12}
 

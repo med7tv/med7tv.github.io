@@ -751,7 +751,9 @@ def check_credit(problems):
         problems.append('credit: credits.html is missing while .build/credits.json has entries')
     for f in sorted(glob.glob('*.html')):
         s = open(f, encoding='utf8').read()
-        if f != 'credits.html' and 'href="credits.html"' not in s:
+        # a page may link the credits page relatively or absolutely; 404.html has to use the
+        # absolute form because it is served at any depth (24 Dec 2026)
+        if f != 'credits.html' and not ('href="credits.html"' in s or 'href="/credits.html"' in s):
             problems.append(f'credit: {f}: no link to the credits page in the footer')
         if f not in legacy and '<figure class="fig">' in s and '<figcaption>' in s:
             problems.append(f'credit: {f}: a caption under the picture; the attribution rides on '
