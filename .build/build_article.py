@@ -239,6 +239,7 @@ def build_page(d, date_ar, next_row, rel_rows):
     # headline, the date and the reading text (Drissi, 17 Dec 2026)
     fig = figure_html(d, sec_cls, img, credit, alt, sec_name) if pic else ''
     rep(r'<figure class="fig">.*?</figure>', lambda m: fig, 'figure')
+    rep(r'(</main>)', lambda m: ads_block() + m.group(1), 'ad slot')
     rep(r'<div class="txt">.*?</div>',
         lambda m: '<div class="txt">' + ''.join('<p>%s</p>' % p for p in d['body']) + '</div>', 'body')
     # The template is the newest page, and it may carry more than one source line.
@@ -483,6 +484,32 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
                alt if alt is not None else d.get('alt', ''), img_style, cred, bstyle,
                sec_name if sec_name is not None else d['section'],
                note))
+
+
+
+def ads_block():
+    """The staged ad slot: one loader and one unit per article page, inert until switched on.
+
+    Main, 24 Dec 2026: stage the tag and one slot per article page behind a single flag so
+    switching it on is one edit and one build. The flag is .build/ads.json. While
+    "enabled" is false this returns an empty string and no page changes at all, which is
+    why it is safe to leave in the build before the account exists. Fill "ca_pub" and
+    "slot" at approval, set enabled true, rebuild.
+    """
+    try:
+        cfg = json.load(open(SITE + '.build/ads.json', encoding='utf8'))
+    except Exception:
+        return ''
+    if not cfg.get('enabled') or not cfg.get('ca_pub'):
+        return ''
+    pub = str(cfg['ca_pub']).strip()
+    slot = str(cfg.get('slot') or '').strip()
+    return ('<div class="ads"><ins class="adsbygoogle" style="display:block" '
+            'data-ad-client="%s"%s></ins></div>'
+            '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+            '?client=%s" crossorigin="anonymous"></script>'
+            '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>'
+            % (pub, (' data-ad-slot="%s"' % slot) if slot else '', pub))
 
 
 def main(argv):

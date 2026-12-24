@@ -1,0 +1,6 @@
+{
+ "enabled": false,
+ "ca_pub": "",
+ "slot": "",
+ "note": "switch enabled to true and fill ca_pub and slot, then rebuild the pages; nothing renders while enabled is false"
+}
