@@ -97,28 +97,14 @@ for page, items in out.items():
         print('FAIL %s has only %d story(ies) to fill the block with' % (page, len(items)))
         raise SystemExit(1)
 
-# The brief panel in the footer is written into every page when the page is built, so it
-# showed the briefs of the day that page was made: 231 pages carried a 3 December panel
-# while the site was publishing on 15 December. related.js is reloaded by every page on
-# every visit, so the panel's items travel with it and one file keeps 265 pages current.
-briefs = []
-for c in sorted((c for c in clips.values() if not c.get('hidden')), key=lambda c: -c['n'])[:16]:
-    briefs.append({'u': c['u'], 'd': c['d'], 't': c['t']})
-
-FILLER = """
-;(function(){var L=window.MED7_BRIEF||[];if(!L.length)return;
-function fill(){var p=document.getElementById('briefp');if(!p)return;
-Array.prototype.slice.call(p.querySelectorAll('a')).forEach(function(a){a.parentNode.removeChild(a)});
-L.forEach(function(it){var a=document.createElement('a');a.href=it.u;
-var s=document.createElement('small');s.textContent=it.d;a.appendChild(s);
-a.appendChild(document.createTextNode(it.t));p.appendChild(a)});}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fill);else fill();})();
-"""
-
-js = ('window.MED7_REL=' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n'
-      + 'window.MED7_BRIEF=' + json.dumps(briefs, ensure_ascii=False, separators=(',', ':')) + ';\n'
-      + FILLER)
+# 24 Dec 2026, main's ruling: related.js no longer carries the footer brief panel.
+# It used to emit window.MED7_BRIEF (the newest clips) and an IIFE that emptied #briefp and
+# refilled it on every page load, so a reader with JS saw the clip list while the page's own
+# story-fed drawer - current, renewed by gen_drawer - sat underneath it, invisible. Two
+# sources for one drawer, and the older one won. The block and the IIFE are gone; the pages
+# carry the drawer, and gen_drawer keeps it current. Nothing else read MED7_BRIEF here.
+js = ('window.MED7_REL=' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
 open(SITE + 'related.js', 'w', encoding='utf8').write(js)
-print('related.js: %d bytes, %d items over %d sections, %d briefs%s'
-      % (len(js), sum(len(v) for v in out.values()), len(out), len(briefs),
+print('related.js: %d bytes, %d items over %d sections%s'
+      % (len(js), sum(len(v) for v in out.values()), len(out),
          (', %d story page(s) had no clip row and are left out' % missing) if missing else ''))

@@ -212,23 +212,42 @@ for r in reg_rows:
         bad.append('clip %d (%s) is dated %r but its page prints %r'
                    % (r['n'], r['u'], r.get('d'), m.group(1).strip()))
 
-# 10. related.js carries the «الأخبار باختصار» panel (MED7_BRIEF). It is rebuilt from the
-# registry, so its dates must match clips.json too (21 Dec 2026: it kept 20 دجنبر for three
-# re-dated stories after everything else had moved).
-import json as _json
+# 10. The footer drawer has one source. Until 24 Dec 2026 related.js also carried
+# window.MED7_BRIEF (the newest clips) and an IIFE that emptied #briefp and refilled it on
+# every page load, so a reader with JS saw the older clip list over the page's own
+# story-fed drawer. The block is gone (main's ruling, 24 Dec); this check keeps it gone and
+# keeps the drawer itself sane: six rows, newest first, no duplicate.
 try:
     _rel = open(SITE + 'related.js', encoding='utf8').read()
-    _m = re.search(r'MED7_BRIEF\s*=\s*(\[.*?\]);', _rel, re.S)
-    if _m:
-        _by_u = {r['u']: r for r in reg_rows}
-        for _it in _json.loads(_m.group(1)):
-            _u = _it.get('u') or _it.get('href') or ''
-            _r = _by_u.get(_u)
-            if _r and norm(_it.get('d')) != norm(_r.get('d')):
-                bad.append('related.js brief for %s is dated %r but the registry says %r'
-                           % (_u, _it.get('d'), _r.get('d')))
 except FileNotFoundError:
-    pass
+    _rel = ''
+if 'MED7_BRIEF' in _rel:
+    bad.append('related.js still defines window.MED7_BRIEF; the drawer must have one source')
+if 'briefp' in _rel:
+    bad.append('related.js still touches #briefp; it must not refill the page drawer at runtime')
+
+_drawer = re.search(r'id="briefp"(.*?)</div>', open(SITE + 'index.html', encoding='utf8').read(), re.S)
+if not _drawer:
+    bad.append('index.html has no #briefp drawer')
+else:
+    drows = re.findall(r'<a href="([^"]+)"><small>([^<]+)</small>', _drawer.group(1))
+    if len(drows) != 6:
+        bad.append('the drawer carries %d rows; it must carry 6' % len(drows))
+    hrefs = [u for u, _ in drows]
+    dup = sorted({u for u in hrefs if hrefs.count(u) > 1})
+    if dup:
+        bad.append('the drawer repeats a story: %s' % dup)
+    _MON = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز', 'غشت',
+            'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
+    seq = []
+    for _u, _d in drows:
+        _m = re.match(r'(\d{1,2})\s+(\S+)\s+(\d{4})', _d.strip())
+        if not _m or _m.group(2) not in _MON:
+            bad.append('the drawer dates %s as %r, which is not a story date' % (_u, _d))
+            continue
+        seq.append('%04d-%02d-%02d' % (int(_m.group(3)), _MON.index(_m.group(2)) + 1, int(_m.group(1))))
+    if seq != sorted(seq, reverse=True):
+        bad.append('the drawer is not newest-first: %s' % seq)
 
 if bad:
     print('FAIL: the clip surfaces disagree (%d)' % len(bad))
