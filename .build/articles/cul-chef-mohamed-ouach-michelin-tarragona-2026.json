@@ -25,12 +25,14 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/cul-chef-michelin-tarragona-2026.jpg",
-  "licence": "All rights reserved",
-  "kind": "event",
-  "source": "https://maroc.ma/ar/الأخبار/الشيف-محمد-قواش-سفير-جديد-لفن-الطبخ-المغربي-في-دليل-ميشلان"
+  "url": "https://mawja7.com/cul-chef-plate-illustrative-2026.jpg",
+  "licence": "",
+  "kind": "illustrative",
+  "source": "https://maroc.ma/ar/الأخبار/الشيف-محمد-قواش-سفير-جديد-لفن-الطبخ-المغربي-في-دليل-ميشلان",
+  "credit": "",
+  "note": "صورة توضيحية: طبق حلويات على طاولة خشبية، ثلاثة أطباق صغيرة فيها فراولة وشوكولاتة وزهرة. ليست مطبخ الطاهي ولا مطعمه."
  },
- "alt": "الطاهي المغربي محمد قواش",
+ "alt": "طبق حلويات صغير على طاولة خشبية",
  "imagereview": "clean · med7 image audit · 2026-12-18",
  "short": "الطاهي المغربي محمد قواش ينال نجمة ميشلان",
  "slug": "cul-chef-mohamed-ouach-michelin-tarragona-2026",
@@ -38,5 +40,6 @@
  "clip": 0,
  "fit": "full",
  "maxw": 675,
- "aspect": "675/354"
+ "aspect": "675/354",
+ "fignote": "صورة توضيحية: طبق حلويات على طاولة خشبية، ثلاثة أطباق صغيرة فيها فراولة وشوكولاتة وزهرة. ليست مطبخ الطاهي ولا مطعمه."
 }

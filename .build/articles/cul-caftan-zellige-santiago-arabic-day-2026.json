@@ -24,12 +24,14 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/cul-caftan-zellige-2026.jpg",
-  "licence": "All rights reserved",
-  "kind": "event",
-  "source": "https://maroc.ma/ar/الأخبار/سانتياغو-القفطان-والزليج-المغربيان-يتألقان-بمناسبة-اليوم-العالمي-للغة-العربية"
+  "url": "https://mawja7.com/cul-caftan-zellige-illustrative-2026.jpg",
+  "licence": "",
+  "kind": "illustrative",
+  "source": "https://maroc.ma/ar/الأخبار/سانتياغو-القفطان-والزليج-المغربيان-يتألقان-بمناسبة-اليوم-العالمي-للغة-العربية",
+  "credit": "",
+  "note": "صورة توضيحية: مربعات من الزليج المزجج الأخضر والأحمر على جدار، عن قرب. الصورة توضيحية وليست من مكان الواقعة."
  },
- "alt": "رواق مغربي للقفطان والزليج في سانتياغو",
+ "alt": "مربعات زليج مزجج أخضر وأحمر على جدار",
  "imagereview": "clean · med7 image audit · 2026-12-18",
  "short": "القفطان والزليج المغربيان في سانتياغو",
  "slug": "cul-caftan-zellige-santiago-arabic-day-2026",
@@ -37,5 +39,6 @@
  "clip": 0,
  "fit": "full",
  "maxw": 675,
- "aspect": "675/410"
+ "aspect": "675/410",
+ "fignote": "صورة توضيحية: مربعات من الزليج المزجج الأخضر والأحمر على جدار، عن قرب. الصورة توضيحية وليست من مكان الواقعة."
 }
