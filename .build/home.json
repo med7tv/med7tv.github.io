@@ -192,39 +192,39 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
+     "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
      "wrap": false,
      "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/stadium-bowl-illustrative-2026t.jpg\" alt=\"مدرجات ملعب كرة قدم فارغة باللون الأزرق وعشب أخضر في يوم غائم\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات",
-     "date": "23 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "row",
-     "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
-     "img": "<img src=\"https://mawja7.com/football-pitch-illustrative-2026t.jpg\" alt=\"عشب ملعب كرة قدم أخضر وخط أبيض على أرضية الميدان\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/sport-dugout-empty-pexels-2026t.jpg\" alt=\"مقعد بديل فارغ تحت مظلة صفراء على حافة ملعب كرة قدم\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل",
-     "date": "23 دجنبر 2026",
-     "dek": "بلاغ النادي يقول إن التعيين يأتي في إطار إعادة الهيكلة الإدارية وتعزيز التواصل المؤسساتي، بعد أسابيع من الاستقالة والتراجع عنها في الجمع العام العادي."
+     "date": "24 دجنبر 2026",
+     "dek": ""
     },
     {
      "type": "row",
      "u": "sport-raja-wydad-derby-2026.html",
      "wrap": true,
      "cls": "c-sports th",
-     "img": "<img src=\"https://mawja7.com/sport-raja-wydad-derby-action-2026t.jpg\" alt=\"لاعب من الرجاء وآخر من الوداد في مواجهة سابقة\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/sport-seats-yellow-pexels-2026t.jpg\" alt=\"مقاعد صفراء مرقّمة فارغة في مدرجات ملعب\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار",
-     "date": "22 دجنبر 2026",
+     "date": "24 دجنبر 2026",
      "dek": "العصبة الوطنية لكرة القدم الاحترافية قررت تخصيص تذاكر ديربي البيضاء لأنصار الفريق المستضيف، على أن يحضر جمهور الوداد لقاء الإياب، والرجاء يطالب بحضور الجماهيرين معا"
+    },
+    {
+     "type": "row",
+     "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
+     "img": "<img src=\"https://mawja7.com/stadium-bowl-illustrative-2026t.jpg\" alt=\"مدرجات ملعب كرة قدم فارغة باللون الأزرق وعشب أخضر في يوم غائم\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات",
+     "date": "23 دجنبر 2026",
+     "dek": "مركب محمد السادس لكرة القدم يستقبل يوم 26 فبراير 2027 ثلاث مباريات في يوم واحد تحدد المنتخبات الثلاثة الأخيرة المتأهلة إلى نهائيات البرازيل، بينها فنزويلا وجنوب إفريقيا والنمسا وغانا."
     },
     {
      "type": "card",
@@ -545,9 +545,9 @@
    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
   },
   {
-   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
+   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
   }
  ],
  "ticker": [
@@ -560,6 +560,16 @@
    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
    "date": "24 دجنبر 2026",
    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
+  },
+  {
+   "u": "sport-raja-wydad-derby-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار"
+  },
+  {
+   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
   },
   {
    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
@@ -605,11 +615,6 @@
    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
    "date": "23 دجنبر 2026",
    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
-  },
-  {
-   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
   },
   {
    "u": "soc-phd-theses-employees-ministry-2026.html",
@@ -662,17 +667,20 @@
    "title": "جهة طنجة تطوان الحسيمة تصادق على تحويل وكالتها الجهوية إلى شركة برأسمال مليون درهم"
   },
   {
-   "u": "sport-raja-wydad-derby-2026.html",
-   "date": "22 دجنبر 2026",
-   "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار"
-  },
-  {
    "u": "society-rabat-bar-election-challenge-2026.html",
    "date": "22 دجنبر 2026",
    "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني"
   }
  ],
  "stories": [
+  {
+   "cls": "c-sports",
+   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+   "au": "277",
+   "img": "https://mawja7.com/sport-dugout-empty-pexels-2026t.jpg",
+   "k": "رياضة",
+   "title": "الهشومي ناطقا رسميا باسم اتحاد طنجة"
+  },
   {
    "cls": "c-economy",
    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
@@ -736,14 +744,6 @@
    "img": "https://mawja7.com/phd-thesis-library-pexels-2026t.jpg",
    "k": "مجتمع",
    "title": "1300 من 2200 أطروحة دكتوراه أنجزها موظفون وأجراء"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-   "au": "277",
-   "img": "https://mawja7.com/football-pitch-illustrative-2026t.jpg",
-   "k": "رياضة",
-   "title": "الهشومي ناطقا رسميا باسم اتحاد طنجة"
   },
   {
    "cls": "c-sports",
@@ -919,13 +919,13 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/images/9fb2150412.jpg",
-    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-    "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره",
+    "img": "https://mawja7.com/sport-dugout-empty-pexels-2026.jpg",
+    "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+    "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل",
     "whole": false,
     "ar": "",
-    "k": "اقتصاد",
-    "d": "23 دجنبر 2026"
+    "k": "رياضة",
+    "d": "24 دجنبر 2026"
    }
   ]
  }
