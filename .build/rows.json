@@ -187,10 +187,11 @@
   },
   "sports.html": {
    "groups": [
-    14,
+    15,
     16
    ],
    "order": [
+    "sport-hakimi-top100-ranking-fifteenth-2026.html",
     "sport-raja-wydad-derby-2026.html",
     "sport-irt-tanger-spokesperson-hachoumi-2026.html",
     "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
@@ -3651,6 +3652,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "sports.html|sport-hakimi-top100-ranking-fifteenth-2026.html": {
+   "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
+   "dek": "قائمة سنوية تصدرها صحيفة بريطانية وضعت ظهير باريس سان جيرمان وقائد المنتخب المغربي في المرتبة الخامسة عشرة، بعد هاري كين ولامين يامال وكيليان مبابي في المراكز الثلاثة الأولى.",
+   "img": "<img src=\"https://mawja7.com/football-pitch-night-illustrative-2026t.jpg\" alt=\"ملعب كرة قدم بالعشب الطبيعي ليلا مع مرمى في الخلفية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }

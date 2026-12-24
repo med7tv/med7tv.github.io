@@ -192,15 +192,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-raja-wydad-derby-2026.html",
+     "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/football-pitch-night-illustrative-2026b.jpg\" alt=\"ملعب كرة قدم بالعشب الطبيعي ليلا مع مرمى في الخلفية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم",
+     "date": "24 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-raja-wydad-derby-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/sport-seats-yellow-pexels-2026t.jpg\" alt=\"مقاعد صفراء مرقّمة فارغة في مدرجات ملعب\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار",
      "date": "24 دجنبر 2026",
-     "dek": ""
+     "dek": "العصبة الوطنية لكرة القدم الاحترافية قررت تخصيص تذاكر ديربي البيضاء لأنصار الفريق المستضيف، على أن يحضر جمهور الوداد لقاء الإياب، والرجاء يطالب بحضور الجماهيرين معا"
     },
     {
      "type": "row",
@@ -215,27 +227,15 @@
      "dek": "بلاغ النادي يقول إن التعيين يأتي في إطار إعادة الهيكلة الإدارية وتعزيز التواصل المؤسساتي، بعد أسابيع من الاستقالة والتراجع عنها في الجمع العام العادي."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/stadium-bowl-illustrative-2026t.jpg\" alt=\"مدرجات ملعب كرة قدم فارغة باللون الأزرق وعشب أخضر في يوم غائم\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات",
      "date": "23 دجنبر 2026",
-     "dek": "مركب محمد السادس لكرة القدم يستقبل يوم 26 فبراير 2027 ثلاث مباريات في يوم واحد تحدد المنتخبات الثلاثة الأخيرة المتأهلة إلى نهائيات البرازيل، بينها فنزويلا وجنوب إفريقيا والنمسا وغانا."
-    },
-    {
-     "type": "card",
-     "u": "sport-ouzale-obituary-2026.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/sport-ouzale-obituary-2026t.jpg\" alt=\"رجل مسن بشعر رمادي ونظارة يتحدث في ميكروفون وهو يرتدي معطفا أسود ووشاحا داكنا، وخلفه خلفية بيضاء\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "رحيل امحمد أوزال، الرئيس الأسبق للرجاء وصاحب أول لقب قاري في تاريخه",
-     "date": "21 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -447,7 +447,7 @@
      "u": "health-blood-agency-donor-centre-tender-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/blood-donor-arm-illustrative-2026b.jpg\" alt=\"ذراع متبرع بالدم وأنبوب سحب على مسند، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/blood-donor-arm-illustrative-2026t.jpg\" alt=\"ذراع متبرع بالدم وأنبوب سحب على مسند، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "الوكالة المغربية للدم تطلق صفقة لمركز نداء وطني ومنظومة رقمية للمتبرعين",
@@ -525,19 +525,14 @@
  ],
  "tline": [
   {
+   "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم"
+  },
+  {
    "u": "health-blood-agency-donor-centre-tender-2026.html",
    "date": "24 دجنبر 2026",
    "title": "الوكالة المغربية للدم تطلق صفقة لمركز نداء وطني ومنظومة رقمية للمتبرعين"
-  },
-  {
-   "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
-  },
-  {
-   "u": "society-cndh-ceuta-crossing-report-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة"
   },
   {
    "u": "tan-btr-tender-us-export-rules-2026.html",
@@ -548,6 +543,11 @@
    "u": "tech-dgsn-remote-id-renewal-2026.html",
    "date": "24 دجنبر 2026",
    "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا"
+  },
+  {
+   "u": "society-cndh-ceuta-crossing-report-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة"
   }
  ],
  "ticker": [
@@ -575,6 +575,11 @@
    "u": "sport-raja-wydad-derby-2026.html",
    "date": "24 دجنبر 2026",
    "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار"
+  },
+  {
+   "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم"
   },
   {
    "u": "society-cndh-ceuta-crossing-report-2026.html",
@@ -665,11 +670,6 @@
    "u": "soc-morocco-drought-return-periods-study-2026.html",
    "date": "23 دجنبر 2026",
    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
-  },
-  {
-   "u": "pol-rahou-kellaa-competences-decision-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
   }
  ],
  "stories": [
@@ -875,36 +875,26 @@
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-sports",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/football-pitch-night-illustrative-2026.jpg",
+    "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
+    "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم",
+    "whole": false,
+    "ar": "",
+    "k": "رياضة",
+    "d": "24 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/blood-donor-arm-illustrative-2026.jpg",
     "u": "health-blood-agency-donor-centre-tender-2026.html",
     "title": "الوكالة المغربية للدم تطلق صفقة لمركز نداء وطني ومنظومة رقمية للمتبرعين",
     "whole": false,
     "ar": "",
     "k": "صحة",
-    "d": "24 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/bam-cyber-illustrative-2026.jpg",
-    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
-    "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "24 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/ceuta-report-fence-illustrative-2026.jpg",
-    "u": "society-cndh-ceuta-crossing-report-2026.html",
-    "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "24 دجنبر 2026"
    },
    {
@@ -925,6 +915,16 @@
     "whole": false,
     "ar": "",
     "k": "علوم وتكنولوجيا",
+    "d": "24 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/ceuta-report-fence-illustrative-2026.jpg",
+    "u": "society-cndh-ceuta-crossing-report-2026.html",
+    "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
     "d": "24 دجنبر 2026"
    }
   ]
