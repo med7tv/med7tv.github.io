@@ -48,9 +48,10 @@
   },
   "politics.html": {
    "groups": [
-    20
+    21
    ],
    "order": [
+    "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
     "pol-rahou-kellaa-competences-decision-2026.html",
     "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
     "pol-mansouri-fuel-subsidy-58-billion.html",
@@ -3543,6 +3544,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "politics.html|pol-israel-embassy-rabat-dakhla-consulate-2027.html": {
+   "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
+   "dek": "وزير الخارجية الإسرائيلي يائير لابيد قال في مقابلة مع صحافة مغربية إن التمثيليتين ستفتتحان مع تولي مائير كوهين مهامه أول سفير لإسرائيل بالمغرب، بعد تعيين الرباط زينب بنتاهيلة سفيرة لها بتل أبيب.",
+   "img": "<img src=\"https://mawja7.com/diplomatic-building-illustrative-2026t.jpg\" alt=\"واجهة مبنى حجري قديم بنوافذ مستطيلة وشرفة مسقوفة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }

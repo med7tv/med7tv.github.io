@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/diplomatic-building-illustrative-2026t.jpg\" alt=\"واجهة مبنى حجري قديم بنوافذ مستطيلة وشرفة مسقوفة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027",
+     "date": "24 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-rahou-kellaa-competences-decision-2026.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -104,18 +116,6 @@
      "k": "سياسة",
      "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم",
      "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-organic-law-078-26-districts-six-cities-2026.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/pol-council-chamber-pexels-2026t.jpg\" alt=\"قاعة مجلس بمقاعد خضراء وطاولات خشبية وميكروفونات، صورة توضيحية\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "مشروع قانون تنظيمي يضيف ست مدن إلى نظام المقاطعات ويرفع عدد الحواضر إلى اثنتي عشرة",
-     "date": "17 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,9 +525,51 @@
  ],
  "tline": [
   {
+   "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
+   "date": "24 دجنبر 2026",
+   "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
+  },
+  {
+   "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
+  },
+  {
+   "u": "pol-rahou-kellaa-competences-decision-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
+  },
+  {
+   "u": "soc-morocco-drought-return-periods-study-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+  },
+  {
+   "u": "soc-phd-theses-employees-ministry-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+  }
+ ],
+ "ticker": [
+  {
+   "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
+   "date": "24 دجنبر 2026",
+   "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
+  },
+  {
    "u": "world-philippines-sotto-vice-president-2026.html",
    "date": "23 دجنبر 2026",
    "title": "الكونغرس الفلبيني يصادق على تعيين فيسنتي سوتو نائبا للرئيس خلفا لسارة دوتيرتي"
+  },
+  {
+   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+   "date": "23 دجنبر 2026",
+   "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
+  },
+  {
+   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
   },
   {
    "u": "tan-tangier-airport-traffic-november-2026.html",
@@ -548,13 +590,56 @@
    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
    "date": "23 دجنبر 2026",
    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
-  }
- ],
- "ticker": [
+  },
+  {
+   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
+  },
+  {
+   "u": "soc-phd-theses-employees-ministry-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
+  },
   {
    "u": "soc-morocco-drought-return-periods-study-2026.html",
    "date": "23 دجنبر 2026",
    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
+  },
+  {
+   "u": "pol-rahou-kellaa-competences-decision-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
+  },
+  {
+   "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
+  },
+  {
+   "u": "health-blood-agency-platelet-device-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "اتفاقية بين وكالة الدم ومدرسة للهندسة لتصنيع أول جهاز مغربي لتحريك أكياس الصفائح الدموية"
+  },
+  {
+   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
+  },
+  {
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
+  },
+  {
+   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+   "date": "23 دجنبر 2026",
+   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
+  },
+  {
+   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+   "date": "23 دجنبر 2026",
+   "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
   },
   {
    "u": "tan-tanger-region-sorep-company-2026.html",
@@ -585,553 +670,128 @@
    "u": "society-dgsn-bank-fraud-27-million.html",
    "date": "22 دجنبر 2026",
    "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات"
-  },
-  {
-   "u": "society-dgsn-annual-results-2026.html",
-   "date": "22 دجنبر 2026",
-   "title": "الأمن الوطني يعالج أزيد من 790 ألف قضية في 2026 بنسبة استجلاء تناهز 94.5 في المائة"
-  },
-  {
-   "u": "soc-health-reference-tariff-2006.html",
-   "date": "22 دجنبر 2026",
-   "title": "تعريفة العلاج لم تُحيَّن منذ 2006: 105 دراهم تعويض عن استشارة بثلاث مئة"
-  },
-  {
-   "u": "pol-mansouri-fuel-subsidy-58-billion.html",
-   "date": "22 دجنبر 2026",
-   "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم"
-  },
-  {
-   "u": "health-moroccan-surgeon-florence-retina.html",
-   "date": "22 دجنبر 2026",
-   "title": "جراح مغربي يشارك في مؤتمر الشبكية العالمي بفلورنسا"
-  },
-  {
-   "u": "health-minister-emergency-measures-2026.html",
-   "date": "22 دجنبر 2026",
-   "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار"
-  },
-  {
-   "u": "eco-umt-wage-demand-25-30.html",
-   "date": "22 دجنبر 2026",
-   "title": "الاتحاد الوطني للشغل يطالب برفع الأجور بين 25 و30 في المائة"
-  },
-  {
-   "u": "eco-treasury-debt-external-share-69.html",
-   "date": "22 دجنبر 2026",
-   "title": "الدين الخارجي يستحوذ على 69 في المائة من زيادة مديونية الخزينة"
-  },
-  {
-   "u": "eco-kenya-morocco-tax-treaty-consultation.html",
-   "date": "22 دجنبر 2026",
-   "title": "كينيا تفتح مشاورات عمومية حول اتفاقية ضريبية مع المغرب"
-  },
-  {
-   "u": "eco-igf-audit-abandoned-project-studies.html",
-   "date": "22 دجنبر 2026",
-   "title": "افتحاصات المالية ترصد نفقات دراسات هندسية لمشاريع عمومية غير منجزة"
-  },
-  {
-   "u": "eco-cereals-december-rain-deficit.html",
-   "date": "22 دجنبر 2026",
-   "title": "أمطار دجنبر لا تبدد مخاوف تأخر زراعة الحبوب بوسط المغرب"
-  },
-  {
-   "u": "eco-casablanca-airport-12-million-passengers-2026.html",
-   "date": "22 دجنبر 2026",
-   "title": "مطار محمد الخامس بالدار البيضاء يتجاوز 12 مليون مسافر في سنة واحدة لأول مرة"
-  },
-  {
-   "u": "eco-ancfcc-record-revenue-2026.html",
-   "date": "22 دجنبر 2026",
-   "title": "المحافظة العقارية تسجل رقم معاملات قياسيا بـ12,2 مليار درهم وتضخ 7,2 مليارات في الميزانية العامة"
-  },
-  {
-   "u": "culture-farmati-film-carthage-pro-prize.html",
-   "date": "22 دجنبر 2026",
-   "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو"
-  },
-  {
-   "u": "tech-moulouya-flood-susceptibility-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "دراسة: 277 دوارا و37 ألف هكتار من الأراضي المسقية مهددة بالفيضانات بحوض ملوية"
-  },
-  {
-   "u": "tech-fez-flood-ai-models-comparison-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "باحثون بفاس يقارنون نماذج الذكاء الاصطناعي لرسم خرائط الفيضانات: النموذج الأكبر لم يكن الأدق"
-  },
-  {
-   "u": "tan-wali-private-clinics-meeting-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "والي جهة طنجة يستدعي مديري المصحات والعيادات الخاصة إلى اجتماع موسع بمقر الولاية"
-  },
-  {
-   "u": "tan-health-group-care-pathways-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "المجموعة الصحية بطنجة–تطوان–الحسيمة تجتمع برؤساء المسالك العلاجية لتيسير مسار المرضى"
-  },
-  {
-   "u": "sport-ouzale-obituary-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "رحيل امحمد أوزال، الرئيس الأسبق للرجاء وصاحب أول لقب قاري في تاريخه"
-  },
-  {
-   "u": "health-private-sector-cheques-bijou-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "وزير الصحة يتوعد المصحات المخالفة ويعلن بنية إدارية خاصة بالقطاع الصحي الخاص"
-  },
-  {
-   "u": "health-mers-china-who-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "الصحة العالمية: ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين ووفاة واحدة"
-  },
-  {
-   "u": "eco-pm-questioning-purchasing-power-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "المنصوري في أول مساءلة برلمانية: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
-  },
-  {
-   "u": "eco-inflation-november-2026-tangier-tetouan.html",
-   "date": "21 دجنبر 2026",
-   "title": "التضخم يعود إلى 2.9 في المائة سنويا في نونبر وطنجة وتطوان فوق المعدل الوطني"
-  },
-  {
-   "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط للمرة الأولى في سنة واحدة"
-  },
-  {
-   "u": "eco-agri-inputs-payment-180-days-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "مشروع مرسوم بأجل أداء يصل إلى 180 يوما لمهنيي المدخلات الفلاحية أحيل على مجلس المنافسة"
-  },
-  {
-   "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست"
-  },
-  {
-   "u": "cul-mounir-death-2026.html",
-   "date": "21 دجنبر 2026",
-   "title": "رحيل محمد منير «الكينغ» عن 72 سنة بعد وعكة صحية"
-  },
-  {
-   "u": "world-storm-diane-spain-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "العاصفة ديان تشل شمال إسبانيا: مفقود وجرحى وقطع طرق وتحذير أحمر على الساحل"
-  },
-  {
-   "u": "world-renfe-gls-data-breach-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "هجوم سيبراني يسرب بيانات عملاء «رينفي» وشركة طرود في إسبانيا"
-  },
-  {
-   "u": "tech-webb-hebe-first-stars-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "تلسكوب جيمس ويب يقدم أول دليل رصدي على نجوم الجيل الأول داخل مجرة «هيبي»"
-  },
-  {
-   "u": "tech-morocco-india-digital-payments-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "المغرب يطلب مساعدة الهند في بناء منظومتي الأداء الإلكتروني والهوية الرقمية"
-  },
-  {
-   "u": "tan-tangier-rain-alert-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "طنجة ترفع اليقظة أمام الأمطار وتنقّي الوديان قبل أي فيضان محتمل"
-  },
-  {
-   "u": "sport-rades-mca-fans-stadium-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "رادس: جماهير مولودية الجزائر تقتحم المدرجات قبل مواجهة الإفريقي وتأخير انطلاق المباراة"
-  },
-  {
-   "u": "sport-moroccan-clubs-caf-wins-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "ثلاثة انتصارات مغربية في أمسية قارية: الفاسي 4-0 وبركان 1-0 والجيش بهدف في الوقت بدل الضائع"
-  },
-  {
-   "u": "sport-irt-tangier-general-assembly-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "اتحاد طنجة: جمع عام ساخن يفتح ملف أموال الدعم والشركة الرياضية ويثير أزمة ثقة في الرئيس"
-  },
-  {
-   "u": "soc-rainfall-readings-24h-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "طنجة الميناء والحاجب يتصدران مقاييس الأمطار خلال الأربع والعشرين ساعة الماضية"
-  },
-  {
-   "u": "soc-dgsn-medals-294-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "أوسمة ملكية لـ294 من أسرة الأمن الوطني: 152 موظفا في الخدمة و142 متقاعدا"
-  },
-  {
-   "u": "health-uhc-tokyo-forum-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "المغرب ضمن ثماني دول تلتزم بتسريع إصلاحات التمويل الصحي"
-  },
-  {
-   "u": "health-east-hospitals-visit-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "بجيجو يتفقد أوراش مستشفيات بركان وتاوريرت وجرسيف ويحث على تسريع الإنجاز"
-  },
-  {
-   "u": "health-cannabis-medical-casablanca-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "القنب الهندي الطبي: أربعة تراخيص لتسويق أدوية و177 منتجا مسجلا بعد أربع سنوات من التقنين"
-  },
-  {
-   "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "ورزازات تستقبل سفراء إحدى وعشرين دولة لاستعراض رؤيتها السياحية"
-  },
-  {
-   "u": "eco-newyear-hotels-north-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "فنادق جهة طنجة تطوان الحسيمة تطرح عروضا تنافسية لاستقبال رأس السنة"
-  },
-  {
-   "u": "eco-morocco-india-trade-surplus-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "فائض تجاري لصالح المغرب في مبادلاته مع الهند تقترب من أربعة مليارات دولار"
-  },
-  {
-   "u": "eco-made-in-europe-cars-morocco-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "«صنع في أوروبا» يستبعد المغرب من امتيازات السيارات ورابطة المصنعين الأوروبيين تعترض"
-  },
-  {
-   "u": "eco-holdings-tax-groups-lekjaa-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "الحكومة تتجه إلى تحرير الرساميل داخل المجموعات وإرجاء الضريبة إلى حين توزيع الأرباح"
-  },
-  {
-   "u": "eco-cndp-ai-procurement-data-2026.html",
-   "date": "20 دجنبر 2026",
-   "title": "تحذير من توظيف الذكاء الاصطناعي في المشتريات دون ضمانات لحماية المعطيات الشخصية"
-  },
-  {
-   "u": "world-hormuz-tankers-mines-2026.html",
-   "date": "19 دجنبر 2026",
-   "title": "الحرس الثوري الإيراني يعلن احتراق ناقلتي نفط بعد اصطدامهما بألغام في مضيق هرمز"
-  },
-  {
-   "u": "tech-sumsub-identity-fraud-2026.html",
-   "date": "19 دجنبر 2026",
-   "title": "تقرير دولي: الاحتيال بالهوية يتراجع عالميا والاحتيال المتبقي يصير أصعب في الكشف"
-  },
-  {
-   "u": "tech-khadamat-judicial-documents-platform-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "النيابة العامة تطلق منصة رقمية لطلب الوثائق القضائية عن بعد"
-  },
-  {
-   "u": "soc-drought-third-driest-season-start-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "وسط المغرب يسجل ثالث أجف بداية موسم مطري خلال ثلاثين سنة"
-  },
-  {
-   "u": "eco-waste-nonferrous-list-exclusion-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "المفوضية الأوروبية تتبنى نصا يدرج المغرب في قائمة تصدير خردة الحديد والصلب"
-  },
-  {
-   "u": "eco-tourism-21-8-million-visitors-2027.html",
-   "date": "18 دجنبر 2026",
-   "title": "المكتب الوطني للسياحة يستهدف 21.8 مليون سائح في 2027"
-  },
-  {
-   "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "طنجة المتوسط تعزز سيطرتها على مرسى المغرب وترفع حصتها إلى أكثر من 50 في المائة"
-  },
-  {
-   "u": "eco-scrap-iron-steel-export-list-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "المفوضية الأوروبية تدرج المغرب في قائمة تصدير خردة الحديد والصلب"
-  },
-  {
-   "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "المغرب أول مورد للخضر والفواكه إلى إسبانيا بقيمة تتجاوز مليار أورو"
-  },
-  {
-   "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "روسيا تستورد أزيد من 23 ألف طن من اليوسفي المغربي منذ بداية السنة"
-  },
-  {
-   "u": "eco-dates-import-spec-2027-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "دفتر تحملات لواردات التمور لم يعتمد بعد والحصة محددة في 80 ألف طن لسنة 2027"
-  },
-  {
-   "u": "eco-amf-loan-agreement-563-million-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "المغرب وصندوق النقد العربي يوقعان اتفاقية قرض بنحو 567 مليون دولار لدعم الإصلاحات"
-  },
-  {
-   "u": "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "الطاهي المغربي محمد قواش ينال نجمة ميشلان في إسبانيا"
-  },
-  {
-   "u": "cul-caftan-zellige-santiago-arabic-day-2026.html",
-   "date": "18 دجنبر 2026",
-   "title": "القفطان والزليج المغربيان في سانتياغو بمناسبة اليوم العالمي للغة العربية"
-  },
-  {
-   "u": "tech-ump-dla-1-pristine-galaxy-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "دراسة في «نيتشر»: مجرة خافتة تحتفظ بأنقى غاز بدائي رُصد حتى الآن"
-  },
-  {
-   "u": "tan-tangier-airport-rail-final-lots-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "المكتب الوطني للسكك الحديدية يعلن النتائج النهائية: 2.653 مليار درهم لأشغال ربط مطار ابن بطوطة بالسكة"
-  },
-  {
-   "u": "tan-chinese-firms-construction-tangier-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "البناء بطنجة يراهن على الشركات الصينية لتعويض خصاص اليد العاملة"
-  },
-  {
-   "u": "society-internet-age-ban-under-12-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "مشروع قانون يمنع من هم دون 12 سنة من استعمال الإنترنت ويضع الفئة بين 12 و16 تحت شروط رقابية"
-  },
-  {
-   "u": "soc-youth-support-programmes-review-nador-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "عبقري: الحكومة تتجه إلى مراجعة برامج دعم الشباب واعتماد المواكبة الفردية"
-  },
-  {
-   "u": "soc-social-support-agency-500k-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "وكالة الدعم الاجتماعي تستهدف مواكبة 500 ألف مستفيد نحو العمل المهيكل بحلول 2031"
-  },
-  {
-   "u": "soc-snow-alert-four-provinces-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "نشرة إنذارية برتقالية: تساقطات ثلجية من 8 إلى 12 سنتيمترا بأربعة أقاليم الخميس والجمعة"
-  },
-  {
-   "u": "soc-rabat-declaration-disability-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "«إعلان الرباط»: التزام إفريقي لتعزيز إدماج الأشخاص في وضعية إعاقة ذهنية"
-  },
-  {
-   "u": "soc-professional-competency-exams-phones-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "وزارة التعليم تمنع الهواتف من قاعات امتحانات الكفاءة المهنية وتجمّعها عند المداخل"
-  },
-  {
-   "u": "soc-marine-warning-waves-seven-metres-2026.html",
-   "date": "17 دجنبر 2026",
-   "title": "تحذير من اضطرابات بحرية قوية وأمواج تصل إلى سبعة أمتار بين العرائش وطرفاية"
-  },
-  {
-   "u": "health-blood-agency-platelet-device-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "اتفاقية بين وكالة الدم ومدرسة للهندسة لتصنيع أول جهاز مغربي لتحريك أكياس الصفائح الدموية"
-  },
-  {
-   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "الوكالة الفرنسية للتنمية تخصص 50,5 مليون أورو لماء الأقاليم الجنوبية وتطهيره"
-  },
-  {
-   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-   "date": "23 دجنبر 2026",
-   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
-  },
-  {
-   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
-  },
-  {
-   "u": "soc-phd-theses-employees-ministry-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
-  },
-  {
-   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
-  },
-  {
-   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
-   "date": "23 دجنبر 2026",
-   "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
-  },
-  {
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
-  },
-  {
-   "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب"
-  },
-  {
-   "u": "pol-rahou-kellaa-competences-decision-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة"
-  },
-  {
-   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل"
-  },
-  {
-   "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات"
-  },
-  {
-   "u": "tan-grand-stade-tanger-security-tender-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
-  },
-  {
-   "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
-  },
-  {
-   "u": "tan-tangier-airport-traffic-november-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "مطار طنجة يقترب من ثلاثة ملايين مسافر بعد ارتفاع الحركة 8,3 في المائة"
-  },
-  {
-   "u": "world-philippines-sotto-vice-president-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "الكونغرس الفلبيني يصادق على تعيين فيسنتي سوتو نائبا للرئيس خلفا لسارة دوتيرتي"
   }
  ],
  "stories": [
   {
-   "cls": "c-world",
-   "u": "world-philippines-sotto-vice-president-2026.html",
-   "au": "282",
-   "k": "حول العالم",
-   "img": "https://mawja7.com/empty-parliament-hall-illustrative-2026t.jpg",
-   "title": "سوتو نائبا لرئيس الفلبين خلفا لدوتيرتي"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-tangier-airport-traffic-november-2026.html",
-   "au": "281",
-   "k": "طنجة",
-   "img": "https://mawja7.com/aircraft-tarmac-illustrative-2026t.jpg",
-   "title": "مطار طنجة يقترب من ثلاثة ملايين مسافر"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
-   "au": "280",
-   "k": "طنجة",
-   "img": "https://mawja7.com/olive-grove-illustrative-2026t.jpg",
-   "title": "تلوث وادي اللكوس: 14 محضرا ضد معاصر الزيتون"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-grand-stade-tanger-security-tender-2026.html",
-   "au": "279",
-   "k": "طنجة",
-   "img": "https://mawja7.com/stadium-night-illustrative-2026t.jpg",
-   "title": "5 ملايين درهم سنويا لتأمين ملعب طنجة الكبير"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
-   "au": "278",
-   "k": "رياضة",
-   "img": "https://mawja7.com/stadium-bowl-illustrative-2026t.jpg",
-   "title": "الرباط تحتضن ملحق مونديال السيدات"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-   "au": "277",
-   "k": "رياضة",
-   "img": "https://mawja7.com/football-pitch-illustrative-2026t.jpg",
-   "title": "الهشومي ناطقا رسميا باسم اتحاد طنجة"
+   "cls": "c-politics",
+   "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+   "au": "275",
+   "img": "https://mawja7.com/rabat-architecture-illustrative-2026t.jpg",
+   "k": "سياسة",
+   "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي"
   },
   {
    "cls": "c-politics",
    "u": "pol-rahou-kellaa-competences-decision-2026.html",
    "au": "276",
-   "k": "سياسة",
    "img": "https://mawja7.com/documents-desk-illustrative-2026t.jpg",
-   "title": "قرار رسمي يحدد صلاحيات رحو والكلاع"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
-   "au": "275",
    "k": "سياسة",
-   "img": "https://mawja7.com/rabat-architecture-illustrative-2026t.jpg",
-   "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-   "au": "274",
-   "k": "اقتصاد",
-   "img": "https://mawja7.com/housing-construction-illustrative-2026t.jpg",
-   "title": "137 ألف مستفيد من الدعم المباشر للسكن"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
-   "au": "273",
-   "k": "حول العالم",
-   "img": "https://mawja7.com/beirut-street-illustrative-2026t.jpg",
-   "title": "إغلاق طرقات بيروت صباحا وفتحها قبل الظهر"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
-   "au": "272",
-   "k": "علوم وتكنولوجيا",
-   "img": "https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg",
-   "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» للأمن السيبراني"
+   "title": "قرار رسمي يحدد صلاحيات رحو والكلاع"
   },
   {
    "cls": "c-society",
    "u": "soc-phd-theses-employees-ministry-2026.html",
    "au": "271",
-   "k": "مجتمع",
    "img": "https://mawja7.com/phd-thesis-library-pexels-2026t.jpg",
+   "k": "مجتمع",
    "title": "1300 من 2200 أطروحة دكتوراه أنجزها موظفون وأجراء"
   },
   {
-   "cls": "c-economy",
-   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-   "au": "270",
-   "k": "اقتصاد",
-   "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg",
-   "title": "مزرعة سمكية بحرية تجريبية قبالة رأس الماء"
+   "cls": "c-sports",
+   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+   "au": "277",
+   "img": "https://mawja7.com/football-pitch-illustrative-2026t.jpg",
+   "k": "رياضة",
+   "title": "الهشومي ناطقا رسميا باسم اتحاد طنجة"
   },
   {
-   "cls": "c-economy",
-   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-   "au": "269",
-   "k": "اقتصاد",
-   "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
-   "title": "طلب عروض لـ42 تجهيز تنقل عمودي بملعب مراكش"
+   "cls": "c-sports",
+   "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
+   "au": "278",
+   "img": "https://mawja7.com/stadium-bowl-illustrative-2026t.jpg",
+   "k": "رياضة",
+   "title": "الرباط تحتضن ملحق مونديال السيدات"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-grand-stade-tanger-security-tender-2026.html",
+   "au": "279",
+   "img": "https://mawja7.com/stadium-night-illustrative-2026t.jpg",
+   "k": "طنجة",
+   "title": "5 ملايين درهم سنويا لتأمين ملعب طنجة الكبير"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
+   "au": "280",
+   "img": "https://mawja7.com/olive-grove-illustrative-2026t.jpg",
+   "k": "طنجة",
+   "title": "تلوث وادي اللكوس: 14 محضرا ضد معاصر الزيتون"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-tangier-airport-traffic-november-2026.html",
+   "au": "281",
+   "img": "https://mawja7.com/aircraft-tarmac-illustrative-2026t.jpg",
+   "k": "طنجة",
+   "title": "مطار طنجة يقترب من ثلاثة ملايين مسافر"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+   "au": "272",
+   "img": "https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» للأمن السيبراني"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
+   "au": "273",
+   "img": "https://mawja7.com/beirut-street-illustrative-2026t.jpg",
+   "k": "حول العالم",
+   "title": "إغلاق طرقات بيروت صباحا وفتحها قبل الظهر"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-philippines-sotto-vice-president-2026.html",
+   "au": "282",
+   "img": "https://mawja7.com/empty-parliament-hall-illustrative-2026t.jpg",
+   "k": "حول العالم",
+   "title": "سوتو نائبا لرئيس الفلبين خلفا لدوتيرتي"
   },
   {
    "cls": "c-economy",
    "u": "eco-afd-water-southern-provinces-50-million-2026.html",
    "au": "268",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/images/9fb2150412t.jpg",
+   "k": "اقتصاد",
    "title": "50,5 مليون أورو فرنسية لماء الأقاليم الجنوبية"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+   "au": "269",
+   "img": "https://mawja7.com/empty-stadium-pexels-2026.jpg",
+   "k": "اقتصاد",
+   "title": "طلب عروض لـ42 تجهيز تنقل عمودي بملعب مراكش"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+   "au": "274",
+   "img": "https://mawja7.com/housing-construction-illustrative-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "137 ألف مستفيد من الدعم المباشر للسكن"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+   "au": "270",
+   "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "مزرعة سمكية بحرية تجريبية قبالة رأس الماء"
   },
   {
    "cls": "c-health",
@@ -1148,6 +808,38 @@
    "img": "https://mawja7.com/health-parliament-rabat-2026t.jpg",
    "k": "صحة",
    "title": "بجيجو يعلن إجراءات استعجالية للمنظومة الصحية"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-ouzale-obituary-2026.html",
+   "au": "255",
+   "img": "https://mawja7.com/sport-ouzale-obituary-2026t.jpg",
+   "k": "رياضة",
+   "title": "رحيل امحمد أوزال الرئيس الأسبق للرجاء"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-health-group-care-pathways-2026.html",
+   "au": "256",
+   "img": "https://mawja7.com/tan-health-group-care-pathways-2026t.jpg",
+   "k": "طنجة",
+   "title": "المجموعة الصحية بالشمال تجتمع برؤساء المسالك العلاجية"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "au": "262",
+   "img": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة بفاس: النموذج الأكبر ليس الأدق في خرائط الفيضانات"
+  },
+  {
+   "cls": "c-tech",
+   "u": "tech-moulouya-flood-susceptibility-2026.html",
+   "au": "254",
+   "img": "https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "دراسة تحدد 277 دوارا مهددا بالفيضانات بحوض ملوية"
   },
   {
    "cls": "c-culture",
@@ -1180,91 +872,59 @@
    "img": "https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026t.jpg",
    "k": "اقتصاد",
    "title": "نصف مليون شاحنة على خط الجزيرة الخضراء-طنجة المتوسط"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-inflation-november-2026-tangier-tetouan.html",
-   "au": "260",
-   "img": "https://mawja7.com/eco-inflation-november-2026-tangier-tetouant.jpg",
-   "k": "اقتصاد",
-   "title": "التضخم 2.9 في المائة في نونبر وطنجة وتطوان فوق المعدل الوطني"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-pm-questioning-purchasing-power-2026.html",
-   "au": "264",
-   "img": "https://mawja7.com/eco-pm-questioning-purchasing-power-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "المنصوري: تعليق تصدير الطماطم والبطاطس والبصل ورفض العودة إلى المقاصة"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-mers-china-who-2026.html",
-   "au": "259",
-   "img": "https://mawja7.com/mers-china-quarantine-drill-2015-ct.jpg",
-   "k": "صحة",
-   "title": "ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية في الصين"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-private-sector-cheques-bijou-2026.html",
-   "au": "265",
-   "img": "https://mawja7.com/min-bijou-official-2026t.jpg",
-   "k": "صحة",
-   "title": "وزير الصحة: لا تساهل مع شيكات الضمان بالمصحات الخاصة"
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-politics",
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/empty-parliament-hall-illustrative-2026.jpg",
-    "u": "world-philippines-sotto-vice-president-2026.html",
-    "title": "الكونغرس الفلبيني يصادق على تعيين فيسنتي سوتو نائبا للرئيس خلفا لسارة دوتيرتي",
+    "img": "https://mawja7.com/diplomatic-building-illustrative-2026.jpg",
+    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
+    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027",
     "whole": false,
     "ar": "",
-    "k": "حول العالم",
+    "k": "سياسة",
+    "d": "24 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/rabat-architecture-illustrative-2026.jpg",
+    "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب",
+    "whole": false,
+    "ar": "",
+    "k": "سياسة",
     "d": "23 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/aircraft-tarmac-illustrative-2026.jpg",
-    "u": "tan-tangier-airport-traffic-november-2026.html",
-    "title": "مطار طنجة يقترب من ثلاثة ملايين مسافر بعد ارتفاع الحركة 8,3 في المائة",
+    "img": "https://mawja7.com/documents-desk-illustrative-2026.jpg",
+    "u": "pol-rahou-kellaa-competences-decision-2026.html",
+    "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة",
     "whole": false,
     "ar": "",
-    "k": "طنجة",
+    "k": "سياسة",
     "d": "23 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/olive-grove-illustrative-2026.jpg",
-    "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
-    "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم",
+    "img": "https://mawja7.com/morocco-drought-cracked-soil-pexels-2026.jpg",
+    "u": "soc-morocco-drought-return-periods-study-2026.html",
+    "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
     "whole": false,
     "ar": "",
-    "k": "طنجة",
+    "k": "مجتمع",
     "d": "23 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/stadium-night-illustrative-2026.jpg",
-    "u": "tan-grand-stade-tanger-security-tender-2026.html",
-    "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب",
+    "img": "https://mawja7.com/phd-thesis-library-pexels-2026.jpg",
+    "u": "soc-phd-theses-employees-ministry-2026.html",
+    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
     "whole": false,
     "ar": "",
-    "k": "طنجة",
-    "d": "23 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/stadium-bowl-illustrative-2026.jpg",
-    "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
-    "title": "الرباط تحتضن في فبراير المقبل المباريات الحاسمة لآخر المقاعد في مونديال السيدات",
-    "whole": false,
-    "ar": "",
-    "k": "رياضة",
+    "k": "مجتمع",
     "d": "23 دجنبر 2026"
    }
   ]

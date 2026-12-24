@@ -31,9 +31,13 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE) + '/'
 CHECK = '--check' in sys.argv
-# main, 17 Dec: the ticker is the publisher's curated strip for now, so a renewal leaves
-# it alone unless the run asks for it with --ticker
-KEEP_TICKER = '--ticker' not in sys.argv
+# main, 24 Dec: the ticker is renewed by every run, like every other surface. It used to be
+# kept unless the run asked for --ticker, which meant an ordinary publish left it behind and
+# the column drifted back to 18 and 19 December while the articles were current. --no-ticker
+# keeps the old behaviour for a run that has to leave the band exactly as it is.
+KEEP_TICKER = '--no-ticker' in sys.argv
+# how many rows the scrolling «آخر الأخبار» band may carry
+TICKER_MAX = 24
 
 ART = re.compile(r'^(tan|pol|eco|sport|cul|world|health|soc|tech|live)-')
 MONTHS = {'يناير': 1, 'فبراير': 2, 'مارس': 3, 'أبريل': 4, 'ماي': 5, 'يونيو': 6, 'يوليوز': 7,
@@ -368,7 +372,9 @@ def main():
             home['tline'] = [{'u': u, 'date': arts[u]['date'], 'title': arts[u]['title']}
                              for u in order if u in arts]
             continue
-        keep = len(home[key])
+        # main, 24 Dec: the band scrolls horizontally through every row it is given, so a
+        # 92-row list cycled 17-19 December past a reader while the articles were current.
+        keep = len(home[key]) if key != 'ticker' else min(len(home[key]), TICKER_MAX)
         # main, 23 Dec 08:05: the strip is a news band and must read newest-first. It used to
         # take the first `keep` stories in insertion order, which left the newest day at the
         # tail (19 rows of 22 دجنبر, then today's stories at the end). Sort by date, then keep
