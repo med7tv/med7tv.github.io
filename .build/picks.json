@@ -2,74 +2,74 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
+   },
+   {
+    "u": "health-45-primary-health-facilities-four-regions-2026.html",
+    "n": "2",
+    "k": "صحة",
+    "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
+   },
+   {
+    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
    },
    {
-    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
-    "n": "3",
-    "k": "حول العالم",
-    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
-   },
-   {
     "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-    "n": "4",
+    "n": "5",
     "k": "سياسة",
     "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
-   },
-   {
-    "u": "sport-raja-wydad-derby-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار"
    }
   ],
   "politics.html": [
    {
-    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
+   },
+   {
+    "u": "health-45-primary-health-facilities-four-regions-2026.html",
+    "n": "2",
+    "k": "صحة",
+    "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
+   },
+   {
+    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
    },
    {
-    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
-    "n": "3",
-    "k": "حول العالم",
-    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
-   },
-   {
     "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "طنجة",
     "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
-   },
-   {
-    "u": "sport-raja-wydad-derby-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار"
    }
   ],
   "economy.html": [
    {
-    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
+    "u": "health-45-primary-health-facilities-four-regions-2026.html",
     "n": "1",
-    "k": "حول العالم",
-    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
+    "k": "صحة",
+    "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
    },
    {
     "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
@@ -86,138 +86,138 @@
   ],
   "sports.html": [
    {
-    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
+   },
+   {
+    "u": "health-45-primary-health-facilities-four-regions-2026.html",
+    "n": "2",
+    "k": "صحة",
+    "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
+   },
+   {
+    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
    },
    {
-    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
-    "n": "3",
-    "k": "حول العالم",
-    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
-   },
-   {
     "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-    "n": "4",
+    "n": "5",
     "k": "سياسة",
     "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
-   },
-   {
-    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
-    "n": "5",
-    "k": "طنجة",
-    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
    }
   ],
   "culture.html": [
    {
-    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
+   },
+   {
+    "u": "health-45-primary-health-facilities-four-regions-2026.html",
+    "n": "2",
+    "k": "صحة",
+    "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
+   },
+   {
+    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
-   },
-   {
-    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
-    "n": "3",
-    "k": "حول العالم",
-    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
-   },
-   {
-    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-    "n": "4",
-    "k": "سياسة",
-    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
    }
   ],
   "world.html": [
    {
-    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
+   },
+   {
+    "u": "health-45-primary-health-facilities-four-regions-2026.html",
+    "n": "2",
+    "k": "صحة",
+    "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
+   },
+   {
+    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
    },
    {
     "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-    "n": "3",
+    "n": "5",
     "k": "سياسة",
     "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
-   },
-   {
-    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
-    "n": "4",
-    "k": "طنجة",
-    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
-   },
-   {
-    "u": "sport-raja-wydad-derby-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار"
    }
   ],
   "society.html": [
    {
-    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
+   },
+   {
+    "u": "health-45-primary-health-facilities-four-regions-2026.html",
+    "n": "2",
+    "k": "صحة",
+    "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
+   },
+   {
+    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
-   },
-   {
-    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
-    "n": "3",
-    "k": "حول العالم",
-    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
-   },
-   {
-    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-    "n": "4",
-    "k": "سياسة",
-    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
    }
   ],
   "health.html": [
    {
-    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
+   },
+   {
+    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
-   },
-   {
-    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
-    "n": "3",
-    "k": "حول العالم",
-    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
    },
    {
     "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
@@ -234,34 +234,34 @@
   ],
   "tech.html": [
    {
-    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
+   },
+   {
+    "u": "health-45-primary-health-facilities-four-regions-2026.html",
+    "n": "2",
+    "k": "صحة",
+    "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
+   },
+   {
+    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "n": "3",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "2",
+    "n": "4",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
    },
    {
-    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
-    "n": "3",
-    "k": "حول العالم",
-    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
-   },
-   {
     "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-    "n": "4",
+    "n": "5",
     "k": "سياسة",
     "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
-   },
-   {
-    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
-    "n": "5",
-    "k": "طنجة",
-    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
    }
   ]
  }
