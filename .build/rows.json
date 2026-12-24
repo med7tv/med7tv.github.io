@@ -392,9 +392,10 @@
   },
   "health.html": {
    "groups": [
-    44
+    45
    ],
    "order": [
+    "health-maternal-mortality-survey-seventh-2026.html",
     "health-blood-agency-donor-centre-tender-2026.html",
     "health-45-primary-health-facilities-four-regions-2026.html",
     "health-blood-agency-platelet-device-2026.html",
@@ -3660,6 +3661,14 @@
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "health.html|health-maternal-mortality-survey-seventh-2026.html": {
+   "u": "health-maternal-mortality-survey-seventh-2026.html",
+   "dek": "المسح الوطني السابع حول السكان وصحة الأسرة يسجل تراجعا بنحو اثنين وثلاثين في المائة في وفيات الأمهات، وتحسنا في تتبع الحمل والتغذية والتلقيح، مع تحذير الوزير من الحصبة والدفتيريا.",
+   "img": "<img src=\"https://mawja7.com/pregnancy-maternity-illustrative-2026t.jpg\" alt=\"امرأة حامل بفستان برتقالي تضع يدها على بطنها، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }

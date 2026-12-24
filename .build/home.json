@@ -195,7 +195,7 @@
      "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
      "wrap": false,
      "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/football-pitch-night-illustrative-2026b.jpg\" alt=\"ملعب كرة قدم بالعشب الطبيعي ليلا مع مرمى في الخلفية، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/football-pitch-night-illustrative-2026t.jpg\" alt=\"ملعب كرة قدم بالعشب الطبيعي ليلا مع مرمى في الخلفية، صورة توضيحية\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم",
@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-blood-agency-donor-centre-tender-2026.html",
+     "u": "health-maternal-mortality-survey-seventh-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/blood-donor-arm-illustrative-2026t.jpg\" alt=\"ذراع متبرع بالدم وأنبوب سحب على مسند، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/pregnancy-maternity-illustrative-2026b.jpg\" alt=\"امرأة حامل بفستان برتقالي تضع يدها على بطنها، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "الوكالة المغربية للدم تطلق صفقة لمركز نداء وطني ومنظومة رقمية للمتبرعين",
+     "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية",
      "date": "24 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "health-45-primary-health-facilities-four-regions-2026.html",
+     "u": "health-blood-agency-donor-centre-tender-2026.html",
      "wrap": true,
      "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/blood-donor-arm-illustrative-2026t.jpg\" alt=\"ذراع متبرع بالدم وأنبوب سحب على مسند، صورة توضيحية\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "الوكالة المغربية للدم تطلق صفقة لمركز نداء وطني ومنظومة رقمية للمتبرعين",
+     "date": "24 دجنبر 2026",
+     "dek": "صفقة دولية مفتوحة بقيمة أربعة وثلاثين مليونا ومائتين وأربعة عشر ألف درهم، تشمل مركزا متعدد القنوات ومائة مستشار هاتفي وتطبيقا للمتبرعين وربطا بالنظام المرجعي للمعطيات الطبية."
+    },
+    {
+     "type": "card",
+     "u": "health-45-primary-health-facilities-four-regions-2026.html",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/hospital-block-illustrative-2026t.jpg\" alt=\"واجهة مبنى مؤسساتي حديث بصفائح بيضاء ونوافذ شريطية وحديقة صغيرة أمامه، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات",
      "date": "24 دجنبر 2026",
-     "dek": "خمس وعشرون منشأة بفاس-مكناس وأربعة عشر بسوس-ماسة وخمس ببني ملال-خنيفرة وواحدة بالرباط-سلا-القنيطرة دخلت الخدمة بعد إعادة التأهيل والتجهيز، مع تفقد أشغال المستشفيين الجهوي والجامعي ببني ملال."
+     "dek": ""
     },
     {
      "type": "card",
@@ -476,18 +488,6 @@
      "k": "صحة",
      "title": "اتفاقية بين وكالة الدم ومدرسة للهندسة لتصنيع أول جهاز مغربي لتحريك أكياس الصفائح الدموية",
      "date": "23 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-minister-emergency-measures-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/health-minister-emergency-measures-2026-pexels-14555548t.jpg\" alt=\"واجهة مبنى حكومي بنوافذ منتظمة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "وزير الصحة يعلن إجراءات استعجالية للمنظومة الصحية ويعد بتقليص لوائح الانتظار",
-     "date": "22 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "health-maternal-mortality-survey-seventh-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية"
+  },
+  {
    "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
    "date": "24 دجنبر 2026",
    "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم"
@@ -543,11 +548,6 @@
    "u": "tech-dgsn-remote-id-renewal-2026.html",
    "date": "24 دجنبر 2026",
    "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا"
-  },
-  {
-   "u": "society-cndh-ceuta-crossing-report-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة"
   }
  ],
  "ticker": [
@@ -590,6 +590,11 @@
    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
    "date": "24 دجنبر 2026",
    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
+  },
+  {
+   "u": "health-maternal-mortality-survey-seventh-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية"
   },
   {
    "u": "health-blood-agency-donor-centre-tender-2026.html",
@@ -665,11 +670,6 @@
    "u": "soc-phd-theses-employees-ministry-2026.html",
    "date": "23 دجنبر 2026",
    "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية"
-  },
-  {
-   "u": "soc-morocco-drought-return-periods-study-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-sports",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/pregnancy-maternity-illustrative-2026.jpg",
+    "u": "health-maternal-mortality-survey-seventh-2026.html",
+    "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية",
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "24 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/football-pitch-night-illustrative-2026.jpg",
     "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
     "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "علوم وتكنولوجيا",
-    "d": "24 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/ceuta-report-fence-illustrative-2026.jpg",
-    "u": "society-cndh-ceuta-crossing-report-2026.html",
-    "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "24 دجنبر 2026"
    }
   ]
