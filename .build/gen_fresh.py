@@ -536,6 +536,11 @@ def main():
         print('changed   ', c)
 
     steps = ['gen_rows.py', 'gen_home.py', 'gen_picks.py', 'gen_brief.py']
+    # --drawer: renew the «الأخبار باختصار» drawer in every page. It is a global block, so
+    # a renewal rewrites all 385 pages and costs a full-site upload; the daily check passes
+    # it, and related.js keeps the panel current for readers between passes.
+    if '--drawer' in sys.argv:
+        steps.append('gen_drawer.py')
     # --no-brief: a run that must leave «بالمختصر» exactly as it is skips its generator
     if '--no-brief' in sys.argv:
         steps = [x for x in steps if x != 'gen_brief.py']
