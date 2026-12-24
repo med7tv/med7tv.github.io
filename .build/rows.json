@@ -79,9 +79,10 @@
   },
   "economy.html": {
    "groups": [
-    94
+    95
    ],
    "order": [
+    "eco-olive-oil-eu-petition-2026.html",
     "eco-housing-direct-support-137709-beneficiaries-2026.html",
     "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
     "eco-grand-stade-marrakech-elevators-tender-2027.html",
@@ -3561,6 +3562,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "economy.html|eco-olive-oil-eu-petition-2026.html": {
+   "u": "eco-olive-oil-eu-petition-2026.html",
+   "dek": "محام إسباني تقدم بعريضة في غشت تطالب بالتحقيق في واردات الزيتون وزيت الزيتون من المغرب على مدى عشر سنوات، ولجنة العرائض تحدد لها جلسة في الثامن والعشرين من يناير، في وقت تقول أرقام التجارة الإسبانية إن الواردات من المغرب انتقلت إلى أكثر من اثنين وعشرين ألف طن.",
+   "img": "<img src=\"https://mawja7.com/gov-stairs-illustrative-2026t.jpg\" alt=\"درج خرساني فارغ بمقبض معدني وضوء عصر، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
