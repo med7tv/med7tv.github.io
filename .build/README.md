@@ -229,3 +229,20 @@ delete route works or someone deletes them by hand:
 - `.build/tan-fnideq-ceuta-border-security-new-year-2026.json`
 - `.build/tan-grand-stade-tanger-security-tender-2026.json`
 - `.build/world-beirut-roads-closure-hezbollah-2026-12-23.json`
+
+## Uploading through the web uploader
+
+- The uploader writes a bare filename into the folder in the URL, and the commit button says
+  clicked whether it wrote anything or not. One batch, one target folder, then read the file
+  back from origin and compare bytes.
+- **The served page lags the commit by a minute or two.** A check made straight after a commit
+  shows the old file, which looks exactly like a failed upload. Wait, then check again, and
+  treat the second answer as the real one.
+- A fresh tab per batch stops working after about thirty tabs in one lease; when `create-tab`
+  fails, reuse the current tab with a navigate instead.
+- `--script-file` refuses anything over 262,145 bytes, so a batch has to be chunked.
+- `seq -w 1 7` does not zero-pad when the maximum is a single digit, so a loop written that way
+  silently points at filenames that do not exist. Use `printf %02d`.
+- 12-file commits crash the tab more often than not; 4 to 6 files land.
+- Finish a shared-block push with `.build/sweep_drawer.py`, not with a count: it fetches every
+  page and lists the ones still carrying an older drawer.
