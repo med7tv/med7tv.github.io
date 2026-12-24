@@ -551,15 +551,29 @@ def main(argv):
         print('nothing built: %d problem(s) in %s' % (len(errors), data_path))
         return 1
 
-    day = datetime.date.today()
-    # a data file may carry the date as ISO (2026-12-13) or as the Arabic line the page
-    # shows. An ISO date used to print raw, and every list that reads the page then
-    # parsed it as no date at all: the story sorted last and never got a homepage card.
+    # Main, 24 Dec 2026: a page with no date is a page nobody has decided the date of, and
+    # the build must stop instead of publishing a plausible lie. The old code fell back to
+    # today, so four rebuilt pages went live dated a day late while clips.json still held
+    # their real day; the wrong date was the default and the right one the exception.
+    # The order is now: an explicit "date" (Arabic line or ISO), else the desk's "published"
+    # (ISO, which is a decision the desk made), else refuse. Nothing is ever assumed.
     raw_date = (d.get('date') or '').strip()
+    pub_date = (d.get('published') or '')
+    if isinstance(pub_date, str):
+        pub_date = pub_date.strip()
+    else:
+        pub_date = ''
     if re.match(r'^\d{4}-\d{1,2}-\d{1,2}$', raw_date):
         date_ar = ar_from_iso(raw_date)
+    elif raw_date:
+        date_ar = raw_date
+    elif re.match(r'^\d{4}-\d{1,2}-\d{1,2}$', pub_date):
+        date_ar = ar_from_iso(pub_date)
     else:
-        date_ar = raw_date or ar_date(day)
+        print('FAIL: date: the data file carries neither "date" nor an ISO "published"; '
+              'a page is never dated with today by default')
+        print('nothing built: 1 problem(s) in %s' % data_path)
+        return 1
     sec_page, sec_cls = schema.SECTIONS[d['section']]
     rows_before = section_rows(sec_page, sec_cls)
     assert rows_before, 'the section page has no rows to draw on'
