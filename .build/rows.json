@@ -442,9 +442,10 @@
   },
   "tech.html": {
    "groups": [
-    19
+    20
    ],
    "order": [
+    "tech-dgsn-remote-id-renewal-2026.html",
     "tech-maroc-telecom-dataprotect-acquisition-2026.html",
     "tech-fez-flood-ai-models-comparison-2026.html",
     "tech-moulouya-flood-susceptibility-2026.html",
@@ -3624,6 +3625,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "tech.html|tech-dgsn-remote-id-renewal-2026.html": {
+   "u": "tech-dgsn-remote-id-renewal-2026.html",
+   "dek": "الحصيلة السنوية للمديرية العامة للأمن الوطني برسم ألفين وستة وعشرين تفيد بأن الخدمة ستكون متاحة للعموم في الأمد القريب دون تحديد موعد، وتورد إنتاج أكثر من ثلاثة ملايين بطاقة إلكترونية جديدة خلال السنة.",
+   "img": "<img src=\"https://mawja7.com/remote-id-renewal-phone-illustrative-2026t.jpg\" alt=\"يد تحمل هاتفا ذكيا بشاشة سوداء فارغة على خلفية ضبابية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }
