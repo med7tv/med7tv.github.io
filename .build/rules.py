@@ -57,6 +57,7 @@ PRE_PUBLISH_CHECKS = [
     '.build/check_links.py',
     '.build/check_clips_agree.py',
     '.build/check_brief.py',
+    '.build/check_leads.py',
 ]
 # these run against the live host, after the upload
 POST_UPLOAD_CHECKS = ['.build/check_assets.py', '.build/check_deploy.py', '.build/check_render.py']

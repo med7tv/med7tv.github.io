@@ -55,16 +55,23 @@ runs; anything not committed here is temporary.
   rows, the radio list, the brief page's lead, the parts manifest, and every clip date against
   the «نُشر» line on its own page. The footer drawer is no longer clip-fed, so it is not this
   check's business: `check_brief.py` owns it. Reads only.
-- `check_brief.py` — the «الأخبار باختصار» drawer, and the dates on the «بالمختصر» page. It
-  reads `#briefp` out of `index.html` and proves every one of the 386 pages carries the same
-  drawer: same rows in the same order, no duplicate, every entry pointing at a story that has a
-  page, and each entry's date matching the «نُشر» line on that story's own page. It also checks
-  the date printed on each `brief.html` card. The drawer is written by the page builder and
-  `related.js` no longer refills it from the clip list, so the page HTML is the one source; the
-  rendered DOM is where a second source would show up. The drawer renews on the daily run, not on
-  every publish, so a story published today may be missing from it until that run: the check
-  prints that as a note. It fails only when an older day leads the drawer while the newest story
-  is absent from it entirely.
+- `check_brief.py` — the «الأخبار باختصار» drawer, and the dates on the «بالمختصر» page. The
+  drawer is written by `gen_drawer.py`, so the check asks that generator for the canonical
+  list and holds every page to it: the current list, or an older one the last renewal has
+  not reached yet. Older is a note with a count, because the drawer renews on the daily run
+  and not on every publish (main, 24 Dec 2026); a list that is neither, a story twice, a dead
+  link, or a date that is not the date its own page prints is a failure. It also checks the
+  date printed on each `brief.html` card against the story it links to. Grading every page
+  against `index.html` was how this check first worked, and it stopped meaning anything the
+  moment `index.html` became one of the renewed pages: a check that fails on the correct
+  state teaches everyone to ignore it.
+- `check_leads.py` — every section page leads with the newest story in its own section,
+  judged by the story the lead links to (`a.sfeat`) against the first entry of that section's
+  order in `.build/rows.json`, which is the record `gen_fresh.py` reads. `gen_fresh --check`
+  says "lead is not the newest story" whenever the markup differs, and on 24 Dec 2026 four
+  of those were false: the story was right and the publisher's `object-fit:contain`
+  treatment was what differed. This check separates the two - a right story with different
+  markup is a note naming the story, a wrong story is a failure naming both.
 - `gen_brief.py` — builds `brief.html`, the «بالمختصر» page, from the newest stories on the site,
   read from the article pages rather than from `clips.json`: a story with no audio is still a
   brief, and a page tied to the clip registry could not move until an MP3 arrived. `--check`
