@@ -129,7 +129,7 @@
      "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/bam-cyber-illustrative-2026b.jpg\" alt=\"وحدة خادم معدنية بإضاءة زرقاء داخل رف تقني، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/bam-cyber-illustrative-2026t.jpg\" alt=\"وحدة خادم معدنية بإضاءة زرقاء داخل رف تقني، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي",
@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-phd-theses-employees-ministry-2026.html",
+     "u": "society-cndh-ceuta-crossing-report-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/ceuta-report-fence-illustrative-2026b.jpg\" alt=\"شبكة سياج معدني صدئ على خلفية خضراء ضبابية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة",
+     "date": "24 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-phd-theses-employees-ministry-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/phd-thesis-library-pexels-2026t.jpg\" alt=\"متخرجة بقبعة وروب تحمل شهادة مطوية بشريط أحمر أمام رفوف كتب\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
      "date": "23 دجنبر 2026",
-     "dek": ""
+     "dek": "وزارة التعليم العالي قدمت الأرقام أمام لجنة التعليم والثقافة والاتصال بمجلس النواب، ودافعت عن شبكة رسوم التوقيت الميسر (5000 درهم للإجازة و15000 للماستر و20000 للدكتوراه) مع تأكيد أن التكوين العادي يبقى مجانيا"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "بحث منشور في Scientific Reports خلص إلى أن فترات العودة المقدَّرة تاريخيا قد تنقص بنحو 66 إلى 72 في المائة بحلول نهاية القرن في سيناريو انبعاثات مرتفعة، واعتمد ثلاث محاكاة مناخية إقليمية"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "society-rabat-bar-election-challenge-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/courtroom-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمقاعد خشبية ومنصة القاضي\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني",
      "date": "22 دجنبر 2026",
-     "dek": "الوكيل العام للملك لدى محكمة الاستئناف بالرباط يطعن أمام القضاء الإداري في نتائج انتخاب النقيب برسم الولاية 2027-2029، ويعتبر أن اللجوء إلى دور ثان بعد تحقق النصاب في الدور الأول يثير إشكالا قانونيا"
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "27,7 مليون درهم سُحبت من حسابات بنكية مقرصنة في أربع سنوات",
-     "date": "22 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "society-midaoui-student-cost-16000.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/society-midaoui-student-cost-16000-pexels-8199165t.jpg\" alt=\"طلبة في قاعة درس بطاولات وحواسيب محمولة\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "ميداوي يقول إن كلفة الطالب في الجامعة العمومية تبلغ 16 ألف درهم سنويا",
      "date": "22 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "society-cndh-ceuta-crossing-report-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة"
+  },
+  {
    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
    "date": "24 دجنبر 2026",
    "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
@@ -543,11 +548,6 @@
    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
    "date": "24 دجنبر 2026",
    "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
-  },
-  {
-   "u": "eco-olive-oil-eu-petition-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
   }
  ],
  "ticker": [
@@ -565,6 +565,11 @@
    "u": "sport-raja-wydad-derby-2026.html",
    "date": "24 دجنبر 2026",
    "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار"
+  },
+  {
+   "u": "society-cndh-ceuta-crossing-report-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة"
   },
   {
    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
@@ -665,11 +670,6 @@
    "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
    "date": "23 دجنبر 2026",
    "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور"
-  },
-  {
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/ceuta-report-fence-illustrative-2026.jpg",
+    "u": "society-cndh-ceuta-crossing-report-2026.html",
+    "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "24 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/bam-cyber-illustrative-2026.jpg",
     "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
     "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي",
@@ -912,16 +922,6 @@
     "img": "https://mawja7.com/gid-fournisseurs-desk-illustrative-2026.jpg",
     "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "24 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/gov-stairs-illustrative-2026.jpg",
-    "u": "eco-olive-oil-eu-petition-2026.html",
-    "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",

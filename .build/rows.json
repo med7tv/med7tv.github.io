@@ -320,10 +320,11 @@
   },
   "society.html": {
    "groups": [
-    27,
+    28,
     32
    ],
    "order": [
+    "society-cndh-ceuta-crossing-report-2026.html",
     "soc-phd-theses-employees-ministry-2026.html",
     "soc-morocco-drought-return-periods-study-2026.html",
     "society-rabat-bar-election-challenge-2026.html",
@@ -3615,6 +3616,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|society-cndh-ceuta-crossing-report-2026.html": {
+   "u": "society-cndh-ceuta-crossing-report-2026.html",
+   "dek": "المجلس الوطني لحقوق الإنسان يقول إن الفترة الممتدة من غشت إلى أكتوبر شهدت انتهاكات طالت مهاجرين، ويطالب بتحقيقات في الوفيات والاعتداءات وبآلية مشتركة بين الرباط ومدريد.",
+   "img": "<img src=\"https://mawja7.com/ceuta-report-fence-illustrative-2026t.jpg\" alt=\"شبكة سياج معدني صدئ على خلفية خضراء ضبابية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
