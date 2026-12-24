@@ -199,3 +199,13 @@ Suspect the tab before the payload. A tab that has staged a batch and then error
 erroring on every later commit, with the same file list that worked a minute earlier. Open a
 fresh tab (`create-tab`), navigate to the upload page again, and run the same batch: it goes
 through first time. Three consecutive 400s on a 16-file batch became one clean commit that way.
+
+## The folder you are standing in is the folder the file lands in (24 Dec 2026)
+
+The uploader attaches a bare filename to the folder in the page URL. Upload from
+`/upload/main/.build` and the file lands at `.build/<name>`; upload from
+`/upload/main/.build/articles` and it lands there. A file aimed one level wrong is written
+somewhere harmless, the real file is left stale, and the commit still comes back "clicked,
+committed" — the same empty-looking success either way. So: check the folder in the URL
+before you stage, and after the commit read the file back from origin. A commit click is not
+a write.
