@@ -590,12 +590,18 @@ def main(argv):
         pub_date = pub_date.strip()
     else:
         pub_date = ''
+    day = None
     if re.match(r'^\d{4}-\d{1,2}-\d{1,2}$', raw_date):
         date_ar = ar_from_iso(raw_date)
+        day = datetime.date(*[int(x) for x in re.split(r'[-/]', raw_date)])
     elif raw_date:
         date_ar = raw_date
+        m = re.match(r'^\s*(\d{1,2})\s+(\S+)\s+(\d{4})\s*$', raw_date)
+        if m and m.group(2) in schema.MONTHS_AR:
+            day = datetime.date(int(m.group(3)), schema.MONTHS_AR[m.group(2)], int(m.group(1)))
     elif re.match(r'^\d{4}-\d{1,2}-\d{1,2}$', pub_date):
         date_ar = ar_from_iso(pub_date)
+        day = datetime.date(*[int(x) for x in re.split(r'[-/]', pub_date)])
     else:
         print('FAIL: date: the data file carries neither "date" nor an ISO "published"; '
               'a page is never dated with today by default')
@@ -640,6 +646,10 @@ def main(argv):
     add_home(d, n, date_ar)
     add_section_row(d)
     add_index_entry(d, date_ar)
+    # 24 Dec 2026: `day` was never assigned, so every build died here with a NameError
+    # after writing the page and before the sitemap. It is derived above, from whichever
+    # of "date" or "published" the file carries.
+    assert day is not None, 'the sitemap needs a real day; the date could not be parsed'
     add_sitemap(d, day)
 
     add_credit(d)

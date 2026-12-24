@@ -6,13 +6,18 @@ headlines. Its markup was written once on 3 December and never renewed, so all 3
 pages handed a crawler a three-week-old strip. Readers with JavaScript never saw it,
 because related.js fills the panel on load from the same registry this uses.
 
-The list is the newest stories, read from the pages themselves (title and date) and
-from rows.json (nothing else is needed), newest first, six rows.
+The list is the newest stories, read from the pages themselves (title and date),
+ordered by when each page actually went up (.build/published_at.json), newest first,
+six rows. 24 Dec 2026: the order was date then file name, so on a busy day the strip
+was alphabetical inside the day and a story published at 11:46 could sit seventh
+behind a story from 09:00 whose slug sorted later. A story with no clip line still
+belongs in the strip: the strip is the brief of what is new, and whether anyone has
+voiced an audio clip is not a fact about how new the story is.
 
     python3 .build/gen_drawer.py --check   # report how many pages are off
     python3 .build/gen_drawer.py           # rewrite the drawer in every page
 """
-import json, os, re, sys, time
+import glob, json, os, re, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE) + '/'
@@ -27,7 +32,30 @@ LIST_PAGES = {'index.html', 'brief.html', 'radio.html', 'audio.html', 'video.htm
 BLOCK = re.compile(r'(<div class="briefp" id="briefp">)(.*?)(</div>)', re.S)
 
 
+def brieflines():
+    """The desk's one-line brief for a story, when it has sent one."""
+    out = {}
+    for p in glob.glob(SITE + '.build/articles/*.json'):
+        try:
+            j = json.load(open(p, encoding='utf8'))
+        except Exception:
+            continue
+        c = re.sub(r'\s+', ' ', (j.get('brief') or '')).strip()
+        if c:
+            out[j.get('slug', '') + '.html'] = c
+    return out
+
+
+def stamps():
+    try:
+        return json.load(open(SITE + '.build/published_at.json', encoding='utf8'))
+    except Exception:
+        return {}
+
+
 def newest():
+    pub = stamps()
+    bl = brieflines()
     out = []
     for f in os.listdir(SITE):
         if not f.endswith('.html') or f in LIST_PAGES:
@@ -40,7 +68,7 @@ def newest():
         if not h1 or not m or m.group(2) not in MONTHS:
             continue
         iso = '%04d-%02d-%02d' % (int(m.group(3)), MONTHS.index(m.group(2)) + 1, int(m.group(1)))
-        out.append((iso, f, re.sub(r'\s+', ' ', h1.group(1)).strip(),
+        out.append(((pub.get(f, 0), iso, f), f, bl.get(f) or re.sub(r'\s+', ' ', h1.group(1)).strip(),
                     '%s %s %s' % (m.group(1), m.group(2), m.group(3))))
     out.sort(reverse=True)
     return out[:KEEP]
