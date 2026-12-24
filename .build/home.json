@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+     "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/bam-cyber-illustrative-2026b.jpg\" alt=\"وحدة خادم معدنية بإضاءة زرقاء داخل رف تقني، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي",
+     "date": "24 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/glass-tower-illustrative-2026t.jpg\" alt=\"واجهة زجاجية زرقاء لمبنى إداري حديث بشبكة من الفواصل المعدنية، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم",
      "date": "24 دجنبر 2026",
-     "dek": ""
+     "dek": "الدورية الجديدة رقم أربع لسنة ألفين وستة وعشرين تلغي التمييز بين إفريقيا وباقي الوجهات، وتتيح استعمال الأرصدة بالعملات الأجنبية والدرهم القابل للتحويل دون سقف، بدل الدورية السارية منذ مارس ألفين وثمانية عشر."
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "مصادر من المقاولات تقول إن منصة «جيد الموردين» التابعة للخزينة العامة متوقفة عن العمل منذ أكثر من خمسة أيام، ما يمنع إيداع حوالات الأداء والفواتير ومعالجتها، في وقت تستعد فيه الشركات لإقفال السنة المالية، من دون توضيح رسمي للأسباب أو لموعد عودة الخدمة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-olive-oil-eu-petition-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/gov-stairs-illustrative-2026t.jpg\" alt=\"درج خرساني فارغ بمقبض معدني وضوء عصر، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي",
      "date": "24 دجنبر 2026",
-     "dek": "محام إسباني تقدم بعريضة في غشت تطالب بالتحقيق في واردات الزيتون وزيت الزيتون من المغرب على مدى عشر سنوات، ولجنة العرائض تحدد لها جلسة في الثامن والعشرين من يناير، في وقت تقول أرقام التجارة الإسبانية إن الواردات من المغرب انتقلت إلى أكثر من اثنين وعشرين ألف طن."
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
-     "date": "23 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لأقفاص استزراع سمكي عائمة في البحر، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "سيروليا تطلق المرحلة التجريبية لمزرعة سمكية بحرية قبالة رأس الماء بالناظور",
      "date": "23 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
+  },
+  {
    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
    "date": "24 دجنبر 2026",
    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
@@ -543,11 +548,6 @@
    "u": "eco-olive-oil-eu-petition-2026.html",
    "date": "24 دجنبر 2026",
    "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
-  },
-  {
-   "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-   "date": "24 دجنبر 2026",
-   "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
   }
  ],
  "ticker": [
@@ -590,6 +590,11 @@
    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
    "date": "24 دجنبر 2026",
    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
+  },
+  {
+   "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
+   "date": "24 دجنبر 2026",
+   "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
   },
   {
    "u": "world-philippines-sotto-vice-president-2026.html",
@@ -665,11 +670,6 @@
    "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
    "date": "23 دجنبر 2026",
    "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم"
-  },
-  {
-   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-   "date": "23 دجنبر 2026",
-   "title": "الملعب الكبير بمراكش: طلب عروض لـ42 تجهيز تنقل عمودي بـ45,53 مليون درهم"
   }
  ],
  "stories": [
@@ -879,6 +879,16 @@
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/bam-cyber-illustrative-2026.jpg",
+    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
+    "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "24 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/glass-tower-illustrative-2026.jpg",
     "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
     "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "24 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/diplomatic-building-illustrative-2026.jpg",
-    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027",
-    "whole": false,
-    "ar": "",
-    "k": "سياسة",
     "d": "24 دجنبر 2026"
    }
   ]

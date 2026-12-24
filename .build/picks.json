@@ -2,66 +2,66 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
+   },
+   {
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
    },
    {
     "u": "health-45-primary-health-facilities-four-regions-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
    },
    {
     "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
-   },
-   {
-    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
    }
   ],
   "politics.html": [
    {
-    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
+   },
+   {
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
    },
    {
     "u": "health-45-primary-health-facilities-four-regions-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
    },
    {
     "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
-   },
-   {
-    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
-    "n": "5",
-    "k": "طنجة",
-    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
    }
   ],
   "economy.html": [
@@ -86,182 +86,182 @@
   ],
   "sports.html": [
    {
-    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
+   },
+   {
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
    },
    {
     "u": "health-45-primary-health-facilities-four-regions-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
    },
    {
     "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
-   },
-   {
-    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
    }
   ],
   "culture.html": [
    {
-    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
+   },
+   {
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
    },
    {
     "u": "health-45-primary-health-facilities-four-regions-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
    },
    {
     "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
-    "n": "3",
-    "k": "اقتصاد",
-    "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
-   },
-   {
-    "u": "eco-olive-oil-eu-petition-2026.html",
     "n": "4",
     "k": "اقتصاد",
-    "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
+    "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    }
   ],
   "world.html": [
    {
-    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
+   },
+   {
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
    },
    {
     "u": "health-45-primary-health-facilities-four-regions-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
    },
    {
     "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
-   },
-   {
-    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
    }
   ],
   "society.html": [
    {
-    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
+   },
+   {
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
    },
    {
     "u": "health-45-primary-health-facilities-four-regions-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
    },
    {
     "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
-    "n": "3",
-    "k": "اقتصاد",
-    "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
-   },
-   {
-    "u": "eco-olive-oil-eu-petition-2026.html",
     "n": "4",
     "k": "اقتصاد",
-    "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
+    "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    }
   ],
   "health.html": [
    {
-    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
+   },
+   {
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
    },
    {
     "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
    },
    {
     "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-    "n": "4",
+    "n": "5",
     "k": "سياسة",
     "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
-   },
-   {
-    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
-    "n": "5",
-    "k": "طنجة",
-    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
    }
   ],
   "tech.html": [
    {
-    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
+   },
+   {
+    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
    },
    {
     "u": "health-45-primary-health-facilities-four-regions-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
    },
    {
     "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
    },
    {
     "u": "eco-olive-oil-eu-petition-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
-   },
-   {
-    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
    }
   ]
  }
