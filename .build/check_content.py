@@ -277,6 +277,20 @@ def check_pubdate(problems, warnings):
     from datetime import date
     MON = {'يناير':1,'فبراير':2,'مارس':3,'أبريل':4,'ماي':5,'يونيو':6,'يوليوز':7,'غشت':8,
            'شتنبر':9,'أكتوبر':10,'نونبر':11,'دجنبر':12}
+    # A shallow clone cannot answer this question: git log --diff-filter=A reads a truncated
+    # history there, so every page looks as if it first existed on the oldest commit the
+    # clone holds. Those failures are the clone, not the site - say so and skip the class.
+    try:
+        is_shallow = subprocess.run(['git', 'rev-parse', '--is-shallow-repository'],
+                                    capture_output=True, text=True,
+                                    timeout=10).stdout.strip() == 'true'
+    except Exception:                                            # noqa: BLE001
+        is_shallow = False
+    if is_shallow:
+        print('note: this clone is shallow, so the pubdate class is skipped: git log '
+              '--diff-filter=A reads a truncated history there, and the failures it reports '
+              'are that, not a site fault. Run git fetch --unshallow for the real answer.')
+        return
     for f in sorted(glob.glob('*.html')):
         s = open(f, encoding='utf8').read()
         m = re.search(r'<b>نُشر:</b>\s*(\d{1,2})\s+([^\s<]+)\s+(\d{4})', s)
