@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
+     "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg\" alt=\"زقاق بين جدران بيضاء ومبان تقليدية في ضوء النهار مع فانوس معدني معلق، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع",
+     "date": "25 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/school-corridor-empty-illustrative-2026t.jpg\" alt=\"ممر داخلي فارغ بمبنى تعليمي ومعاطف معلقة على الجدار، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون",
      "date": "25 دجنبر 2026",
-     "dek": ""
+     "dek": "المديرية الإقليمية للتربية الوطنية بمكناس تقول في بيان إن العنف الذي أصاب ثلاثة تلاميذ بالثانوية التأهيلية الخوارزمي ليس مرتبطا بالحياة المدرسية ولا بخلافات بين التلاميذ، بل بخلافات متراكمة بين قبيلتين، وتنفي تسجيل أي وفاة."
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "وقفة دعا إليها الاتحاد الديمقراطي المغربي للشغل وهيئات حقوقية أمام المركز الاستشفائي الجامعي ابن رشد تضامنا مع طبيب التخدير رشيد شرقاب والتقني عبد اللطيف صدار، منعتها السلطات صباح الجمعة، فنقلها المشاركون إلى زقاق مجاور وطالبوا بالإفراج عنهما وبمحاكمة عادلة وبلجنة تحقيق في اختلالات المؤسسة التي يتحدثون عنها."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/elderly-hands-pension-illustrative-2026t.jpg\" alt=\"يدان متجعدتان متشابكتان في ضوء دافئ، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع",
      "date": "25 دجنبر 2026",
-     "dek": "البرلمان صادق نهائيا على ثلاثة مشاريع قوانين ترفع الحد الأدنى للمعاش إلى ألف وسبعمائة درهم من فاتح يناير، مع رفع نصيب الأرمل إلى مائة في المائة، والحكومة تعبئ عشرة مليارات وستمائة مليون درهم إضافية، وهيئات المتقاعدين ترحب وتطالب بالمعاش المتحرك."
+     "dek": ""
     },
     {
      "type": "card",
@@ -422,18 +434,6 @@
      "k": "مجتمع",
      "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة",
      "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "society-cndh-ceuta-crossing-report-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/ceuta-report-fence-illustrative-2026t.jpg\" alt=\"شبكة سياج معدني صدئ على خلفية خضراء ضبابية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة",
-     "date": "24 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
+  },
+  {
    "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
    "date": "25 دجنبر 2026",
    "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
@@ -543,11 +548,6 @@
    "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الضريبة على الدخل: سقف الإعفاء يرتفع إلى ستين ألف درهم ابتداء من فاتح يناير"
-  },
-  {
-   "u": "culture-ccm-film-support-third-session-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة"
   }
  ],
  "ticker": [
@@ -585,6 +585,11 @@
    "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد"
+  },
+  {
+   "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
   },
   {
    "u": "health-hospitals-47-measures-circular-82-2026.html",
@@ -665,11 +670,6 @@
    "u": "health-45-primary-health-facilities-four-regions-2026.html",
    "date": "24 دجنبر 2026",
    "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
-  },
-  {
-   "u": "eco-olive-oil-eu-petition-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
   }
  ],
  "stories": [
@@ -879,6 +879,16 @@
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/moroccan-street-daylight-illustrative-2026.jpg",
+    "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
+    "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/school-corridor-empty-illustrative-2026.jpg",
     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
     "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/cinema-screen-empty-illustrative-2026.jpg",
-    "u": "culture-ccm-film-support-third-session-2026.html",
-    "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة",
-    "whole": false,
-    "ar": "",
-    "k": "ثقافة وفن",
     "d": "25 دجنبر 2026"
    }
   ]

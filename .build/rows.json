@@ -330,10 +330,11 @@
   },
   "society.html": {
    "groups": [
-    33,
+    34,
     32
    ],
    "order": [
+    "soc-agadir-smart-patrols-aman-madar-2026.html",
     "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
     "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
     "soc-pensions-minimum-1700-retirees-demands-2026.html",
@@ -3792,6 +3793,14 @@
    "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
    "dek": "المديرية الإقليمية للتربية الوطنية بمكناس تقول في بيان إن العنف الذي أصاب ثلاثة تلاميذ بالثانوية التأهيلية الخوارزمي ليس مرتبطا بالحياة المدرسية ولا بخلافات بين التلاميذ، بل بخلافات متراكمة بين قبيلتين، وتنفي تسجيل أي وفاة.",
    "img": "<img src=\"https://mawja7.com/school-corridor-empty-illustrative-2026t.jpg\" alt=\"ممر داخلي فارغ بمبنى تعليمي ومعاطف معلقة على الجدار، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-agadir-smart-patrols-aman-madar-2026.html": {
+   "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
+   "dek": "ولاية أمن أكادير تعتمد دوريتي «أمان» و«مدار» ضمن منظومتها الميدانية، بمراقبة بصرية شاملة وقراءة آلية للوحات الترقيم والتعرف على الوجوه، في إطار استراتيجية المديرية العامة للأمن الوطني لتوظيف الذكاء الاصطناعي.",
+   "img": "<img src=\"https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg\" alt=\"زقاق بين جدران بيضاء ومبان تقليدية في ضوء النهار مع فانوس معدني معلق، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
