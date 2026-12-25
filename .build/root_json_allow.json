@@ -1,0 +1,4 @@
+{
+ "allow": [],
+ "note": "Main, 25 Dec 2026: nothing at the site root may be a .json. A story's data file lives in .build/articles/<slug>.json. If a real root-level .json is ever needed, name it here with the reason, so it is a decision rather than a drift."
+}

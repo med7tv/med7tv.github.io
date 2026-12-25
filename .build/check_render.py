@@ -43,6 +43,14 @@ SCRIPT = re.compile(r'<script\b.*?</script>|<style\b.*?</style>', re.S)
 
 
 def pages():
+    # 25 Dec 2026: with index.html moved aside this guard still printed "display ok" over 398
+    # pages instead of 399 — it reported on a tree that had lost a page and said nothing. A page
+    # it cannot find is a failure, not a smaller set.
+    missing = [p for p in MAIN if not os.path.exists(SITE + p)]
+    if missing:
+        print('FAIL display: %d main page(s) are missing from the tree: %s'
+              % (len(missing), ', '.join(missing)))
+        raise SystemExit(1)
     out = [p for p in MAIN if os.path.exists(SITE + p)]
     for f in glob.glob(SITE + '*.html'):
         u = os.path.basename(f)

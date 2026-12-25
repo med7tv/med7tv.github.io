@@ -112,8 +112,30 @@ def check_section(name, page, problems):
         problems.append('%s: no BreadcrumbList' % name)
 
 
+def sitemap_gap():
+    """Pages the sitemap promises and the tree does not have.
+
+    25 Dec 2026: this guard printed "structured data ok" over 392 pages with index.html moved
+    aside, one fewer than it checks normally, and never said a page was missing.
+    """
+    import re as _re
+    sm = SITE + 'sitemap.xml'
+    if not os.path.exists(sm):
+        return ['sitemap.xml is missing']
+    urls = _re.findall(r'<loc>([^<]+)</loc>', open(sm, encoding='utf8').read())
+    def page_of(u):
+        n = u.rsplit('/', 1)[-1]
+        return 'index.html' if not n or not n.endswith('.html') else n
+    return sorted(n for n in (page_of(u) for u in urls) if not os.path.exists(SITE + n))
+
+
 def main():
     live = '--live' in sys.argv
+    gap = sitemap_gap()
+    if gap:
+        print('FAIL structured data: %d page(s) the sitemap lists are missing from the tree: %s'
+              % (len(gap), ', '.join(gap[:10])))
+        return 1
     pages = {}
     if live:
         for path in sorted(glob.glob(SITE + '*.html')):
