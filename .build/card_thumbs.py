@@ -11,7 +11,7 @@ Rules:
   home "big" cards                     -> <name>b.jpg   800x415, so desktop stays sharp
   article figures and homepage hero    -> untouched, they are meant to be full size
 """
-import json, os, re
+import json, os, re, sys
 from PIL import Image
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
@@ -81,6 +81,47 @@ def swap(html, kind):
 
     return re.sub(r'src="(https://mawja7\.com/[^"]+\.jpg)"', one, html)
 
+
+def rewrite_blocks():
+    """The static «قد يهمك» cards in the pages, on the variant the rule asks for.
+
+    The registries were rewritten on 16 Dec, but the block written into each page when it
+    was built kept whatever the page was built with: pages built after that date ask for
+    the thumbnail, the archive still asks for the 1200px file. 25 Dec 2026: 275 pages,
+    698 cards, 130.5 MB of pictures where the thumbnails are 12.1 MB. Only the block is
+    touched, and only where the variant already exists.
+    """
+    global made, switched
+    import glob
+    block = re.compile(r'(<div class="rel">.*?</div></div></div>)', re.S)
+    img = re.compile(r'<div class="ph ([a-z0-9 -]*)"><img src="(https://mawja7\.com/[^"]+\.jpg)"')
+    changed = 0
+
+    def one(m):
+        global made, switched
+        url = m.group(2)
+        new = variant(url, 't')
+        if new != url:
+            made += make(url, 't')
+            switched += 1
+        return '<div class="ph %s"><img src="%s"' % (m.group(1), new)
+
+    for path in sorted(glob.glob(SITE + '*.html')):
+        s = open(path, encoding='utf8').read()
+        m = block.search(s)
+        if not m:
+            continue
+        fresh = img.sub(one, m.group(1))
+        if fresh != m.group(1):
+            open(path, 'w', encoding='utf8').write(s[:m.start(1)] + fresh + s[m.end(1):])
+            changed += 1
+    print('related blocks rewritten: %d page(s) | thumbs written: %d | cards switched: %d'
+          % (changed, made, switched))
+
+
+if '--blocks' in sys.argv:
+    rewrite_blocks()
+    raise SystemExit(0)
 
 rows = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
 for k, r in rows['rows'].items():

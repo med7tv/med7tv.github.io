@@ -7,6 +7,31 @@ https://mawja7.com/.build/clips.json after the first commit.
 The repository is the only place that matters. A workspace can be wiped between
 runs; anything not committed here is temporary.
 
+## A block that also exists at runtime comes from one source
+
+Three times in two days a block written into the page drifted from the runtime list built
+from the same data, and no guard saw it, because every guard looked at one side of the pair
+and never at the two against each other.
+
+- 24 Dec, the «الأخبار باختصار» drawer: the page carried a story-fed list, and related.js
+  emptied `#briefp` and refilled it from the clip list, so a reader with JS saw a 23 دجنبر
+  strip under a 24 دجنبر site while the HTML looked right. Fixed by deletion: the block and
+  its IIFE are out of related.js and the page's own drawer is the only one.
+- 24 Dec, the drawer's order again from the other side: two records of one fact, the page's
+  list and the clip registry. Fixed by giving it one writer, gen_drawer.py, and pointing
+  check_brief.py at that writer instead of at a page.
+- 25 Dec, the card images: the static «قد يهمك» block kept the 1200px file the page was
+  built with, while related.js and the registries carried the 400px variant. 698 cards on
+  275 pages, 130.5 MB of pictures where the thumbnails are 12.1 MB. Fixed by
+  `card_thumbs.py --blocks`, and check_variants.py now counts the debt.
+
+The rule that comes out of it: any block that also exists at runtime is generated from the
+same source as that runtime list, and the build refuses to write a static block whose
+contents disagree with the list it duplicates. Where the two cannot share a source, the
+block does not belong in the page at all: an empty container and one writer is the better
+answer, and that is what the drawer now does. check_brief.py, check_variants.py and the
+app.js test inside gen_related.py are the guards that hold the rule.
+
 ## What is here
 
 - `clips.json` — one row per audio clip: number, article, title, date,
@@ -72,6 +97,12 @@ runs; anything not committed here is temporary.
   of those were false: the story was right and the publisher's `object-fit:contain`
   treatment was what differed. This check separates the two - a right story with different
   markup is a note naming the story, a wrong story is a failure naming both.
+- `check_variants.py` — every card asks for the variant its slot takes. card_thumbs.py's
+  rule is cards -> `<name>t.jpg`, homepage big cards -> `<name>b.jpg`, and only the
+  article figure and the hero full size; this check counts the cards in the static
+  «قد يهمك» blocks that still ask for the full-size file where the variant exists, and
+  fails on any of them. It was written on 25 Dec 2026 with the 698-card archive debt
+  allowed, and the debt is 0 now that the sweep has landed.
 - `gen_brief.py` — builds `brief.html`, the «بالمختصر» page, from the newest stories on the site,
   read from the article pages rather than from `clips.json`: a story with no audio is still a
   brief, and a page tied to the clip registry could not move until an MP3 arrived. `--check`
