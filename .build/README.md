@@ -32,6 +32,17 @@ block does not belong in the page at all: an empty container and one writer is t
 answer, and that is what the drawer now does. check_brief.py, check_variants.py and the
 app.js test inside gen_related.py are the guards that hold the rule.
 
+## Known registry lag (25 Dec 2026)
+
+`check_content.py` fails one item today, and it is not a reader-visible fault: `index.html`
+leads with the pensions story (`hero c-society`, 25 دجنبر) and `.build/home.json` still says
+`hero c-tangier`. The page is right. The registry is behind on the hero and on the homepage's
+طنجة card, and ahead on the tech frame, so reconciling it means editing the publisher's file in
+both directions, and running `gen_home.py` on it as it stands would take yesterday's picture
+back onto the hero. The publisher owns the reconciliation and has been asked to make
+`gen_home.py` idempotent against what `index.html` actually shows. Until he does, the failure
+stays, and this paragraph is its reason: report it as a note, not as a broken homepage.
+
 ## What is here
 
 - `clips.json` — one row per audio clip: number, article, title, date,
@@ -230,6 +241,25 @@ having done its job, and its generators never run. The exit code means nothing t
 To rebuild a page on purpose: delete the `.html`, run `build_article.py`, then run
 `gen_fresh.py` and `gen_related.py` by hand, and check the diff against the old page (the only
 difference should be the change you meant). Do not read the exit code as a verdict.
+
+## Correcting a headline (25 Dec 2026)
+
+A headline lives in the story's data file, and a rebuild carries it to the page's `h1`, the
+section row, the home card, `brief.html` and `related.js`. It does not carry it to the
+«الأخبار باختصار» drawer, which is the page's own HTML on every page and has had no runtime
+refill since `MED7_BRIEF` was deleted on 24 Dec 2026. `gen_fresh.py` renews the drawer only when
+it is passed `--drawer`, and no ordinary publish does.
+
+So a correction rebuild passes it:
+
+    python3 .build/gen_fresh.py --drawer
+
+The cost is the full-site push, about 400 page files, and that is why it is for corrections and
+never for ordinary publishes. A story published at 09:00 leaves the drawer one renewal behind
+by design (main, 25 Dec 2026); a corrected or retracted headline must not sit in the footer
+strip of 400 pages until the next daily pass. Without `--drawer` the new wording shows on the
+page, the section rows, the home card and «قد يهمك», and the old wording stays in the strip for
+every reader, because nothing refills it.
 
 ## An upload batch that keeps returning HTTP 400 (24 Dec 2026)
 
