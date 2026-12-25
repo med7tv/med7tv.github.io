@@ -83,8 +83,13 @@ LICENCE = re.compile(r'CC[ -]?BY|BY-SA|BY-NC|BY-ND|رخصة|Wikimedia|ويكيم
 CREDITNOTE = re.compile(r'\(\s*صورة\s*:|صورة\s*:|\(\s*خريطة\s*:|خريطة\s*:')
 upscaled, captioned, credited, creditnote, label, label_legacy, pages = [], [], [], [], [], [], 0
 unlisted, unsourced, unregistered = [], [], []
-CREDITS = json.load(open(SITE + '.build/credits.json', encoding='utf8')) \
-    if os.path.isfile(SITE + '.build/credits.json') else {}
+# 25 Dec 2026: with credits.json absent this guard loaded {} and still printed "rules ok",
+# including the claim that every attribution licence is listed on credits.html — a claim it
+# could not check. A guard that cannot read its input says so and stops.
+if not os.path.isfile(SITE + '.build/credits.json'):
+    print('FAIL rules: .build/credits.json is missing; the attribution check cannot run')
+    raise SystemExit(1)
+CREDITS = json.load(open(SITE + '.build/credits.json', encoding='utf8'))
 creditpage = rd('credits.html') if os.path.isfile(SITE + 'credits.html') else ''
 ATTR = re.compile(r'CC[ -]?BY|BY-SA|BY-NC|BY-ND|press photo', re.I)
 NOATTR = re.compile(r'public domain|CC0|\u0644\u0627 \u062a\u062a\u0637\u0644\u0628', re.I)
@@ -190,6 +195,23 @@ if unsourced:
 if unregistered:
     print('note: %d figure(s) have no credits.json entry at all (older backlog, %d distinct files)'
           % (len(unregistered), len(set(unregistered))))
+# 25 Dec 2026: this guard reads *.html minus the section pages, so a story page that vanished
+# simply left its count one lower and the guard still said ok. Every page the sitemap promises
+# must exist before any verdict is printed.
+_sm = SITE + 'sitemap.xml'
+if not os.path.exists(_sm):
+    print('FAIL rules: sitemap.xml is missing; the page set cannot be verified')
+    raise SystemExit(1)
+_gap = []
+for _u in re.findall(r'<loc>([^<]+)</loc>', open(_sm, encoding='utf8').read()):
+    _n = _u.rsplit('/', 1)[-1]
+    _n = 'index.html' if not _n or not _n.endswith('.html') else _n
+    if not os.path.exists(SITE + _n):
+        _gap.append(_n)
+if _gap:
+    print('FAIL rules: %d page(s) the sitemap lists are missing from the tree: %s'
+          % (len(_gap), ', '.join(_gap[:10])))
+    raise SystemExit(1)
 print('rules ok: %d article pages, every picture at least %dpx wide or capped at its own width, '
       'no <figcaption> and no credit under a picture, every attribution licence listed on '
       'credits.html, typography and sticky bar match rules.py'
