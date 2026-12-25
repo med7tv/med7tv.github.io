@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-hospitals-47-measures-circular-82-2026.html",
+     "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/clinic-waiting-chairs-illustrative-2026t.jpg\" alt=\"صف من كراسي انتظار برتقالية في فضاء صحي، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/hospital-ward-empty-illustrative-2026t.jpg\" alt=\"غرفة استشفاء حديثة فارغة بأسرّة بيضاء وستائر عزل زرقاء وضوء نهاري، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة",
+     "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير",
      "date": "25 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "health-maternal-mortality-survey-seventh-2026.html",
+     "u": "health-hospitals-47-measures-circular-82-2026.html",
      "wrap": true,
      "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/clinic-waiting-chairs-illustrative-2026t.jpg\" alt=\"صف من كراسي انتظار برتقالية في فضاء صحي، صورة توضيحية\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة",
+     "date": "25 دجنبر 2026",
+     "dek": "اجتماع موسع بالرباط بعد أسبوع من صدور الدورية الوزارية رقم اثنين وثمانين: الجهات الاثنتي عشرة تحيل نتائج التشخيص الميداني داخل الأجل المحدد، ولجان قيادة في كل مجموعة صحية ترابية ومسؤول عن كل محور من المحاور التسعة، والأولوية لتقليص آجال الاستشارات المتخصصة والفحوصات التكميلية والعمليات الجراحية."
+    },
+    {
+     "type": "card",
+     "u": "health-maternal-mortality-survey-seventh-2026.html",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/pregnancy-maternity-illustrative-2026t.jpg\" alt=\"امرأة حامل بفستان برتقالي تضع يدها على بطنها، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية",
      "date": "24 دجنبر 2026",
-     "dek": "المسح الوطني السابع حول السكان وصحة الأسرة يسجل تراجعا بنحو اثنين وثلاثين في المائة في وفيات الأمهات، وتحسنا في تتبع الحمل والتغذية والتلقيح، مع تحذير الوزير من الحصبة والدفتيريا."
+     "dek": ""
     },
     {
      "type": "card",
@@ -475,18 +487,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "الوكالة المغربية للدم تطلق صفقة لمركز نداء وطني ومنظومة رقمية للمتبرعين",
-     "date": "24 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-45-primary-health-facilities-four-regions-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/hospital-block-illustrative-2026t.jpg\" alt=\"واجهة مبنى مؤسساتي حديث بصفائح بيضاء ونوافذ شريطية وحديقة صغيرة أمامه، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات",
      "date": "24 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير"
+  },
+  {
    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم"
@@ -543,11 +548,6 @@
    "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
    "date": "25 دجنبر 2026",
    "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
-  },
-  {
-   "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي"
   }
  ],
  "ticker": [
@@ -595,6 +595,11 @@
    "u": "health-hospitals-47-measures-circular-82-2026.html",
    "date": "25 دجنبر 2026",
    "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
+  },
+  {
+   "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير"
   },
   {
    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
@@ -665,11 +670,6 @@
    "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
    "date": "24 دجنبر 2026",
    "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
-  },
-  {
-   "u": "health-maternal-mortality-survey-seventh-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/hospital-ward-empty-illustrative-2026.jpg",
+    "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
+    "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير",
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/fish-market-trays-illustrative-2026.jpg",
     "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
     "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/football-goal-net-stadium-illustrative-2026.jpg",
-    "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
-    "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي",
-    "whole": false,
-    "ar": "",
-    "k": "رياضة",
     "d": "25 دجنبر 2026"
    }
   ]

@@ -2,202 +2,202 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
     "n": "1",
+    "k": "صحة",
+    "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير"
+   },
+   {
+    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم"
    },
    {
     "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم"
    },
    {
     "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "مجتمع",
     "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
    },
    {
     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
-   },
-   {
-    "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي"
    }
   ],
   "politics.html": [
    {
-    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
     "n": "1",
+    "k": "صحة",
+    "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير"
+   },
+   {
+    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم"
    },
    {
     "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم"
    },
    {
     "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "مجتمع",
     "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
    },
    {
     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
-   },
-   {
-    "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي"
    }
   ],
   "economy.html": [
    {
-    "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
+    "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
     "n": "1",
+    "k": "صحة",
+    "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير"
+   },
+   {
+    "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
+    "n": "2",
     "k": "مجتمع",
     "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
    },
    {
     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "مجتمع",
     "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
-   },
-   {
-    "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
-    "n": "3",
-    "k": "رياضة",
-    "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي"
    }
   ],
   "sports.html": [
    {
-    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
     "n": "1",
+    "k": "صحة",
+    "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير"
+   },
+   {
+    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم"
    },
    {
     "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم"
    },
    {
     "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "مجتمع",
     "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
    },
    {
     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-    "n": "4",
-    "k": "مجتمع",
-    "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
-   },
-   {
-    "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
     "n": "5",
     "k": "مجتمع",
-    "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد"
+    "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
    }
   ],
   "culture.html": [
    {
-    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
     "n": "1",
+    "k": "صحة",
+    "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير"
+   },
+   {
+    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم"
    },
    {
     "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم"
    },
    {
     "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
-    "n": "3",
-    "k": "مجتمع",
-    "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
-   },
-   {
-    "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
     "n": "4",
     "k": "مجتمع",
-    "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
+    "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
    }
   ],
   "world.html": [
    {
-    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
     "n": "1",
+    "k": "صحة",
+    "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير"
+   },
+   {
+    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم"
    },
    {
     "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم"
    },
    {
     "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "مجتمع",
     "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
    },
    {
     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
-   },
-   {
-    "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي"
    }
   ],
   "society.html": [
    {
-    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
     "n": "1",
+    "k": "صحة",
+    "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير"
+   },
+   {
+    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم"
    },
    {
     "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم"
    },
    {
     "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "رياضة",
     "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي"
-   },
-   {
-    "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "الضريبة على الدخل: سقف الإعفاء يرتفع إلى ستين ألف درهم ابتداء من فاتح يناير"
    }
   ],
   "health.html": [
@@ -234,34 +234,34 @@
   ],
   "tech.html": [
    {
-    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
     "n": "1",
+    "k": "صحة",
+    "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير"
+   },
+   {
+    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم"
    },
    {
     "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم"
    },
    {
     "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "مجتمع",
     "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
    },
    {
     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
-   },
-   {
-    "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي"
    }
   ]
  }

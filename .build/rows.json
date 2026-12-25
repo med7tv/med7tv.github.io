@@ -408,9 +408,10 @@
   },
   "health.html": {
    "groups": [
-    46
+    47
    ],
    "order": [
+    "health-dakhla-regional-hospital-oued-eddahab-2026.html",
     "health-hospitals-47-measures-circular-82-2026.html",
     "health-maternal-mortality-survey-seventh-2026.html",
     "health-blood-agency-donor-centre-tender-2026.html",
@@ -3822,6 +3823,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "health.html|health-dakhla-regional-hospital-oued-eddahab-2026.html": {
+   "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
+   "dek": "وزير الصحة يونس بجيجو يعطي انطلاقة خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بالداخلة، على مساحة عشرين ألف متر مربع تقريبا وبكلفة تناهز ثلاثمائة وأربعة ملايين درهم، بطاقة مائة وواحد سرير وعشرين تخصصا طبيا.",
+   "img": "<img src=\"https://mawja7.com/hospital-ward-empty-illustrative-2026t.jpg\" alt=\"غرفة استشفاء حديثة فارغة بأسرّة بيضاء وستائر عزل زرقاء وضوء نهاري، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
