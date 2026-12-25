@@ -414,7 +414,14 @@ def add_credit(d):
     # the source a reader can check is the file's own page when the data file names one;
     # our own host is the last resort, since a self-link attributes nothing
     src = (img.get('source') or '').strip() or url
-    credits[name] = {'file': name, 'photographer': who, 'licence': lic, 'source': src}
+    # Main, 25 Dec 2026 (05:19): every image entry carries a provenance, in one of three shapes:
+    # a Pexels photo id, an outside source URL, or "desk" for a frame the desk supplied and can
+    # account for. The desk supplies it at filing time; a frame that arrives without one goes
+    # back to the desk, because a provenance we infer is not provenance. An empty licence field
+    # cannot tell a broken entry from a desk frame — this field can, which is why it exists.
+    prov = (img.get('provenance') or '').strip()
+    credits[name] = {'file': name, 'photographer': who, 'licence': lic, 'source': src,
+                     'provenance': prov}
     json.dump(credits, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     # The second registry: images.json knows where each file came from and what it weighs.
     # Main's rule (19 Dec 2026) is that a figure must be in both, so the build records it
@@ -536,6 +543,17 @@ def main(argv):
     # frame with them): the note says the picture is illustrative, the credit stays empty,
     # and the alt describes what is actually in the frame. A frame may not be captioned as a
     # place it does not show.
+    # Main, 25 Dec 2026 (05:19): no story files without a provenance for its frame. One of three
+    # shapes: a Pexels photo id, an outside source URL, or "desk" for a frame the desk supplied.
+    # A frame that arrives without one goes back to the desk — a provenance we infer is not
+    # provenance, and an empty licence field cannot tell a broken entry from a desk frame.
+    if _img:
+        _prov = ((d.get('image') or {}).get('provenance') or '').strip()
+        if not _prov:
+            errors.append('image.provenance: missing. The desk supplies one of: a Pexels photo '
+                          'id ("pexels:39031396"), an outside source URL, or "desk" for a frame '
+                          'the desk supplied and can account for. Send the item back to the desk '
+                          'rather than filling it in at publish time.')
     _kind = ((d.get('image') or {}).get('kind') or '').strip().lower()
     if _img and (_kind == 'illustrative' or '-illustrative-' in _img) and _note:
         if ((d.get('image') or {}).get('credit') or '').strip():

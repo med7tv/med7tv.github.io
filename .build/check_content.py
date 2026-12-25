@@ -743,10 +743,79 @@ def check_credit(problems):
     # the credits page must list every picture whose licence asks for attribution
     if os.path.exists('.build/credits.json') and os.path.exists('credits.html'):
         page = open('credits.html', encoding='utf8').read()
-        for name, row in json.load(open('.build/credits.json', encoding='utf8')).items():
+        _credits = json.load(open('.build/credits.json', encoding='utf8'))
+        for name, row in _credits.items():
             who = (row.get('photographer') or '').strip()
             if who and who.split(' / ')[0] not in page:
                 problems.append(f'credit: credits.html does not list the photographer of {name} ({who})')
+        # Main, 24 Dec 2026 (23:08): an empty licence field is not a licence. Only our own work
+        # may carry none, and our own work is a file that claims nothing: no photographer and no
+        # source. A recorded source with no licence is a lost attribution — that is exactly how
+        # two Pexels pool frames reached credits.html with an empty licence while this check
+        # passed, because the check only ever read the photographer.
+        # Main, 24 Dec 2026 (23:10): the 75 files already in this state are a named debt, not a
+        # wall — a guard that blocks publishing on a backlog gets loosened, and then it protects
+        # nothing. Every file NOT on the grandfather list is checked, so nothing new can slip in.
+        # The list is .build/licence_grandfathered.json; the two classes in it are not one debt:
+        # "regression" means the real source was replaced by our own host copy (recover first),
+        # "photographer-named" means a named contributor with no licence (resolve from the photo
+        # page, never by inference from the name).
+        _gf = {}
+        if os.path.exists('.build/licence_grandfathered.json'):
+            _gf = json.load(open('.build/licence_grandfathered.json', encoding='utf8'))
+        _debt = 0
+        _hostonly = 0
+        _noprov = 0
+        for name, row in _credits.items():
+            if (row.get('licence') or '').strip():
+                continue
+            who = (row.get('photographer') or '').strip()
+            src = (row.get('source') or '').strip()
+            if not (who or src):
+                continue
+            if name in _gf:
+                _debt += 1
+                continue
+            if not (row.get('provenance') or '').strip():
+                _noprov += 1
+            # What this check can prove, it fails on: a named contributor with no licence, or a
+            # recorded outside source with no licence. A file whose only "source" is our own host
+            # copy and that names nobody is genuinely ambiguous — it is either our own work or a
+            # lost attribution, and the two look identical in the data. That one is counted and
+            # named as a warning, not failed, because failing it would block every desk-supplied
+            # illustrative frame on the day it arrives (25 Dec 2026, first occurrence).
+            if who or (src and 'mawja7.com' not in src):
+                problems.append(f'credit: {name}: no licence recorded (photographer {who!r}, '
+                                f'source {src[:50]!r}); only our own work may carry none')
+            else:
+                _hostonly += 1
+        if _debt:
+            print(f'licence debt: {_debt} grandfathered file(s) with no licence recorded '
+                  f'(.build/licence_grandfathered.json)')
+        if _hostonly:
+            print(f'licence warn: {_hostonly} file(s) host their own copy and name no source or '
+                  f'photographer — provenance unknown, not provably ours')
+        # Main, 25 Dec 2026 (05:19): every entry carries a provenance — a Pexels photo id, an
+        # outside source URL, or "desk". Missing provenance on a file that is not on the
+        # grandfather list is a failure, not a warning: that field is what separates "nobody
+        # recorded where this came from" from "there is nothing to record".
+        _base = set()
+        _bp = '.build/provenance_baseline.json'
+        if os.path.exists(_bp):
+            _base = set(json.load(open(_bp, encoding='utf8')).get('files') or [])
+        _preprov = 0
+        for name, row in _credits.items():
+            if (row.get('provenance') or '').strip():
+                continue
+            if name in _base:
+                _preprov += 1
+                continue
+            problems.append(f'credit: {name}: no provenance recorded; every image entry filed '
+                            f'from 25 Dec 2026 needs a Pexels photo id, an outside source URL, '
+                            f'or "desk"')
+        if _preprov:
+            print(f'provenance: {_preprov} entr(ies) pre-date the field and are named in '
+                  f'{_bp} — not exempted, just older than the rule')
     elif os.path.exists('.build/credits.json'):
         problems.append('credit: credits.html is missing while .build/credits.json has entries')
     for f in sorted(glob.glob('*.html')):
