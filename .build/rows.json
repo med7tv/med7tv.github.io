@@ -329,10 +329,11 @@
   },
   "society.html": {
    "groups": [
-    31,
+    32,
     32
    ],
    "order": [
+    "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
     "soc-pensions-minimum-1700-retirees-demands-2026.html",
     "society-cndh-ceuta-evidence-denials-2026.html",
     "society-cndh-ceuta-crossing-report-2026.html",
@@ -3768,6 +3769,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html": {
+   "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
+   "dek": "وقفة دعا إليها الاتحاد الديمقراطي المغربي للشغل وهيئات حقوقية أمام المركز الاستشفائي الجامعي ابن رشد تضامنا مع طبيب التخدير رشيد شرقاب والتقني عبد اللطيف صدار، منعتها السلطات صباح الجمعة، فنقلها المشاركون إلى زقاق مجاور وطالبوا بالإفراج عنهما وبمحاكمة عادلة وبلجنة تحقيق في اختلالات المؤسسة.",
+   "img": "<img src=\"https://mawja7.com/hospital-waiting-benches-empty-illustrative-2026t.jpg\" alt=\"مقاعد انتظار بيضاء فارغة في بهو خال، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

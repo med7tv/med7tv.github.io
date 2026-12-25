@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
+     "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/hospital-waiting-benches-empty-illustrative-2026t.jpg\" alt=\"مقاعد انتظار بيضاء فارغة في بهو خال، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد",
+     "date": "25 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/elderly-hands-pension-illustrative-2026t.jpg\" alt=\"يدان متجعدتان متشابكتان في ضوء دافئ، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع",
      "date": "25 دجنبر 2026",
-     "dek": ""
+     "dek": "البرلمان صادق نهائيا على ثلاثة مشاريع قوانين ترفع الحد الأدنى للمعاش إلى ألف وسبعمائة درهم من فاتح يناير، مع رفع نصيب الأرمل إلى مائة في المائة، والحكومة تعبئ عشرة مليارات وستمائة مليون درهم إضافية، وهيئات المتقاعدين ترحب وتطالب بالمعاش المتحرك."
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "society-cndh-ceuta-crossing-report-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/ceuta-report-fence-illustrative-2026t.jpg\" alt=\"شبكة سياج معدني صدئ على خلفية خضراء ضبابية، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة",
      "date": "24 دجنبر 2026",
-     "dek": "المجلس الوطني لحقوق الإنسان يقول إن الفترة الممتدة من غشت إلى أكتوبر شهدت انتهاكات طالت مهاجرين، ويطالب بتحقيقات في الوفيات والاعتداءات وبآلية مشتركة بين الرباط ومدريد."
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
-     "date": "23 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-morocco-drought-return-periods-study-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/morocco-drought-cracked-soil-pexels-2026t.jpg\" alt=\"أرض طينية متشققة وجافة عن قرب، صورة توضيحية عن الجفاف\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
      "date": "23 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد"
+  },
+  {
    "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الضريبة على الدخل: سقف الإعفاء يرتفع إلى ستين ألف درهم ابتداء من فاتح يناير"
@@ -543,11 +548,6 @@
    "u": "health-hospitals-47-measures-circular-82-2026.html",
    "date": "25 دجنبر 2026",
    "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
-  },
-  {
-   "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
   }
  ],
  "ticker": [
@@ -570,6 +570,11 @@
    "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
+  },
+  {
+   "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد"
   },
   {
    "u": "health-hospitals-47-measures-circular-82-2026.html",
@@ -665,11 +670,6 @@
    "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
    "date": "24 دجنبر 2026",
    "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
-  },
-  {
-   "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/hospital-waiting-benches-empty-illustrative-2026.jpg",
+    "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
+    "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026.jpg",
     "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
     "title": "الضريبة على الدخل: سقف الإعفاء يرتفع إلى ستين ألف درهم ابتداء من فاتح يناير",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "صحة",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/elderly-hands-pension-illustrative-2026.jpg",
-    "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
-    "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "25 دجنبر 2026"
    }
   ]
