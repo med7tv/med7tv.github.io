@@ -192,15 +192,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-raja-wydad-derby-result-2026.html",
+     "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/football-goal-net-stadium-illustrative-2026t.jpg\" alt=\"شبكة مرمى كرة قدم عن قرب ومدرجات ملعب في الخلفية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي",
+     "date": "25 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-raja-wydad-derby-result-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/football-goal-net-illustrative-2026t.jpg\" alt=\"شبكة مرمى كرة قدم في المقدمة ومدرجات ملعب غير واضحة في الخلفية، صورة توضيحية\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع",
      "date": "24 دجنبر 2026",
-     "dek": ""
+     "dek": "أيوب العملود سجل هدف الفوز من ضربة جزاء في الدقيقة الأولى من الوقت بدل الضائع، بعد مباراة شهدت خمسة أهداف وثلاث ضربات جزاء، وجرت في غياب لافت لأنصار الفريق الضيف."
     },
     {
      "type": "row",
@@ -215,27 +227,15 @@
      "dek": "قائمة سنوية تصدرها صحيفة بريطانية وضعت ظهير باريس سان جيرمان وقائد المنتخب المغربي في المرتبة الخامسة عشرة، بعد هاري كين ولامين يامال وكيليان مبابي في المراكز الثلاثة الأولى."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-raja-wydad-derby-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/sport-seats-yellow-pexels-2026t.jpg\" alt=\"مقاعد صفراء مرقّمة فارغة في مدرجات ملعب\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار",
      "date": "24 دجنبر 2026",
-     "dek": "العصبة الوطنية لكرة القدم الاحترافية قررت تخصيص تذاكر ديربي البيضاء لأنصار الفريق المستضيف، على أن يحضر جمهور الوداد لقاء الإياب، والرجاء يطالب بحضور الجماهيرين معا"
-    },
-    {
-     "type": "card",
-     "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/sport-dugout-empty-pexels-2026t.jpg\" alt=\"مقعد بديل فارغ تحت مظلة صفراء على حافة ملعب كرة قدم\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "اتحاد طنجة يعين زكرياء الهشومي ناطقا رسميا ويعيد هيكلة قسم التواصل",
-     "date": "23 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي"
+  },
+  {
    "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد"
@@ -543,11 +548,6 @@
    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
    "date": "25 دجنبر 2026",
    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
-  },
-  {
-   "u": "health-hospitals-47-measures-circular-82-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
   }
  ],
  "ticker": [
@@ -560,6 +560,11 @@
    "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
+  },
+  {
+   "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي"
   },
   {
    "u": "society-cndh-ceuta-evidence-denials-2026.html",
@@ -665,11 +670,6 @@
    "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
    "date": "24 دجنبر 2026",
    "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
-  },
-  {
-   "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-sports",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/football-goal-net-stadium-illustrative-2026.jpg",
+    "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
+    "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي",
+    "whole": false,
+    "ar": "",
+    "k": "رياضة",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/hospital-waiting-benches-empty-illustrative-2026.jpg",
     "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
     "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/clinic-waiting-chairs-illustrative-2026.jpg",
-    "u": "health-hospitals-47-measures-circular-82-2026.html",
-    "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة",
-    "whole": false,
-    "ar": "",
-    "k": "صحة",
     "d": "25 دجنبر 2026"
    }
   ]

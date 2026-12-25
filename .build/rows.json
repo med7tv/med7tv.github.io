@@ -191,10 +191,11 @@
   },
   "sports.html": {
    "groups": [
-    16,
+    17,
     16
    ],
    "order": [
+    "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
     "sport-raja-wydad-derby-result-2026.html",
     "sport-hakimi-top100-ranking-fifteenth-2026.html",
     "sport-raja-wydad-derby-2026.html",
@@ -3772,11 +3773,19 @@
   },
   "society.html|soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html": {
    "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
-   "dek": "وقفة دعا إليها الاتحاد الديمقراطي المغربي للشغل وهيئات حقوقية أمام المركز الاستشفائي الجامعي ابن رشد تضامنا مع طبيب التخدير رشيد شرقاب والتقني عبد اللطيف صدار، منعتها السلطات صباح الجمعة، فنقلها المشاركون إلى زقاق مجاور وطالبوا بالإفراج عنهما وبمحاكمة عادلة وبلجنة تحقيق في اختلالات المؤسسة.",
+   "dek": "وقفة دعا إليها الاتحاد الديمقراطي المغربي للشغل وهيئات حقوقية أمام المركز الاستشفائي الجامعي ابن رشد تضامنا مع طبيب التخدير رشيد شرقاب والتقني عبد اللطيف صدار، منعتها السلطات صباح الجمعة، فنقلها المشاركون إلى زقاق مجاور وطالبوا بالإفراج عنهما وبمحاكمة عادلة وبلجنة تحقيق في اختلالات المؤسسة التي يتحدثون عنها.",
    "img": "<img src=\"https://mawja7.com/hospital-waiting-benches-empty-illustrative-2026t.jpg\" alt=\"مقاعد انتظار بيضاء فارغة في بهو خال، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "sports.html|sport-pro-league-club-licence-classification-transfer-ban-2026.html": {
+   "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
+   "dek": "العصبة الوطنية لكرة القدم الاحترافية تصنف أندية القسم الأول إلى ثلاث فئات حسب وضعها المالي والتدبيري قبل سوق الانتقالات الشتوية: ستة أندية دون قيود إضافية، وأندية تخضع لسقف مالي والتزام نموذجي، وأربعة أندية ممنوعة من الانتداب.",
+   "img": "<img src=\"https://mawja7.com/football-goal-net-stadium-illustrative-2026t.jpg\" alt=\"شبكة مرمى كرة قدم عن قرب ومدرجات ملعب في الخلفية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }
