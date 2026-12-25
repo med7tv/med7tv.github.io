@@ -1288,9 +1288,10 @@
  },
  "empty-classroom-desks-pexels-2026.jpg": {
   "file": "empty-classroom-desks-pexels-2026.jpg",
-  "photographer": "Pexels",
-  "licence": "Pexels",
-  "source": "https://www.pexels.com/photo/37882789/"
+  "photographer": "PresetsPix",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/37882789/",
+  "provenance": "pexels:37882789"
  },
  "wheelchair-symbol-ground-pexels-2026.jpg": {
   "file": "wheelchair-symbol-ground-pexels-2026.jpg",
