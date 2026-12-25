@@ -81,9 +81,10 @@
   },
   "economy.html": {
    "groups": [
-    102
+    103
    ],
    "order": [
+    "eco-fish-export-suspension-sardine-price-cap-2026.html",
     "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
     "eco-income-tax-2027-dgi-note-brackets-2026.html",
     "eco-watec-ipo-casablanca-bourse-2026.html",
@@ -3810,6 +3811,14 @@
    "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
    "dek": "وزير التجهيز والماء والغابات نزار بركة يعطي انطلاقة الأشغال في محور يمتد على مائة وستة وعشرين كيلومترا بكلفة تناهز مليارا وتسعمائة مليون درهم، ضمن مشروع تثنية الطريق بمسارين في كل اتجاه.",
    "img": "<img src=\"https://mawja7.com/highway-empty-daylight-illustrative-2026t.jpg\" alt=\"طريق معبد خال يمتد في فضاء مفتوح نهارا نحو جبال بعيدة تحت سماء زرقاء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-fish-export-suspension-sardine-price-cap-2026.html": {
+   "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+   "dek": "وزير الصيد البحري أحمد المهدي مزواري يقول إن تعليق تصدير الأسماك البيضاء يبدأ الأسبوع المقبل، وإن السردين سيُباع بخمسة دراهم عند مغادرة موانئ الجنوب وسبعة في أسواق الجملة، فيما يشكك مهنيون في قابلية التسقيف للتنفيذ.",
+   "img": "<img src=\"https://mawja7.com/fish-market-trays-illustrative-2026t.jpg\" alt=\"صواني معدنية تعرض أسماكا صغيرة على الثلج في واجهة بيع داخل سوق للسمك، صورة توضيحية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
