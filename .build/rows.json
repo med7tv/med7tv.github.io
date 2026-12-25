@@ -399,9 +399,10 @@
   },
   "health.html": {
    "groups": [
-    45
+    46
    ],
    "order": [
+    "health-hospitals-47-measures-circular-82-2026.html",
     "health-maternal-mortality-survey-seventh-2026.html",
     "health-blood-agency-donor-centre-tender-2026.html",
     "health-45-primary-health-facilities-four-regions-2026.html",
@@ -3732,6 +3733,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "health.html|health-hospitals-47-measures-circular-82-2026.html": {
+   "u": "health-hospitals-47-measures-circular-82-2026.html",
+   "dek": "اجتماع موسع بالرباط بعد أسبوع من صدور الدورية الوزارية رقم اثنين وثمانين: الجهات الاثنتي عشرة تحيل نتائج التشخيص الميداني داخل الأجل المحدد، ولجان قيادة في كل مجموعة صحية ترابية ومسؤول عن كل محور من المحاور التسعة، والأولوية لتقليص آجال الاستشارات المتخصصة والفحوصات التكميلية والعمليات الجراحية.",
+   "img": "<img src=\"https://mawja7.com/clinic-waiting-chairs-illustrative-2026t.jpg\" alt=\"صف من كراسي انتظار برتقالية في فضاء صحي، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }

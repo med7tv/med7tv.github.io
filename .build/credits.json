@@ -1315,7 +1315,8 @@
   "file": "blank-notebook-pexels-2026.jpg",
   "photographer": "Pexels",
   "licence": "Pexels",
-  "source": "https://www.pexels.com/photo/18677608/"
+  "source": "https://www.pexels.com/photo/18677608/",
+  "provenance": "pexels:18677608"
  },
  "rail-station-platform-pexels-2026.jpg": {
   "file": "rail-station-platform-pexels-2026.jpg",
@@ -1333,19 +1334,22 @@
   "file": "city-street-dusk-pexels-2026.jpg",
   "photographer": "Pexels",
   "licence": "Pexels",
-  "source": "https://www.pexels.com/photo/16284853/"
+  "source": "https://www.pexels.com/photo/16284853/",
+  "provenance": "pexels:16284853"
  },
  "euro-coins-pexels-2026.jpg": {
   "file": "euro-coins-pexels-2026.jpg",
   "photographer": "Pexels",
   "licence": "Pexels",
-  "source": "https://www.pexels.com/photo/34637758/"
+  "source": "https://www.pexels.com/photo/34637758/",
+  "provenance": "pexels:34637758"
  },
  "market-chart-pexels-2026.jpg": {
   "file": "market-chart-pexels-2026.jpg",
   "photographer": "Pexels",
   "licence": "Pexels",
-  "source": "https://www.pexels.com/photo/38892298/"
+  "source": "https://www.pexels.com/photo/38892298/",
+  "provenance": "pexels:38892298"
  },
  "wheat-ears-pexels-2026.jpg": {
   "file": "wheat-ears-pexels-2026.jpg",
@@ -1715,5 +1719,12 @@
   "licence": "Pexels License",
   "source": "https://www.pexels.com/photo/9485593/",
   "provenance": "pexels:9485593"
+ },
+ "clinic-waiting-chairs-illustrative-2026.jpg": {
+  "file": "clinic-waiting-chairs-illustrative-2026.jpg",
+  "photographer": "Alexsandro Rosa de Mello",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/295480/",
+  "provenance": "pexels:295480"
  }
 }
