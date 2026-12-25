@@ -81,9 +81,10 @@
   },
   "economy.html": {
    "groups": [
-    101
+    102
    ],
    "order": [
+    "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
     "eco-income-tax-2027-dgi-note-brackets-2026.html",
     "eco-watec-ipo-casablanca-bourse-2026.html",
     "eco-bam-defence-cybersecurity-agreement-2026.html",
@@ -3804,6 +3805,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "economy.html|eco-ain-aouda-oued-zem-motorway-sections-2026.html": {
+   "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
+   "dek": "وزير التجهيز والماء والغابات نزار بركة يعطي انطلاقة الأشغال في محور يمتد على مائة وستة وعشرين كيلومترا بكلفة تناهز مليارا وتسعمائة مليون درهم، ضمن مشروع تثنية الطريق بمسارين في كل اتجاه.",
+   "img": "<img src=\"https://mawja7.com/highway-empty-daylight-illustrative-2026t.jpg\" alt=\"طريق معبد خال يمتد في فضاء مفتوح نهارا نحو جبال بعيدة تحت سماء زرقاء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
+     "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/highway-empty-daylight-illustrative-2026t.jpg\" alt=\"طريق معبد خال يمتد في فضاء مفتوح نهارا نحو جبال بعيدة تحت سماء زرقاء، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم",
+     "date": "25 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مفتوح بصفحات بيضاء وقلم على سطح فاتح، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الضريبة على الدخل: سقف الإعفاء يرتفع إلى ستين ألف درهم ابتداء من فاتح يناير",
      "date": "25 دجنبر 2026",
-     "dek": ""
+     "dek": "مذكرة تركيبية للمديرية العامة للضرائب تعرض تدابير قانون المالية برسم سنة ألفين وسبعة وعشرين: الشريحة المعفاة من الضريبة على الدخل ترتفع من أربعين ألف درهم إلى ستين ألف درهم، والسعر الهامشي ينزل تدريجيا إلى ثلاثين في المائة سنة ألفين وثلاثين، والخصم برسم الأعباء العائلية من ستمائة إلى سبعمائة درهم عن كل شخص."
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "خامس إدراج في سنة ألفين وستة وعشرين يرفع عدد الشركات المدرجة إلى أربع وثمانين: ثلاثة ملايين وتسعة وستين ألفا وأربعمائة واثنان من الأسهم بمائتين وخمسة وخمسين درهما للسهم، وقيمة سوقية تناهز مليارا وأربعمائة وأربعين مليون درهم، ومعاملات على السهم تناهز مائة وستة وسبعين مليونا في أول جلسة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/bam-cyber-illustrative-2026t.jpg\" alt=\"وحدة خادم معدنية بإضاءة زرقاء داخل رف تقني، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي",
      "date": "24 دجنبر 2026",
-     "dek": "الاتفاقية ترسي إطارا رسميا لتبادل المعلومات عن التهديدات السيبرانية وتنسيق التدابير الوقائية والتصحيحية، وتشمل دورات تكوينية وأنشطة تحسيسية لفائدة مؤسسات الائتمان وزبنائها، ودراسات لتقييم وضع القطاع."
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مكتب الصرف يرفع سقف استثمار مقاولات القطب المالي بالخارج إلى مئتي مليون درهم",
-     "date": "24 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/gid-fournisseurs-desk-illustrative-2026t.jpg\" alt=\"مكتب خال عليه حاسوب محمول شاشته مطفأة وأكواب زجاجية مقابل نافذة كبيرة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة",
      "date": "24 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم"
+  },
+  {
    "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
    "date": "25 دجنبر 2026",
    "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
@@ -543,11 +548,6 @@
    "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد"
-  },
-  {
-   "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الضريبة على الدخل: سقف الإعفاء يرتفع إلى ستين ألف درهم ابتداء من فاتح يناير"
   }
  ],
  "ticker": [
@@ -605,6 +605,11 @@
    "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الضريبة على الدخل: سقف الإعفاء يرتفع إلى ستين ألف درهم ابتداء من فاتح يناير"
+  },
+  {
+   "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم"
   },
   {
    "u": "culture-ccm-film-support-third-session-2026.html",
@@ -665,11 +670,6 @@
    "u": "health-blood-agency-donor-centre-tender-2026.html",
    "date": "24 دجنبر 2026",
    "title": "الوكالة المغربية للدم تطلق صفقة لمركز نداء وطني ومنظومة رقمية للمتبرعين"
-  },
-  {
-   "u": "health-45-primary-health-facilities-four-regions-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "بجيجو يعطي انطلاقة خدمات خمسة وأربعين مؤسسة للرعاية الصحية الأولية في أربع جهات"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/highway-empty-daylight-illustrative-2026.jpg",
+    "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
+    "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/moroccan-street-daylight-illustrative-2026.jpg",
     "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
     "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026.jpg",
-    "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
-    "title": "الضريبة على الدخل: سقف الإعفاء يرتفع إلى ستين ألف درهم ابتداء من فاتح يناير",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "25 دجنبر 2026"
    }
   ]

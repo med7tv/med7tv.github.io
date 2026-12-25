@@ -1775,5 +1775,12 @@
   "licence": "Pexels License",
   "source": "https://www.pexels.com/photo/10206495/",
   "provenance": "pexels:10206495"
+ },
+ "highway-empty-daylight-illustrative-2026.jpg": {
+  "file": "highway-empty-daylight-illustrative-2026.jpg",
+  "photographer": "William Warby",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/19589640/",
+  "provenance": "pexels:19589640"
  }
 }
