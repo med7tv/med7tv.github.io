@@ -43,6 +43,52 @@ back onto the hero. The publisher owns the reconciliation and has been asked to 
 `gen_home.py` idempotent against what `index.html` actually shows. Until he does, the failure
 stays, and this paragraph is its reason: report it as a note, not as a broken homepage.
 
+## Finding a stale registry (designed 25 Dec 2026, not built yet)
+
+`check_origin.py` compares the served site to the registries on origin, so it catches a site that
+disagrees with its own registry. It cannot catch a registry that is itself behind, which is what
+happened on 25 Dec: the 10:00 story landed in `rows.json` and the section pages were never
+renewed, so origin was internally consistent and a renewal behind at the same time.
+
+The truth has three layers, and each needs its own comparison because each catches a different
+fault:
+
+1. data file -> page. `check_page_vs_data.py` is this layer: a page that disagrees with its own
+   data file. Nothing below it can see a stale data file, which is why this layer needs a human
+   or a feed, not a check.
+2. page -> registry. Every generator already derives its output from the pages and can say what
+   it would write: `gen_rows.py`, `gen_home.py`, `gen_picks.py`, `gen_brief.py`, `gen_drawer.py`
+   and `publish_list.py` all take `--check`, and `gen_related.py` is the exception that must be
+   run in write mode and diffed because it only writes `related.js`. Twelve such checks took
+   0.7 s at origin on 25 Dec.
+3. registry -> reality. Not detectable from inside the repository.
+
+So the detector is a cached clone plus that chain, and the cost is the fetch, not the checks: a
+cold full clone is about 17 s, a fetch into a cached clone 2-3 s, the checks under a second.
+It fits in a minute with room to spare and can run on every publish.
+
+Two rules for whoever builds it.
+
+Compare registries to pages, never to a build's output. A detector that runs the build and diffs
+its output is checking that the build is deterministic; it will agree with itself while both the
+page and the registry are behind the data. Run the comparisons in the order data -> page ->
+registry: a page is built from a data file and a registry is derived from the pages, so the
+first stage that disagrees names the stale record.
+
+Assert the stamps before comparing any order, because a default that always resolves is a
+default that hides the fault. `.build/published_at.json` decides the drawer's and the brief
+page's order. When a page has no stamp, `gen_drawer.py` and `gen_brief.py` fall back to the
+file's mtime, and mtime always exists, so nothing ever complained — but a clone does not
+preserve it, and every file in a fresh clone carries the checkout time. On 25 Dec two article
+pages had no stamp (`soc-pensions-minimum-1700-retirees-demands-2026`,
+`health-hospitals-47-measures-circular-82-2026`), and in a clone the canonical drawer order was
+not stale but undefined: five pages led their drawer with the health story while the canonical
+led with the pensions one, and `check_brief.py` reported 16 pages "neither the current one nor
+an older one". So the first assertion is set equality — every article page has a stamp, and no
+stamp names a page that no longer exists. One dict against one glob, and without it every order
+comparison downstream is noise. The build fix is the same shape: a missing stamp fails
+`build_article.py` instead of falling back to mtime.
+
 ## What is here
 
 - `clips.json` — one row per audio clip: number, article, title, date,
