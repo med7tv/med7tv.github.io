@@ -18,7 +18,12 @@ import datetime
 import json
 import math
 import os
+import html
 import re
+
+# Set when a page is deliberately rebuilt in place (main's amend rule); it relaxes only the
+# duplicate-entry assertions, never a content check.
+REBUILD = False
 import subprocess
 import sys
 
@@ -240,8 +245,13 @@ def build_page(d, date_ar, next_row, rel_rows):
     fig = figure_html(d, sec_cls, img, credit, alt, sec_name) if pic else ''
     rep(r'<figure class="fig">.*?</figure>', lambda m: fig, 'figure')
     rep(r'(</main>)', lambda m: ads_block() + m.group(1), 'ad slot')
+    # 25 Dec 2026 (main): a body paragraph may carry one internal link, written as
+    # [text](page.html). The data file still holds plain text — no HTML — and the build turns
+    # that syntax into an anchor inside the paragraph, so the sentence that points at our own
+    # piece is a link a reader can follow instead of a reference to nothing.
     rep(r'<div class="txt">.*?</div>',
-        lambda m: '<div class="txt">' + ''.join('<p>%s</p>' % p for p in d['body']) + '</div>', 'body')
+        lambda m: '<div class="txt">' + ''.join('<p>%s</p>' % body_p(p) for p in d['body'])
+        + '</div>', 'body')
     # The template is the newest page, and it may carry more than one source line.
     # Replace the whole run: matching only the first left the rest in place, so every
     # new story inherited the previous story's sources.
@@ -349,7 +359,10 @@ def add_section_row(d):
     page = d['slug'] + '.html'
     sec_page, sec_cls = schema.SECTIONS[d['section']]
     sec = reg['sections'][sec_page]
-    assert page not in sec['order'], 'that article is already in the section order'
+    if page in sec['order']:
+        # 25 Dec 2026: a --rebuild of an existing page must not insert it twice; the row is
+        # rewritten below with whatever the data file now says.
+        sec['order'].remove(page)
     sec['order'].insert(0, page)
     sec['groups'][0] += 1
     reg['rows']['%s|%s' % (sec_page, page)] = {
@@ -369,7 +382,7 @@ def add_index_entry(d, date_ar):
     idx = rd('idx.js')
     head = 'window.IDX=['
     assert idx.startswith(head), 'idx.js does not start with the expected head'
-    assert '"u":"%s"' % page not in idx
+    assert REBUILD or '"u":"%s"' % page not in idx
     entry = {'t': d['title'].strip(), 'u': page, 's': d['section'], 'd': d['dek'].strip(),
              'dt': date_ar, 'x': ' '.join(re.sub('<[^>]+>', '', p) for p in d['body'])}
     wr('idx.js', head + json.dumps(entry, ensure_ascii=False) + ',' + idx[len(head):])
@@ -378,7 +391,9 @@ def add_index_entry(d, date_ar):
 def add_sitemap(d, day):
     page = d['slug'] + '.html'
     sm = rd('sitemap.xml')
-    assert page not in sm, 'that article is already in the sitemap'
+    if page in sm:
+        # rebuild-safe: drop the old entry line before the fresh one is inserted below
+        sm = '\n'.join(ln for ln in sm.split('\n') if page not in ln)
     entry = ('<url><loc>https://mawja7.com/%s</loc><lastmod>%s</lastmod><priority>0.7</priority></url>'
              % (page, day.isoformat()))
     lines = sm.split('\n')
@@ -438,6 +453,15 @@ def add_credit(d):
         entry['thumb_bytes'] = os.path.getsize(thumb)
     images[src] = entry
     json.dump(images, open(ipath, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+
+
+LINK = re.compile(r'\[([^\]]+)\]\(([^)\s]+\.html)\)')
+
+
+def body_p(text):
+    """One body paragraph: plain text, HTML-escaped, with [text](page.html) as an anchor."""
+    t = html.escape(text, quote=False)
+    return LINK.sub(r'<a href="\2">\1</a>', t)
 
 
 def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
@@ -528,6 +552,12 @@ def main(argv):
 
     d = json.load(open(data_path, encoding='utf8'))
     errors, warnings = schema.validate(d)
+    # An intended in-place amend (main's rule of 19:38: data file and page in the same run) says
+    # so with --rebuild; every other check still applies to it.
+    global REBUILD
+    if '--rebuild' in argv:
+        REBUILD = True
+        errors = [e for e in errors if 'already exists; a new item needs its own name' not in e]
     for w in warnings:
         print('warn:', w)
     # 24 Dec 2026, main's ruling: a picture without a note is not a finished page. Three
