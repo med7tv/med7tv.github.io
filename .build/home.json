@@ -9,7 +9,7 @@
      "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/strait-rough-sea-illustrative-2026b.jpg\" alt=\"موج يتكسر على صخور في ضوء الغروب، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/strait-rough-sea-illustrative-2026t.jpg\" alt=\"موج يتكسر على صخور في ضوء الغروب، صورة توضيحية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد",
@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "society-cndh-ceuta-evidence-denials-2026.html",
+     "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/elderly-hands-pension-illustrative-2026t.jpg\" alt=\"يدان متجعدتان متشابكتان في ضوء دافئ، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع",
+     "date": "25 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "society-cndh-ceuta-evidence-denials-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg\" alt=\"عنبر مستشفى فارغ وحوامل محاليل، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة",
      "date": "25 دجنبر 2026",
-     "dek": ""
+     "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية."
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "المجلس الوطني لحقوق الإنسان يقول إن الفترة الممتدة من غشت إلى أكتوبر شهدت انتهاكات طالت مهاجرين، ويطالب بتحقيقات في الوفيات والاعتداءات وبآلية مشتركة بين الرباط ومدريد."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-phd-theses-employees-ministry-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/phd-thesis-library-pexels-2026t.jpg\" alt=\"متخرجة بقبعة وروب تحمل شهادة مطوية بشريط أحمر أمام رفوف كتب\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
      "date": "23 دجنبر 2026",
-     "dek": "وزارة التعليم العالي قدمت الأرقام أمام لجنة التعليم والثقافة والاتصال بمجلس النواب، ودافعت عن شبكة رسوم التوقيت الميسر (5000 درهم للإجازة و15000 للماستر و20000 للدكتوراه) مع تأكيد أن التكوين العادي يبقى مجانيا"
+     "dek": ""
     },
     {
      "type": "card",
@@ -422,18 +434,6 @@
      "k": "مجتمع",
      "title": "دراسة علمية تعيد تقدير عودة موجات الجفاف القصوى بالمغرب وتتوقع تقاربها",
      "date": "23 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "society-rabat-bar-election-challenge-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/courtroom-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمقاعد خشبية ومنصة القاضي\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "النيابة العامة تطعن في انتخاب نقيب هيئة المحامين بالرباط وتطلب إلغاء الدور الثاني",
-     "date": "22 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -513,7 +513,7 @@
      "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
      "wrap": false,
      "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/maroc-telecom-dataprotect-signing-2026t.jpg\" alt=\"صفائح تخزين سوداء داخل خزانة خوادم بإضاءة خضراء خافتة\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/dataprotect-server-racks-2026t.jpg\" alt=\"خادم حاسوبي بإضاءة زرقاء داخل قاعة بيانات\" loading=\"lazy\">",
      "label": "علوم وتكنولوجيا",
      "k": "علوم وتكنولوجيا",
      "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني",
@@ -524,6 +524,11 @@
   }
  ],
  "tline": [
+  {
+   "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
+  },
   {
    "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
    "date": "25 دجنبر 2026",
@@ -543,11 +548,6 @@
    "u": "sport-raja-wydad-derby-result-2026.html",
    "date": "24 دجنبر 2026",
    "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع"
-  },
-  {
-   "u": "health-maternal-mortality-survey-seventh-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية"
   }
  ],
  "ticker": [
@@ -565,6 +565,11 @@
    "u": "society-cndh-ceuta-evidence-denials-2026.html",
    "date": "25 دجنبر 2026",
    "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة"
+  },
+  {
+   "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
   },
   {
    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
@@ -665,11 +670,6 @@
    "u": "tan-tangier-airport-traffic-november-2026.html",
    "date": "23 دجنبر 2026",
    "title": "مطار طنجة يقترب من ثلاثة ملايين مسافر بعد ارتفاع الحركة 8,3 في المائة"
-  },
-  {
-   "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/elderly-hands-pension-illustrative-2026.jpg",
+    "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
+    "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/strait-rough-sea-illustrative-2026.jpg",
     "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
     "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "رياضة",
-    "d": "24 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/pregnancy-maternity-illustrative-2026.jpg",
-    "u": "health-maternal-mortality-survey-seventh-2026.html",
-    "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية",
-    "whole": false,
-    "ar": "",
-    "k": "صحة",
     "d": "24 دجنبر 2026"
    }
   ]
