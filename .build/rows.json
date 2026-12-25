@@ -81,9 +81,10 @@
   },
   "economy.html": {
    "groups": [
-    100
+    101
    ],
    "order": [
+    "eco-income-tax-2027-dgi-note-brackets-2026.html",
     "eco-watec-ipo-casablanca-bourse-2026.html",
     "eco-bam-defence-cybersecurity-agreement-2026.html",
     "eco-exchange-office-cfc-investment-ceiling-2026.html",
@@ -3759,6 +3760,14 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "economy.html|eco-income-tax-2027-dgi-note-brackets-2026.html": {
+   "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
+   "dek": "مذكرة تركيبية للمديرية العامة للضرائب تعرض تدابير قانون المالية برسم سنة ألفين وسبعة وعشرين: الشريحة المعفاة من الضريبة على الدخل ترتفع من أربعين ألف درهم إلى ستين ألف درهم، والسعر الهامشي ينزل تدريجيا إلى ثلاثين في المائة سنة ألفين وثلاثين، والخصم برسم الأعباء العائلية من ستمائة إلى سبعمائة درهم عن كل شخص.",
+   "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مفتوح بصفحات بيضاء وقلم على سطح فاتح، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
