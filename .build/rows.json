@@ -325,10 +325,11 @@
   },
   "society.html": {
    "groups": [
-    29,
+    30,
     32
    ],
    "order": [
+    "soc-pensions-minimum-1700-retirees-demands-2026.html",
     "society-cndh-ceuta-evidence-denials-2026.html",
     "society-cndh-ceuta-crossing-report-2026.html",
     "soc-phd-theses-employees-ministry-2026.html",
@@ -3021,7 +3022,7 @@
   "society.html|soc-dgsn-medals-294-2026.html": {
    "u": "soc-dgsn-medals-294-2026.html",
    "dek": "المدير العام للأمن الوطني عبد اللطيف حموشي أشرف بالرباط على مراسم تسليم أوسمة ملكية سامية أنعم بها الملك محمد السادس على 294 من أطر وموظفي ومتقاعدي المديرية العامة، في حفل احتضنه مقرها الجديد.",
-   "img": "<img src=\"https://mawja7.com/morocco-flag-pexels-2026t.jpg\" alt=\"منصة حفل رسمي تحمل شعار المديرية العامة للأمن الوطني وعبارة حفل تسليم الأوسمة الملكية السامية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/morocco-flag-pexels-2026t.jpg\" alt=\"علم أحمر يرفرف على سارية فوق جدار في سماء صافية، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -3029,7 +3030,7 @@
   "health.html|health-east-hospitals-visit-2026.html": {
    "u": "health-east-hospitals-visit-2026.html",
    "dek": "زيارة ميدانية أمس السبت شملت أوراش المراكز الاستشفائية الإقليمية الثلاثة بجهة الشرق، في إطار تتبع التوجيهات الملكية لإصلاح المنظومة الصحية.",
-   "img": "<img src=\"https://mawja7.com/hospital-building-dusk-pexels-2026t.jpg\" alt=\"مسؤولون بقبعات واقية داخل ورش بناء مستشفى\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/hospital-building-dusk-pexels-2026t.jpg\" alt=\"واجهة مبنى حديث عند الغسق في سماء صافية، صورة توضيحية\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
@@ -3061,7 +3062,7 @@
   "health.html|health-cannabis-medical-casablanca-2026.html": {
    "u": "health-cannabis-medical-casablanca-2026.html",
    "dek": "اليوم العلمي الثاني حول الاستعمال العلاجي للقنب الهندي بالدار البيضاء كشف حصيلة أربع سنوات: أربعة تراخيص لتسويق أدوية قائمة على النبتة، و177 شهادة تسجيل بين مكملات غذائية ومنتجات تجميلية، مع إقرار بفجوة بين المجهود الصناعي والوصف الطبي.",
-   "img": "<img src=\"https://mawja7.com/medical-cannabis-lab-pexels-2026t.jpg\" alt=\"منصة لقاء علمي بلافتة اليوم العلمي الثاني حول الاستعمال العلاجي للقنب الهندي\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/medical-cannabis-lab-pexels-2026t.jpg\" alt=\"طاولة مختبر بأدوات زجاجية وأقراص وعبوات دواء، صورة توضيحية\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
@@ -3069,7 +3070,7 @@
   "tech.html|tech-morocco-india-digital-payments-2026.html": {
    "u": "tech-morocco-india-digital-payments-2026.html",
    "dek": "مباحثات نيودلهي بين الوزير المنتدب المكلف بالتجارة الخارجية عمر حجيرة ووزير الدولة الهندي للتجارة والصناعة جيتين براسادا انتهت إلى إعراب المغرب عن اهتمامه بتجربة الهند في البنيات الرقمية العمومية، وعلى رأسها واجهة الأداء الموحدة ومنظومة الهوية الرقمية، مع فتح الباب أمام شركات التكنولوجيا المالية الهندية.",
-   "img": "<img src=\"https://mawja7.com/smartphone-hand-pexels-2026t.jpg\" alt=\"وفدان مغربي وهندي حول طاولة اجتماع يتوسطها علم المغرب وعلم الهند\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/smartphone-hand-pexels-2026t.jpg\" alt=\"طرف حاسوب محمول على خلفية زرقاء، صورة توضيحية\" loading=\"lazy\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
@@ -3085,7 +3086,7 @@
   "sports.html|sport-rades-mca-fans-stadium-2026.html": {
    "u": "sport-rades-mca-fans-stadium-2026.html",
    "dek": "آلاف من أنصار مولودية الجزائر دخلوا ملعب حمادي العقربي برادس صباح السبت قبل ساعات من مواجهة النادي الإفريقي، دون تذاكر ولا تفتيش، ما دفع السلطات التونسية إلى تعزيز حضورها الأمني ومطالبتهم بالخروج، وأجّل الاتحاد الإفريقي انطلاق المباراة التي انتهت بفوز المولودية بهدف.",
-   "img": "<img src=\"https://mawja7.com/stadium-seats-pexels-2026t.jpg\" alt=\"مدرجات ملعب رادس ممتلئة بالآلاف من أنصار الفريق الجزائري\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/stadium-seats-pexels-2026t.jpg\" alt=\"مقاعد مدرجات حمراء فارغة في ملعب، صورة توضيحية\" loading=\"lazy\">",
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
@@ -3093,7 +3094,7 @@
   "economy.html|eco-ouarzazate-ambassadors-tourism-2026.html": {
    "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
    "dek": "وفد دبلوماسي يضم سفراء وقائمين بالأعمال اطلع على مؤهلات الإقليم الطبيعية والثقافية والسينمائية، في لقاء خصص لتنويع الأسواق السياحية وفتح آفاق الشراكات والاستثمار",
-   "img": "<img src=\"https://mawja7.com/ouarzazate-kasbah-pexels-2026t.jpg\" alt=\"وفد دبلوماسي يضم سفراء وقائمين بالأعمال يجلس في خيمة تقليدية خلال لقاء بورزازات\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/ouarzazate-kasbah-pexels-2026t.jpg\" alt=\"جبال جرداء بنية تحت سماء صافية، صورة توضيحية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3101,7 +3102,7 @@
   "economy.html|eco-made-in-europe-cars-morocco-2026.html": {
    "u": "eco-made-in-europe-cars-morocco-2026.html",
    "dek": "البرلمان الأوروبي يتبنى صيغة تشترط تجميع المركبات في أوروبا وخمسة وسبعين في المائة من المكونات، ورابطة المصنعين الأوروبيين تحذر من تعريض الاستثمارات للخطر، ووزير الصناعة يقول إن أثر القيود لن يتجاوز خمسة في المائة من القدرات",
-   "img": "<img src=\"https://mawja7.com/industrial-welder-pexels-2026t.jpg\" alt=\"سيارات بيجو 208 في نهاية خط التجميع داخل مصنع بالقنيطرة وعمال بقمصان برتقالية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/industrial-welder-pexels-2026t.jpg\" alt=\"لحّام بقناع واق وشرر يتطاير داخل ورشة، صورة توضيحية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3117,7 +3118,7 @@
   "economy.html|eco-cndp-ai-procurement-data-2026.html": {
    "u": "eco-cndp-ai-procurement-data-2026.html",
    "dek": "مسؤول باللجنة الوطنية لمراقبة حماية المعطيات يكشف في ملتقى مهنيي المشتريات بالدار البيضاء عن مخاطر جمع المعطيات بشكل مفرط وإعادة استعمالها ونقلها إلى الخارج دون ضمانات قانونية",
-   "img": "<img src=\"https://mawja7.com/cndp-panel-discussion-pexels-2026t.jpg\" alt=\"أربعة متحدثين جالسون على منصة، إحداهم تتحدث في ميكروفون، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/cndp-panel-discussion-pexels-2026t.jpg\" alt=\"متحدثون جالسون على منصة، إحداهم تتحدث في ميكروفون، صورة توضيحية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3141,7 +3142,7 @@
   "society.html|soc-rainfall-readings-24h-2026.html": {
    "u": "soc-rainfall-readings-24h-2026.html",
    "dek": "معطيات المديرية العامة للأرصاد الجوية تضع طنجة الميناء والحاجب في الصدارة بـ24 مليمترا خلال الأربع والعشرين ساعة الماضية، تليهما رباط الخير وتاونات والقصر الكبير بـ22 مليمترا، ومكناس 18 مليمترا وطنجة 17",
-   "img": "<img src=\"https://mawja7.com/rain-on-window-pexels-2026t.jpg\" alt=\"شارع مبتل بالمياه تعكس أضواء السيارات، مع سائق دراجة نارية للشرطة على اليمين ومبانٍ في الخلفية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/rain-on-window-pexels-2026t.jpg\" alt=\"قطرات مطر على زجاج نافذة وأضواء باهتة خلفها، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -3149,7 +3150,7 @@
   "economy.html|eco-newyear-hotels-north-2026.html": {
    "u": "eco-newyear-hotels-north-2026.html",
    "dek": "المجلس الإقليمي للسياحة بتطوان يقول إن المؤسسات الفندقية أعدت حزما عائلية وعروض إقامة طويلة وسهرات فنية وجولات سياحية تشمل مدن الجهة، في وقت يتنافس فيه المهنيون على جودة الخدمة لا على السعر وحده",
-   "img": "<img src=\"https://mawja7.com/hotel-lounge-pexels-2026t.jpg\" alt=\"فناء داخلي لفندق بجدران بيضاء ومسبح صغير ووسائد وأرائك للاستجمام تحت الشمس\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/hotel-lounge-pexels-2026t.jpg\" alt=\"سقف قاعة بإضاءة دائرية حديثة، صورة توضيحية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3381,7 +3382,7 @@
   "society.html|society-dgsn-bank-fraud-27-million.html": {
    "u": "society-dgsn-bank-fraud-27-million.html",
    "dek": "التصيد الرقمي والصوتي أسلوبان رئيسيان في الاحتيال البنكي، والمشتبه فيهم يقبلون على العملات المشفرة لتمويه مسار الأموال، مع 995 قضية احتيال بنكي ورقمي و161 قضية تزييف للعملة خلال 2026",
-   "img": "<img src=\"https://mawja7.com/society-dgsn-bank-fraud-27-million-pexels-15256343t.jpg\" alt=\"قاعة بنك قديمة بشبابيك خشبية ومصابيح، بلا لافتات مقروءة\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/society-dgsn-bank-fraud-27-million-pexels-15256343t.jpg\" alt=\"قاعة قديمة بسقف مقبب وثريا معدنية ونافذة مقوسة بزجاج ملون، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -3705,6 +3706,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "society.html|soc-pensions-minimum-1700-retirees-demands-2026.html": {
+   "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
+   "dek": "البرلمان صادق نهائيا على ثلاثة مشاريع قوانين ترفع الحد الأدنى للمعاش إلى ألف وسبعمائة درهم من فاتح يناير، مع رفع نصيب الأرمل إلى مائة في المائة، والحكومة تعبئ عشرة مليارات وستمائة مليون درهم إضافية، وهيئات المتقاعدين ترحب وتطالب بالمعاش المتحرك.",
+   "img": "<img src=\"https://mawja7.com/elderly-hands-pension-illustrative-2026t.jpg\" alt=\"يدان متجعدتان متشابكتان في ضوء دافئ، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
