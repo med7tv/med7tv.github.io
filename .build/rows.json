@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    39
+    40
    ],
    "order": [
+    "tan-tarifa-port-closure-ferries-tangier-2026.html",
     "tan-btr-tender-us-export-rules-2026.html",
     "tan-fnideq-ceuta-border-security-new-year-2026.html",
     "tan-tangier-airport-traffic-november-2026.html",
@@ -3696,6 +3697,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "tangier.html|tan-tarifa-port-closure-ferries-tangier-2026.html": {
+   "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
+   "dek": "إغلاق ميناء طريفة عند الواحدة بعد الزوال من الرابع والعشرين من دجنبر مع تحذير برتقالي في مضيق جبل طارق ورياح بقوة ثمانية، ورحلتان ملغيتان من طريفة وطنجة نُقلتا إلى يوم عيد الميلاد، والجزيرة الخضراء تواصل رهنا بالطقس، من دون إعلان وقت لاستئناف الرحلات.",
+   "img": "<img src=\"https://mawja7.com/strait-rough-sea-illustrative-2026t.jpg\" alt=\"موج يتكسر على صخور في ضوء الغروب، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }

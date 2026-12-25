@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tan-btr-tender-us-export-rules-2026.html",
+     "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/strait-rough-sea-illustrative-2026b.jpg\" alt=\"موج يتكسر على صخور في ضوء الغروب، صورة توضيحية\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد",
+     "date": "25 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-btr-tender-us-export-rules-2026.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/tanger-tech-cranes-illustrative-2026t.jpg\" alt=\"رافعات برجية صفراء في سماء زرقاء صافية، صورة توضيحية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية",
      "date": "24 دجنبر 2026",
-     "dek": ""
+     "dek": "الشركة الصينية المكلفة بالأشغال تقول إنها مدرجة على قائمة رقابة تجارية أمريكية وتطلب من الموردين ضمان ألا تكون منتجاتهم وبرمجياتهم خاضعة لتلك القواعد، في مشروع بمدينة محمد السادس طنجة تيك."
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "القوات العمومية تعزز انتشارها على المسالك الحدودية بين معبر باب سبتة ومنطقة بليونش، والفنيدق تحتضن اجتماعا أمنيا رفيع المستوى، دون إعلان رسمي عن الحصيلة أو الأعداد."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tan-tangier-airport-traffic-november-2026.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"tan-tangier-airport-terminal-illustrative-2026t.jpg\" alt=\"واجهة مبنى مطار حديث بقاعة زجاجية وسقف معدني منحنٍ وأرضية خالية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "مطار طنجة يقترب من ثلاثة ملايين مسافر بعد ارتفاع الحركة 8,3 في المائة",
      "date": "23 دجنبر 2026",
-     "dek": "حصيلة المكتب الوطني للمطارات إلى متم نونبر 2026 تسجل مليونين و800 ألف و407 مسافرين مقابل مليونين و585 ألفا و498 في الفترة نفسها من 2025، وارتفاع حركة الطائرات 11,6 في المائة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -49,18 +61,6 @@
      "label": "طنجة",
      "k": "طنجة",
      "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم",
-     "date": "23 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-grand-stade-tanger-security-tender-2026.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"sport-stand-empty-pexels-2026t.jpg\" alt=\"مدرجات ملعب كبير بمقاعد زرقاء فارغة\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب",
      "date": "23 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
+  },
+  {
    "u": "world-spain-king-christmas-ceuta-migration-2026.html",
    "date": "25 دجنبر 2026",
    "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
@@ -543,11 +548,6 @@
    "u": "health-maternal-mortality-survey-seventh-2026.html",
    "date": "24 دجنبر 2026",
    "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية"
-  },
-  {
-   "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم"
   }
  ],
  "ticker": [
@@ -555,6 +555,11 @@
    "u": "world-spain-king-christmas-ceuta-migration-2026.html",
    "date": "25 دجنبر 2026",
    "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
+  },
+  {
+   "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
   },
   {
    "u": "society-cndh-ceuta-evidence-denials-2026.html",
@@ -665,11 +670,6 @@
    "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
    "date": "23 دجنبر 2026",
    "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم"
-  },
-  {
-   "u": "tan-grand-stade-tanger-security-tender-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "صفقة بأكثر من 5 ملايين درهم سنويا لتأمين الملعب الكبير بطنجة وملاعب التدريب"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-tangier",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/strait-rough-sea-illustrative-2026.jpg",
+    "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
+    "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد",
+    "whole": false,
+    "ar": "",
+    "k": "طنجة",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/microphone-address-illustrative-2026.jpg",
     "u": "world-spain-king-christmas-ceuta-migration-2026.html",
     "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "صحة",
-    "d": "24 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/football-pitch-night-illustrative-2026.jpg",
-    "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
-    "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم",
-    "whole": false,
-    "ar": "",
-    "k": "رياضة",
     "d": "24 دجنبر 2026"
    }
   ]
