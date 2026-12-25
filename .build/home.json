@@ -402,15 +402,27 @@
     },
     {
      "type": "row",
-     "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
+     "u": "society-cndh-ceuta-evidence-denials-2026.html",
      "wrap": true,
      "cls": "c-society th",
+     "img": "<img src=\"https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg\" alt=\"عنبر مستشفى فارغ وحوامل محاليل، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة",
+     "date": "25 دجنبر 2026",
+     "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية."
+    },
+    {
+     "type": "card",
+     "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/hospital-waiting-benches-empty-illustrative-2026t.jpg\" alt=\"مقاعد انتظار بيضاء فارغة في بهو خال، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد",
      "date": "25 دجنبر 2026",
-     "dek": "وقفة دعا إليها الاتحاد الديمقراطي المغربي للشغل وهيئات حقوقية أمام المركز الاستشفائي الجامعي ابن رشد تضامنا مع طبيب التخدير رشيد شرقاب والتقني عبد اللطيف صدار، منعتها السلطات صباح الجمعة، فنقلها المشاركون إلى زقاق مجاور وطالبوا بالإفراج عنهما وبمحاكمة عادلة وبلجنة تحقيق في اختلالات المؤسسة التي يتحدثون عنها."
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع",
-     "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "society-cndh-ceuta-evidence-denials-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg\" alt=\"عنبر مستشفى فارغ وحوامل محاليل، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة",
      "date": "25 دجنبر 2026",
      "dek": ""
     }
@@ -674,6 +674,118 @@
  ],
  "stories": [
   {
+   "cls": "c-health",
+   "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
+   "au": "312",
+   "k": "صحة",
+   "img": "https://mawja7.com/hospital-ward-empty-illustrative-2026t.jpg",
+   "title": "مستشفى جهوي جديد بالداخلة بطاقة مائة وواحد سرير"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+   "au": "311",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/fish-market-trays-illustrative-2026t.jpg",
+   "title": "تعليق تصدير الأسماك البيضاء وتسقيف السردين في خمسة دراهم"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
+   "au": "310",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/highway-empty-daylight-illustrative-2026t.jpg",
+   "title": "خمسة مقاطع جديدة في طريق عين عودة ووادي زم تدخل مرحلة الأشغال"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
+   "au": "309",
+   "k": "مجتمع",
+   "img": "https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg",
+   "title": "دوريتا «أمان» و«مدار» تدخلان الخدمة في أكادير نهاية الأسبوع"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
+   "au": "308",
+   "k": "مجتمع",
+   "img": "https://mawja7.com/school-corridor-empty-illustrative-2026t.jpg",
+   "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
+   "au": "307",
+   "k": "رياضة",
+   "img": "https://mawja7.com/football-goal-net-stadium-illustrative-2026t.jpg",
+   "title": "العصبة الاحترافية تمنع أربعة أندية من الانتداب في الميركاتو الشتوي"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
+   "au": "306",
+   "img": "https://mawja7.com/hospital-waiting-benches-empty-illustrative-2026t.jpg",
+   "k": "مجتمع",
+   "title": "الدار البيضاء: منع وقفة تضامنية مع البروفيسور شرقاب أمام ابن رشد"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
+   "au": "305",
+   "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "الضريبة على الدخل: الشريحة المعفاة ترتفع إلى ستين ألف درهم في يناير"
+  },
+  {
+   "cls": "c-culture",
+   "u": "culture-ccm-film-support-third-session-2026.html",
+   "au": "304",
+   "img": "https://mawja7.com/cinema-screen-empty-illustrative-2026t.jpg",
+   "k": "ثقافة وفن",
+   "title": "دعم الإنتاج السينمائي: ستة أفلام طويلة وعشرة وثائقيات في الدورة الثالثة"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-watec-ipo-casablanca-bourse-2026.html",
+   "au": "303",
+   "img": "https://mawja7.com/water-pipe-flow-illustrative-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
+  },
+  {
+   "cls": "c-health",
+   "u": "health-hospitals-47-measures-circular-82-2026.html",
+   "au": "302",
+   "img": "https://mawja7.com/clinic-waiting-chairs-illustrative-2026t.jpg",
+   "k": "صحة",
+   "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
+   "au": "301",
+   "img": "https://mawja7.com/elderly-hands-pension-illustrative-2026t.jpg",
+   "k": "مجتمع",
+   "title": "المعاش الأدنى من يناير: مطالب بزيادة للجميع"
+  },
+  {
+   "cls": "c-tangier",
+   "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
+   "au": "300",
+   "img": "https://mawja7.com/strait-rough-sea-illustrative-2026t.jpg",
+   "k": "طنجة",
+   "title": "طريفة: الرياح توقف العبّارات نحو طنجة"
+  },
+  {
+   "cls": "c-world",
+   "u": "world-spain-king-christmas-ceuta-migration-2026.html",
+   "au": "299",
+   "img": "https://mawja7.com/microphone-address-illustrative-2026t.jpg",
+   "k": "حول العالم",
+   "title": "خطاب عيد الميلاد: سبتة والهجرة"
+  },
+  {
    "cls": "c-sports",
    "u": "sport-raja-wydad-derby-result-2026.html",
    "au": "297",
@@ -760,118 +872,6 @@
    "img": "https://mawja7.com/gid-fournisseurs-desk-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "منصة الأداءات متوقفة والمقاولات تنتظر"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-un-caretaker-secretary-general-pollard-2026.html",
-   "au": "286",
-   "img": "https://mawja7.com/gov-facade-2-illustrative-2026t.jpg",
-   "k": "حول العالم",
-   "title": "أول امرأة تقود الأمم المتحدة بالنيابة"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-olive-oil-eu-petition-2026.html",
-   "au": "285",
-   "img": "https://mawja7.com/gov-stairs-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "عريضة إسبانية ضد زيت الزيتون المغربي"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
-   "au": "284",
-   "img": "https://mawja7.com/sea-surface-illustrative-2026t.jpg",
-   "k": "طنجة",
-   "title": "استنفار أمني قرب سبتة"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-   "au": "283",
-   "img": "https://mawja7.com/diplomatic-building-illustrative-2026t.jpg",
-   "k": "سياسة",
-   "title": "سفارة إسرائيل بالرباط في غشت"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
-   "au": "268",
-   "img": "https://mawja7.com/images/9fb2150412t.jpg",
-   "k": "اقتصاد",
-   "title": "50,5 مليون أورو فرنسية لماء الأقاليم الجنوبية"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
-   "au": "269",
-   "img": "https://mawja7.com/empty-stadium-pexels-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "طلب عروض لـ42 تجهيز تنقل عمودي بملعب مراكش"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-   "au": "274",
-   "img": "eco-housing-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "137 ألف مستفيد من الدعم المباشر للسكن"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
-   "au": "270",
-   "img": "https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "مزرعة سمكية بحرية تجريبية قبالة رأس الماء"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-blood-agency-platelet-device-2026.html",
-   "au": "267",
-   "img": "https://mawja7.com/lab-bench-illustrative-2026t.jpg",
-   "k": "صحة",
-   "title": "جهاز مغربي لتحريك أكياس الصفائح"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
-   "au": "275",
-   "img": "gov-stairs-illustrative-2026t.jpg",
-   "k": "سياسة",
-   "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-rahou-kellaa-competences-decision-2026.html",
-   "au": "276",
-   "img": "https://mawja7.com/gov-facade-3-illustrative-2026t.jpg",
-   "k": "سياسة",
-   "title": "قرار رسمي يحدد صلاحيات رحو والكلاع"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-phd-theses-employees-ministry-2026.html",
-   "au": "271",
-   "img": "https://mawja7.com/phd-thesis-library-pexels-2026t.jpg",
-   "k": "مجتمع",
-   "title": "1300 من 2200 أطروحة دكتوراه أنجزها موظفون وأجراء"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
-   "au": "277",
-   "img": "https://mawja7.com/sport-dugout-empty-pexels-2026t.jpg",
-   "k": "رياضة",
-   "title": "الهشومي ناطقا رسميا باسم اتحاد طنجة"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
-   "au": "278",
-   "img": "https://mawja7.com/stadium-bowl-illustrative-2026t.jpg",
-   "k": "رياضة",
-   "title": "الرباط تحتضن ملحق مونديال السيدات"
   }
  ],
  "hero": {

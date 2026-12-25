@@ -23,6 +23,7 @@ Nothing is written.
 import glob
 import json
 import os
+import re
 import sys
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
@@ -30,6 +31,41 @@ WARN = '--warn' in sys.argv
 MAX_GAP = 0
 if '--max-gap' in sys.argv:
     MAX_GAP = int(sys.argv[sys.argv.index('--max-gap') + 1])
+
+
+MONTHS = {'يناير': 1, 'فبراير': 2, 'مارس': 3, 'أبريل': 4, 'ابريل': 4, 'ماي': 5,
+          'يونيو': 6, 'يوليوز': 7, 'يوليو': 7, 'غشت': 8, 'شتنبر': 9, 'شتمبر': 9,
+          'أكتوبر': 10, 'اكتوبر': 10, 'نونبر': 11, 'نوفمبر': 11, 'دجنبر': 12, 'ديسمبر': 12}
+
+
+def iso_date(v):
+    """Normalise a date to YYYY-MM-DD.
+
+    Two shapes live in the data files: older ones carry `date` as «21 دجنبر 2026», newer
+    ones carry `published` as 2026-12-25. Comparing the Arabic form as a string made the
+    guard report stories that were older than the newest clip (25 Dec 2026), so both
+    shapes are parsed here and everything downstream compares ISO."""
+    v = (v or '').strip()
+    if not v:
+        return ''
+    m = re.match(r'^(\d{4})-(\d{2})-(\d{2})', v)
+    if m:
+        return '%s-%s-%s' % m.groups()
+    m = re.match(r'^(\d{1,2})\s+([^\s\d]+)\s+(\d{4})', v)
+    if m and m.group(2) in MONTHS:
+        return '%s-%02d-%02d' % (m.group(3), MONTHS[m.group(2)], int(m.group(1)))
+    return ''
+
+
+def story_date(a):
+    """The date a story carries, as ISO. `published` first, then `event_date`, then the
+    older Arabic `date` field (25 Dec 2026: this guard passed vacuously for a day because
+    it read only `date`, which the new data files do not carry)."""
+    for k in ('published', 'event_date', 'date'):
+        iso = iso_date(a.get(k))
+        if iso:
+            return iso
+    return ''
 
 
 def article_for(page):
@@ -43,7 +79,11 @@ def article_for(page):
         return None
 
 
-clips = json.load(open(SITE + '.build/clips.json', encoding='utf8'))
+try:
+    clips = json.load(open(SITE + '.build/clips.json', encoding='utf8'))
+except FileNotFoundError:
+    print('FAIL check_audio_fresh.py: .build/clips.json is missing; the clip surfaces cannot be checked')
+    raise SystemExit(1)
 if not clips:
     print('FAIL: clips.json is empty; the listen page has nothing to play')
     sys.exit(1)
@@ -52,7 +92,7 @@ newest_page = newest.get('u') or ''
 newest_date = ''
 d = article_for(newest_page) if newest_page else None
 if d:
-    newest_date = d.get('date') or ''
+    newest_date = story_date(d)
 if not newest_date:
     # fall back to the date the clip row itself carries, as ISO if it was written that way
     newest_date = (newest.get('date') or '')[:10]
@@ -63,7 +103,7 @@ for f in sorted(glob.glob(SITE + '.build/articles/*.json')):
         a = json.load(open(f, encoding='utf8'))
     except Exception:                                  # noqa: BLE001
         continue
-    when = (a.get('date') or '')[:10]
+    when = story_date(a)
     if not when or not newest_date:
         continue
     if when > newest_date:

@@ -338,9 +338,9 @@
    "order": [
     "soc-agadir-smart-patrols-aman-madar-2026.html",
     "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
+    "society-cndh-ceuta-evidence-denials-2026.html",
     "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
     "soc-pensions-minimum-1700-retirees-demands-2026.html",
-    "society-cndh-ceuta-evidence-denials-2026.html",
     "society-cndh-ceuta-crossing-report-2026.html",
     "soc-phd-theses-employees-ministry-2026.html",
     "soc-morocco-drought-return-periods-study-2026.html",
@@ -3696,10 +3696,18 @@
    "k": "رياضة",
    "cls": "c-sports th"
   },
-  "society.html|society-cndh-ceuta-evidence-denials-2026.html": {
-   "u": "society-cndh-ceuta-evidence-denials-2026.html",
-   "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية.",
-   "img": "<img src=\"https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg\" alt=\"عنبر مستشفى فارغ وحوامل محاليل، صورة توضيحية\" loading=\"lazy\">",
+  "economy.html|tech-euro-digital-bam-2026.html": {
+   "u": "tech-euro-digital-bam-2026.html",
+   "dek": "البنك المركزي الأوروبي يحضّر تجربة في النصف الثاني من 2027 مع 36 مؤسسة أداء، والإصدار ما زال رهينا بالمسار التشريعي.",
+   "img": "<img src=\"https://mawja7.com/euro-coins-pexels-2026t.jpg\" alt=\"أوراق يورو ملفوفة على شكل أسطوانات بين قطع نقدية متناثرة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "society.html|tech-ride-hailing-regulation-2030.html": {
+   "u": "tech-ride-hailing-regulation-2030.html",
+   "dek": "سؤال إلى وزير الداخلية يسائل غياب إطار قانوني لقطاع يشهد إقبالا متزايدا من المواطنين والسياح.",
+   "img": "<img src=\"https://mawja7.com/city-street-dusk-pexels-2026t.jpg\" alt=\"طريق مدينة عند الغسق بخطوط ضوء من حركة السير ومبان مضاءة في الخلفية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -3724,22 +3732,6 @@
    "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
    "dek": "البرلمان صادق نهائيا على ثلاثة مشاريع قوانين ترفع الحد الأدنى للمعاش إلى ألف وسبعمائة درهم من فاتح يناير، مع رفع نصيب الأرمل إلى مائة في المائة، والحكومة تعبئ عشرة مليارات وستمائة مليون درهم إضافية، وهيئات المتقاعدين ترحب وتطالب بالمعاش المتحرك.",
    "img": "<img src=\"https://mawja7.com/elderly-hands-pension-illustrative-2026t.jpg\" alt=\"يدان متجعدتان متشابكتان في ضوء دافئ، صورة توضيحية\" loading=\"lazy\">",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
-  },
-  "economy.html|tech-euro-digital-bam-2026.html": {
-   "u": "tech-euro-digital-bam-2026.html",
-   "dek": "البنك المركزي الأوروبي يحضّر تجربة في النصف الثاني من 2027 مع 36 مؤسسة أداء، والإصدار ما زال رهينا بالمسار التشريعي.",
-   "img": "<img src=\"https://mawja7.com/euro-coins-pexels-2026t.jpg\" alt=\"أوراق يورو ملفوفة على شكل أسطوانات بين قطع نقدية متناثرة\" loading=\"lazy\">",
-   "chip": "اقتصاد",
-   "k": "اقتصاد",
-   "cls": "c-economy th"
-  },
-  "society.html|tech-ride-hailing-regulation-2030.html": {
-   "u": "tech-ride-hailing-regulation-2030.html",
-   "dek": "سؤال إلى وزير الداخلية يسائل غياب إطار قانوني لقطاع يشهد إقبالا متزايدا من المواطنين والسياح.",
-   "img": "<img src=\"https://mawja7.com/city-street-dusk-pexels-2026t.jpg\" alt=\"طريق مدينة عند الغسق بخطوط ضوء من حركة السير ومبان مضاءة في الخلفية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -3780,6 +3772,14 @@
    "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
    "dek": "وقفة دعا إليها الاتحاد الديمقراطي المغربي للشغل وهيئات حقوقية أمام المركز الاستشفائي الجامعي ابن رشد تضامنا مع طبيب التخدير رشيد شرقاب والتقني عبد اللطيف صدار، منعتها السلطات صباح الجمعة، فنقلها المشاركون إلى زقاق مجاور وطالبوا بالإفراج عنهما وبمحاكمة عادلة وبلجنة تحقيق في اختلالات المؤسسة التي يتحدثون عنها.",
    "img": "<img src=\"https://mawja7.com/hospital-waiting-benches-empty-illustrative-2026t.jpg\" alt=\"مقاعد انتظار بيضاء فارغة في بهو خال، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-cndh-ceuta-evidence-denials-2026.html": {
+   "u": "society-cndh-ceuta-evidence-denials-2026.html",
+   "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية.",
+   "img": "<img src=\"https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg\" alt=\"عنبر مستشفى فارغ وحوامل محاليل، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
