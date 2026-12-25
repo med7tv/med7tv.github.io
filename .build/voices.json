@@ -1,0 +1,27 @@
+{
+ "_note": "One voice per section in الاخبار المسموعة. Set by Drissi, relayed by main 25 Dec 2026 23:15. The build must refuse a clip whose recorded voice is not its section's voice.",
+ "sections": {
+  "طنجة": "Iapetus",
+  "سياسة": "Charon",
+  "اقتصاد": "Rasalgethi",
+  "رياضة": "Fenrir",
+  "ثقافة وفن": "Aoede",
+  "حول العالم": "Alnilam",
+  "مجتمع": "Schedar",
+  "صحة": "Sadaltager",
+  "علوم وتكنولوجيا": "Schedar"
+ },
+ "slug_prefix_section": {
+  "tan": "طنجة",
+  "pol": "سياسة",
+  "eco": "اقتصاد",
+  "sport": "رياضة",
+  "culture": "ثقافة وفن",
+  "world": "حول العالم",
+  "society": "مجتمع",
+  "soc": "مجتمع",
+  "health": "صحة",
+  "tech": "علوم وتكنولوجيا"
+ },
+ "cutover_clip": 299
+}

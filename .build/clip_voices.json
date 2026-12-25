@@ -1,0 +1,20 @@
+{
+ "_note": "Voice each clip was delivered in, as recorded when the file was filed. Written at delivery, checked by check_voice_match.py against voices.json.",
+ "clips": {
+  "299": "Alnilam",
+  "300": "Iapetus",
+  "301": "Schedar",
+  "302": "Sadaltager",
+  "303": "Rasalgethi",
+  "304": "Aoede",
+  "305": "Rasalgethi",
+  "306": "Schedar",
+  "307": "Fenrir",
+  "308": "Schedar",
+  "309": "Schedar",
+  "310": "Rasalgethi",
+  "311": "Rasalgethi",
+  "312": "Sadaltager",
+  "315": "Schedar"
+ }
+}
