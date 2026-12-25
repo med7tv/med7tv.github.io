@@ -385,6 +385,15 @@ def add_index_entry(d, date_ar):
     assert REBUILD or '"u":"%s"' % page not in idx
     entry = {'t': d['title'].strip(), 'u': page, 's': d['section'], 'd': d['dek'].strip(),
              'dt': date_ar, 'x': ' '.join(re.sub('<[^>]+>', '', p) for p in d['body'])}
+    if REBUILD:
+        # 25 Dec 2026: a rebuild prepended a second entry and left the old one in place, so
+        # idx.js grew a duplicate per run (four by the time it was noticed). A rebuild replaces
+        # the page's entry; every other entry is left exactly as it was.
+        arr, _ = json.JSONDecoder().raw_decode(idx[len(head) - 1:])
+        arr = [e for e in arr if e.get('u') != page]
+        arr.insert(0, entry)
+        wr('idx.js', head + json.dumps(arr, ensure_ascii=False)[1:-1] + '];')
+        return
     wr('idx.js', head + json.dumps(entry, ensure_ascii=False) + ',' + idx[len(head):])
 
 
@@ -435,8 +444,16 @@ def add_credit(d):
     # back to the desk, because a provenance we infer is not provenance. An empty licence field
     # cannot tell a broken entry from a desk frame — this field can, which is why it exists.
     prov = (img.get('provenance') or '').strip()
-    credits[name] = {'file': name, 'photographer': who, 'licence': lic, 'source': src,
-                     'provenance': prov}
+    # 25 Dec 2026: this used to overwrite the registry row with whatever the data file held, and
+    # an illustrative frame carries an empty credit by rule — so the build erased the photographer
+    # and the source a frame had been given at the moment it was licensed. Empty never overwrites.
+    _prev = credits.get(name) or {}
+    credits[name] = {'file': name,
+                     'photographer': who or _prev.get('photographer') or '',
+                     'licence': lic or _prev.get('licence') or '',
+                     'source': src if (img.get('source') or '').strip() else
+                               (_prev.get('source') or src),
+                     'provenance': prov or _prev.get('provenance') or ''}
     json.dump(credits, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     # The second registry: images.json knows where each file came from and what it weighs.
     # Main's rule (19 Dec 2026) is that a figure must be in both, so the build records it
