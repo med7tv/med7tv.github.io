@@ -739,6 +739,14 @@ def main(argv):
             print('STOPPED: %s failed' % cmd[0])
             return 1
 
+    # The page must have a stamp once gen_published_at has run, or the ordering generators
+    # (publish_list, gen_drawer, gen_brief) refuse to run and the build stops here instead of
+    # publishing a story nothing can place in order (25 Dec 2026).
+    stamps = json.load(open(SITE + '.build/published_at.json', encoding='utf8'))
+    if page not in stamps:
+        print('FAILED: %s has no stamp in .build/published_at.json; a story cannot publish without one' % page)
+        return 1
+
     rc = subprocess.run([sys.executable, SITE + '.build/check_content.py', '--page', page]).returncode
     if rc != 0:
         print('PREFLIGHT FAILED: fix what is listed above before uploading anything')

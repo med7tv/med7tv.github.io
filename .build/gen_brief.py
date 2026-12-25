@@ -82,8 +82,13 @@ def story_rows():
                     'iso': iso, 'img': img.get(f, ''),
                     'chip': (chip.group(1).strip() if chip else '')})
     pub = stamps()
+    missing = [c['u'] for c in out if c['u'] not in pub]
+    if missing:
+        for u in missing:
+            print('FAIL %s has no stamp in .build/published_at.json' % u)
+        raise SystemExit('FAILED %d brief(s) cannot be ordered without a stamp' % len(missing))
     # publication time, not the file name: inside one day the name order was alphabetical
-    out.sort(key=lambda c: (pub.get(c['u'], 0), c['iso'], c['u']), reverse=True)
+    out.sort(key=lambda c: (pub[c['u']], c['iso'], c['u']), reverse=True)
     return out
 
 

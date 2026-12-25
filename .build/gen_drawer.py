@@ -53,7 +53,9 @@ def stamps():
         return {}
 
 
-def newest():
+def newest(missing=None):
+    if missing is None:
+        missing = []
     pub = stamps()
     bl = brieflines()
     out = []
@@ -68,7 +70,14 @@ def newest():
         if not h1 or not m or m.group(2) not in MONTHS:
             continue
         iso = '%04d-%02d-%02d' % (int(m.group(3)), MONTHS.index(m.group(2)) + 1, int(m.group(1)))
-        stamp = pub.get(f) or int(os.path.getmtime(SITE + f))
+        # A story with no stamp is a hard error, never a fallback to the file's mtime.
+        # 25 Dec 2026: two stories went up unstamped, the fallback ordered them by the time
+        # their files happened to be written, and five pages led the drawer with one story
+        # while the rest led with the other. mtime always exists, so nothing complained.
+        if f not in pub:
+            missing.append(f)
+            continue
+        stamp = pub[f]
         out.append(((stamp, iso, f), f, bl.get(f) or re.sub(r'\s+', ' ', h1.group(1)).strip(),
                     '%s %s %s' % (m.group(1), m.group(2), m.group(3))))
     out.sort(reverse=True)
@@ -77,7 +86,14 @@ def newest():
 
 def main():
     t0 = time.time()
-    rows = newest()
+    missing = []
+    rows = newest(missing)
+    if missing:
+        for f in missing:
+            print('FAIL %s has no stamp in .build/published_at.json' % f)
+        print('FAILED %d article page(s) cannot be ordered; run gen_published_at.py and stamp them'
+              % len(missing))
+        return 1
     links = ''.join('<a href="%s"><small>%s</small>%s</a>' % (u, d, t.replace('&', '&amp;'))
                     for _, u, t, d in rows)
     head = '<button class="ib x" data-close>&times;</button><b>الأخبار باختصار</b>'

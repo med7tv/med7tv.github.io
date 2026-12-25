@@ -52,8 +52,16 @@ def articles():
     # the same-day lead has to be the newest story (Drissi, 20 Dec 2026)
     pub = json.load(open('.build/published_at.json', encoding='utf8')) \
         if os.path.exists('.build/published_at.json') else {}
-    # a page built a moment ago has no cache entry yet: its own mtime is the build time
-    ts = lambda u: pub.get(u) or int(os.path.getmtime(u))
+    # A page with no stamp stops the build. The old fallback to the file's mtime always
+    # answered, so an unstamped story was ordered by when its file was written and nothing
+    # complained (25 Dec 2026). gen_published_at runs before this and stamps every page, so
+    # reaching this line without a stamp means the record itself is broken.
+    missing = [a['u'] for a in out if a['u'] not in pub]
+    if missing:
+        for u in missing:
+            print('FAIL %s has no stamp in .build/published_at.json' % u)
+        raise SystemExit('FAILED %d article page(s) have no publication stamp' % len(missing))
+    ts = lambda u: pub[u]
     out.sort(key=lambda a: (tuple(-x for x in a['dt']), -ts(a['u']), a['u']))
     return out
 
