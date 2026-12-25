@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
+     "u": "eco-watec-ipo-casablanca-bourse-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/water-pipe-flow-illustrative-2026t.jpg\" alt=\"ماسورة معدنية يتدفق منها الماء، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة",
+     "date": "25 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/bam-cyber-illustrative-2026t.jpg\" alt=\"وحدة خادم معدنية بإضاءة زرقاء داخل رف تقني، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي",
      "date": "24 دجنبر 2026",
-     "dek": ""
+     "dek": "الاتفاقية ترسي إطارا رسميا لتبادل المعلومات عن التهديدات السيبرانية وتنسيق التدابير الوقائية والتصحيحية، وتشمل دورات تكوينية وأنشطة تحسيسية لفائدة مؤسسات الائتمان وزبنائها، ودراسات لتقييم وضع القطاع."
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "الدورية الجديدة رقم أربع لسنة ألفين وستة وعشرين تلغي التمييز بين إفريقيا وباقي الوجهات، وتتيح استعمال الأرصدة بالعملات الأجنبية والدرهم القابل للتحويل دون سقف، بدل الدورية السارية منذ مارس ألفين وثمانية عشر."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/gid-fournisseurs-desk-illustrative-2026t.jpg\" alt=\"مكتب خال عليه حاسوب محمول شاشته مطفأة وأكواب زجاجية مقابل نافذة كبيرة، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة",
      "date": "24 دجنبر 2026",
-     "dek": "مصادر من المقاولات تقول إن منصة «جيد الموردين» التابعة للخزينة العامة متوقفة عن العمل منذ أكثر من خمسة أيام، ما يمنع إيداع حوالات الأداء والفواتير ومعالجتها، في وقت تستعد فيه الشركات لإقفال السنة المالية، من دون توضيح رسمي للأسباب أو لموعد عودة الخدمة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -170,18 +182,6 @@
      "k": "اقتصاد",
      "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي",
      "date": "24 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"eco-housing-illustrative-2026t.jpg\" alt=\"سقالات وقوالب خشبية في بناء تحت الإنشاء\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الدعم المباشر للسكن: 137 ألفا و709 مستفيدين وقيمة المساكن المقتناة تتجاوز 56 مليار درهم",
-     "date": "23 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-watec-ipo-casablanca-bourse-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
+  },
+  {
    "u": "health-hospitals-47-measures-circular-82-2026.html",
    "date": "25 دجنبر 2026",
    "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
@@ -543,11 +548,6 @@
    "u": "world-spain-king-christmas-ceuta-migration-2026.html",
    "date": "25 دجنبر 2026",
    "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
-  },
-  {
-   "u": "society-cndh-ceuta-evidence-denials-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة"
   }
  ],
  "ticker": [
@@ -575,6 +575,11 @@
    "u": "health-hospitals-47-measures-circular-82-2026.html",
    "date": "25 دجنبر 2026",
    "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
+  },
+  {
+   "u": "eco-watec-ipo-casablanca-bourse-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
   },
   {
    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
@@ -665,11 +670,6 @@
    "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
    "date": "23 دجنبر 2026",
    "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
-  },
-  {
-   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
-   "date": "23 دجنبر 2026",
-   "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/water-pipe-flow-illustrative-2026.jpg",
+    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
+    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/clinic-waiting-chairs-illustrative-2026.jpg",
     "u": "health-hospitals-47-measures-circular-82-2026.html",
     "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "حول العالم",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/hospital-ward-drip-stands-illustrative-2026.jpg",
-    "u": "society-cndh-ceuta-evidence-denials-2026.html",
-    "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "25 دجنبر 2026"
    }
   ]

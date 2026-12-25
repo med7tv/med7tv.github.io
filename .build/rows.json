@@ -81,9 +81,10 @@
   },
   "economy.html": {
    "groups": [
-    99
+    100
    ],
    "order": [
+    "eco-watec-ipo-casablanca-bourse-2026.html",
     "eco-bam-defence-cybersecurity-agreement-2026.html",
     "eco-exchange-office-cfc-investment-ceiling-2026.html",
     "eco-gid-fournisseurs-outage-contractors-2026.html",
@@ -3741,6 +3742,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "economy.html|eco-watec-ipo-casablanca-bourse-2026.html": {
+   "u": "eco-watec-ipo-casablanca-bourse-2026.html",
+   "dek": "خامس إدراج في سنة ألفين وستة وعشرين يرفع عدد الشركات المدرجة إلى أربع وثمانين: ثلاثة ملايين وتسعة وستين ألفا وأربعمائة واثنان من الأسهم بمائتين وخمسة وخمسين درهما للسهم، وقيمة سوقية تناهز مليارا وأربعمائة وأربعين مليون درهم، ومعاملات على السهم تناهز مائة وستة وسبعين مليونا في أول جلسة.",
+   "img": "<img src=\"https://mawja7.com/water-pipe-flow-illustrative-2026t.jpg\" alt=\"ماسورة معدنية يتدفق منها الماء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

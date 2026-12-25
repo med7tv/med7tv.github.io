@@ -2,66 +2,66 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
+   },
+   {
+    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
    },
    {
     "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "مجتمع",
     "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
    },
    {
     "u": "world-spain-king-christmas-ceuta-migration-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "حول العالم",
     "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
    },
    {
     "u": "society-cndh-ceuta-evidence-denials-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة"
-   },
-   {
-    "u": "sport-raja-wydad-derby-result-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع"
    }
   ],
   "politics.html": [
    {
-    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
+   },
+   {
+    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
    },
    {
     "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "مجتمع",
     "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
    },
    {
     "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
    },
    {
     "u": "world-spain-king-christmas-ceuta-migration-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "حول العالم",
     "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
-   },
-   {
-    "u": "society-cndh-ceuta-evidence-denials-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة"
    }
   ],
   "economy.html": [
@@ -86,182 +86,182 @@
   ],
   "sports.html": [
    {
-    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
+   },
+   {
+    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
    },
    {
     "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "مجتمع",
     "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
    },
    {
     "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
    },
    {
     "u": "world-spain-king-christmas-ceuta-migration-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "حول العالم",
     "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
-   },
-   {
-    "u": "society-cndh-ceuta-evidence-denials-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة"
    }
   ],
   "culture.html": [
    {
-    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
+   },
+   {
+    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
    },
    {
     "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "مجتمع",
     "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
    },
    {
     "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
-   },
-   {
-    "u": "world-spain-king-christmas-ceuta-migration-2026.html",
-    "n": "4",
-    "k": "حول العالم",
-    "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
    }
   ],
   "world.html": [
    {
-    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
+   },
+   {
+    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
    },
    {
     "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "مجتمع",
     "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
    },
    {
     "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
    },
    {
     "u": "society-cndh-ceuta-evidence-denials-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة"
-   },
-   {
-    "u": "sport-raja-wydad-derby-result-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع"
    }
   ],
   "society.html": [
    {
-    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
+   },
+   {
+    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
    },
    {
     "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
    },
    {
     "u": "world-spain-king-christmas-ceuta-migration-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "حول العالم",
     "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
-   },
-   {
-    "u": "sport-raja-wydad-derby-result-2026.html",
-    "n": "4",
-    "k": "رياضة",
-    "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع"
    }
   ],
   "health.html": [
    {
-    "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
+    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
+   },
+   {
+    "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
+    "n": "2",
     "k": "مجتمع",
     "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
    },
    {
     "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
    },
    {
     "u": "world-spain-king-christmas-ceuta-migration-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "حول العالم",
     "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
    },
    {
     "u": "society-cndh-ceuta-evidence-denials-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة"
-   },
-   {
-    "u": "sport-raja-wydad-derby-result-2026.html",
-    "n": "5",
-    "k": "رياضة",
-    "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع"
    }
   ],
   "tech.html": [
    {
-    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
+   },
+   {
+    "u": "health-hospitals-47-measures-circular-82-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
    },
    {
     "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "مجتمع",
     "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
    },
    {
     "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
    },
    {
     "u": "world-spain-king-christmas-ceuta-migration-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "حول العالم",
     "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
-   },
-   {
-    "u": "society-cndh-ceuta-evidence-denials-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة"
    }
   ]
  }
