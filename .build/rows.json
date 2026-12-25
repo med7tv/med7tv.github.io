@@ -330,10 +330,11 @@
   },
   "society.html": {
    "groups": [
-    32,
+    33,
     32
    ],
    "order": [
+    "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
     "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
     "soc-pensions-minimum-1700-retirees-demands-2026.html",
     "society-cndh-ceuta-evidence-denials-2026.html",
@@ -3786,6 +3787,14 @@
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "society.html|soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html": {
+   "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
+   "dek": "المديرية الإقليمية للتربية الوطنية بمكناس تقول في بيان إن العنف الذي أصاب ثلاثة تلاميذ بالثانوية التأهيلية الخوارزمي ليس مرتبطا بالحياة المدرسية ولا بخلافات بين التلاميذ، بل بخلافات متراكمة بين قبيلتين، وتنفي تسجيل أي وفاة.",
+   "img": "<img src=\"https://mawja7.com/school-corridor-empty-illustrative-2026t.jpg\" alt=\"ممر داخلي فارغ بمبنى تعليمي ومعاطف معلقة على الجدار، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

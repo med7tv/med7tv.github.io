@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
+     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/school-corridor-empty-illustrative-2026t.jpg\" alt=\"ممر داخلي فارغ بمبنى تعليمي ومعاطف معلقة على الجدار، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون",
+     "date": "25 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/hospital-waiting-benches-empty-illustrative-2026t.jpg\" alt=\"مقاعد انتظار بيضاء فارغة في بهو خال، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد",
      "date": "25 دجنبر 2026",
-     "dek": ""
+     "dek": "وقفة دعا إليها الاتحاد الديمقراطي المغربي للشغل وهيئات حقوقية أمام المركز الاستشفائي الجامعي ابن رشد تضامنا مع طبيب التخدير رشيد شرقاب والتقني عبد اللطيف صدار، منعتها السلطات صباح الجمعة، فنقلها المشاركون إلى زقاق مجاور وطالبوا بالإفراج عنهما وبمحاكمة عادلة وبلجنة تحقيق في اختلالات المؤسسة التي يتحدثون عنها."
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "البرلمان صادق نهائيا على ثلاثة مشاريع قوانين ترفع الحد الأدنى للمعاش إلى ألف وسبعمائة درهم من فاتح يناير، مع رفع نصيب الأرمل إلى مائة في المائة، والحكومة تعبئ عشرة مليارات وستمائة مليون درهم إضافية، وهيئات المتقاعدين ترحب وتطالب بالمعاش المتحرك."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "society-cndh-ceuta-evidence-denials-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg\" alt=\"عنبر مستشفى فارغ وحوامل محاليل، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة",
      "date": "25 دجنبر 2026",
-     "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية."
+     "dek": ""
     },
     {
      "type": "card",
@@ -422,18 +434,6 @@
      "k": "مجتمع",
      "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة",
      "date": "24 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-phd-theses-employees-ministry-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/phd-thesis-library-pexels-2026t.jpg\" alt=\"متخرجة بقبعة وروب تحمل شهادة مطوية بشريط أحمر أمام رفوف كتب\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "موظفون وأجراء ينجزون 1300 أطروحة دكتوراه من أصل 2200 نوقشت السنة الماضية",
-     "date": "23 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
+  },
+  {
    "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
    "date": "25 دجنبر 2026",
    "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي"
@@ -543,11 +548,6 @@
    "u": "culture-ccm-film-support-third-session-2026.html",
    "date": "25 دجنبر 2026",
    "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة"
-  },
-  {
-   "u": "eco-watec-ipo-casablanca-bourse-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
   }
  ],
  "ticker": [
@@ -575,6 +575,11 @@
    "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
+  },
+  {
+   "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
   },
   {
    "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
@@ -665,11 +670,6 @@
    "u": "eco-olive-oil-eu-petition-2026.html",
    "date": "24 دجنبر 2026",
    "title": "البرلمان الأوروبي يناقش في 28 يناير عريضة إسبانية بشأن زيت الزيتون المغربي"
-  },
-  {
-   "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "توقف منصة «جيد الموردين» أكثر من خمسة أيام يهدد مستحقات المقاولات قبل إقفال السنة"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-sports",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/school-corridor-empty-illustrative-2026.jpg",
+    "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
+    "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/football-goal-net-stadium-illustrative-2026.jpg",
     "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
     "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "ثقافة وفن",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/water-pipe-flow-illustrative-2026.jpg",
-    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
-    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "25 دجنبر 2026"
    }
   ]
