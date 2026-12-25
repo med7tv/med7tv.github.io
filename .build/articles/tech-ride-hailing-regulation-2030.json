@@ -25,14 +25,18 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/images/0b86a34926.jpg",
+  "url": "https://mawja7.com/city-street-dusk-pexels-2026.jpg",
   "credit": "",
   "licence": "",
-  "crop": "center"
+  "source": "",
+  "kind": "illustrative",
+  "provenance": "pexels:16284853"
  },
  "short": "مطالب بتقنين النقل عبر التطبيقات",
- "alt": "شارع خال عند الغسق تضيئه مصابيح الإنارة بين مبان منخفضة",
+ "alt": "طريق مدينة عند الغسق بخطوط ضوء من حركة السير ومبان مضاءة في الخلفية",
  "slug": "tech-ride-hailing-regulation-2030",
  "date": "2026-12-13",
- "clip": 182
+ "clip": 182,
+ "fignote": "طريق مدينة عند الغسق. صورة توضيحية وليست من الحدث.",
+ "aspect": "1200/801"
 }

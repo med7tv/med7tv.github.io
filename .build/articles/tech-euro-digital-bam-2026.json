@@ -30,16 +30,19 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/ecb-frankfurt-2026.jpg",
-  "credit": "Norbert Nagel / Wikimedia Commons",
-  "licence": "CC BY-SA 3.0",
-  "crop": "center"
+  "url": "https://mawja7.com/euro-coins-pexels-2026.jpg",
+  "credit": "",
+  "licence": "",
+  "source": "",
+  "kind": "illustrative",
+  "provenance": "pexels:34637758"
  },
  "short": "اليورو الرقمي وسلة الدرهم",
- "alt": "برج زجاجي قيد البناء تحيط به رافعات في سماء زرقاء بصحب",
+ "alt": "أوراق يورو ملفوفة على شكل أسطوانات بين قطع نقدية متناثرة",
  "slug": "tech-euro-digital-bam-2026",
  "date": "2026-12-13",
  "clip": 181,
  "fit": "full",
- "aspect": "1200/1812"
+ "aspect": "1200/800",
+ "fignote": "أوراق يورو وقطع نقدية. صورة توضيحية وليست من الحدث."
 }

@@ -25,13 +25,16 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/thesis-tamazight-fes-2026.jpg",
+  "url": "https://mawja7.com/blank-notebook-pexels-2026.jpg",
   "credit": "",
   "licence": "",
-  "crop": "center"
+  "source": "",
+  "kind": "illustrative",
+  "provenance": "pexels:18677608"
  },
  "slug": "cul-tamazight-legal-thesis-fes",
- "alt": "قاعة مناقشة بأربعة جالسين إلى طاولة أمام شاشة مكتوبة بحرف تيفيناغ وحضور في المدرج",
- "fignote": "من مناقشة أول أطروحة دكتوراه محررة بالأمازيغية وبحرف تيفيناغ، كلية الآداب والعلوم الإنسانية سايس بفاس.",
- "date": ""
+ "alt": "دفتر مفتوح بصفحات بيضاء وقلم إلى جانبه ونبتتان صغيرتان، صورة بالأبيض والأسود",
+ "fignote": "دفتر مفتوح بصفحات بيضاء وقلم إلى جانبه. صورة توضيحية وليست من الحدث.",
+ "date": "2026-12-13",
+ "aspect": "1200/900"
 }

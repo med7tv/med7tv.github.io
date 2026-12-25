@@ -30,14 +30,18 @@
   }
  ],
  "image": {
-  "url": "https://mawja7.com/images/78f5227afb.jpg",
+  "url": "https://mawja7.com/market-chart-pexels-2026.jpg",
   "credit": "",
   "licence": "",
-  "crop": "center"
+  "source": "",
+  "kind": "illustrative",
+  "provenance": "pexels:38892298"
  },
  "short": "بورصة البيضاء تغلق أسبوعا أحمر",
- "alt": "سطوح بنايات عند غروب برتقالي وأبراج سكنية في الخلفية",
+ "alt": "شاشة تداول بمخطط شموع حمراء وخضراء وأعمدة حجم أسفلها",
  "slug": "eco-casablanca-bourse-red-week-december",
  "date": "2026-12-13",
- "clip": 184
+ "clip": 184,
+ "fignote": "شاشة تداول بمخطط شموع. صورة توضيحية وليست من الحدث.",
+ "aspect": "1200/800"
 }
