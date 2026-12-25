@@ -323,10 +323,11 @@
   },
   "society.html": {
    "groups": [
-    28,
+    29,
     32
    ],
    "order": [
+    "society-cndh-ceuta-evidence-denials-2026.html",
     "society-cndh-ceuta-crossing-report-2026.html",
     "soc-phd-theses-employees-ministry-2026.html",
     "soc-morocco-drought-return-periods-study-2026.html",
@@ -3678,6 +3679,14 @@
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "society.html|society-cndh-ceuta-evidence-denials-2026.html": {
+   "u": "society-cndh-ceuta-evidence-denials-2026.html",
+   "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية.",
+   "img": "<img src=\"https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg\" alt=\"عنبر مستشفى فارغ وحوامل محاليل، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

@@ -1603,14 +1603,15 @@
  "gov-stairs-illustrative-2026.jpg": {
   "file": "gov-stairs-illustrative-2026.jpg",
   "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/gov-stairs-illustrative-2026.jpg"
+  "licence": "Pexels",
+  "pages": [],
+  "source": "https://www.pexels.com/photo/39031396/"
  },
  "gov-facade-2-illustrative-2026.jpg": {
   "file": "gov-facade-2-illustrative-2026.jpg",
   "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/gov-facade-2-illustrative-2026.jpg"
+  "licence": "Pexels",
+  "source": "https://www.pexels.com/photo/9712067/"
  },
  "gid-fournisseurs-desk-illustrative-2026.jpg": {
   "file": "gid-fournisseurs-desk-illustrative-2026.jpg",
@@ -1737,5 +1738,11 @@
   "photographer": "",
   "licence": "",
   "source": "https://mawja7.com/football-goal-net-illustrative-2026.jpg"
+ },
+ "hospital-ward-drip-stands-illustrative-2026.jpg": {
+  "file": "hospital-ward-drip-stands-illustrative-2026.jpg",
+  "photographer": "",
+  "licence": "",
+  "source": "https://mawja7.com/hospital-ward-drip-stands-illustrative-2026.jpg"
  }
 }
