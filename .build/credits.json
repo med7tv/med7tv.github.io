@@ -291,9 +291,10 @@
  },
  "9fb2150412.jpg": {
   "file": "9fb2150412.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/images/9fb2150412.jpg"
+  "photographer": "David Pickup",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/28951459/",
+  "provenance": "pexels:28951459"
  },
  "535ff5dff5.jpg": {
   "file": "535ff5dff5.jpg",
@@ -1411,65 +1412,11 @@
   "licence": "Pexels",
   "source": "https://www.pexels.com/photo/35825580/"
  },
- "maroc-telecom-dataprotect-signing-2026.jpg": {
-  "file": "maroc-telecom-dataprotect-signing-2026.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg"
- },
- "housing-construction-illustrative-2026.jpg": {
-  "file": "housing-construction-illustrative-2026.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/housing-construction-illustrative-2026.jpg"
- },
  "empty-parliament-hall-illustrative-2026.jpg": {
   "file": "empty-parliament-hall-illustrative-2026.jpg",
   "photographer": "",
   "licence": "",
   "source": "https://mawja7.com/empty-parliament-hall-illustrative-2026.jpg"
- },
- "beirut-street-illustrative-2026.jpg": {
-  "file": "beirut-street-illustrative-2026.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/beirut-street-illustrative-2026.jpg"
- },
- "olive-grove-illustrative-2026.jpg": {
-  "file": "olive-grove-illustrative-2026.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/olive-grove-illustrative-2026.jpg"
- },
- "stadium-night-illustrative-2026.jpg": {
-  "file": "stadium-night-illustrative-2026.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/stadium-night-illustrative-2026.jpg"
- },
- "rabat-architecture-illustrative-2026.jpg": {
-  "file": "rabat-architecture-illustrative-2026.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/rabat-architecture-illustrative-2026.jpg"
- },
- "documents-desk-illustrative-2026.jpg": {
-  "file": "documents-desk-illustrative-2026.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/documents-desk-illustrative-2026.jpg"
- },
- "aircraft-tarmac-illustrative-2026.jpg": {
-  "file": "aircraft-tarmac-illustrative-2026.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/aircraft-tarmac-illustrative-2026.jpg"
- },
- "football-pitch-illustrative-2026.jpg": {
-  "file": "football-pitch-illustrative-2026.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/football-pitch-illustrative-2026.jpg"
  },
  "stadium-bowl-illustrative-2026.jpg": {
   "file": "stadium-bowl-illustrative-2026.jpg",
@@ -1759,5 +1706,12 @@
   "licence": "Pexels",
   "source": "https://mawja7.com/strait-rough-sea-illustrative-2026.jpg",
   "provenance": "pexels:15565023"
+ },
+ "dataprotect-server-racks-2026.jpg": {
+  "file": "dataprotect-server-racks-2026.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/dataprotect-server-racks-2026.jpg",
+  "provenance": "pexels:17489163"
  }
 }

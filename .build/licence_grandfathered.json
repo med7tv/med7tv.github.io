@@ -179,12 +179,6 @@
   "source": "",
   "since": "2026-12-24"
  },
- "9fb2150412.jpg": {
-  "class": "regression",
-  "photographer": "",
-  "source": "https://mawja7.com/images/9fb2150412.jpg",
-  "since": "2026-12-24"
- },
  "d7093b1a28.jpg": {
   "class": "photographer-named",
   "photographer": "Mikhail Nilov",
@@ -239,64 +233,10 @@
   "source": "https://mawja7.com/tangier-cereal-field-2026b.jpg",
   "since": "2026-12-24"
  },
- "maroc-telecom-dataprotect-signing-2026.jpg": {
-  "class": "regression",
-  "photographer": "",
-  "source": "https://mawja7.com/maroc-telecom-dataprotect-signing-2026.jpg",
-  "since": "2026-12-24"
- },
- "housing-construction-illustrative-2026.jpg": {
-  "class": "regression",
-  "photographer": "",
-  "source": "https://mawja7.com/housing-construction-illustrative-2026.jpg",
-  "since": "2026-12-24"
- },
  "empty-parliament-hall-illustrative-2026.jpg": {
   "class": "regression",
   "photographer": "",
   "source": "https://mawja7.com/empty-parliament-hall-illustrative-2026.jpg",
-  "since": "2026-12-24"
- },
- "beirut-street-illustrative-2026.jpg": {
-  "class": "regression",
-  "photographer": "",
-  "source": "https://mawja7.com/beirut-street-illustrative-2026.jpg",
-  "since": "2026-12-24"
- },
- "olive-grove-illustrative-2026.jpg": {
-  "class": "regression",
-  "photographer": "",
-  "source": "https://mawja7.com/olive-grove-illustrative-2026.jpg",
-  "since": "2026-12-24"
- },
- "stadium-night-illustrative-2026.jpg": {
-  "class": "regression",
-  "photographer": "",
-  "source": "https://mawja7.com/stadium-night-illustrative-2026.jpg",
-  "since": "2026-12-24"
- },
- "rabat-architecture-illustrative-2026.jpg": {
-  "class": "regression",
-  "photographer": "",
-  "source": "https://mawja7.com/rabat-architecture-illustrative-2026.jpg",
-  "since": "2026-12-24"
- },
- "documents-desk-illustrative-2026.jpg": {
-  "class": "regression",
-  "photographer": "",
-  "source": "https://mawja7.com/documents-desk-illustrative-2026.jpg",
-  "since": "2026-12-24"
- },
- "aircraft-tarmac-illustrative-2026.jpg": {
-  "class": "regression",
-  "photographer": "",
-  "source": "https://mawja7.com/aircraft-tarmac-illustrative-2026.jpg",
-  "since": "2026-12-24"
- },
- "football-pitch-illustrative-2026.jpg": {
-  "class": "regression",
-  "photographer": "",
-  "source": "https://mawja7.com/football-pitch-illustrative-2026.jpg",
   "since": "2026-12-24"
  },
  "stadium-bowl-illustrative-2026.jpg": {
@@ -369,12 +309,6 @@
   "class": "regression",
   "photographer": "",
   "source": "https://mawja7.com/olive-mill-intake-illustrative-2026.jpg",
-  "since": "2026-12-24"
- },
- "dataprotect-server-illustrative-2026.jpg": {
-  "class": "regression",
-  "photographer": "",
-  "source": "https://mawja7.com/dataprotect-server-illustrative-2026.jpg",
   "since": "2026-12-24"
  },
  "gov-facade-3-illustrative-2026.jpg": {

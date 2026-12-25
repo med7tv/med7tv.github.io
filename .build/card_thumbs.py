@@ -11,12 +11,15 @@ Rules:
   home "big" cards                     -> <name>b.jpg   800x415, so desktop stays sharp
   article figures and homepage hero    -> untouched, they are meant to be full size
 """
-import json, os, re, sys
+import json, os, re
 from PIL import Image
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 HOST = 'https://mawja7.com/'
-SIZES = {'t': (400, 207), 'b': (800, 415)}
+# 24 Dec 2026 (main, 19:53): the homepage's block cards draw at 466 and the feat card at
+# 557, so a 400px thumbnail was being stretched on every card. The t variant is 560 wide
+# now, which clears the widest card slot and still serves the 150-312px rows.
+SIZES = {'t': (560, 290), 'b': (800, 415)}
 # never cropped: a story whose data file sets "fit": "full" (the King's official photo,
 # an infographic) keeps its whole frame everywhere, so it gets no card variant at all.
 WHOLE = {'king-official-portrait-2026.jpg', 'king-council-ministers-districts-2026.jpg'}
@@ -42,6 +45,35 @@ def variant(url, kind):
     return HOST + re.sub(r'\.jpg$', kind + '.jpg', rel)
 
 
+PROVENANCE_BASELINE = SITE + '.build/provenance_baseline.json'
+CREDITS = SITE + '.build/credits.json'
+
+
+def provenance_problem(name):
+    """None when the frame carries a recorded provenance, else why it does not.
+
+    Main, 25 Dec 2026 (08:06): the frame step must refuse to produce a picture with no recorded
+    provenance. A frame is built here for the first time — variants from a source — and that is
+    the moment the record either exists or is lost for good. The 65 pre-rule frames are named in
+    provenance_baseline.json; everything else must carry pexels:<id>, an outside source URL, or
+    "desk".
+    """
+    try:
+        base = set(json.load(open(PROVENANCE_BASELINE, encoding='utf8')).get('files') or [])
+    except Exception:
+        base = set()
+    if name in base:
+        return None
+    try:
+        row = json.load(open(CREDITS, encoding='utf8')).get(name) or {}
+    except Exception:
+        row = {}
+    if (row.get('provenance') or '').strip():
+        return None
+    return ('no provenance recorded for %s — it needs pexels:<id>, an outside source URL, or '
+            '"desk" before a variant is built from it' % name)
+
+
 def make(url, kind):
     """Write the variant if it is missing. Returns 1 when a file was written."""
     if not url.startswith(HOST):
@@ -51,6 +83,10 @@ def make(url, kind):
     dst = SITE + re.sub(r'\.jpg$', kind + '.jpg', rel)
     if not os.path.isfile(src) or os.path.exists(dst):
         return 0
+    _why = provenance_problem(rel)
+    if _why:
+        print('FAIL frame:', _why)
+        raise SystemExit(1)
     w, h = SIZES[kind]
     im = Image.open(src).convert('RGB')
     sw, sh = im.size
@@ -81,47 +117,6 @@ def swap(html, kind):
 
     return re.sub(r'src="(https://mawja7\.com/[^"]+\.jpg)"', one, html)
 
-
-def rewrite_blocks():
-    """The static «قد يهمك» cards in the pages, on the variant the rule asks for.
-
-    The registries were rewritten on 16 Dec, but the block written into each page when it
-    was built kept whatever the page was built with: pages built after that date ask for
-    the thumbnail, the archive still asks for the 1200px file. 25 Dec 2026: 275 pages,
-    698 cards, 130.5 MB of pictures where the thumbnails are 12.1 MB. Only the block is
-    touched, and only where the variant already exists.
-    """
-    global made, switched
-    import glob
-    block = re.compile(r'(<div class="rel">.*?</div></div></div>)', re.S)
-    img = re.compile(r'<div class="ph ([a-z0-9 -]*)"><img src="(https://mawja7\.com/[^"]+\.jpg)"')
-    changed = 0
-
-    def one(m):
-        global made, switched
-        url = m.group(2)
-        new = variant(url, 't')
-        if new != url:
-            made += make(url, 't')
-            switched += 1
-        return '<div class="ph %s"><img src="%s"' % (m.group(1), new)
-
-    for path in sorted(glob.glob(SITE + '*.html')):
-        s = open(path, encoding='utf8').read()
-        m = block.search(s)
-        if not m:
-            continue
-        fresh = img.sub(one, m.group(1))
-        if fresh != m.group(1):
-            open(path, 'w', encoding='utf8').write(s[:m.start(1)] + fresh + s[m.end(1):])
-            changed += 1
-    print('related blocks rewritten: %d page(s) | thumbs written: %d | cards switched: %d'
-          % (changed, made, switched))
-
-
-if '--blocks' in sys.argv:
-    rewrite_blocks()
-    raise SystemExit(0)
 
 rows = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
 for k, r in rows['rows'].items():
