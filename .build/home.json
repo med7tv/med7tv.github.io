@@ -246,27 +246,39 @@
    "items": [
     {
      "type": "big",
-     "u": "culture-farmati-film-carthage-pro-prize.html",
+     "u": "culture-ccm-film-support-third-session-2026.html",
      "wrap": false,
      "cls": "c-culture ",
+     "img": "<img src=\"https://mawja7.com/cinema-screen-empty-illustrative-2026t.jpg\" alt=\"شاشة سينما فارغة بين ستارتين حمراوين، صورة توضيحية\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة",
+     "date": "25 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "culture-farmati-film-carthage-pro-prize.html",
+     "wrap": true,
+     "cls": "c-culture th",
      "img": "<img src=\"https://mawja7.com/carthage-pro-cinema-hall-pexels-2026t.jpg\" alt=\"قاعة سينما بمقاعد حمراء وجمهور يتوافد قبل بدء العرض، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو",
      "date": "22 دجنبر 2026",
-     "dek": ""
+     "dek": "مشروع الفيلم المغربي «ثلاثون سنة بعد» لمصطفى فرماتي يفوز بجائزة في ورشة تكميل، ضمن الدورة السابعة والثلاثين لأيام قرطاج السينمائية التي تختتم السبت بتونس"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
-     "wrap": true,
-     "cls": "c-culture th",
+     "wrap": false,
+     "cls": "c-culture ",
      "img": "<img src=\"https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026t.jpg\" alt=\"أوانٍ أسطوانية وأغطية من الألباستر بلون عاجي، بينها غطاء على هيئة رأس آدمي بشعر مستعار، ورأس منحوت صغير على قاعدة، وقطعة حجرية مستطيلة منقوشة، معروضة على طاولة بيضاء\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست",
      "date": "21 دجنبر 2026",
-     "dek": "وزارة السياحة والآثار المصرية تعلن العثور على بئر دفن وحجرات من الأسرة التاسعة عشرة، بينها تابوت من الجرانيت الوردي للملكة إيزيس نفرت وتابوت للأمير خع إم واست، وحجرة مغلقة بحالتها الأصلية تضم أواني ألباستر وتمائم"
+     "dek": ""
     },
     {
      "type": "card",
@@ -289,18 +301,6 @@
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "الطاهي المغربي محمد قواش ينال نجمة ميشلان في إسبانيا",
-     "date": "18 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "cul-caftan-zellige-santiago-arabic-day-2026.html",
-     "wrap": false,
-     "cls": "c-culture ",
-     "img": "<img src=\"cul-caftan-zellige-illustrative-2026t.jpg\" alt=\"قفطان أخضر معروض إلى جانب لوحات زليج في رواق بسانتياغو\" loading=\"lazy\">",
-     "label": "ثقافة وفن",
-     "k": "ثقافة وفن",
-     "title": "القفطان والزليج المغربيان في سانتياغو بمناسبة اليوم العالمي للغة العربية",
      "date": "18 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "culture-ccm-film-support-third-session-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة"
+  },
+  {
    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
    "date": "25 دجنبر 2026",
    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
@@ -543,11 +548,6 @@
    "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
-  },
-  {
-   "u": "world-spain-king-christmas-ceuta-migration-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
   }
  ],
  "ticker": [
@@ -580,6 +580,11 @@
    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
    "date": "25 دجنبر 2026",
    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
+  },
+  {
+   "u": "culture-ccm-film-support-third-session-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة"
   },
   {
    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
@@ -665,11 +670,6 @@
    "u": "world-philippines-sotto-vice-president-2026.html",
    "date": "23 دجنبر 2026",
    "title": "الكونغرس الفلبيني يصادق على تعيين فيسنتي سوتو نائبا للرئيس خلفا لسارة دوتيرتي"
-  },
-  {
-   "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
-   "date": "23 دجنبر 2026",
-   "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-culture",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/cinema-screen-empty-illustrative-2026.jpg",
+    "u": "culture-ccm-film-support-third-session-2026.html",
+    "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة",
+    "whole": false,
+    "ar": "",
+    "k": "ثقافة وفن",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/water-pipe-flow-illustrative-2026.jpg",
     "u": "eco-watec-ipo-casablanca-bourse-2026.html",
     "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "طنجة",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/microphone-address-illustrative-2026.jpg",
-    "u": "world-spain-king-christmas-ceuta-migration-2026.html",
-    "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة",
-    "whole": false,
-    "ar": "",
-    "k": "حول العالم",
     "d": "25 دجنبر 2026"
    }
   ]

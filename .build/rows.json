@@ -232,10 +232,11 @@
   },
   "culture.html": {
    "groups": [
-    12,
+    13,
     20
    ],
    "order": [
+    "culture-ccm-film-support-third-session-2026.html",
     "culture-farmati-film-carthage-pro-prize.html",
     "cul-saqqara-19th-dynasty-discovery-2026.html",
     "cul-mounir-death-2026.html",
@@ -3750,6 +3751,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "culture.html|culture-ccm-film-support-third-session-2026.html": {
+   "u": "culture-ccm-film-support-third-session-2026.html",
+   "dek": "لجنة دعم إنتاج الأعمال السينمائية تنهي دورتها الثالثة برسم سنة ألفين وستة وعشرين، بعد أن تدارست من الخامس عشر إلى الرابع والعشرين من دجنبر اثنين وخمسين مشروع فيلم روائي طويل وثلاثين مشروعا وثائقيا حول الثقافة الحسانية، وأعلى التسبيقات ثلاثة ملايين وسبعمائة ألف درهم لفيلم سيناريو جيهان البحار ونادية كمالي.",
+   "img": "<img src=\"https://mawja7.com/cinema-screen-empty-illustrative-2026t.jpg\" alt=\"شاشة سينما فارغة بين ستارتين حمراوين، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }
