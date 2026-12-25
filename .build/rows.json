@@ -81,7 +81,7 @@
   },
   "economy.html": {
    "groups": [
-    98
+    99
    ],
    "order": [
     "eco-bam-defence-cybersecurity-agreement-2026.html",
@@ -137,8 +137,9 @@
     "eco-interior-circular-3365-unbuilt-land-tax.html",
     "eco-parliament-car-rental-tender-december.html",
     "eco-cement-price-rise-december.html",
-    "eco-crypto-half-value-slide.html",
     "eco-casablanca-bourse-red-week-december.html",
+    "tech-euro-digital-bam-2026.html",
+    "eco-crypto-half-value-slide.html",
     "eco-morocco-inspectors-marpol-annex-vi.html",
     "eco-uk-goods-exports-morocco-october.html",
     "eco-unbuilt-land-tax-increase-cap.html",
@@ -243,8 +244,8 @@
     "culture-sonia-cohen-toledano-tangier-jewish-memory-2026.html",
     "culture-tanger-festival-22-figures.html",
     "cul-anmugar-caftan-festival-taroudant.html",
-    "cul-lee-majors-dies-87.html",
     "cul-tamazight-legal-thesis-fes.html",
+    "cul-lee-majors-dies-87.html",
     "cul-taghmaoui-mummy-4-casting.html",
     "cul-cinema-law-compliance-deadline-three-years.html",
     "cul-casa-fashion-show-unforgettable-may-2027.html",
@@ -325,7 +326,7 @@
   },
   "society.html": {
    "groups": [
-    30,
+    31,
     32
    ],
    "order": [
@@ -356,6 +357,7 @@
     "soc-tinghir-taxi-insult-prosecution.html",
     "soc-weather-rain-returns-north-thursday.html",
     "soc-higher-education-strike-december-15-16.html",
+    "tech-ride-hailing-regulation-2030.html",
     "soc-lemris-fire-berkane.html",
     "society-tinhir-cooperatives-ile-saint-denis.html",
     "soc-ighil-al-haouz-earthquake-explained.html",
@@ -2198,7 +2200,7 @@
   "culture.html|cul-tamazight-legal-thesis-fes.html": {
    "u": "cul-tamazight-legal-thesis-fes.html",
    "dek": "الباحث عزيز حركاتي نال ميزة «مشرف جدا» عن معجم قانوني أمازيغي، ويقول إن التحدي كان الانتقال من الترجمة اللفظية إلى النقل المفهومي.",
-   "img": "<img src=\"https://mawja7.com/blank-notebook-pexels-2026t.jpg\" alt=\"دفتر مفتوح بصفحات بيضاء وقلم، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/blank-notebook-pexels-2026t.jpg\" alt=\"دفتر مفتوح بصفحات بيضاء وقلم إلى جانبه ونبتتان صغيرتان، صورة بالأبيض والأسود\" loading=\"lazy\">",
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
@@ -2270,7 +2272,7 @@
   "economy.html|eco-casablanca-bourse-red-week-december.html": {
    "u": "eco-casablanca-bourse-red-week-december.html",
    "dek": "المؤشر الرئيسي خسر 3,29 في المائة خلال الأسبوع ليستقر عند 16.185,95 نقطة، وتراجع 56 قيمة من أصل 67.",
-   "img": "<img src=\"https://mawja7.com/market-chart-pexels-2026t.jpg\" alt=\"شاشة مخطط مالي بأعمدة حمراء وخضراء، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/market-chart-pexels-2026t.jpg\" alt=\"شاشة تداول بمخطط شموع حمراء وخضراء وأعمدة حجم أسفلها\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3711,6 +3713,22 @@
    "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
    "dek": "البرلمان صادق نهائيا على ثلاثة مشاريع قوانين ترفع الحد الأدنى للمعاش إلى ألف وسبعمائة درهم من فاتح يناير، مع رفع نصيب الأرمل إلى مائة في المائة، والحكومة تعبئ عشرة مليارات وستمائة مليون درهم إضافية، وهيئات المتقاعدين ترحب وتطالب بالمعاش المتحرك.",
    "img": "<img src=\"https://mawja7.com/elderly-hands-pension-illustrative-2026t.jpg\" alt=\"يدان متجعدتان متشابكتان في ضوء دافئ، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "economy.html|tech-euro-digital-bam-2026.html": {
+   "u": "tech-euro-digital-bam-2026.html",
+   "dek": "البنك المركزي الأوروبي يحضّر تجربة في النصف الثاني من 2027 مع 36 مؤسسة أداء، والإصدار ما زال رهينا بالمسار التشريعي.",
+   "img": "<img src=\"https://mawja7.com/euro-coins-pexels-2026t.jpg\" alt=\"أوراق يورو ملفوفة على شكل أسطوانات بين قطع نقدية متناثرة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "society.html|tech-ride-hailing-regulation-2030.html": {
+   "u": "tech-ride-hailing-regulation-2030.html",
+   "dek": "سؤال إلى وزير الداخلية يسائل غياب إطار قانوني لقطاع يشهد إقبالا متزايدا من المواطنين والسياح.",
+   "img": "<img src=\"https://mawja7.com/city-street-dusk-pexels-2026t.jpg\" alt=\"طريق مدينة عند الغسق بخطوط ضوء من حركة السير ومبان مضاءة في الخلفية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
