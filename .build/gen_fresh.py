@@ -219,10 +219,17 @@ def featured_markup(u, rel, reg, arts):
     base = (r.get('cls') or '').replace(' th', '').strip() or 'c-society'
     label = r.get('k') or r.get('chip') or a['chip']
     rel_html = ''.join('<a href="%s">%s</a>' % (x, arts[x]['title']) for x in rel)
+    # 24 Dec 2026 (main, 19:53): the feat card is the widest card on the homepage and it
+    # was drawing the 400px thumbnail in a 557px slot. It asks for the 800px variant now.
+    feat_img = r.get('img') or ''
+    m_src = re.search(r'src="([^"]+)"', feat_img)
+    if m_src:
+        feat_img = feat_img.replace(
+            m_src.group(1), card_thumb(re.sub(r'[tb]\.jpg$', '.jpg', m_src.group(1)), 'b'))
     return ('<section class="wrap feat"><a class="fi" href="%s"><div class="ph %s big">%s'
             '<span>%s</span></div></a><div><span class="k">%s</span><a href="%s"><h2>%s</h2></a>'
             '<div class="frel">%s</div></div></section>'
-            % (u, base, fix_img(r.get('img') or '', u, arts), label, label, u, a['title'],
+            % (u, base, fix_img(feat_img, u, arts), label, label, u, a['title'],
                rel_html))
 
 
@@ -419,6 +426,14 @@ def main():
                     cls_by_name[u] = r['cls'].replace(' th', '').strip()
         for w in want:
             w['cls'] = cls_by_name.get(w['u']) or ('c-' + (arts[w['u']]['chip'] or 'society'))
+        # 24 Dec 2026 (main, 19:53): the first brief card is the wide feat card, drawn at
+        # 557px, and it was drawing the 400px thumbnail. It asks for the 800px variant now.
+        if want:
+            m_src = re.search(r'src="([^"]+)"', want[0]['img'] or '')
+            if m_src:
+                want[0]['img'] = want[0]['img'].replace(
+                    m_src.group(1),
+                    card_thumb(re.sub(r'[tb]\.jpg$', '.jpg', m_src.group(1)), 'b'))
         if want != home['stories']:
             changes.append('brief cards: now start with %s' % want[0]['u'])
             home['stories'] = want
@@ -448,9 +463,18 @@ def main():
         base = (r.get('cls') or '').replace(' th', '').strip()
         label = r.get('k') or r.get('chip') or arts[u]['chip']
         if r.get('img'):
+            # 24 Dec 2026 (main, 19:53): a section lead is a hero-sized slot on a live page,
+            # so its file must be at least 1200 on the long edge. The 800px b-variant this
+            # used to ask for failed that rule on seven sections; the lead now takes the
+            # full-size file the article already serves.
+            lead_src = r.get('img')
+            m_src = re.search(r'src="([^"]+)"', lead_src)
+            if m_src:
+                full = re.sub(r'[tb]\.jpg$', '.jpg', m_src.group(1))
+                lead_src = lead_src.replace(m_src.group(1), full)
             leads[page] = ('<a class="sfeat" href="%s"><div class="ph %s big">%s<span>%s</span></div>'
                            '<div><h2>%s</h2><small>%s</small></div></a>'
-                           % (u, base, fix_img(r.get('img'), u, arts), label,
+                           % (u, base, fix_img(lead_src, u, arts), label,
                               arts[u]['title'], arts[u]['date']))
         else:
             # a lead with no picture: the words, the section label above them, a rule that
@@ -469,7 +493,14 @@ def main():
     shown |= {l['u'] for l in home.get('hero', {}).get('layers', [])}
     # the featured card and the more-news cards are picture cards too: a story with no
     # picture never takes one of those slots (17 Dec 2026)
-    pool = [u for u in all_order if u not in shown and arts[u]['img']]
+    # 24 Dec 2026 (main, 21:15): the old test excluded every hero slide AND every block item,
+    # which excluded the whole day's pictured output and landed the feature on a 23 December
+    # story. The rule is what he wants: the newest pictured story that is not the story the
+    # hero is showing. That is the first slide, the one on screen, not the other four and not
+    # the section blocks.
+    first_slide = ((home.get('hero') or {}).get('layers') or [{}])[0].get('u')
+    pool = [u for u in all_order if arts[u]['img'] and u != first_slide]
+    rest = [u for u in pool if u not in shown]
 
     if '<section class="wrap feat">' in page_html and len(pool) >= 3:
         new_feat = featured_markup(pool[0], pool[1:3], reg, arts)
@@ -511,8 +542,13 @@ def main():
         print('leads and lists follow the newest story everywhere')
         return 0
 
-    if page_html != rd('index.html'):
-        wr('index.html', page_html)
+    # The «آخر تحديث» line is part of the page, so the comparison is against the stamped
+    # page: comparing the raw build to a file that already carries the line would never
+    # differ, and the line would never be written (26 Dec).
+    import stamp
+    stamped = stamp.apply(page_html)
+    if stamped != rd('index.html'):
+        wr('index.html', stamped)
         print('index.html rewritten: featured story and more-news list')
 
     json.dump(reg, open(SITE + '.build/rows.json', 'w', encoding='utf8'),

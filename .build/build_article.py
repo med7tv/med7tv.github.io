@@ -287,7 +287,7 @@ def build_page(d, date_ar, next_row, rel_rows):
     cards = ''.join(
         '<a class="card" href="%s"><div class="ph %s "><img src="%s" alt="%s" loading="lazy">'
         '<span>%s</span></div><span class="k">%s</span><h3>%s</h3><small>%s</small></a>'
-        % (r['u'], sec_cls, r['img'], r['alt'], sec_name, sec_name, r['title'], r['date'])
+        % (r['u'], sec_cls, _card_img(r['img']), r['alt'], sec_name, sec_name, r['title'], r['date'])
         for r in rel_rows)
     rep(r'(<div class="g3">).*?(</div></div></div>)', lambda m: m.group(1) + cards + m.group(2),
         'related cards')
@@ -560,6 +560,17 @@ def ads_block():
             % (pub, (' data-ad-slot="%s"' % slot) if slot else '', pub))
 
 
+def _card_img(url):
+    """A card shows the 400px variant beside the full file, never the full file itself.
+
+    Main, 25 Dec 2026 21:08: the card writer took the row's img raw, so any page built
+    before card_thumbs.swap() kept a full-size jpg in its cards. The variant call lives
+    in the writer now, so every page built from here on is born right.
+    """
+    import card_thumbs
+    return card_thumbs.variant(url, 't')
+
+
 def main(argv):
     if len(argv) < 2:
         print('usage: build_article.py <data.json> [--clip /downloads/clipN.mp3]')
@@ -683,7 +694,13 @@ def main(argv):
         m = re.search(r'clip(\d+)', os.path.basename(clip_path))
         assert m, 'the clip file name carries no number'
         n = int(m.group(1))
-        assert n > top, 'clip %d is not newer than the newest clip (%d)' % (n, top)
+        # A banked story built late carries a number below the newest row (main, 26 Dec:
+        # 313 and 314 were held for the morning while 315 was already live). --backfill
+        # says so on purpose; without it a lower number is still a mistake.
+        if '--backfill' in argv:
+            assert not [r for r in clips if r['n'] == n], 'clip %d already has a row' % n
+        else:
+            assert n > top, 'clip %d is not newer than the newest clip (%d)' % (n, top)
         if n != top + 1:
             print('warn: clip %d leaves a gap after %d; the player reads parts by number, '
                   'so the gap is harmless, but the numbers no longer run in a row' % (n, top))
@@ -782,3 +799,4 @@ def main(argv):
 
 if __name__ == '__main__':
     sys.exit(main(sys.argv))
+

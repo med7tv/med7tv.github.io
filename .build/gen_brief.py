@@ -160,6 +160,8 @@ def build():
     if cur and strip(cur) == strip(s):
         print('brief.html unchanged:', len(cards), 'brief(s)')
         return 0
+    import stamp
+    s = stamp.apply(s)
     open(SITE + 'brief.html', 'w', encoding='utf8').write(s)
     print('brief.html written:', len(cards), 'brief(s)')
     return 0
