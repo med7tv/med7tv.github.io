@@ -498,6 +498,18 @@
    "items": [
     {
      "type": "big",
+     "u": "sci-alpine-a390-recall-fire-risk-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/copper-windings-electric-motor-illustrative-2026t.jpg\" alt=\"لفائف نحاسية لمحرك كهربائي، صورة توضيحية\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "ألبين توقف أكثر من 1100 سيارة كهربائية بسبب خطر حريق",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "sci-ev-battery-energy-control-settat-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -507,23 +519,16 @@
      "title": "تحكم حسابي مغربي يقلص استهلاك بطارية السيارة الكهربائية في المحاكاة",
      "date": "26 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "sci-china-us-chip-export-controls-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/microchip-processor-pins-illustrative-2026t.jpg\" alt=\"لقطة قريبة لأسنان معالج إلكتروني ذهبية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "الصين تحذر من فوضى في سلاسل الإمداد بسبب قانون الرقائق الأمريكي",
-     "date": "26 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "sci-alpine-a390-recall-fire-risk-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "ألبين توقف أكثر من 1100 سيارة كهربائية بسبب خطر حريق"
+  },
   {
    "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
    "date": "26 دجنبر 2026",
@@ -543,11 +548,6 @@
    "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
    "date": "26 دجنبر 2026",
    "title": "باحث مغربي يقترح أداة من أربعة وثمانين سؤالا لتقييم أنماط عيش العاملين"
-  },
-  {
-   "u": "sci-china-us-chip-export-controls-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "الصين تحذر من فوضى في سلاسل الإمداد بسبب قانون الرقائق الأمريكي"
   }
  ],
  "ticker": [
@@ -565,6 +565,11 @@
    "u": "sci-china-us-chip-export-controls-2026.html",
    "date": "26 دجنبر 2026",
    "title": "الصين تحذر من فوضى في سلاسل الإمداد بسبب قانون الرقائق الأمريكي"
+  },
+  {
+   "u": "sci-alpine-a390-recall-fire-risk-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "ألبين توقف أكثر من 1100 سيارة كهربائية بسبب خطر حريق"
   },
   {
    "u": "pol-justice-rental-contracts-written-answer-2026.html",
@@ -665,14 +670,17 @@
    "u": "culture-customs-museum-rabat-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الرباط.. تدشين المتحف الجديد للجمارك بمسار يمتد لأكثر من اثني عشر قرنا"
-  },
-  {
-   "u": "culture-ccm-film-support-third-session-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tech",
+   "u": "sci-alpine-a390-recall-fire-risk-2026.html",
+   "au": "323",
+   "k": "علوم وتكنولوجيا",
+   "img": "https://mawja7.com/copper-windings-electric-motor-illustrative-2026t.jpg",
+   "title": "ألبين توقف أكثر من 1100 سيارة كهربائية بسبب خطر حريق"
+  },
   {
    "cls": "c-economy",
    "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg",
    "k": "مجتمع",
    "title": "أدلة جديدة في تقرير العبور الجماعي إلى سبتة"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-raja-wydad-derby-result-2026.html",
-   "au": "297",
-   "img": "https://mawja7.com/football-goal-net-illustrative-2026t.jpg",
-   "k": "رياضة",
-   "title": "الرجاء يفوز على الوداد بثلاثة أهداف لهدفين"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/copper-windings-electric-motor-illustrative-2026p.jpg",
+    "u": "sci-alpine-a390-recall-fire-risk-2026.html",
+    "title": "ألبين توقف أكثر من 1100 سيارة كهربائية بسبب خطر حريق",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/port-cranes-dusk-trade-illustrative-2026p.jpg",
     "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
     "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "صحة",
-    "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/microchip-processor-pins-illustrative-2026.jpg",
-    "u": "sci-china-us-chip-export-controls-2026.html",
-    "title": "الصين تحذر من فوضى في سلاسل الإمداد بسبب قانون الرقائق الأمريكي",
-    "whole": false,
-    "ar": "",
-    "k": "علوم وتكنولوجيا",
     "d": "26 دجنبر 2026"
    }
   ]
