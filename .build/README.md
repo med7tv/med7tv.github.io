@@ -43,6 +43,23 @@ back onto the hero. The publisher owns the reconciliation and has been asked to 
 `gen_home.py` idempotent against what `index.html` actually shows. Until he does, the failure
 stays, and this paragraph is its reason: report it as a note, not as a broken homepage.
 
+## A page may carry its filing date (26 Dec 2026)
+
+The «نُشر» line is the day the story became readable on the site, and the desk writes an item
+the day it files it. The morning batch publishes it, so the commit that first carries the file
+can be a day or two after the date on the page. That is not a wrong date: the commit is the
+publish, not the story. A held item keeps its filing date on purpose, so that yesterday's brief
+stays yesterday's brief and an item held overnight does not silently become today's news.
+
+So `check_content.py`'s pubdate class reports the case as a note (`filed before the batch and
+held: the commit is the publish, not the story`) when the stated date is up to `HELD_DAYS` (7)
+days before the page's first commit, and still fails when the gap is wider than an overnight
+hold can explain. What stays a hard failure is a relative time word in the date line: the line
+must read as an absolute Arabic date (day, month name, year), which `check_hygiene` enforces,
+so «أمس» or «اليوم» cannot stand in for it. The three pages filed on 25 December 2026 and
+published in the next morning's batch — the customs museum, the spoiled meat, the RNI congress —
+are the case this rule was written for.
+
 ## Finding a stale registry (designed 25 Dec 2026, not built yet)
 
 `check_origin.py` compares the served site to the registries on origin, so it catches a site that
@@ -119,7 +136,9 @@ comparison downstream is noise. The build fix is the same shape: a missing stamp
   in credits.json is attributed, and does not need an images.json entry — that record is
   what a copied library frame still needs (main, 26 Dec 2026). A Pexels licence whose source
   is our own copy prints a note rather than failing: the credit is there, the photo page was
-  never recorded, so nobody can check the licence later.
+  never recorded, so nobody can check the licence later. A page whose «نُشر» date comes before
+  the commit that first carried it prints a note when the gap is a held item (see "A page may
+  carry its filing date" below), and fails only when the gap is too wide for that.
 - `check_assets.py` — asks the live host for every photograph the pages name and every audio
   part the clip manifest says exists, and checks that clips.json and MED7_PARTS agree. A blank
   picture or a silent player is the failure this catches; both daily checks run it.
