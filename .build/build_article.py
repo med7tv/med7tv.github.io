@@ -324,11 +324,22 @@ def add_clip_row(d, n, date_ar):
     pic = d.get('image') or {}
     path = SITE + '.build/clips.json'
     rows = json.load(open(path, encoding='utf8'))
-    assert not [r for r in rows if r['n'] == n], 'clip %d already has a row' % n
-    assert not [r for r in rows if r['u'] == d['slug'] + '.html'], 'that article already has a clip'
-    rows.append({'n': n, 'u': d['slug'] + '.html', 't': d['short'].strip(), 'd': date_ar,
-                 'img': thumb(pic['url'], 400, 207, pic.get('crop') or 'top') if pic.get('url') else '',
-                 'imgstyle': '', 'hidden': False})
+    row = {'n': n, 'u': d['slug'] + '.html', 't': d['short'].strip(), 'd': date_ar,
+           'img': thumb(pic['url'], 400, 207, pic.get('crop') or 'top') if pic.get('url') else '',
+           'imgstyle': '', 'hidden': False}
+    same = [r for r in rows if r['n'] == n]
+    if same:
+        # 26 Dec 2026: a rebuild keeps the clip's number and must refresh what the row says
+        # about the story, thumbnail included — a picture swap has to reach clips.json, or the
+        # audio page and the cards keep showing the frame the page no longer uses.
+        assert REBUILD and same[0]['u'] == row['u'], \
+            'clip %d already has a row for another page' % n
+        rows[rows.index(same[0])] = row
+        json.dump(rows, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+        print('clip     %d keeps its number, row refreshed' % n)
+        return
+    assert not [r for r in rows if r['u'] == row['u']], 'that article already has a clip'
+    rows.append(row)
     json.dump(rows, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
 
@@ -719,7 +730,11 @@ def main(argv):
         if '--backfill' in argv:
             assert not [r for r in clips if r['n'] == n], 'clip %d already has a row' % n
         else:
-            assert n > top, 'clip %d is not newer than the newest clip (%d)' % (n, top)
+            # 26 Dec 2026: a --rebuild of a page that already owns the newest clip has to be
+            # allowed to keep it. Without this the rebuild aborts on its own clip and the page
+            # never takes a new picture — the exact dead end a picture swap hit today.
+            assert n > top or (REBUILD and n == top), \
+                'clip %d is not newer than the newest clip (%d)' % (n, top)
         if n != top + 1:
             print('warn: clip %d leaves a gap after %d; the player reads parts by number, '
                   'so the gap is harmless, but the numbers no longer run in a row' % (n, top))

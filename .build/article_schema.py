@@ -351,9 +351,14 @@ def validate(data, site=SITE):
 
     if not errors:
         idx = site_text(site)
+        own = (data.get('slug') or '') + '.html'
         for field in ('title', 'short', 'dek', 'summary'):
             v = norm(data.get(field))
             if v and v in idx[field]:
+                # 26 Dec 2026: a --rebuild of a published story matches ITSELF in the index.
+                # That is not a duplicate; only another page's text is.
+                if idx[field][v] == own:
+                    continue
                 errors.append('%s: identical to %s, which is already published' % (field, idx[field][v]))
 
     return errors, warnings
