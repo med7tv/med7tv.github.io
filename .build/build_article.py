@@ -154,6 +154,10 @@ def build_page(d, date_ar, next_row, rel_rows):
     pic = d.get('image') or {}
     crop = (pic.get('crop') or 'top')
     img = sized(pic['url'], 1200, 620, crop) if pic.get('url') else ''
+    # Our own frames are not resized by sized(): the page asks for the 1200px variant
+    # and falls back to the original only when that file does not exist.
+    if img and img == pic.get('url'):
+        img = _figure_img(img)
     alt = (d.get('alt') or '').strip()
     credit = credit_line(pic) if pic else ''
     minutes = max(1, round(len(' '.join(d['body']).split()) / 100))
@@ -571,6 +575,21 @@ def _card_img(url):
     return card_thumbs.variant(url, 't')
 
 
+def _figure_img(url):
+    """The article figure asks for the 1200px variant; the 2400 original stays the source.
+
+    A reader on mobile data was downloading 1.1-1.6 MB for a photograph drawn a few
+    hundred pixels wide (main, 26 Dec 2026 08:02). The variant is used only when the
+    file exists, so a page whose frame has none keeps the full picture rather than 404ing.
+    """
+    import card_thumbs
+    v = card_thumbs.variant(url, 'p')
+    if v == url:
+        return url
+    rel = v.split('mawja7.com/')[-1]
+    return v if os.path.exists(SITE + rel) else url
+
+
 def main(argv):
     if len(argv) < 2:
         print('usage: build_article.py <data.json> [--clip /downloads/clipN.mp3]')
@@ -743,7 +762,12 @@ def main(argv):
     # does not already know gets its file mtime as the stamp, and gen_drawer rewrites all of
     # them, so running it after a renewal stamps the whole site with one time and the strip
     # falls back to alphabetical order inside the day.
+    # 26 Dec 2026 (main): gen_picks writes the «اختيارات التحرير» box on every section
+    # front, and it was NOT in this chain — so a new story left those boxes stale on the
+    # other eight fronts and only check_origin could see it. It runs right after
+    # publish_list, which is what decides the order the picks are drawn from.
     for cmd in (['.build/gen_published_at.py'], ['.build/gen_clips.py', 'write'], ['.build/publish_list.py'],
+                ['.build/gen_picks.py'],
                 ['.build/gen_fresh.py'], ['.build/gen_brief.py'],
                 ['.build/gen_credits.py'], ['.build/gen_related.py'], ['.build/gen_topics.py'],
                 ['.build/apply_structured.py'], ['.build/check_structured.py'],
