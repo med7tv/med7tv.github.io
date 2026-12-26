@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+     "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/port-cranes-dusk-trade-illustrative-2026t.jpg\" alt=\"رافعات ميناء تجاري عند الغروب، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/fish-market-trays-illustrative-2026t.jpg\" alt=\"صواني معدنية تعرض أسماكا صغيرة على الثلج في واجهة بيع داخل سوق للسمك، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم",
      "date": "25 دجنبر 2026",
-     "dek": ""
+     "dek": "وزير الصيد البحري أحمد المهدي مزواري يقول إن تعليق تصدير الأسماك البيضاء يبدأ الأسبوع المقبل، وإن السردين سيُباع بخمسة دراهم عند مغادرة موانئ الجنوب وسبعة في أسواق الجملة، فيما يشكك مهنيون في قابلية التسقيف للتنفيذ."
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "وزير التجهيز والماء والغابات نزار بركة يعطي انطلاقة الأشغال في محور يمتد على مائة وستة وعشرين كيلومترا بكلفة تناهز مليارا وتسعمائة مليون درهم، ضمن مشروع تثنية الطريق بمسارين في كل اتجاه."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مفتوح بصفحات بيضاء وقلم على سطح فاتح، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الضريبة على الدخل: سقف الإعفاء يرتفع إلى ستين ألف درهم ابتداء من فاتح يناير",
      "date": "25 دجنبر 2026",
-     "dek": "مذكرة تركيبية للمديرية العامة للضرائب تعرض تدابير قانون المالية برسم سنة ألفين وسبعة وعشرين: الشريحة المعفاة من الضريبة على الدخل ترتفع من أربعين ألف درهم إلى ستين ألف درهم، والسعر الهامشي ينزل تدريجيا إلى ثلاثين في المائة سنة ألفين وثلاثين، والخصم برسم الأعباء العائلية من ستمائة إلى سبعمائة درهم عن كل شخص."
+     "dek": ""
     },
     {
      "type": "card",
@@ -170,18 +182,6 @@
      "k": "اقتصاد",
      "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة",
      "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/bam-cyber-illustrative-2026t.jpg\" alt=\"وحدة خادم معدنية بإضاءة زرقاء داخل رف تقني، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "بنك المغرب وإدارة الدفاع الوطني يوقعان اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي",
-     "date": "24 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر"
+  },
+  {
    "u": "tanja-tangier-bar-association-baghil-election-2026.html",
    "date": "26 دجنبر 2026",
    "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات"
@@ -543,11 +548,6 @@
    "u": "sci-china-us-chip-export-controls-2026.html",
    "date": "26 دجنبر 2026",
    "title": "الصين تحذر من فوضى في سلاسل الإمداد بسبب قانون الرقائق الأمريكي"
-  },
-  {
-   "u": "pol-justice-rental-contracts-written-answer-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "وزير العدل يضع «الساروت» والتلاعب بالعقود على طاولة تقييم قانوني الكراء"
   }
  ],
  "ticker": [
@@ -575,6 +575,11 @@
    "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
    "date": "26 دجنبر 2026",
    "title": "باحث مغربي يقترح أداة من أربعة وثمانين سؤالا لتقييم أنماط عيش العاملين"
+  },
+  {
+   "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر"
   },
   {
    "u": "world-spain-king-christmas-ceuta-migration-2026.html",
@@ -665,14 +670,17 @@
    "u": "culture-ccm-film-support-third-session-2026.html",
    "date": "25 دجنبر 2026",
    "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة"
-  },
-  {
-   "u": "world-un-caretaker-secretary-general-pollard-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
+   "au": "322",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/port-cranes-dusk-trade-illustrative-2026t.jpg",
+   "title": "المبادلات التجارية بين المغرب والصين تقترب من عشرة مليارات دولار"
+  },
   {
    "cls": "c-tangier",
    "u": "tanja-tangier-bar-association-baghil-election-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/football-goal-net-illustrative-2026t.jpg",
    "k": "رياضة",
    "title": "الرجاء يفوز على الوداد بثلاثة أهداف لهدفين"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-maternal-mortality-survey-seventh-2026.html",
-   "au": "296",
-   "img": "https://mawja7.com/pregnancy-maternity-illustrative-2026t.jpg",
-   "k": "صحة",
-   "title": "وفيات الأمهات تنزل إلى تسع وأربعين لكل مائة ألف"
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/port-cranes-dusk-trade-illustrative-2026p.jpg",
+    "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
+    "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026p.jpg",
     "u": "tanja-tangier-bar-association-baghil-election-2026.html",
     "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "علوم وتكنولوجيا",
-    "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/apartment-building-facade-rental-illustrative-2026p.jpg",
-    "u": "pol-justice-rental-contracts-written-answer-2026.html",
-    "title": "وزير العدل يضع «الساروت» والتلاعب بالعقود على طاولة تقييم قانوني الكراء",
-    "whole": false,
-    "ar": "",
-    "k": "سياسة",
     "d": "26 دجنبر 2026"
    }
   ]

@@ -84,9 +84,10 @@
   },
   "economy.html": {
    "groups": [
-    103
+    104
    ],
    "order": [
+    "eco-morocco-china-trade-near-ten-billion-2026.html",
     "eco-fish-export-suspension-sardine-price-cap-2026.html",
     "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
     "eco-income-tax-2027-dgi-note-brackets-2026.html",
@@ -3903,6 +3904,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "economy.html|eco-morocco-china-trade-near-ten-billion-2026.html": {
+   "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
+   "dek": "في ندوة بالرباط يوم 25 دجنبر 2026، قالت السفيرة يو جينسونغ إن المبادلات بين البلدين بلغت 9,95 مليار دولار في الأشهر التسعة الأولى من 2026، وإن الاستثمارات الصينية المباشرة بلغت 118 مليون دولار.",
+   "img": "<img src=\"https://mawja7.com/port-cranes-dusk-trade-illustrative-2026t.jpg\" alt=\"رافعات ميناء تجاري عند الغروب، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
