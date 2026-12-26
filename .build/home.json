@@ -498,6 +498,18 @@
    "items": [
     {
      "type": "big",
+     "u": "sci-morocco-china-disaster-early-warning-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/dam-reservoir-illustrative-2026t.jpg\" alt=\"مياه فيضان تغمر طريقا، صورة توضيحية\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "sci-alpine-a390-recall-fire-risk-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -507,23 +519,16 @@
      "title": "ألبين توقف أكثر من 1100 سيارة كهربائية بسبب خطر حريق",
      "date": "26 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "sci-ev-battery-energy-control-settat-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/electric-car-charging-port-illustrative-2026t.jpg\" alt=\"قابس شحن في منفذ سيارة كهربائية صفراء، صورة توضيحية\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "تحكم حسابي مغربي يقلص استهلاك بطارية السيارة الكهربائية في المحاكاة",
-     "date": "26 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "sci-morocco-china-disaster-early-warning-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر"
+  },
   {
    "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
    "date": "26 دجنبر 2026",
@@ -543,11 +548,6 @@
    "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
    "date": "26 دجنبر 2026",
    "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر"
-  },
-  {
-   "u": "tanja-tangier-bar-association-baghil-election-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات"
   }
  ],
  "ticker": [
@@ -555,6 +555,11 @@
    "u": "tanja-tangier-bar-association-baghil-election-2026.html",
    "date": "26 دجنبر 2026",
    "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات"
+  },
+  {
+   "u": "sci-morocco-china-disaster-early-warning-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر"
   },
   {
    "u": "sci-ev-battery-energy-control-settat-2026.html",
@@ -665,14 +670,17 @@
    "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الضريبة على الدخل: سقف الإعفاء يرتفع إلى ستين ألف درهم ابتداء من فاتح يناير"
-  },
-  {
-   "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tech",
+   "u": "sci-morocco-china-disaster-early-warning-2026.html",
+   "au": "326",
+   "k": "علوم وتكنولوجيا",
+   "img": "https://mawja7.com/dam-reservoir-illustrative-2026t.jpg",
+   "title": "شراكة مغربية صينية في رصد المخاطر الطبيعية والإنذار المبكر"
+  },
   {
    "cls": "c-culture",
    "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/elderly-hands-pension-illustrative-2026t.jpg",
    "k": "مجتمع",
    "title": "المعاش الأدنى من يناير: مطالب بزيادة للجميع"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
-   "au": "300",
-   "img": "https://mawja7.com/strait-rough-sea-illustrative-2026t.jpg",
-   "k": "طنجة",
-   "title": "طريفة: الرياح توقف العبّارات نحو طنجة"
   }
  ],
  "hero": {
-  "cls": "hero c-culture",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/dam-reservoir-illustrative-2026p.jpg",
+    "u": "sci-morocco-china-disaster-early-warning-2026.html",
+    "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/culture-encgt-defence-2026p.jpg",
     "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
     "title": "مناقشة أطروحة دكتوراه حول تسيير منظمات الفنون الحية بالمغرب بطنجة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026p.jpg",
-    "u": "tanja-tangier-bar-association-baghil-election-2026.html",
-    "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات",
-    "whole": false,
-    "ar": "",
-    "k": "طنجة",
     "d": "26 دجنبر 2026"
    }
   ]

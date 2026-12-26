@@ -473,9 +473,10 @@
   },
   "tech.html": {
    "groups": [
-    23
+    24
    ],
    "order": [
+    "sci-morocco-china-disaster-early-warning-2026.html",
     "sci-alpine-a390-recall-fire-risk-2026.html",
     "sci-ev-battery-energy-control-settat-2026.html",
     "sci-china-us-chip-export-controls-2026.html",
@@ -3939,6 +3940,14 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "tech.html|sci-morocco-china-disaster-early-warning-2026.html": {
+   "u": "sci-morocco-china-disaster-early-warning-2026.html",
+   "dek": "وفد حكومي صيني برئاسة نائب وزير إدارة الطوارئ زار المغرب بين 22 و25 دجنبر 2026، واتفق الجانبان على تشكيل مجموعة عمل مشتركة للخبراء في رصد المخاطر والإنذار المبكر وبحث إطار ثنائي للتعاون في الإنقاذ.",
+   "img": "<img src=\"https://mawja7.com/dam-reservoir-illustrative-2026t.jpg\" alt=\"مياه فيضان تغمر طريقا، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }
