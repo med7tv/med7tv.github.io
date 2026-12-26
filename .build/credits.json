@@ -1800,29 +1800,39 @@
  "customs-museum-scale-illustrative-2026.jpg": {
   "file": "customs-museum-scale-illustrative-2026.jpg",
   "photographer": "cottonbro studio",
-  "licence": "",
+  "licence": "Pexels License",
   "source": "https://mawja7.com/customs-museum-scale-illustrative-2026.jpg",
   "provenance": "pexels:8666805"
  },
  "meat-distribution-raw-beef-illustrative-2026.jpg": {
   "file": "meat-distribution-raw-beef-illustrative-2026.jpg",
   "photographer": "Jonathan Borba",
-  "licence": "",
+  "licence": "Pexels License",
   "source": "https://mawja7.com/meat-distribution-raw-beef-illustrative-2026.jpg",
   "provenance": "pexels:36319690"
  },
  "party-leadership-meeting-room-illustrative-2026.jpg": {
   "file": "party-leadership-meeting-room-illustrative-2026.jpg",
   "photographer": "Pixabay",
-  "licence": "",
+  "licence": "Pexels License",
   "source": "https://mawja7.com/party-leadership-meeting-room-illustrative-2026.jpg",
   "provenance": "pexels:260689"
  },
  "apartment-building-facade-rental-illustrative-2026.jpg": {
   "file": "apartment-building-facade-rental-illustrative-2026.jpg",
   "photographer": "Brett Sayles",
-  "licence": "",
+  "licence": "Pexels License",
   "source": "https://mawja7.com/apartment-building-facade-rental-illustrative-2026.jpg",
   "provenance": "pexels:11631278"
+ },
+ "microchip-processor-pins-illustrative-2026.jpg": {
+  "file": "microchip-processor-pins-illustrative-2026.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "sci-china-us-chip-export-controls-2026"
+  ],
+  "photographer": "Jimmy Chan",
+  "provenance": "pexels:2105927",
+  "source": "https://www.pexels.com/photo/2105927/"
  }
 }
