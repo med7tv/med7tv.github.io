@@ -78,8 +78,13 @@ def newest(missing=None):
             missing.append(f)
             continue
         stamp = pub[f]
-        out.append(((stamp, iso, f), f, bl.get(f) or re.sub(r'\s+', ' ', h1.group(1)).strip(),
-                    '%s %s %s' % (m.group(1), m.group(2), m.group(3))))
+        # The headline and the date are the link; the brief sits outside it. One anchor
+        # wrapping a 700-1,200 character summary is a link whose name is a paragraph:
+        # a screen reader reads the whole brief as the link and none of it can be
+        # selected (main, 26 Dec 2026 08:10).
+        out.append(((stamp, iso, f), f, bl.get(f) or '',
+                    '%s %s %s' % (m.group(1), m.group(2), m.group(3)),
+                    re.sub(r'\s+', ' ', h1.group(1)).strip()))
     out.sort(reverse=True)
     return out[:KEEP]
 
@@ -94,8 +99,11 @@ def main():
         print('FAILED %d article page(s) cannot be ordered; run gen_published_at.py and stamp them'
               % len(missing))
         return 1
-    links = ''.join('<a href="%s"><small>%s</small>%s</a>' % (u, d, t.replace('&', '&amp;'))
-                    for _, u, t, d in rows)
+    links = ''.join(
+        '<a href="%s"><small>%s</small><b class="dl">%s</b></a>%s'
+        % (u, d, h.replace('&', '&amp;'),
+           ('<span class="bd">%s</span>' % t.replace('&', '&amp;')) if t else '')
+        for _, u, t, d, h in rows)
     head = '<button class="ib x" data-close>&times;</button><b>الأخبار باختصار</b>'
     inner = head + links
     changed = 0
