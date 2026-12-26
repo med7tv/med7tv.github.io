@@ -192,15 +192,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
+     "u": "sport-botola-transfer-restrictions-2026.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/football-pitch-ball-illustrative-2026t.jpg\" alt=\"ملعب كرة قدم من المدرجات، صورة توضيحية\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "العصبة الاحترافية تصنف الأندية إلى ثلاث فئات وتقيد انتقالات 22 ناديا",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/football-goal-net-stadium-illustrative-2026t.jpg\" alt=\"شبكة مرمى كرة قدم عن قرب ومدرجات ملعب في الخلفية، صورة توضيحية\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي",
      "date": "25 دجنبر 2026",
-     "dek": ""
+     "dek": "العصبة الوطنية لكرة القدم الاحترافية تصنف أندية القسم الأول إلى ثلاث فئات حسب وضعها المالي والتدبيري قبل سوق الانتقالات الشتوية: ستة أندية دون قيود إضافية، وأندية تخضع لسقف مالي والتزام نموذجي، وأربعة أندية ممنوعة من الانتداب."
     },
     {
      "type": "row",
@@ -215,26 +227,14 @@
      "dek": "أيوب العملود سجل هدف الفوز من ضربة جزاء في الدقيقة الأولى من الوقت بدل الضائع، بعد مباراة شهدت خمسة أهداف وثلاث ضربات جزاء، وجرت في غياب لافت لأنصار الفريق الضيف."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/football-pitch-night-illustrative-2026t.jpg\" alt=\"ملعب كرة قدم بالعشب الطبيعي ليلا مع مرمى في الخلفية، صورة توضيحية\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم",
-     "date": "24 دجنبر 2026",
-     "dek": "قائمة سنوية تصدرها صحيفة بريطانية وضعت ظهير باريس سان جيرمان وقائد المنتخب المغربي في المرتبة الخامسة عشرة، بعد هاري كين ولامين يامال وكيليان مبابي في المراكز الثلاثة الأولى."
-    },
-    {
-     "type": "card",
-     "u": "sport-raja-wydad-derby-2026.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/sport-seats-yellow-pexels-2026t.jpg\" alt=\"مقاعد صفراء مرقّمة فارغة في مدرجات ملعب\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار",
      "date": "24 دجنبر 2026",
      "dek": ""
     }
@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-casablanca-rotten-hides-seizure-2026.html",
+     "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/mountain-road-slope-illustrative-2026t.jpg\" alt=\"طريق جبلي متعرج في منطقة جبلية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-casablanca-rotten-hides-seizure-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/raw-chicken-illustrative-2026t.jpg\" alt=\"لحوم معروضة في واجهة محل، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء",
      "date": "26 دجنبر 2026",
-     "dek": ""
+     "dek": "السلطات المحلية داهمت محلا بجنان اللوز في عمالة الحي الحسني يوم 25 دجنبر 2026 وحجزت جلود أبقار كانت موجهة لإعداد الوجبات ودجاجا فاسدا ومجمدين، في واقعة تعيد ملف المراقبة الغذائية إلى الواجهة."
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "وكيل الملك لدى المحكمة الابتدائية بإنزكان يتابع ستة أشخاص في حالة اعتقال ويأمر بإيداعهم السجن المحلي بأيت ملول، في قضية اللحوم الفاسدة بأكادير، بتهم الغش في منتجات موجهة للاستهلاك البشري وحيازة مواد غذائية فاسدة من أصل حيواني."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "society-cndh-ceuta-evidence-denials-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg\" alt=\"عنبر مستشفى فارغ وحوامل محاليل، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة",
      "date": "25 دجنبر 2026",
-     "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية."
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع",
-     "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/school-corridor-empty-illustrative-2026t.jpg\" alt=\"ممر داخلي فارغ بمبنى تعليمي ومعاطف معلقة على الجدار، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون",
      "date": "25 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,16 @@
  ],
  "tline": [
   {
+   "u": "sport-botola-transfer-restrictions-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "العصبة الاحترافية تصنف الأندية إلى ثلاث فئات وتقيد انتقالات 22 ناديا"
+  },
+  {
+   "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز"
+  },
+  {
    "u": "soc-casablanca-rotten-hides-seizure-2026.html",
    "date": "26 دجنبر 2026",
    "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء"
@@ -538,16 +548,6 @@
    "u": "eco-morocco-2027-income-tax-reform-2026.html",
    "date": "26 دجنبر 2026",
    "title": "المغرب يرفع حد الإعفاء من الضريبة على الدخل إلى 60 ألف درهم في 2027"
-  },
-  {
-   "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "المغرب يحافظ على صدارة العرب في تصدير أجزاء الطائرات"
-  },
-  {
-   "u": "sci-morocco-china-disaster-early-warning-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر"
   }
  ],
  "ticker": [
@@ -562,9 +562,19 @@
    "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات"
   },
   {
+   "u": "sport-botola-transfer-restrictions-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "العصبة الاحترافية تصنف الأندية إلى ثلاث فئات وتقيد انتقالات 22 ناديا"
+  },
+  {
    "u": "soc-casablanca-rotten-hides-seizure-2026.html",
    "date": "26 دجنبر 2026",
    "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء"
+  },
+  {
+   "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز"
   },
   {
    "u": "sci-morocco-china-disaster-early-warning-2026.html",
@@ -660,19 +670,25 @@
    "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
    "date": "25 دجنبر 2026",
    "title": "أكادير.. إيداع صاحب شركة لتوزيع اللحوم وابنه وأربعة مستخدمين سجن أيت ملول"
-  },
-  {
-   "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
-  },
-  {
-   "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الأحرار.. شوكي يحل اللجنة التحضيرية للمؤتمر الوطني الثامن ويوقف أشغالها"
   }
  ],
  "stories": [
+  {
+   "cls": "c-sports",
+   "u": "sport-botola-transfer-restrictions-2026.html",
+   "au": "332",
+   "k": "رياضة",
+   "img": "https://mawja7.com/football-pitch-ball-illustrative-2026t.jpg",
+   "title": "تصنيف أندية البطولة إلى ثلاث فئات وتقييد انتقالات 22 ناديا"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
+   "au": "331",
+   "k": "مجتمع",
+   "img": "https://mawja7.com/mountain-road-slope-illustrative-2026t.jpg",
+   "title": "134 مقطعا غير مستقر على الطريق الوطنية رقم 7 بالحوز"
+  },
   {
    "cls": "c-society",
    "u": "soc-casablanca-rotten-hides-seizure-2026.html",
@@ -856,29 +872,33 @@
    "img": "https://mawja7.com/football-goal-net-stadium-illustrative-2026t.jpg",
    "k": "رياضة",
    "title": "العصبة الاحترافية تمنع أربعة أندية من الانتداب في الميركاتو الشتوي"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
-   "au": "306",
-   "img": "https://mawja7.com/hospital-waiting-benches-empty-illustrative-2026t.jpg",
-   "k": "مجتمع",
-   "title": "الدار البيضاء: منع وقفة تضامنية مع البروفيسور شرقاب أمام ابن رشد"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
-   "au": "305",
-   "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "الضريبة على الدخل: الشريحة المعفاة ترتفع إلى ستين ألف درهم في يناير"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-sports",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/football-pitch-ball-illustrative-2026p.jpg",
+    "u": "sport-botola-transfer-restrictions-2026.html",
+    "title": "العصبة الاحترافية تصنف الأندية إلى ثلاث فئات وتقيد انتقالات 22 ناديا",
+    "whole": false,
+    "ar": "",
+    "k": "رياضة",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/mountain-road-slope-illustrative-2026p.jpg",
+    "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
+    "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/raw-chicken-illustrative-2026p.jpg",
     "u": "soc-casablanca-rotten-hides-seizure-2026.html",
     "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء",
@@ -905,26 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/precision-machined-parts-illustrative-2026p.jpg",
-    "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
-    "title": "المغرب يحافظ على صدارة العرب في تصدير أجزاء الطائرات",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/dam-reservoir-illustrative-2026p.jpg",
-    "u": "sci-morocco-china-disaster-early-warning-2026.html",
-    "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر",
-    "whole": false,
-    "ar": "",
-    "k": "علوم وتكنولوجيا",
     "d": "26 دجنبر 2026"
    }
   ]

@@ -200,10 +200,11 @@
   },
   "sports.html": {
    "groups": [
-    17,
+    18,
     16
    ],
    "order": [
+    "sport-botola-transfer-restrictions-2026.html",
     "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
     "sport-raja-wydad-derby-result-2026.html",
     "sport-hakimi-top100-ranking-fifteenth-2026.html",
@@ -342,10 +343,11 @@
   },
   "society.html": {
    "groups": [
-    36,
+    37,
     32
    ],
    "order": [
+    "soc-al-haouz-road-rn7-landslide-risk-2026.html",
     "soc-casablanca-rotten-hides-seizure-2026.html",
     "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
     "society-cndh-ceuta-evidence-denials-2026.html",
@@ -3984,6 +3986,22 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "society.html|soc-al-haouz-road-rn7-landslide-risk-2026.html": {
+   "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
+   "dek": "جواب كتابي لوزير التجهيز والماء والغابات يكشف جرد المقاطع المعرضة للانهيارات بعد الأمطار والفيضانات، ويتحدث عن إزالة 9318 مترا مكعبا من الانهيارات على الطريق الوطنية رقم 9 وتحرير 13 كيلومترا منها.",
+   "img": "<img src=\"https://mawja7.com/mountain-road-slope-illustrative-2026t.jpg\" alt=\"طريق جبلي متعرج في منطقة جبلية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "sports.html|sport-botola-transfer-restrictions-2026.html": {
+   "u": "sport-botola-transfer-restrictions-2026.html",
+   "dek": "لجنة مراقبة التدبير أنهت دراسة ملفات الأندية: 22 ناديا في الفئة الثانية بقيود مالية والتزام بتسوية الملاحظات، وأربعة أندية من القسم الثاني ممنوعة من انتقالات يناير 2027.",
+   "img": "<img src=\"https://mawja7.com/football-pitch-ball-illustrative-2026t.jpg\" alt=\"ملعب كرة قدم من المدرجات، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }
