@@ -1981,5 +1981,42 @@
   "pages": [
    "sci-alpine-a390-recall-fire-risk-2026"
   ]
+ },
+ "orange-grove-citrus-illustrative-2026.jpg": {
+  "file": "orange-grove-citrus-illustrative-2026.jpg",
+  "photographer": "Нурлан",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/11606369/",
+  "provenance": "pexels:11606369"
+ },
+ "orange-grove-citrus-illustrative-2026t.jpg": {
+  "file": "orange-grove-citrus-illustrative-2026t.jpg",
+  "photographer": "Нурлан",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/11606369/",
+  "provenance": "pexels:11606369",
+  "pages": [
+   "eco-morocco-eu-agrifood-surplus-216m-2026"
+  ]
+ },
+ "orange-grove-citrus-illustrative-2026b.jpg": {
+  "file": "orange-grove-citrus-illustrative-2026b.jpg",
+  "photographer": "Нурлан",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/11606369/",
+  "provenance": "pexels:11606369",
+  "pages": [
+   "eco-morocco-eu-agrifood-surplus-216m-2026"
+  ]
+ },
+ "orange-grove-citrus-illustrative-2026p.jpg": {
+  "file": "orange-grove-citrus-illustrative-2026p.jpg",
+  "photographer": "Нурлан",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/11606369/",
+  "provenance": "pexels:11606369",
+  "pages": [
+   "eco-morocco-eu-agrifood-surplus-216m-2026"
+  ]
  }
 }

@@ -84,9 +84,10 @@
   },
   "economy.html": {
    "groups": [
-    104
+    105
    ],
    "order": [
+    "eco-morocco-eu-agrifood-surplus-216m-2026.html",
     "eco-morocco-china-trade-near-ten-billion-2026.html",
     "eco-fish-export-suspension-sardine-price-cap-2026.html",
     "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
@@ -3921,6 +3922,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "economy.html|eco-morocco-eu-agrifood-surplus-216m-2026.html": {
+   "u": "eco-morocco-eu-agrifood-surplus-216m-2026.html",
+   "dek": "معطيات المفوضية الأوروبية للأشهر العشرة الأولى من سنة 2026 تظهر انتقالا من عجز 137 مليون أورو إلى فائض 216 مليون أورو، بعد تراجع الواردات الأوروبية بنسبة تسعة في المائة وارتفاع الصادرات المغربية بنسبة اثنين في المائة.",
+   "img": "<img src=\"https://mawja7.com/orange-grove-citrus-illustrative-2026t.jpg\" alt=\"برتقال على شجرة في بستان حمضيات، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
