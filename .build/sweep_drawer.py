@@ -45,7 +45,11 @@ def drawer(html):
 
 
 def main():
-    pages = re.findall(r'<loc>https://mawja7\.com/([^<]+)</loc>', get(HOST + 'sitemap.xml'))
+    sm_status, sm_body = fetch(HOST + 'sitemap.xml')
+    if sm_status != 200:
+        print('FAIL: sitemap.xml answered HTTP %d; nothing to sweep' % sm_status)
+        return 1
+    pages = re.findall(r'<loc>https://mawja7\.com/([^<]+)</loc>', sm_body)
     pages = [p for p in pages if p.endswith('.html')]
     canon_status, canon_body = fetch(HOST + 'index.html')
     canon = drawer(canon_body) if canon_status == 200 else None
