@@ -75,7 +75,11 @@ def canonical_order():
     gd.SITE = SITE
     gd.KEEP = KEEP + BEHIND_LIMIT
     try:
-        return [u for _k, u, _t, _d in gd.newest()]
+        # gen_drawer.newest() rows are (key, file, brief, printed date, headline) since
+        # 26 Dec 2026, when the drawer entry was split so only the date and headline sit in
+        # the anchor. Take the file by position rather than unpacking, so a row that grows
+        # another field does not break this check the way it did tonight.
+        return [row[1] for row in gd.newest()]
     finally:
         gd.KEEP = keep
 
