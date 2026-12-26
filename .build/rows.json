@@ -412,9 +412,10 @@
   },
   "health.html": {
    "groups": [
-    47
+    48
    ],
    "order": [
+    "health-el-oirdi-lifestyle-scale-workers-2026.html",
     "health-dakhla-regional-hospital-oued-eddahab-2026.html",
     "health-hospitals-47-measures-circular-82-2026.html",
     "health-maternal-mortality-survey-seventh-2026.html",
@@ -468,9 +469,10 @@
   },
   "tech.html": {
    "groups": [
-    20
+    21
    ],
    "order": [
+    "sci-china-us-chip-export-controls-2026.html",
     "tech-dgsn-remote-id-renewal-2026.html",
     "tech-maroc-telecom-dataprotect-acquisition-2026.html",
     "tech-fez-flood-ai-models-comparison-2026.html",
@@ -3867,6 +3869,22 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "tech.html|sci-china-us-chip-export-controls-2026.html": {
+   "u": "sci-china-us-chip-export-controls-2026.html",
+   "dek": "بيان لوزارة التجارة الصينية يحذر من اضطراب واسع في سلاسل الإمداد وتوعد بتدابير مضادة بعد إقرار الكونغرس قانونا يقيّد تصدير الرقائق ومعدات تصنيعها، والرئيس الأمريكي يقول إنه سيوقعه رغم تحفظه.",
+   "img": "<img src=\"https://mawja7.com/microchip-processor-pins-illustrative-2026t.jpg\" alt=\"لقطة قريبة لأسنان معالج إلكتروني ذهبية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "health.html|health-el-oirdi-lifestyle-scale-workers-2026.html": {
+   "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
+   "dek": "دراسة منشورة في 23 دجنبر 2026 تعرض أداة من 84 سؤالا في سبعة محاور لأنماط عيش العاملين، اجتازت اختبار الصياغة بالعربية والفرنسية وتقييم سبعة خبراء، ويؤكد صاحبها أنها ليست معدة بعد للاستعمال بالدرجات.",
+   "img": "<img src=\"https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026t.jpg\" alt=\"خضر وفواكه على خلفية داكنة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }

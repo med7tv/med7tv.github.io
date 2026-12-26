@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
+     "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
      "wrap": false,
      "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026t.jpg\" alt=\"خضر وفواكه على خلفية داكنة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "باحث مغربي يقترح أداة من أربعة وثمانين سؤالا لتقييم أنماط عيش العاملين",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/hospital-ward-empty-illustrative-2026t.jpg\" alt=\"غرفة استشفاء حديثة فارغة بأسرّة بيضاء وستائر عزل زرقاء وضوء نهاري، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير",
      "date": "25 دجنبر 2026",
-     "dek": ""
+     "dek": "وزير الصحة يونس بجيجو يعطي انطلاقة خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بالداخلة، على مساحة عشرين ألف متر مربع تقريبا وبكلفة تناهز ثلاثمائة وأربعة ملايين درهم، بطاقة مائة وواحد سرير وعشرين تخصصا طبيا."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-hospitals-47-measures-circular-82-2026.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/clinic-waiting-chairs-illustrative-2026t.jpg\" alt=\"صف من كراسي انتظار برتقالية في فضاء صحي، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة",
      "date": "25 دجنبر 2026",
-     "dek": "اجتماع موسع بالرباط بعد أسبوع من صدور الدورية الوزارية رقم اثنين وثمانين: الجهات الاثنتي عشرة تحيل نتائج التشخيص الميداني داخل الأجل المحدد، ولجان قيادة في كل مجموعة صحية ترابية ومسؤول عن كل محور من المحاور التسعة، والأولوية لتقليص آجال الاستشارات المتخصصة والفحوصات التكميلية والعمليات الجراحية."
+     "dek": ""
     },
     {
      "type": "card",
@@ -477,18 +489,6 @@
      "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية",
      "date": "24 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-blood-agency-donor-centre-tender-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/blood-donor-arm-illustrative-2026t.jpg\" alt=\"ذراع متبرع بالدم وأنبوب سحب على مسند، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "الوكالة المغربية للدم تطلق صفقة لمركز نداء وطني ومنظومة رقمية للمتبرعين",
-     "date": "24 دجنبر 2026",
-     "dek": ""
     }
    ]
   },
@@ -498,6 +498,18 @@
    "items": [
     {
      "type": "big",
+     "u": "sci-china-us-chip-export-controls-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/microchip-processor-pins-illustrative-2026t.jpg\" alt=\"لقطة قريبة لأسنان معالج إلكتروني ذهبية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "الصين تحذر من فوضى في سلاسل الإمداد بسبب قانون الرقائق الأمريكي",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "tech-dgsn-remote-id-renewal-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -507,23 +519,21 @@
      "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا",
      "date": "24 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/dataprotect-server-racks-2026t.jpg\" alt=\"خادم حاسوبي بإضاءة زرقاء داخل قاعة بيانات\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "اتصالات المغرب تستحوذ على «داتابروتيكت» المتخصصة في الأمن السيبراني",
-     "date": "23 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "باحث مغربي يقترح أداة من أربعة وثمانين سؤالا لتقييم أنماط عيش العاملين"
+  },
+  {
+   "u": "sci-china-us-chip-export-controls-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "الصين تحذر من فوضى في سلاسل الإمداد بسبب قانون الرقائق الأمريكي"
+  },
   {
    "u": "pol-justice-rental-contracts-written-answer-2026.html",
    "date": "26 دجنبر 2026",
@@ -538,23 +548,23 @@
    "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
    "date": "25 دجنبر 2026",
    "title": "أكادير.. إيداع صاحب شركة لتوزيع اللحوم وابنه وأربعة مستخدمين سجن أيت ملول"
-  },
-  {
-   "u": "culture-customs-museum-rabat-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الرباط.. تدشين المتحف الجديد للجمارك بمسار يمتد لأكثر من اثني عشر قرنا"
-  },
-  {
-   "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير"
   }
  ],
  "ticker": [
   {
+   "u": "sci-china-us-chip-export-controls-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "الصين تحذر من فوضى في سلاسل الإمداد بسبب قانون الرقائق الأمريكي"
+  },
+  {
    "u": "pol-justice-rental-contracts-written-answer-2026.html",
    "date": "26 دجنبر 2026",
    "title": "وزير العدل يضع «الساروت» والتلاعب بالعقود على طاولة تقييم قانوني الكراء"
+  },
+  {
+   "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "باحث مغربي يقترح أداة من أربعة وثمانين سؤالا لتقييم أنماط عيش العاملين"
   },
   {
    "u": "world-spain-king-christmas-ceuta-migration-2026.html",
@@ -660,19 +670,25 @@
    "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
    "date": "24 دجنبر 2026",
    "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
-  },
-  {
-   "u": "tan-btr-tender-us-export-rules-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية"
-  },
-  {
-   "u": "sport-raja-wydad-derby-result-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع"
   }
  ],
  "stories": [
+  {
+   "cls": "c-health",
+   "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
+   "au": "319",
+   "k": "صحة",
+   "img": "https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026t.jpg",
+   "title": "أداة من 84 سؤالا لأنماط عيش العاملين"
+  },
+  {
+   "cls": "c-tech",
+   "u": "sci-china-us-chip-export-controls-2026.html",
+   "au": "318",
+   "k": "علوم وتكنولوجيا",
+   "img": "https://mawja7.com/microchip-processor-pins-illustrative-2026t.jpg",
+   "title": "الصين تحذر من فوضى في سلاسل الإمداد"
+  },
   {
    "cls": "c-politics",
    "u": "pol-justice-rental-contracts-written-answer-2026.html",
@@ -856,29 +872,33 @@
    "img": "https://mawja7.com/blood-donor-arm-illustrative-2026t.jpg",
    "k": "صحة",
    "title": "صفقة لرقمنة سلسلة تدبير الدم"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-btr-tender-us-export-rules-2026.html",
-   "au": "293",
-   "img": "https://mawja7.com/tanger-tech-cranes-illustrative-2026t.jpg",
-   "k": "طنجة",
-   "title": "شرط أمريكي في صفقة معدات مصنع البطاريات بطنجة"
-  },
-  {
-   "cls": "c-tech",
-   "u": "tech-dgsn-remote-id-renewal-2026.html",
-   "au": "292",
-   "img": "https://mawja7.com/remote-id-renewal-phone-illustrative-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "تجديد البطاقة الوطنية عن بعد يقترب من الإطلاق"
   }
  ],
  "hero": {
-  "cls": "hero c-politics",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026.jpg",
+    "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
+    "title": "باحث مغربي يقترح أداة من أربعة وثمانين سؤالا لتقييم أنماط عيش العاملين",
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/microchip-processor-pins-illustrative-2026.jpg",
+    "u": "sci-china-us-chip-export-controls-2026.html",
+    "title": "الصين تحذر من فوضى في سلاسل الإمداد بسبب قانون الرقائق الأمريكي",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/apartment-building-facade-rental-illustrative-2026.jpg",
     "u": "pol-justice-rental-contracts-written-answer-2026.html",
     "title": "وزير العدل يضع «الساروت» والتلاعب بالعقود على طاولة تقييم قانوني الكراء",
@@ -905,26 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/customs-museum-scale-illustrative-2026.jpg",
-    "u": "culture-customs-museum-rabat-2026.html",
-    "title": "الرباط.. تدشين المتحف الجديد للجمارك بمسار يمتد لأكثر من اثني عشر قرنا",
-    "whole": false,
-    "ar": "",
-    "k": "ثقافة وفن",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/hospital-ward-empty-illustrative-2026.jpg",
-    "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
-    "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير",
-    "whole": false,
-    "ar": "",
-    "k": "صحة",
     "d": "25 دجنبر 2026"
    }
   ]

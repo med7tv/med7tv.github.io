@@ -1827,12 +1827,16 @@
  },
  "microchip-processor-pins-illustrative-2026.jpg": {
   "file": "microchip-processor-pins-illustrative-2026.jpg",
-  "licence": "Pexels License",
-  "pages": [
-   "sci-china-us-chip-export-controls-2026"
-  ],
   "photographer": "Jimmy Chan",
-  "provenance": "pexels:2105927",
-  "source": "https://www.pexels.com/photo/2105927/"
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/2105927/",
+  "provenance": "pexels:2105927"
+ },
+ "vegetables-still-life-lifestyle-illustrative-2026.jpg": {
+  "file": "vegetables-still-life-lifestyle-illustrative-2026.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026.jpg",
+  "provenance": "pexels:2101261"
  }
 }
