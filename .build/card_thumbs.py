@@ -19,7 +19,7 @@ HOST = 'https://mawja7.com/'
 # 24 Dec 2026 (main, 19:53): the homepage's block cards draw at 466 and the feat card at
 # 557, so a 400px thumbnail was being stretched on every card. The t variant is 560 wide
 # now, which clears the widest card slot and still serves the 150-312px rows.
-SIZES = {'t': (560, 290), 'b': (800, 415)}
+SIZES = {'t': (560, 290), 'b': (800, 415), 'p': (1200, 675)}
 # never cropped: a story whose data file sets "fit": "full" (the King's official photo,
 # an infographic) keeps its whole frame everywhere, so it gets no card variant at all.
 WHOLE = {'king-official-portrait-2026.jpg', 'king-council-ministers-districts-2026.jpg'}
@@ -81,6 +81,7 @@ def make(url, kind):
     rel = url[len(HOST):].split('?')[0]
     src = SITE + rel
     dst = SITE + re.sub(r'\.jpg$', kind + '.jpg', rel)
+    dst_name = dst[len(SITE):]
     if not os.path.isfile(src) or os.path.exists(dst):
         return 0
     _why = provenance_problem(rel)
@@ -99,6 +100,19 @@ def make(url, kind):
     left = (iw - cw) // 2
     top = (ih - ch) // 2 if rel in CROP_MID else 0
     im.crop((left, top, left + cw, top + ch)).save(dst, 'JPEG', quality=78, optimize=True, progressive=True)
+    # A derivative is a picture in its own right: it needs its own credits row, or the page
+    # that shows it carries a picture nobody can attribute (check_content, 26 Dec 2026).
+    # Written here, at the moment the file is made, so no variant can exist without one.
+    try:
+        rows = json.load(open(CREDITS, encoding='utf8'))
+        src_row = rows.get(rel) or {}
+        if src_row and dst_name not in rows:
+            row = dict(src_row)
+            row['file'] = dst_name
+            rows[dst_name] = row
+            json.dump(rows, open(CREDITS, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    except Exception as e:
+        print('note: could not record a credits row for %s (%s)' % (dst_name, e))
     return 1
 
 

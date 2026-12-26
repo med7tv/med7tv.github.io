@@ -498,6 +498,18 @@
    "items": [
     {
      "type": "big",
+     "u": "sci-ev-battery-energy-control-settat-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/electric-car-charging-port-illustrative-2026t.jpg\" alt=\"قابس شحن في منفذ سيارة كهربائية صفراء، صورة توضيحية\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "تحكم حسابي مغربي يقلص استهلاك بطارية السيارة الكهربائية في المحاكاة",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "sci-china-us-chip-export-controls-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -507,23 +519,16 @@
      "title": "الصين تحذر من فوضى في سلاسل الإمداد بسبب قانون الرقائق الأمريكي",
      "date": "26 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tech-dgsn-remote-id-renewal-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/remote-id-renewal-phone-illustrative-2026t.jpg\" alt=\"يد تحمل هاتفا ذكيا بشاشة سوداء فارغة على خلفية ضبابية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا",
-     "date": "24 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "sci-ev-battery-energy-control-settat-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "تحكم حسابي مغربي يقلص استهلاك بطارية السيارة الكهربائية في المحاكاة"
+  },
   {
    "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
    "date": "26 دجنبر 2026",
@@ -543,14 +548,14 @@
    "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الأحرار.. شوكي يحل اللجنة التحضيرية للمؤتمر الوطني الثامن ويوقف أشغالها"
-  },
-  {
-   "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "أكادير.. إيداع صاحب شركة لتوزيع اللحوم وابنه وأربعة مستخدمين سجن أيت ملول"
   }
  ],
  "ticker": [
+  {
+   "u": "sci-ev-battery-energy-control-settat-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "تحكم حسابي مغربي يقلص استهلاك بطارية السيارة الكهربائية في المحاكاة"
+  },
   {
    "u": "sci-china-us-chip-export-controls-2026.html",
    "date": "26 دجنبر 2026",
@@ -665,60 +670,63 @@
    "u": "tech-dgsn-remote-id-renewal-2026.html",
    "date": "24 دجنبر 2026",
    "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا"
-  },
-  {
-   "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة"
   }
  ],
  "stories": [
   {
+   "cls": "c-tech",
+   "u": "sci-ev-battery-energy-control-settat-2026.html",
+   "au": "320",
+   "k": "علوم وتكنولوجيا",
+   "img": "https://mawja7.com/electric-car-charging-port-illustrative-2026t.jpg",
+   "title": "تحكم حسابي يقلص استهلاك بطارية السيارة الكهربائية"
+  },
+  {
    "cls": "c-health",
    "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
    "au": "319",
-   "k": "صحة",
    "img": "https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026t.jpg",
+   "k": "صحة",
    "title": "أداة من 84 سؤالا لأنماط عيش العاملين"
   },
   {
    "cls": "c-tech",
    "u": "sci-china-us-chip-export-controls-2026.html",
    "au": "318",
-   "k": "علوم وتكنولوجيا",
    "img": "https://mawja7.com/microchip-processor-pins-illustrative-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
    "title": "الصين تحذر من فوضى في سلاسل الإمداد"
   },
   {
    "cls": "c-politics",
    "u": "pol-justice-rental-contracts-written-answer-2026.html",
    "au": "317",
-   "k": "سياسة",
    "img": "https://mawja7.com/apartment-building-facade-rental-illustrative-2026t.jpg",
+   "k": "سياسة",
    "title": "وهبي يرصد «الساروت» ويقيّم قانوني الكراء"
   },
   {
    "cls": "c-politics",
    "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
    "au": "316",
-   "k": "سياسة",
    "img": "https://mawja7.com/party-leadership-meeting-room-illustrative-2026t.jpg",
+   "k": "سياسة",
    "title": "شوكي يحل اللجنة التحضيرية لمؤتمر الأحرار"
   },
   {
    "cls": "c-society",
    "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
    "au": "314",
-   "k": "مجتمع",
    "img": "https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg",
+   "k": "مجتمع",
    "title": "ستة أشخاص في السجن بأيت ملول في قضية اللحوم الفاسدة بأكادير"
   },
   {
    "cls": "c-culture",
    "u": "culture-customs-museum-rabat-2026.html",
    "au": "313",
-   "k": "ثقافة وفن",
    "img": "https://mawja7.com/customs-museum-scale-illustrative-2026t.jpg",
+   "k": "ثقافة وفن",
    "title": "متحف جديد للجمارك بالرباط يوثق أكثر من اثني عشر قرنا"
   },
   {
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/football-pitch-night-illustrative-2026t.jpg",
    "k": "رياضة",
    "title": "حكيمي في المركز الخامس عشر عالميا"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-blood-agency-donor-centre-tender-2026.html",
-   "au": "294",
-   "img": "https://mawja7.com/blood-donor-arm-illustrative-2026t.jpg",
-   "k": "صحة",
-   "title": "صفقة لرقمنة سلسلة تدبير الدم"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/electric-car-charging-port-illustrative-2026p.jpg",
+    "u": "sci-ev-battery-energy-control-settat-2026.html",
+    "title": "تحكم حسابي مغربي يقلص استهلاك بطارية السيارة الكهربائية في المحاكاة",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026.jpg",
     "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
     "title": "باحث مغربي يقترح أداة من أربعة وثمانين سؤالا لتقييم أنماط عيش العاملين",
@@ -899,7 +909,7 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/apartment-building-facade-rental-illustrative-2026.jpg",
+    "img": "https://mawja7.com/apartment-building-facade-rental-illustrative-2026p.jpg",
     "u": "pol-justice-rental-contracts-written-answer-2026.html",
     "title": "وزير العدل يضع «الساروت» والتلاعب بالعقود على طاولة تقييم قانوني الكراء",
     "whole": false,
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "سياسة",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/meat-distribution-raw-beef-illustrative-2026.jpg",
-    "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
-    "title": "أكادير.. إيداع صاحب شركة لتوزيع اللحوم وابنه وأربعة مستخدمين سجن أيت ملول",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "25 دجنبر 2026"
    }
   ]

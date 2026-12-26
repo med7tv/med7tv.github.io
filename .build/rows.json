@@ -469,9 +469,10 @@
   },
   "tech.html": {
    "groups": [
-    21
+    22
    ],
    "order": [
+    "sci-ev-battery-energy-control-settat-2026.html",
     "sci-china-us-chip-export-controls-2026.html",
     "tech-dgsn-remote-id-renewal-2026.html",
     "tech-maroc-telecom-dataprotect-acquisition-2026.html",
@@ -3885,6 +3886,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "tech.html|sci-ev-battery-energy-control-settat-2026.html": {
+   "u": "sci-ev-battery-energy-control-settat-2026.html",
+   "dek": "دراسة نشرت في 24 دجنبر 2026 تقترح تحكما تنبؤيا يقلص استهلاك البطارية بما يصل إلى 19,43 في المائة مقارنة باستراتيجية مرجعية، وإلى 29,93 في المائة مقارنة بتحكم تقليدي، في محاكاة على أربع دورات قيادة معيارية.",
+   "img": "<img src=\"https://mawja7.com/electric-car-charging-port-illustrative-2026t.jpg\" alt=\"قابس شحن في منفذ سيارة كهربائية صفراء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }
