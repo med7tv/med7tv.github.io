@@ -14,6 +14,7 @@ the deploy finishes, which looks exactly like a failed upload.
 import concurrent.futures as cf
 import re
 import sys
+import urllib.error
 import urllib.request
 
 HOST = 'https://mawja7.com/'
@@ -23,10 +24,19 @@ QUIET = '--quiet' in sys.argv
 EXPECTED = {'offline.html', 'radio.html'}
 
 
-def get(url):
-    req = urllib.request.Request(url, headers={'User-Agent': 'med7-drawer-sweep/1'})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read().decode('utf8', 'replace')
+def fetch(url):
+    """Return (status, body). A page is only a page when the host says 200.
+
+    26 Dec: a name that answers with the 404 page was counted as a page carrying no
+    drawer, so a phantom stayed on the sweep list all evening. The status is part of
+    the evidence now, and every stale line prints the code it actually got."""
+    req = urllib.request.Request(url, headers={'User-Agent': 'med7-drawer-sweep/1',
+                                               'Cache-Control': 'no-cache'})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.getcode(), r.read().decode('utf8', 'replace')
+    except urllib.error.HTTPError as e:
+        return e.code, e.read().decode('utf8', 'replace')
 
 
 def drawer(html):
@@ -37,35 +47,42 @@ def drawer(html):
 def main():
     pages = re.findall(r'<loc>https://mawja7\.com/([^<]+)</loc>', get(HOST + 'sitemap.xml'))
     pages = [p for p in pages if p.endswith('.html')]
-    canon = drawer(get(HOST + 'index.html'))
+    canon_status, canon_body = fetch(HOST + 'index.html')
+    canon = drawer(canon_body) if canon_status == 200 else None
     if canon is None:
         print('FAIL: index.html serves no drawer; nothing to compare against')
         return 1
-    bad, missing = [], []
+    bad, missing, notpage = [], [], []
     with cf.ThreadPoolExecutor(max_workers=12) as ex:
-        futs = {ex.submit(get, HOST + p): p for p in pages}
+        futs = {ex.submit(fetch, HOST + p): p for p in pages}
         for f in cf.as_completed(futs):
             p = futs[f]
             try:
-                d = drawer(f.result())
+                status, body = f.result()
             except Exception as e:
-                missing.append('%s (%s)' % (p, e))
+                notpage.append('%s (no answer: %s)' % (p, e))
                 continue
+            if status != 200:
+                notpage.append('%s (HTTP %d)' % (p, status))
+                continue
+            d = drawer(body)
             if d is None:
                 if p not in EXPECTED:
                     missing.append(p)
             elif d != canon:
-                bad.append(p)
+                bad.append((p, status))
     if not QUIET:
         print('sweep: %d page(s) in the sitemap, canonical drawer %d bytes'
               % (len(pages), len(canon)))
-        for p in sorted(bad):
-            print('OLD DRAWER  ' + p)
+        for p, st in sorted(bad):
+            print('OLD DRAWER  %s  (HTTP %d)' % (p, st))
         for p in sorted(missing):
             print('NO DRAWER   ' + p)
-    print('sweep: %d page(s) on an older drawer, %d with no drawer, of %d'
-          % (len(bad), len(missing), len(pages)))
-    return 1 if (bad or missing) else 0
+        for p in sorted(notpage):
+            print('NOT A PAGE  ' + p)
+    print('sweep: %d page(s) on an older drawer, %d with no drawer, %d not a page, of %d'
+          % (len(bad), len(missing), len(notpage), len(pages)))
+    return 1 if (bad or missing or notpage) else 0
 
 
 if __name__ == '__main__':

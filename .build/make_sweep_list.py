@@ -16,6 +16,7 @@ import glob
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 
 HOST = 'https://mawja7.com/'
@@ -27,11 +28,18 @@ OUT = args[0] if args else '/tmp/drawer_a.txt'
 TO_STDOUT = '--print' in sys.argv
 
 
-def get(url):
+def fetch(url):
+    """Return (status, body). A page is only a page when the host says 200.
+
+    26 Dec: a name that answers with the 404 page was listed as stale, so a phantom
+    survived the evening. Non-200 responses are reported as not-a-page, never as stale."""
     req = urllib.request.Request(url, headers={'User-Agent': 'med7-sweep-list/1',
                                                'Cache-Control': 'no-cache'})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read().decode('utf8', 'replace')
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.getcode(), r.read().decode('utf8', 'replace')
+    except urllib.error.HTTPError as e:
+        return e.code, e.read().decode('utf8', 'replace')
 
 
 def drawer(html):
@@ -51,25 +59,33 @@ if canon is None:
 
 stale, missing_page = [], []
 with cf.ThreadPoolExecutor(max_workers=12) as ex:
-    futs = {ex.submit(get, HOST + p + '?cb=%d' % os.getpid()): p for p in pages}
+    futs = {ex.submit(fetch, HOST + p + '?cb=%d' % os.getpid()): p for p in pages}
     for f in cf.as_completed(futs):
         p = futs[f]
         try:
-            d = drawer(f.result())
+            status, body = f.result()
         except Exception:
-            missing_page.append(p)          # not published at origin, so not ours to sweep
+            missing_page.append('%s (no answer)' % p)   # not published, not ours to sweep
             continue
+        if status != 200:
+            missing_page.append('%s (HTTP %d)' % (p, status))
+            continue
+        d = drawer(body)
         if d is None:
             if p not in EXPECTED:
-                stale.append(p)
+                stale.append((p, status))
         elif d != canon:
-            stale.append(p)
+            stale.append((p, status))
 
 stale.sort()
 if TO_STDOUT:
-    print('\n'.join(stale))
+    for p, st in stale:
+        print('%s\tHTTP %d' % (p, st))
 else:
-    open(OUT, 'w', encoding='utf8').write(''.join(p + '\n' for p in stale))
+    open(OUT, 'w', encoding='utf8').write(''.join(p + '\n' for p, st in stale))
+    for p, st in stale:
+        print('STALE  %s  (HTTP %d)' % (p, st))
     print('sweep list: %d page(s) on the served site still on an older drawer, written to %s'
           % (len(stale), OUT))
-    print('not published at origin (skipped): %d' % len(missing_page))
+    for m in sorted(missing_page):
+        print('NOT A PAGE  ' + m)
