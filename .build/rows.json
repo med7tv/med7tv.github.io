@@ -84,9 +84,10 @@
   },
   "economy.html": {
    "groups": [
-    106
+    107
    ],
    "order": [
+    "eco-morocco-2027-income-tax-reform-2026.html",
     "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
     "eco-morocco-eu-agrifood-surplus-216m-2026.html",
     "eco-morocco-china-trade-near-ten-billion-2026.html",
@@ -3954,6 +3955,14 @@
    "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
    "dek": "المغرب حادي عشر عالميا سنة 2025 بصادرات من أجزاء الطائرات بلغت 1.9 مليار دولار، وصادرات قطاع الطيران بمختلف مكوناته 29.93 مليار درهم بزيادة 9.8 في المائة، وفق مكتب الصرف.",
    "img": "<img src=\"https://mawja7.com/precision-machined-parts-illustrative-2026t.jpg\" alt=\"قطع معدنية مصنعة بدقة في ورشة صناعية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-2027-income-tax-reform-2026.html": {
+   "u": "eco-morocco-2027-income-tax-reform-2026.html",
+   "dek": "مذكرة المديرية العامة للضرائب عن قانون المالية 60.26 تشرح رفع الإعفاء من 40 إلى 60 ألف درهم، وتخفيض السعر الهامشي تدريجيا إلى 30 في المائة بحلول 2030، وخصما جزافيا للمصاريف المهنية بنسبة 45 في المائة.",
+   "img": "<img src=\"https://mawja7.com/piggy-bank-coins-illustrative-2026t.jpg\" alt=\"يد تضع قطعة نقدية في حصالة، صورة توضيحية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
