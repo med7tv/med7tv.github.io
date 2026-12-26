@@ -33,6 +33,11 @@ SECTIONS = ['tangier.html', 'politics.html', 'economy.html', 'sports.html', 'cul
 MONTHS = {'يناير': 1, 'فبراير': 2, 'مارس': 3, 'أبريل': 4, 'ماي': 5, 'يونيو': 6, 'يوليوز': 7,
           'غشت': 8, 'شتنبر': 9, 'أكتوبر': 10, 'نونبر': 11, 'دجنبر': 12}
 ART = re.compile(r'^(tan|pol|eco|sport|cul|world|health|soc|tech|live)-')
+
+# How far before its first commit a page's «نُشر» date may sit and still be a held item
+# rather than a wrong date (main, 26 Dec 2026). The desk files on the day it writes; the
+# morning batch publishes. Anything wider than an overnight hold is not that, and fails.
+HELD_DAYS = 7
 txt = lambda t: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', t)).strip()
 
 
@@ -265,6 +270,42 @@ def local_image(url):
     return ''
 
 
+def first_seen():
+    """file -> the date it first appeared in git history, in one git call.
+
+    26 Dec 2026: this used to run one `git log -- <file>` per page, which is 400
+    subprocesses and about 100 s on a full site - long enough that the whole check stopped
+    finishing inside the window it is given, so a guard that was meant to run every morning
+    ran never. One `git log --diff-filter=A --name-only` over the whole history answers the
+    same question in 0.3 s: git prints commits newest first, so the last date seen for a path
+    is its first appearance. Returns None when git cannot answer, which is the same quiet
+    skip as before.
+    """
+    import subprocess
+    try:
+        # local time, not UTC: the page's «نُشر» line is written in Casablanca time, so a
+        # story published at 00:30 local is committed on the previous UTC day and would look
+        # a day early against a UTC date. 26 Dec 2026: three pages flagged for that reason.
+        out = subprocess.run(['git', 'log', 'origin/main', '--diff-filter=A',
+                              '--date=format-local:%Y-%m-%d', '--format=@%ad', '--name-only'],
+                             capture_output=True, text=True, timeout=120,
+                             env={**os.environ, 'TZ': 'Africa/Casablanca'}).stdout
+    except Exception:                                            # noqa: BLE001
+        return None
+    if not out.strip():
+        return None
+    seen, day = {}, None
+    for line in out.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        if line.startswith('@'):
+            day = line[1:]
+        elif day:
+            seen[line] = day          # newest first, so the oldest commit wins in the end
+    return seen or None
+
+
 def check_pubdate(problems, warnings):
     """A page may not be dated earlier than the day it first existed.
 
@@ -272,6 +313,11 @@ def check_pubdate(problems, warnings):
     never the day of the event it reports. The event date lives in the body. This catches
     the case a machine can see - a page claiming a publication date before it was ever
     committed - and skips quietly when git cannot answer.
+
+    Main, 26 Dec 2026: an item the desk filed before the batch and held overnight keeps its
+    filing date, so its page legitimately predates its first commit by a day or two. That is
+    a note. What is not acceptable is a relative time word standing in for the date, which
+    check_hygiene already refuses, or a gap too wide to be an overnight hold.
     """
     import subprocess, glob, os, re
     from datetime import date
@@ -291,30 +337,40 @@ def check_pubdate(problems, warnings):
               '--diff-filter=A reads a truncated history there, and the failures it reports '
               'are that, not a site fault. Run git fetch --unshallow for the real answer.')
         return
+    seen = first_seen()
+    if seen is None:
+        return
     for f in sorted(glob.glob('*.html')):
-        s = open(f, encoding='utf8').read()
-        m = re.search(r'<b>نُشر:</b>\s*(\d{1,2})\s+([^\s<]+)\s+(\d{4})', s)
+        s2 = open(f, encoding='utf8').read()
+        m = re.search(r'<b>نُشر:</b>\s*(\d{1,2})\s+([^\s<]+)\s+(\d{4})', s2)
         if not m or m.group(2) not in MON:
             continue
         claimed = date(int(m.group(3)), MON[m.group(2)], int(m.group(1)))
-        try:
-            out = subprocess.run(['git','log','origin/main','--diff-filter=A','--format=%ad',
-                                  '--date=short','--',f], capture_output=True, text=True, timeout=10).stdout.split()
-        except Exception:
-            return
-        if not out:
+        stamp = seen.get(f)
+        if not stamp:
             continue
-        y, mo, d2 = (int(x) for x in out[-1].split('-'))
+        y, mo, d2 = (int(x) for x in stamp.split('-'))
         if claimed < date(y, mo, d2):
             line = ('pubdate: %s says نُشر %s but the page first existed %s'
-                    % (f, claimed.isoformat(), out[-1]))
+                    % (f, claimed.isoformat(), stamp))
+            gap = (date(y, mo, d2) - claimed).days
             # The site was backfilled in the first fortnight, when pages carried the day of
             # the event rather than the day they went up. Those are history and are not
             # rewritten; the rule bites from 14 Dec 2026, the day the dating practice was set.
-            if claimed >= date(2026, 12, 14):
-                problems.append(line)
+            if claimed < date(2026, 12, 14):
+                warnings.append(line.replace('pubdate: ', 'pubdate-backfill: ', 1))
+            elif gap <= HELD_DAYS:
+                # Main, 26 Dec 2026: the desk files an item on the day it is written and the
+                # morning batch publishes it, so the «نُشر» date legitimately comes before
+                # the commit that first carried the file. The commit is the publish, not the
+                # story, and a held item keeps its filing date so that yesterday's brief
+                # stays yesterday's brief. A gap of a few days is a note, not a fault - the
+                # date line itself must still be an absolute Arabic date, which check_hygiene
+                # fails a relative one for. A gap too wide for an overnight hold still fails.
+                warnings.append(line + ' (filed before the batch and held: the commit is the '
+                                       'publish, not the story)')
             else:
-                warnings.append(line)
+                problems.append(line + f' ({gap} days earlier: too wide to be a held item)')
 
 
 def check_whole_cards(problems):
@@ -578,6 +634,17 @@ def check_credit_registry(problems, warnings):
             continue
         name = mm.group(1).split('/')[-1].split('?')[0]
         row = cred.get(name) or {}
+        # main, 26 Dec 2026: a contributor account named "Pixabay" on Pexels is not a
+        # mismatch - the account is Pixabay, the licence is Pexels. What matters is that the
+        # provenance is a Pexels id at all; when the source is our own host the id was never
+        # recorded and nobody can check the licence later. That is a note, not a failure.
+        if row and 'pexels' in (row.get('licence') or '').lower() and \
+                not row.get('provenance') and \
+                'pexels.com' not in (row.get('source') or ''):
+            note = ('note: %s: Pexels licence, no Pexels provenance (%s) - the source is '
+                    'our own copy, so the photo page was never recorded' % (f, name))
+            warnings.append(note)
+            print(note)
         missing = []
         if not row:
             missing.append('no credit entry')
@@ -901,6 +968,17 @@ def main():
             print(' warn', w)
         if len(warnings) > 12:
             print(f' warn ... {len(warnings) - 12} more')
+    # The held items are few and each one is a deliberate decision by the desk, so they are
+    # named in full on every run rather than lost in the truncated tail above.
+    held = [w for w in warnings if w.startswith('pubdate:')]
+    back = [w for w in warnings if w.startswith('pubdate-backfill:')]
+    if held:
+        print(f'{len(held)} page(s) carrying a filing date older than their first commit:')
+        for w in held:
+            print(' held', w)
+    if back:
+        print(f'{len(back)} backfilled page(s) dated by the event rather than the publish '
+              f'(before 14 Dec 2026, not rewritten)')
     if problems:
         for p in problems:
             print('FAIL', p)

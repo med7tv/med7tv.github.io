@@ -136,9 +136,16 @@ comparison downstream is noise. The build fix is the same shape: a missing stamp
   in credits.json is attributed, and does not need an images.json entry — that record is
   what a copied library frame still needs (main, 26 Dec 2026). A Pexels licence whose source
   is our own copy prints a note rather than failing: the credit is there, the photo page was
-  never recorded, so nobody can check the licence later. A page whose «نُشر» date comes before
-  the commit that first carried it prints a note when the gap is a held item (see "A page may
-  carry its filing date" below), and fails only when the gap is too wide for that.
+  never recorded, so nobody can check the licence later. A credits row that carries a
+  `provenance` field (`pexels:260689`) has that gap closed and prints nothing — the note fires
+  only when there is no provenance and the source is our own host. A page whose «نُشر» date
+  comes before the commit that first carried it prints a note when the gap is a held item (see
+  "A page may carry its filing date" below), and fails only when the gap is too wide for that.
+  This file carries two changes made on 26 Dec 2026 that a rebuild from an older copy has
+  already dropped once: the first-seen dates come from a single `git log` over the whole
+  history rather than one call per page (400 calls took over 100 s, so the check stopped
+  finishing and stopped running), and the held-item rule above. Diff this file before
+  overwriting it.
 - `check_assets.py` — asks the live host for every photograph the pages name and every audio
   part the clip manifest says exists, and checks that clips.json and MED7_PARTS agree. A blank
   picture or a silent player is the failure this catches; both daily checks run it.
