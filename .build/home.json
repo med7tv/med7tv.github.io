@@ -252,7 +252,7 @@
      "img": "<img src=\"https://mawja7.com/culture-encgt-defence-2026t.jpg\" alt=\"مناقشة أطروحة دكتوراه بالمدرسة الوطنية للتجارة والتسيير بطنجة\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
-     "title": "مناقشة أطروحة دكتوراه حول تسيير منظمات الفنون الحية بالمغرب بطنجة",
+     "title": "أطروحة دكتوراه بطنجة حول تسيير منظمات الفنون الحية بحضور الوزير المنتدب المكلف بالشباب",
      "date": "26 دجنبر 2026",
      "dek": ""
     },
@@ -537,7 +537,7 @@
   {
    "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
    "date": "26 دجنبر 2026",
-   "title": "مناقشة أطروحة دكتوراه حول تسيير منظمات الفنون الحية بالمغرب بطنجة"
+   "title": "أطروحة دكتوراه بطنجة حول تسيير منظمات الفنون الحية بحضور الوزير المنتدب المكلف بالشباب"
   },
   {
    "u": "eco-morocco-eu-agrifood-surplus-216m-2026.html",
@@ -604,7 +604,7 @@
   {
    "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
    "date": "26 دجنبر 2026",
-   "title": "مناقشة أطروحة دكتوراه حول تسيير منظمات الفنون الحية بالمغرب بطنجة"
+   "title": "أطروحة دكتوراه بطنجة حول تسيير منظمات الفنون الحية بحضور الوزير المنتدب المكلف بالشباب"
   },
   {
    "u": "world-spain-king-christmas-ceuta-migration-2026.html",
@@ -677,64 +677,64 @@
    "cls": "c-economy",
    "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
    "au": "327",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/precision-machined-parts-illustrative-2026t.jpg",
+   "k": "اقتصاد",
    "title": "المغرب أول مصدر عربي لأجزاء الطائرات وحادي عشر عالميا"
   },
   {
    "cls": "c-tech",
    "u": "sci-morocco-china-disaster-early-warning-2026.html",
    "au": "326",
-   "k": "علوم وتكنولوجيا",
    "img": "https://mawja7.com/dam-reservoir-illustrative-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
    "title": "شراكة مغربية صينية في رصد المخاطر الطبيعية والإنذار المبكر"
   },
   {
    "cls": "c-culture",
    "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
    "au": "325",
-   "k": "ثقافة وفن",
    "img": "https://mawja7.com/culture-encgt-defence-2026t.jpg",
-   "title": "دكتوراه حول تسيير منظمات الفنون الحية بطنجة"
+   "k": "ثقافة وفن",
+   "title": "دكتوراه حول الفنون الحية بطنجة بحضور الوزير المكلف بالشباب"
   },
   {
    "cls": "c-economy",
    "u": "eco-morocco-eu-agrifood-surplus-216m-2026.html",
    "au": "324",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/orange-grove-citrus-illustrative-2026t.jpg",
+   "k": "اقتصاد",
    "title": "فائض فلاحي بـ216 مليون أورو للمغرب مع الاتحاد الأوروبي"
   },
   {
    "cls": "c-tech",
    "u": "sci-alpine-a390-recall-fire-risk-2026.html",
    "au": "323",
-   "k": "علوم وتكنولوجيا",
    "img": "https://mawja7.com/copper-windings-electric-motor-illustrative-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
    "title": "ألبين توقف أكثر من 1100 سيارة كهربائية بسبب خطر حريق"
   },
   {
    "cls": "c-economy",
    "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
    "au": "322",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/port-cranes-dusk-trade-illustrative-2026t.jpg",
+   "k": "اقتصاد",
    "title": "المبادلات التجارية بين المغرب والصين تقترب من عشرة مليارات دولار"
   },
   {
    "cls": "c-tangier",
    "u": "tanja-tangier-bar-association-baghil-election-2026.html",
    "au": "321",
-   "k": "طنجة",
    "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg",
+   "k": "طنجة",
    "title": "عزيز البغيل نقيبا لهيئة المحامين بطنجة"
   },
   {
    "cls": "c-tech",
    "u": "sci-ev-battery-energy-control-settat-2026.html",
    "au": "320",
-   "k": "علوم وتكنولوجيا",
    "img": "https://mawja7.com/electric-car-charging-port-illustrative-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
    "title": "تحكم حسابي يقلص استهلاك بطارية السيارة الكهربائية"
   },
   {
@@ -901,7 +901,7 @@
     "on": false,
     "img": "https://mawja7.com/culture-encgt-defence-2026p.jpg",
     "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
-    "title": "مناقشة أطروحة دكتوراه حول تسيير منظمات الفنون الحية بالمغرب بطنجة",
+    "title": "أطروحة دكتوراه بطنجة حول تسيير منظمات الفنون الحية بحضور الوزير المنتدب المكلف بالشباب",
     "whole": false,
     "ar": "",
     "k": "ثقافة وفن",

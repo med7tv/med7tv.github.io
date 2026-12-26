@@ -733,7 +733,10 @@ def main(argv):
             # 26 Dec 2026: a --rebuild of a page that already owns the newest clip has to be
             # allowed to keep it. Without this the rebuild aborts on its own clip and the page
             # never takes a new picture — the exact dead end a picture swap hit today.
-            assert n > top or (REBUILD and n == top), \
+            # A rebuild of an older story reuses the clip it already owns, whatever the
+            # newest clip is: the page is being corrected, not renumbered.
+            own = [r for r in clips if r['n'] == n and r['u'] == d['slug'] + '.html']
+            assert n > top or (REBUILD and (n == top or own)), \
                 'clip %d is not newer than the newest clip (%d)' % (n, top)
         if n != top + 1:
             print('warn: clip %d leaves a gap after %d; the player reads parts by number, '
