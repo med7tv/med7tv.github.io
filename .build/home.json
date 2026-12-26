@@ -72,6 +72,30 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-justice-rental-contracts-written-answer-2026.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/apartment-building-facade-rental-illustrative-2026t.jpg\" alt=\"واجهة بناية سكنية بشرفات زجاجية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "وزير العدل يضع «الساروت» والتلاعب بالعقود على طاولة تقييم قانوني الكراء",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/party-leadership-meeting-room-illustrative-2026t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة بيضاء وكراسي جلدية وجدران زجاجية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "الأحرار.. شوكي يحل اللجنة التحضيرية للمؤتمر الوطني الثامن ويوقف أشغالها",
+     "date": "25 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -92,30 +116,6 @@
      "k": "سياسة",
      "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة",
      "date": "23 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"gov-stairs-illustrative-2026t.jpg\" alt=\"درج خرساني بدرابزين معدني داخل مبنى مؤسسي\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "حموشي يستقبل رئيس جهاز أمن الدولة الكويتي لبحث التعاون الاستخباراتي ومكافحة الإرهاب",
-     "date": "23 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-mansouri-fuel-subsidy-58-billion.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/fuel-pump-refueling-pexels-2026t.jpg\" alt=\"خرطوم مضخة وقود يملأ خزان سيارة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "المنصوري تقول إن تسقيف أسعار المحروقات كان سيكلف 58 مليار درهم",
-     "date": "22 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -246,27 +246,39 @@
    "items": [
     {
      "type": "big",
-     "u": "culture-ccm-film-support-third-session-2026.html",
+     "u": "culture-customs-museum-rabat-2026.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/cinema-screen-empty-illustrative-2026t.jpg\" alt=\"شاشة سينما فارغة بين ستارتين حمراوين، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/customs-museum-scale-illustrative-2026t.jpg\" alt=\"ميزان نحاسي قديم بذراعين وكفتين معلقتين داخل خزانة خشبية داكنة، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
-     "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة",
+     "title": "الرباط.. تدشين المتحف الجديد للجمارك بمسار يمتد لأكثر من اثني عشر قرنا",
      "date": "25 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "culture-farmati-film-carthage-pro-prize.html",
+     "u": "culture-ccm-film-support-third-session-2026.html",
      "wrap": true,
      "cls": "c-culture th",
+     "img": "<img src=\"https://mawja7.com/cinema-screen-empty-illustrative-2026t.jpg\" alt=\"شاشة سينما فارغة بين ستارتين حمراوين، صورة توضيحية\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة",
+     "date": "25 دجنبر 2026",
+     "dek": "لجنة دعم إنتاج الأعمال السينمائية تنهي دورتها الثالثة برسم سنة ألفين وستة وعشرين، بعد أن تدارست من الخامس عشر إلى الرابع والعشرين من دجنبر اثنين وخمسين مشروع فيلم روائي طويل وثلاثين مشروعا وثائقيا حول الثقافة الحسانية، وأعلى التسبيقات ثلاثة ملايين وسبعمائة ألف درهم لفيلم سيناريو جيهان البحار ونادية كمالي."
+    },
+    {
+     "type": "card",
+     "u": "culture-farmati-film-carthage-pro-prize.html",
+     "wrap": false,
+     "cls": "c-culture ",
      "img": "<img src=\"https://mawja7.com/carthage-pro-cinema-hall-pexels-2026t.jpg\" alt=\"قاعة سينما بمقاعد حمراء وجمهور يتوافد قبل بدء العرض، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "فيلم مغربي يفوز بجائزة في منصة قرطاج برو",
      "date": "22 دجنبر 2026",
-     "dek": "مشروع الفيلم المغربي «ثلاثون سنة بعد» لمصطفى فرماتي يفوز بجائزة في ورشة تكميل، ضمن الدورة السابعة والثلاثين لأيام قرطاج السينمائية التي تختتم السبت بتونس"
+     "dek": ""
     },
     {
      "type": "card",
@@ -290,18 +302,6 @@
      "k": "ثقافة وفن",
      "title": "رحيل محمد منير «الكينغ» عن 72 سنة بعد وعكة صحية",
      "date": "21 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "cul-chef-mohamed-ouach-michelin-tarragona-2026.html",
-     "wrap": false,
-     "cls": "c-culture ",
-     "img": "<img src=\"cul-chef-plate-illustrative-2026t.jpg\" alt=\"الطاهي محمد قواش يحمل كأس نجمة ميشلان\" loading=\"lazy\">",
-     "label": "ثقافة وفن",
-     "k": "ثقافة وفن",
-     "title": "الطاهي المغربي محمد قواش ينال نجمة ميشلان في إسبانيا",
-     "date": "18 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -378,27 +378,15 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
+     "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg\" alt=\"زقاق بين جدران بيضاء ومبان تقليدية في ضوء النهار مع فانوس معدني معلق، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg\" alt=\"لقطة قريبة لسطح لحم أحمر طازج بملمس ليفي، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
-     "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع",
+     "title": "أكادير.. إيداع صاحب شركة لتوزيع اللحوم وابنه وأربعة مستخدمين سجن أيت ملول",
      "date": "25 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "row",
-     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
-     "img": "<img src=\"https://mawja7.com/school-corridor-empty-illustrative-2026t.jpg\" alt=\"ممر داخلي فارغ بمبنى تعليمي ومعاطف معلقة على الجدار، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون",
-     "date": "25 دجنبر 2026",
-     "dek": "المديرية الإقليمية للتربية الوطنية بمكناس تقول في بيان إن العنف الذي أصاب ثلاثة تلاميذ بالثانوية التأهيلية الخوارزمي ليس مرتبطا بالحياة المدرسية ولا بخلافات بين التلاميذ، بل بخلافات متراكمة بين قبيلتين، وتنفي تسجيل أي وفاة."
     },
     {
      "type": "row",
@@ -413,6 +401,30 @@
      "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية."
     },
     {
+     "type": "row",
+     "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
+     "img": "<img src=\"https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg\" alt=\"زقاق بين جدران بيضاء ومبان تقليدية في ضوء النهار مع فانوس معدني معلق، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع",
+     "date": "25 دجنبر 2026",
+     "dek": "ولاية أمن أكادير تعتمد دوريتي «أمان» و«مدار» ضمن منظومتها الميدانية، بمراقبة بصرية شاملة وقراءة آلية للوحات الترقيم والتعرف على الوجوه، في إطار استراتيجية المديرية العامة للأمن الوطني لتوظيف الذكاء الاصطناعي."
+    },
+    {
+     "type": "card",
+     "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
+     "wrap": false,
+     "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/school-corridor-empty-illustrative-2026t.jpg\" alt=\"ممر داخلي فارغ بمبنى تعليمي ومعاطف معلقة على الجدار، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون",
+     "date": "25 دجنبر 2026",
+     "dek": ""
+    },
+    {
      "type": "card",
      "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
      "wrap": false,
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد",
-     "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/elderly-hands-pension-illustrative-2026t.jpg\" alt=\"يدان متجعدتان متشابكتان في ضوء دافئ، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع",
      "date": "25 دجنبر 2026",
      "dek": ""
     }
@@ -525,32 +525,37 @@
  ],
  "tline": [
   {
+   "u": "pol-justice-rental-contracts-written-answer-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "وزير العدل يضع «الساروت» والتلاعب بالعقود على طاولة تقييم قانوني الكراء"
+  },
+  {
+   "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الأحرار.. شوكي يحل اللجنة التحضيرية للمؤتمر الوطني الثامن ويوقف أشغالها"
+  },
+  {
+   "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "أكادير.. إيداع صاحب شركة لتوزيع اللحوم وابنه وأربعة مستخدمين سجن أيت ملول"
+  },
+  {
+   "u": "culture-customs-museum-rabat-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الرباط.. تدشين المتحف الجديد للجمارك بمسار يمتد لأكثر من اثني عشر قرنا"
+  },
+  {
    "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير"
-  },
-  {
-   "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم"
-  },
-  {
-   "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم"
-  },
-  {
-   "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
-  },
-  {
-   "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
   }
  ],
  "ticker": [
+  {
+   "u": "pol-justice-rental-contracts-written-answer-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "وزير العدل يضع «الساروت» والتلاعب بالعقود على طاولة تقييم قانوني الكراء"
+  },
   {
    "u": "world-spain-king-christmas-ceuta-migration-2026.html",
    "date": "25 دجنبر 2026",
@@ -587,9 +592,19 @@
    "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد"
   },
   {
+   "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "أكادير.. إيداع صاحب شركة لتوزيع اللحوم وابنه وأربعة مستخدمين سجن أيت ملول"
+  },
+  {
    "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
    "date": "25 دجنبر 2026",
    "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع"
+  },
+  {
+   "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الأحرار.. شوكي يحل اللجنة التحضيرية للمؤتمر الوطني الثامن ويوقف أشغالها"
   },
   {
    "u": "health-hospitals-47-measures-circular-82-2026.html",
@@ -622,6 +637,11 @@
    "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم"
   },
   {
+   "u": "culture-customs-museum-rabat-2026.html",
+   "date": "25 دجنبر 2026",
+   "title": "الرباط.. تدشين المتحف الجديد للجمارك بمسار يمتد لأكثر من اثني عشر قرنا"
+  },
+  {
    "u": "culture-ccm-film-support-third-session-2026.html",
    "date": "25 دجنبر 2026",
    "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة"
@@ -650,75 +670,87 @@
    "u": "sport-raja-wydad-derby-result-2026.html",
    "date": "24 دجنبر 2026",
    "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع"
-  },
-  {
-   "u": "sport-raja-wydad-derby-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "ديربي الرجاء والوداد الخميس بحضور جماهير الرجاء فقط والرجاء يراسل العصبة لتعديل القرار"
-  },
-  {
-   "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم"
-  },
-  {
-   "u": "society-cndh-ceuta-crossing-report-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "تقرير حقوقي يوثق إحدى عشرة وفاة واعتداءات جنسية في أحداث العبور الجماعي إلى سبتة ويدعو إلى تحقيقات مستقلة"
-  },
-  {
-   "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
-   "date": "24 دجنبر 2026",
-   "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027"
   }
  ],
  "stories": [
   {
+   "cls": "c-politics",
+   "u": "pol-justice-rental-contracts-written-answer-2026.html",
+   "au": "317",
+   "k": "سياسة",
+   "img": "https://mawja7.com/apartment-building-facade-rental-illustrative-2026t.jpg",
+   "title": "وهبي يرصد «الساروت» ويقيّم قانوني الكراء"
+  },
+  {
+   "cls": "c-politics",
+   "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
+   "au": "316",
+   "k": "سياسة",
+   "img": "https://mawja7.com/party-leadership-meeting-room-illustrative-2026t.jpg",
+   "title": "شوكي يحل اللجنة التحضيرية لمؤتمر الأحرار"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
+   "au": "314",
+   "k": "مجتمع",
+   "img": "https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg",
+   "title": "ستة أشخاص في السجن بأيت ملول في قضية اللحوم الفاسدة بأكادير"
+  },
+  {
+   "cls": "c-culture",
+   "u": "culture-customs-museum-rabat-2026.html",
+   "au": "313",
+   "k": "ثقافة وفن",
+   "img": "https://mawja7.com/customs-museum-scale-illustrative-2026t.jpg",
+   "title": "متحف جديد للجمارك بالرباط يوثق أكثر من اثني عشر قرنا"
+  },
+  {
    "cls": "c-health",
    "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
    "au": "312",
-   "k": "صحة",
    "img": "https://mawja7.com/hospital-ward-empty-illustrative-2026t.jpg",
+   "k": "صحة",
    "title": "مستشفى جهوي جديد بالداخلة بطاقة مائة وواحد سرير"
   },
   {
    "cls": "c-economy",
    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
    "au": "311",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/fish-market-trays-illustrative-2026t.jpg",
+   "k": "اقتصاد",
    "title": "تعليق تصدير الأسماك البيضاء وتسقيف السردين في خمسة دراهم"
   },
   {
    "cls": "c-economy",
    "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
    "au": "310",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/highway-empty-daylight-illustrative-2026t.jpg",
+   "k": "اقتصاد",
    "title": "خمسة مقاطع جديدة في طريق عين عودة ووادي زم تدخل مرحلة الأشغال"
   },
   {
    "cls": "c-society",
    "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
    "au": "309",
-   "k": "مجتمع",
    "img": "https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg",
+   "k": "مجتمع",
    "title": "دوريتا «أمان» و«مدار» تدخلان الخدمة في أكادير نهاية الأسبوع"
   },
   {
    "cls": "c-society",
    "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
    "au": "308",
-   "k": "مجتمع",
    "img": "https://mawja7.com/school-corridor-empty-illustrative-2026t.jpg",
+   "k": "مجتمع",
    "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
   },
   {
    "cls": "c-sports",
    "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
    "au": "307",
-   "k": "رياضة",
    "img": "https://mawja7.com/football-goal-net-stadium-illustrative-2026t.jpg",
+   "k": "رياضة",
    "title": "العصبة الاحترافية تمنع أربعة أندية من الانتداب في الميركاتو الشتوي"
   },
   {
@@ -786,6 +818,14 @@
    "title": "خطاب عيد الميلاد: سبتة والهجرة"
   },
   {
+   "cls": "c-society",
+   "u": "society-cndh-ceuta-evidence-denials-2026.html",
+   "au": "315",
+   "img": "https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg",
+   "k": "مجتمع",
+   "title": "أدلة جديدة في تقرير العبور الجماعي إلى سبتة"
+  },
+  {
    "cls": "c-sports",
    "u": "sport-raja-wydad-derby-result-2026.html",
    "au": "297",
@@ -832,99 +872,59 @@
    "img": "https://mawja7.com/remote-id-renewal-phone-illustrative-2026t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "تجديد البطاقة الوطنية عن بعد يقترب من الإطلاق"
-  },
-  {
-   "cls": "c-society",
-   "u": "society-cndh-ceuta-crossing-report-2026.html",
-   "au": "291",
-   "img": "https://mawja7.com/ceuta-report-fence-illustrative-2026t.jpg",
-   "k": "مجتمع",
-   "title": "تقرير حقوقي عن أحداث العبور إلى سبتة"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
-   "au": "290",
-   "img": "https://mawja7.com/bam-cyber-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "اتفاقية لتعزيز الأمن السيبراني للقطاع البنكي"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
-   "au": "289",
-   "img": "https://mawja7.com/glass-tower-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "سقف الاستثمار بالخارج يرتفع إلى مئتي مليون"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-45-primary-health-facilities-four-regions-2026.html",
-   "au": "288",
-   "img": "https://mawja7.com/hospital-block-illustrative-2026t.jpg",
-   "k": "صحة",
-   "title": "خمسة وأربعون مؤسسة صحية تدخل الخدمة"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
-   "au": "287",
-   "img": "https://mawja7.com/gid-fournisseurs-desk-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "منصة الأداءات متوقفة والمقاولات تنتظر"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-politics",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/apartment-building-facade-rental-illustrative-2026.jpg",
+    "u": "pol-justice-rental-contracts-written-answer-2026.html",
+    "title": "وزير العدل يضع «الساروت» والتلاعب بالعقود على طاولة تقييم قانوني الكراء",
+    "whole": false,
+    "ar": "",
+    "k": "سياسة",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/party-leadership-meeting-room-illustrative-2026.jpg",
+    "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
+    "title": "الأحرار.. شوكي يحل اللجنة التحضيرية للمؤتمر الوطني الثامن ويوقف أشغالها",
+    "whole": false,
+    "ar": "",
+    "k": "سياسة",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/meat-distribution-raw-beef-illustrative-2026.jpg",
+    "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
+    "title": "أكادير.. إيداع صاحب شركة لتوزيع اللحوم وابنه وأربعة مستخدمين سجن أيت ملول",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/customs-museum-scale-illustrative-2026.jpg",
+    "u": "culture-customs-museum-rabat-2026.html",
+    "title": "الرباط.. تدشين المتحف الجديد للجمارك بمسار يمتد لأكثر من اثني عشر قرنا",
+    "whole": false,
+    "ar": "",
+    "k": "ثقافة وفن",
+    "d": "25 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/hospital-ward-empty-illustrative-2026.jpg",
     "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
     "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير",
     "whole": false,
     "ar": "",
     "k": "صحة",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/fish-market-trays-illustrative-2026.jpg",
-    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
-    "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/highway-empty-daylight-illustrative-2026.jpg",
-    "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
-    "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/moroccan-street-daylight-illustrative-2026.jpg",
-    "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
-    "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
-    "d": "25 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/school-corridor-empty-illustrative-2026.jpg",
-    "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-    "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "25 دجنبر 2026"
    }
   ]

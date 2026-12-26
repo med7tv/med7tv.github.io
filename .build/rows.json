@@ -51,9 +51,11 @@
   },
   "politics.html": {
    "groups": [
-    21
+    23
    ],
    "order": [
+    "pol-justice-rental-contracts-written-answer-2026.html",
+    "pol-ahrar-party-congress-committee-dissolved-2026.html",
     "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
     "pol-rahou-kellaa-competences-decision-2026.html",
     "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
@@ -236,10 +238,11 @@
   },
   "culture.html": {
    "groups": [
-    13,
+    14,
     20
    ],
    "order": [
+    "culture-customs-museum-rabat-2026.html",
     "culture-ccm-film-support-third-session-2026.html",
     "culture-farmati-film-carthage-pro-prize.html",
     "cul-saqqara-19th-dynasty-discovery-2026.html",
@@ -332,13 +335,14 @@
   },
   "society.html": {
    "groups": [
-    34,
+    35,
     32
    ],
    "order": [
+    "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
+    "society-cndh-ceuta-evidence-denials-2026.html",
     "soc-agadir-smart-patrols-aman-madar-2026.html",
     "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-    "society-cndh-ceuta-evidence-denials-2026.html",
     "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
     "soc-pensions-minimum-1700-retirees-demands-2026.html",
     "society-cndh-ceuta-crossing-report-2026.html",
@@ -3776,14 +3780,6 @@
    "k": "مجتمع",
    "cls": "c-society th"
   },
-  "society.html|society-cndh-ceuta-evidence-denials-2026.html": {
-   "u": "society-cndh-ceuta-evidence-denials-2026.html",
-   "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية.",
-   "img": "<img src=\"https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg\" alt=\"عنبر مستشفى فارغ وحوامل محاليل، صورة توضيحية\" loading=\"lazy\">",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
-  },
   "sports.html|sport-pro-league-club-licence-classification-transfer-ban-2026.html": {
    "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
    "dek": "العصبة الوطنية لكرة القدم الاحترافية تصنف أندية القسم الأول إلى ثلاث فئات حسب وضعها المالي والتدبيري قبل سوق الانتقالات الشتوية: ستة أندية دون قيود إضافية، وأندية تخضع لسقف مالي والتزام نموذجي، وأربعة أندية ممنوعة من الانتداب.",
@@ -3831,6 +3827,46 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "society.html|society-cndh-ceuta-evidence-denials-2026.html": {
+   "u": "society-cndh-ceuta-evidence-denials-2026.html",
+   "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية.",
+   "img": "<img src=\"https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg\" alt=\"عنبر مستشفى فارغ وحوامل محاليل، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "culture.html|culture-customs-museum-rabat-2026.html": {
+   "u": "culture-customs-museum-rabat-2026.html",
+   "dek": "وزير الاقتصاد والمالية والنجاعة العمومية فوزي لقجع يترأس بالرباط حفل تدشين المتحف الجديد لإدارة الجمارك والضرائب غير المباشرة داخل فضاء جديد بمقرها المركزي، بمعرض دائم يوثق أكثر من اثني عشر قرنا من تاريخ المؤسسة ويعرض محجوزات مرتبطة بمكافحة التهريب.",
+   "img": "<img src=\"https://mawja7.com/customs-museum-scale-illustrative-2026t.jpg\" alt=\"ميزان نحاسي قديم بذراعين وكفتين معلقتين داخل خزانة خشبية داكنة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
+  },
+  "society.html|soc-agadir-spoiled-meat-inezgane-prosecution-2026.html": {
+   "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
+   "dek": "وكيل الملك لدى المحكمة الابتدائية بإنزكان يتابع ستة أشخاص في حالة اعتقال ويأمر بإيداعهم السجن المحلي بأيت ملول، في قضية اللحوم الفاسدة بأكادير، بتهم الغش في منتجات موجهة للاستهلاك البشري وحيازة مواد غذائية فاسدة من أصل حيواني.",
+   "img": "<img src=\"https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg\" alt=\"لقطة قريبة لسطح لحم أحمر طازج بملمس ليفي، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "politics.html|pol-ahrar-party-congress-committee-dissolved-2026.html": {
+   "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
+   "dek": "رئاسة حزب التجمع الوطني للأحرار تعلن حل اللجنة التحضيرية للمؤتمر الوطني الثامن ووقف أشغالها ابتداء من 25 دجنبر 2026، استنادا إلى المادة 38 من النظام الأساسي، بسبب تجاوزات واختلالات تنظيمية، وإلى حين البت في المسائل المثارة.",
+   "img": "<img src=\"https://mawja7.com/party-leadership-meeting-room-illustrative-2026t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة بيضاء وكراسي جلدية وجدران زجاجية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-justice-rental-contracts-written-answer-2026.html": {
+   "u": "pol-justice-rental-contracts-written-answer-2026.html",
+   "dek": "جواب كتابي لوزير العدل عبد اللطيف وهبي يرصد ممارسات غير قانونية في التعاقد على الكراء، من بينها «الساروت» وإبرام عقود دون علم المالك، ويعرض ضوابط الزيادة في الوجيبة الكرائية، ويعلن تقييم قانوني الكراء لرصد الحاجة إلى تعديل.",
+   "img": "<img src=\"https://mawja7.com/apartment-building-facade-rental-illustrative-2026t.jpg\" alt=\"واجهة بناية سكنية بشرفات زجاجية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }
