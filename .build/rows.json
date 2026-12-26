@@ -244,10 +244,11 @@
   },
   "culture.html": {
    "groups": [
-    15,
+    16,
     20
    ],
    "order": [
+    "culture-jannat-egypt-singing-ban-artists-club-2026.html",
     "culture-morocco-live-arts-management-thesis-defence-2026.html",
     "culture-customs-museum-rabat-2026.html",
     "culture-ccm-film-support-third-session-2026.html",
@@ -4002,6 +4003,14 @@
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "culture.html|culture-jannat-egypt-singing-ban-artists-club-2026.html": {
+   "u": "culture-jannat-egypt-singing-ban-artists-club-2026.html",
+   "dek": "نقابة المهن الموسيقية المصرية أوقفت المغربية جنات والسورية أصالة نصري عن مزاولة المهنة وأحالتهما على التحقيق، على خلفية مقطع قديم أعيد تداوله بعد رحيل محمد منير",
+   "img": "<img src=\"https://mawja7.com/microphone-stage-blue-light-illustrative-2026t.jpg\" alt=\"ميكروفون على خشبة مسرح تحت ضوء أزرق، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }
