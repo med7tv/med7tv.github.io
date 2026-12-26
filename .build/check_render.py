@@ -33,7 +33,7 @@ BASE = 'https://mawja7.com/'
 
 MAIN = ['index.html', 'brief.html', 'video.html', 'about.html', 'audio.html', 'radio.html',
         'search.html', 'published.html', 'tangier.html', 'politics.html', 'economy.html',
-        'sports.html', 'culture.html', 'world.html', 'society.html', 'health.html', 'tech.html']
+        'sports.html', 'culture.html', 'world.html', 'society.html', 'health.html', 'tech.html', '404.html']
 
 PCT = re.compile(r'%[0-9A-Fa-f]{2}')
 URL = re.compile(r'https?://|(?<![\w.])www\.')
@@ -70,8 +70,15 @@ def text_of(fragment):
 
 def read(page):
     if LIVE:
-        with urllib.request.urlopen(BASE + page, timeout=30) as r:
-            return r.read().decode('utf8', 'replace')
+        try:
+            with urllib.request.urlopen(BASE + page, timeout=30) as r:
+                return r.read().decode('utf8', 'replace')
+        except urllib.error.HTTPError as e:
+            # 404.html answers with a 404 status by definition; the body is the page a reader
+            # sees on a dead link, so read it instead of calling the page unreadable.
+            if page == '404.html':
+                return e.read().decode('utf8', 'replace')
+            raise
     return open(SITE + page, encoding='utf8').read()
 
 

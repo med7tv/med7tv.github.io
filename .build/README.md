@@ -159,7 +159,12 @@ comparison downstream is noise. The build fix is the same shape: a missing stamp
   text, a headline that swallowed two fields, images with a broken src, and template leftovers
   ({{ }}, ${ }, %s, undefined, NaN, [[ ]]). `--live` checks what mawja7.com actually serves
   instead of the checkout. A picture slot with no photo, and an image with no alt text, are
-  printed as notes: the fix there is a photo or a caption, not markup.
+  printed as notes: the fix there is a photo or a caption, not markup. 404.html is checked with
+  the rest (26 Dec 2026): it is the page a reader meets on a dead link and it carries the drawer,
+  so it was hiding a fault the sweep had already fixed elsewhere. Its 404 status is the page
+  answering as it should, so `--live` reads the body rather than calling it unreadable. A drawer
+  entry that wraps the whole brief in one anchor is the "link swallowed a block" class: the
+  link name should be the date and headline only, with the brief text outside it.
 - `check_links.py` — every internal page link resolves to a file. The daily check runs it
   first, because a dead link reaches a reader before it reaches us.
 - `check_clips_agree.py` — proves the clip registry and every surface built from it agree, both
