@@ -140,11 +140,34 @@ def main():
         print('note: %d image(s) without alt text on %d page(s), accessibility only'
               % (len(noalt), len(set(noalt))))
     if problems:
-        for p in problems[:80]:
-            print('FAIL', p)
-        if len(problems) > 80:
-            print('... %d more' % (len(problems) - 80))
-        print('%d display problem(s) on %d page(s)' % (len(problems), len(checked)))
+        # Grouped: one line per class of fault, with the count, the number of pages and one
+        # example. A flat list of 96 lines told nobody which fault was the big one (main,
+        # 25 Dec 2026 21:48); the classes are named here so the line is readable on its own.
+        classes = (
+            ('link carries', 'link swallowed a block'),
+            ('link with no text', 'link with no text'),
+            ('headline', 'headline over 170 characters'),
+            ('template leftover', 'template leftover'),
+            ('percent-encoded', 'percent-encoded text'),
+            ('raw address', 'raw address printed as text'),
+            ('image with no src', 'image with no src'),
+            ('image file missing', 'image file missing'),
+        )
+        groups = {}
+        for pr in problems:
+            for key, name in classes:
+                if key in pr:
+                    groups.setdefault(name, []).append(pr)
+                    break
+            else:
+                groups.setdefault('other', []).append(pr)
+        for name in sorted(groups, key=lambda k: -len(groups[k])):
+            items = groups[name]
+            pages_hit = len(set(i.split(':', 1)[0] for i in items))
+            print('FAIL %-34s %4d  on %3d page(s)  e.g. %s'
+                  % (name, len(items), pages_hit, items[0][:150]))
+        print('%d display problem(s) in %d class(es) on %d page(s)'
+              % (len(problems), len(groups), len(checked)))
         return 1
     print('display ok: %d page(s) carry no raw markup, no empty links, no broken images' % len(checked))
     return 0
