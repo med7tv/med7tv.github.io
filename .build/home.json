@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-morocco-eu-agrifood-surplus-216m-2026.html",
+     "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/engine-components-illustrative-2026t.jpg\" alt=\"محرك طائرة معروض في ورشة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "المغرب يحافظ على صدارة العرب في تصدير أجزاء الطائرات",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-morocco-eu-agrifood-surplus-216m-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/orange-grove-citrus-illustrative-2026t.jpg\" alt=\"برتقال على شجرة في بستان حمضيات، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب يسجل فائضا فلاحيا بـ216 مليون أورو مع الاتحاد الأوروبي",
      "date": "26 دجنبر 2026",
-     "dek": ""
+     "dek": "معطيات المفوضية الأوروبية للأشهر العشرة الأولى من سنة 2026 تظهر انتقالا من عجز 137 مليون أورو إلى فائض 216 مليون أورو، بعد تراجع الواردات الأوروبية بنسبة تسعة في المائة وارتفاع الصادرات المغربية بنسبة اثنين في المائة."
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "في ندوة بالرباط يوم 25 دجنبر 2026، قالت السفيرة يو جينسونغ إن المبادلات بين البلدين بلغت 9,95 مليار دولار في الأشهر التسعة الأولى من 2026، وإن الاستثمارات الصينية المباشرة بلغت 118 مليون دولار."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/fish-market-trays-illustrative-2026t.jpg\" alt=\"صواني معدنية تعرض أسماكا صغيرة على الثلج في واجهة بيع داخل سوق للسمك، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم",
      "date": "25 دجنبر 2026",
-     "dek": "وزير الصيد البحري أحمد المهدي مزواري يقول إن تعليق تصدير الأسماك البيضاء يبدأ الأسبوع المقبل، وإن السردين سيُباع بخمسة دراهم عند مغادرة موانئ الجنوب وسبعة في أسواق الجملة، فيما يشكك مهنيون في قابلية التسقيف للتنفيذ."
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم",
-     "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مفتوح بصفحات بيضاء وقلم على سطح فاتح، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الضريبة على الدخل: سقف الإعفاء يرتفع إلى ستين ألف درهم ابتداء من فاتح يناير",
      "date": "25 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "المغرب يحافظ على صدارة العرب في تصدير أجزاء الطائرات"
+  },
+  {
    "u": "sci-morocco-china-disaster-early-warning-2026.html",
    "date": "26 دجنبر 2026",
    "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر"
@@ -543,11 +548,6 @@
    "u": "sci-alpine-a390-recall-fire-risk-2026.html",
    "date": "26 دجنبر 2026",
    "title": "ألبين توقف أكثر من 1100 سيارة كهربائية بسبب خطر حريق"
-  },
-  {
-   "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر"
   }
  ],
  "ticker": [
@@ -595,6 +595,11 @@
    "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
    "date": "26 دجنبر 2026",
    "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر"
+  },
+  {
+   "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "المغرب يحافظ على صدارة العرب في تصدير أجزاء الطائرات"
   },
   {
    "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
@@ -665,14 +670,17 @@
    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
    "date": "25 دجنبر 2026",
    "title": "«واطيك» تدخل بورصة الدار البيضاء بطلب يفوق العرض بخمس وأربعين مرة"
-  },
-  {
-   "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الضريبة على الدخل: سقف الإعفاء يرتفع إلى ستين ألف درهم ابتداء من فاتح يناير"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
+   "au": "327",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/engine-components-illustrative-2026t.jpg",
+   "title": "المغرب أول مصدر عربي لأجزاء الطائرات وحادي عشر عالميا"
+  },
   {
    "cls": "c-tech",
    "u": "sci-morocco-china-disaster-early-warning-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/clinic-waiting-chairs-illustrative-2026t.jpg",
    "k": "صحة",
    "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
-   "au": "301",
-   "img": "https://mawja7.com/elderly-hands-pension-illustrative-2026t.jpg",
-   "k": "مجتمع",
-   "title": "المعاش الأدنى من يناير: مطالب بزيادة للجميع"
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/engine-components-illustrative-2026p.jpg",
+    "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
+    "title": "المغرب يحافظ على صدارة العرب في تصدير أجزاء الطائرات",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/dam-reservoir-illustrative-2026p.jpg",
     "u": "sci-morocco-china-disaster-early-warning-2026.html",
     "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "علوم وتكنولوجيا",
-    "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/port-cranes-dusk-trade-illustrative-2026p.jpg",
-    "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
-    "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "26 دجنبر 2026"
    }
   ]

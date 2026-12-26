@@ -84,9 +84,10 @@
   },
   "economy.html": {
    "groups": [
-    105
+    106
    ],
    "order": [
+    "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
     "eco-morocco-eu-agrifood-surplus-216m-2026.html",
     "eco-morocco-china-trade-near-ten-billion-2026.html",
     "eco-fish-export-suspension-sardine-price-cap-2026.html",
@@ -3948,6 +3949,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "economy.html|eco-morocco-aircraft-parts-exports-arab-leader-2026.html": {
+   "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
+   "dek": "المغرب حادي عشر عالميا سنة 2025 بصادرات من أجزاء الطائرات بلغت 1.9 مليار دولار، وصادرات قطاع الطيران بمختلف مكوناته 29.93 مليار درهم بزيادة 9.8 في المائة، وفق مكتب الصرف.",
+   "img": "<img src=\"https://mawja7.com/engine-components-illustrative-2026t.jpg\" alt=\"محرك طائرة معروض في ورشة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
