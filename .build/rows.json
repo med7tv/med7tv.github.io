@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    40
+    41
    ],
    "order": [
+    "tanja-tangier-bar-association-baghil-election-2026.html",
     "tan-tarifa-port-closure-ferries-tangier-2026.html",
     "tan-btr-tender-us-export-rules-2026.html",
     "tan-fnideq-ceuta-border-security-new-year-2026.html",
@@ -3894,6 +3895,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "tangier.html|tanja-tangier-bar-association-baghil-election-2026.html": {
+   "u": "tanja-tangier-bar-association-baghil-election-2026.html",
+   "dek": "اقتراع جرى يوم الجمعة 25 دجنبر 2026 بمحكمة الاستئناف أسفر عن فوز عزيز البغيل بمنصب النقيب خلفا لأنوار البلوقي، في أول انتخابات بموجب القانون الجديد لمهنة المحاماة.",
+   "img": "<img src=\"https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg\" alt=\"مطرقة قاض خشبية على مكتب داكن، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }

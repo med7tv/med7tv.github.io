@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
+     "u": "tanja-tangier-bar-association-baghil-election-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg\" alt=\"مطرقة قاض خشبية على مكتب داكن، صورة توضيحية\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/strait-rough-sea-illustrative-2026t.jpg\" alt=\"موج يتكسر على صخور في ضوء الغروب، صورة توضيحية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد",
      "date": "25 دجنبر 2026",
-     "dek": ""
+     "dek": "إغلاق ميناء طريفة عند الواحدة بعد الزوال من الرابع والعشرين من دجنبر مع تحذير برتقالي في مضيق جبل طارق ورياح بقوة ثمانية، ورحلتان ملغيتان من طريفة وطنجة نُقلتا إلى يوم عيد الميلاد، والجزيرة الخضراء تواصل رهنا بالطقس، من دون إعلان وقت لاستئناف الرحلات."
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "الشركة الصينية المكلفة بالأشغال تقول إنها مدرجة على قائمة رقابة تجارية أمريكية وتطلب من الموردين ضمان ألا تكون منتجاتهم وبرمجياتهم خاضعة لتلك القواعد، في مشروع بمدينة محمد السادس طنجة تيك."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tan-fnideq-ceuta-border-security-new-year-2026.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"https://mawja7.com/sea-surface-illustrative-2026t.jpg\" alt=\"سطح ماء أزرق متموج تحت ضوء النهار، صورة توضيحية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة",
      "date": "24 دجنبر 2026",
-     "dek": "القوات العمومية تعزز انتشارها على المسالك الحدودية بين معبر باب سبتة ومنطقة بليونش، والفنيدق تحتضن اجتماعا أمنيا رفيع المستوى، دون إعلان رسمي عن الحصيلة أو الأعداد."
+     "dek": ""
     },
     {
      "type": "card",
@@ -49,18 +61,6 @@
      "label": "طنجة",
      "k": "طنجة",
      "title": "مطار طنجة يقترب من ثلاثة ملايين مسافر بعد ارتفاع الحركة 8,3 في المائة",
-     "date": "23 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-loukkos-olive-mill-pollution-fines-2026.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"olive-mill-intake-illustrative-2026t.jpg\" alt=\"كمية كبيرة من حبوب الزيتون الأخضر والأسود مكوَّمة في حاوية استقبال معدنية\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "تلوث وادي اللكوس بالمرجان: 8 تنبيهات و14 محضر مخالفة وغرامات قد تتجاوز 300 ألف درهم",
      "date": "23 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "tanja-tangier-bar-association-baghil-election-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات"
+  },
+  {
    "u": "sci-ev-battery-energy-control-settat-2026.html",
    "date": "26 دجنبر 2026",
    "title": "تحكم حسابي مغربي يقلص استهلاك بطارية السيارة الكهربائية في المحاكاة"
@@ -543,14 +548,14 @@
    "u": "pol-justice-rental-contracts-written-answer-2026.html",
    "date": "26 دجنبر 2026",
    "title": "وزير العدل يضع «الساروت» والتلاعب بالعقود على طاولة تقييم قانوني الكراء"
-  },
-  {
-   "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الأحرار.. شوكي يحل اللجنة التحضيرية للمؤتمر الوطني الثامن ويوقف أشغالها"
   }
  ],
  "ticker": [
+  {
+   "u": "tanja-tangier-bar-association-baghil-election-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات"
+  },
   {
    "u": "sci-ev-battery-energy-control-settat-2026.html",
    "date": "26 دجنبر 2026",
@@ -665,14 +670,17 @@
    "u": "world-un-caretaker-secretary-general-pollard-2026.html",
    "date": "24 دجنبر 2026",
    "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة"
-  },
-  {
-   "u": "tech-dgsn-remote-id-renewal-2026.html",
-   "date": "24 دجنبر 2026",
-   "title": "الأمن الوطني يستكمل التطوير التقني لتجديد البطاقة الوطنية عن بعد ويعتزم إتاحة الخدمة قريبا"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tangier",
+   "u": "tanja-tangier-bar-association-baghil-election-2026.html",
+   "au": "321",
+   "k": "طنجة",
+   "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg",
+   "title": "عزيز البغيل نقيبا لهيئة المحامين بطنجة"
+  },
   {
    "cls": "c-tech",
    "u": "sci-ev-battery-energy-control-settat-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/pregnancy-maternity-illustrative-2026t.jpg",
    "k": "صحة",
    "title": "وفيات الأمهات تنزل إلى تسع وأربعين لكل مائة ألف"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
-   "au": "295",
-   "img": "https://mawja7.com/football-pitch-night-illustrative-2026t.jpg",
-   "k": "رياضة",
-   "title": "حكيمي في المركز الخامس عشر عالميا"
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-tangier",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026p.jpg",
+    "u": "tanja-tangier-bar-association-baghil-election-2026.html",
+    "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات",
+    "whole": false,
+    "ar": "",
+    "k": "طنجة",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/electric-car-charging-port-illustrative-2026p.jpg",
     "u": "sci-ev-battery-energy-control-settat-2026.html",
     "title": "تحكم حسابي مغربي يقلص استهلاك بطارية السيارة الكهربائية في المحاكاة",
@@ -916,16 +926,6 @@
     "ar": "",
     "k": "سياسة",
     "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/party-leadership-meeting-room-illustrative-2026.jpg",
-    "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
-    "title": "الأحرار.. شوكي يحل اللجنة التحضيرية للمؤتمر الوطني الثامن ويوقف أشغالها",
-    "whole": false,
-    "ar": "",
-    "k": "سياسة",
-    "d": "25 دجنبر 2026"
    }
   ]
  }
