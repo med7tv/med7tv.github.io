@@ -342,10 +342,11 @@
   },
   "society.html": {
    "groups": [
-    35,
+    36,
     32
    ],
    "order": [
+    "soc-casablanca-rotten-hides-seizure-2026.html",
     "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
     "society-cndh-ceuta-evidence-denials-2026.html",
     "soc-agadir-smart-patrols-aman-madar-2026.html",
@@ -3975,6 +3976,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "society.html|soc-casablanca-rotten-hides-seizure-2026.html": {
+   "u": "soc-casablanca-rotten-hides-seizure-2026.html",
+   "dek": "السلطات المحلية داهمت محلا بجنان اللوز في عمالة الحي الحسني يوم 25 دجنبر 2026 وحجزت جلود أبقار كانت موجهة لإعداد الوجبات ودجاجا فاسدا ومجمدين، في واقعة تعيد ملف المراقبة الغذائية إلى الواجهة.",
+   "img": "<img src=\"https://mawja7.com/raw-chicken-illustrative-2026t.jpg\" alt=\"لحوم معروضة في واجهة محل، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

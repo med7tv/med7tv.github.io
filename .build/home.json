@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
+     "u": "soc-casablanca-rotten-hides-seizure-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/raw-chicken-illustrative-2026t.jpg\" alt=\"لحوم معروضة في واجهة محل، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg\" alt=\"لقطة قريبة لسطح لحم أحمر طازج بملمس ليفي، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "أكادير.. إيداع صاحب شركة لتوزيع اللحوم وابنه وأربعة مستخدمين سجن أيت ملول",
      "date": "25 دجنبر 2026",
-     "dek": ""
+     "dek": "وكيل الملك لدى المحكمة الابتدائية بإنزكان يتابع ستة أشخاص في حالة اعتقال ويأمر بإيداعهم السجن المحلي بأيت ملول، في قضية اللحوم الفاسدة بأكادير، بتهم الغش في منتجات موجهة للاستهلاك البشري وحيازة مواد غذائية فاسدة من أصل حيواني."
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg\" alt=\"زقاق بين جدران بيضاء ومبان تقليدية في ضوء النهار مع فانوس معدني معلق، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع",
      "date": "25 دجنبر 2026",
-     "dek": "ولاية أمن أكادير تعتمد دوريتي «أمان» و«مدار» ضمن منظومتها الميدانية، بمراقبة بصرية شاملة وقراءة آلية للوحات الترقيم والتعرف على الوجوه، في إطار استراتيجية المديرية العامة للأمن الوطني لتوظيف الذكاء الاصطناعي."
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون",
-     "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/hospital-waiting-benches-empty-illustrative-2026t.jpg\" alt=\"مقاعد انتظار بيضاء فارغة في بهو خال، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد",
      "date": "25 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-casablanca-rotten-hides-seizure-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء"
+  },
+  {
    "u": "world-port-congestion-report-december-2026.html",
    "date": "26 دجنبر 2026",
    "title": "اضطرابات في موانئ إفريقية وأوروبية وآسيوية بسبب الحاويات والهجمات السيبرانية"
@@ -543,11 +548,6 @@
    "u": "sci-morocco-china-disaster-early-warning-2026.html",
    "date": "26 دجنبر 2026",
    "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر"
-  },
-  {
-   "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "أطروحة دكتوراه بطنجة حول تسيير منظمات الفنون الحية بحضور الوزير المنتدب المكلف بالشباب"
   }
  ],
  "ticker": [
@@ -560,6 +560,11 @@
    "u": "tanja-tangier-bar-association-baghil-election-2026.html",
    "date": "26 دجنبر 2026",
    "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات"
+  },
+  {
+   "u": "soc-casablanca-rotten-hides-seizure-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء"
   },
   {
    "u": "sci-morocco-china-disaster-early-warning-2026.html",
@@ -665,14 +670,17 @@
    "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الأحرار.. شوكي يحل اللجنة التحضيرية للمؤتمر الوطني الثامن ويوقف أشغالها"
-  },
-  {
-   "u": "health-hospitals-47-measures-circular-82-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-casablanca-rotten-hides-seizure-2026.html",
+   "au": "330",
+   "k": "مجتمع",
+   "img": "https://mawja7.com/raw-chicken-illustrative-2026t.jpg",
+   "title": "حجز جلود أبقار ودجاج فاسد بمحل في الحي الحسني بالدار البيضاء"
+  },
   {
    "cls": "c-world",
    "u": "world-port-congestion-report-december-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "الضريبة على الدخل: الشريحة المعفاة ترتفع إلى ستين ألف درهم في يناير"
-  },
-  {
-   "cls": "c-culture",
-   "u": "culture-ccm-film-support-third-session-2026.html",
-   "au": "304",
-   "img": "https://mawja7.com/cinema-screen-empty-illustrative-2026t.jpg",
-   "k": "ثقافة وفن",
-   "title": "دعم الإنتاج السينمائي: ستة أفلام طويلة وعشرة وثائقيات في الدورة الثالثة"
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/raw-chicken-illustrative-2026p.jpg",
+    "u": "soc-casablanca-rotten-hides-seizure-2026.html",
+    "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/port-crane-illustrative-2026p.jpg",
     "u": "world-port-congestion-report-december-2026.html",
     "title": "اضطرابات في موانئ إفريقية وأوروبية وآسيوية بسبب الحاويات والهجمات السيبرانية",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "علوم وتكنولوجيا",
-    "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/culture-encgt-defence-2026p.jpg",
-    "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
-    "title": "أطروحة دكتوراه بطنجة حول تسيير منظمات الفنون الحية بحضور الوزير المنتدب المكلف بالشباب",
-    "whole": false,
-    "ar": "",
-    "k": "ثقافة وفن",
     "d": "26 دجنبر 2026"
    }
   ]
