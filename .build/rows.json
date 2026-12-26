@@ -241,10 +241,11 @@
   },
   "culture.html": {
    "groups": [
-    14,
+    15,
     20
    ],
    "order": [
+    "culture-morocco-live-arts-management-thesis-defence-2026.html",
     "culture-customs-museum-rabat-2026.html",
     "culture-ccm-film-support-third-session-2026.html",
     "culture-farmati-film-carthage-pro-prize.html",
@@ -3930,6 +3931,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "culture.html|culture-morocco-live-arts-management-thesis-defence-2026.html": {
+   "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
+   "dek": "الباحث عبد الله هميميد ناقش يوم السبت 26 دجنبر 2026 أطروحة في علوم الاقتصاد والتسيير عن تكييف أدوات التسيير مع المنظمات الثقافية المغربية للفنون الحية، بلجنة ترأستها الأستاذة بشرى العبادي.",
+   "img": "<img src=\"https://mawja7.com/culture-encgt-defence-2026t.jpg\" alt=\"مناقشة أطروحة دكتوراه بالمدرسة الوطنية للتجارة والتسيير بطنجة\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }

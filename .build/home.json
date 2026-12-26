@@ -246,27 +246,39 @@
    "items": [
     {
      "type": "big",
-     "u": "culture-customs-museum-rabat-2026.html",
+     "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
      "wrap": false,
      "cls": "c-culture ",
+     "img": "<img src=\"https://mawja7.com/culture-encgt-defence-2026t.jpg\" alt=\"مناقشة أطروحة دكتوراه بالمدرسة الوطنية للتجارة والتسيير بطنجة\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "مناقشة أطروحة دكتوراه حول تسيير منظمات الفنون الحية بالمغرب بطنجة",
+     "date": "26 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "culture-customs-museum-rabat-2026.html",
+     "wrap": true,
+     "cls": "c-culture th",
      "img": "<img src=\"https://mawja7.com/customs-museum-scale-illustrative-2026t.jpg\" alt=\"ميزان نحاسي قديم بذراعين وكفتين معلقتين داخل خزانة خشبية داكنة، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "الرباط.. تدشين المتحف الجديد للجمارك بمسار يمتد لأكثر من اثني عشر قرنا",
      "date": "25 دجنبر 2026",
-     "dek": ""
+     "dek": "وزير الاقتصاد والمالية والنجاعة العمومية فوزي لقجع يترأس بالرباط حفل تدشين المتحف الجديد لإدارة الجمارك والضرائب غير المباشرة داخل فضاء جديد بمقرها المركزي، بمعرض دائم يوثق أكثر من اثني عشر قرنا من تاريخ المؤسسة ويعرض محجوزات مرتبطة بمكافحة التهريب."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "culture-ccm-film-support-third-session-2026.html",
-     "wrap": true,
-     "cls": "c-culture th",
+     "wrap": false,
+     "cls": "c-culture ",
      "img": "<img src=\"https://mawja7.com/cinema-screen-empty-illustrative-2026t.jpg\" alt=\"شاشة سينما فارغة بين ستارتين حمراوين، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "دعم الإنتاج السينمائي: ستة أفلام روائية طويلة وستة أفلام قصيرة وعشرة وثائقيات في الدورة الثالثة",
      "date": "25 دجنبر 2026",
-     "dek": "لجنة دعم إنتاج الأعمال السينمائية تنهي دورتها الثالثة برسم سنة ألفين وستة وعشرين، بعد أن تدارست من الخامس عشر إلى الرابع والعشرين من دجنبر اثنين وخمسين مشروع فيلم روائي طويل وثلاثين مشروعا وثائقيا حول الثقافة الحسانية، وأعلى التسبيقات ثلاثة ملايين وسبعمائة ألف درهم لفيلم سيناريو جيهان البحار ونادية كمالي."
+     "dek": ""
     },
     {
      "type": "card",
@@ -289,18 +301,6 @@
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "كشف أثري بجنوب سقارة: تابوت الملكة إيزيس نفرت وتابوت الأمير خع إم واست",
-     "date": "21 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "cul-mounir-death-2026.html",
-     "wrap": false,
-     "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/cul-mounir-death-2026t.jpg\" alt=\"رجل ستيني بشعر مجعد رمادي يجلس على كرسي خشبي حاملا ميكروفونا، مرتديا سترة رمادية فاتحة وقميصا أبيض، وخلفه أضواء مسرح وشاشة مضيئة\" loading=\"lazy\">",
-     "label": "ثقافة وفن",
-     "k": "ثقافة وفن",
-     "title": "رحيل محمد منير «الكينغ» عن 72 سنة بعد وعكة صحية",
      "date": "21 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "مناقشة أطروحة دكتوراه حول تسيير منظمات الفنون الحية بالمغرب بطنجة"
+  },
+  {
    "u": "eco-morocco-eu-agrifood-surplus-216m-2026.html",
    "date": "26 دجنبر 2026",
    "title": "المغرب يسجل فائضا فلاحيا بـ216 مليون أورو مع الاتحاد الأوروبي"
@@ -543,11 +548,6 @@
    "u": "tanja-tangier-bar-association-baghil-election-2026.html",
    "date": "26 دجنبر 2026",
    "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات"
-  },
-  {
-   "u": "sci-ev-battery-energy-control-settat-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "تحكم حسابي مغربي يقلص استهلاك بطارية السيارة الكهربائية في المحاكاة"
   }
  ],
  "ticker": [
@@ -590,6 +590,11 @@
    "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
    "date": "26 دجنبر 2026",
    "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر"
+  },
+  {
+   "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
+   "date": "26 دجنبر 2026",
+   "title": "مناقشة أطروحة دكتوراه حول تسيير منظمات الفنون الحية بالمغرب بطنجة"
   },
   {
    "u": "world-spain-king-christmas-ceuta-migration-2026.html",
@@ -665,14 +670,17 @@
    "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم"
-  },
-  {
-   "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الخميسات.. إطلاق أشغال خمسة مقاطع جديدة في الطريق السريع بين عين عودة ووادي زم"
   }
  ],
  "stories": [
+  {
+   "cls": "c-culture",
+   "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
+   "au": "325",
+   "k": "ثقافة وفن",
+   "img": "https://mawja7.com/culture-encgt-defence-2026t.jpg",
+   "title": "دكتوراه حول تسيير منظمات الفنون الحية بطنجة"
+  },
   {
    "cls": "c-economy",
    "u": "eco-morocco-eu-agrifood-surplus-216m-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/strait-rough-sea-illustrative-2026t.jpg",
    "k": "طنجة",
    "title": "طريفة: الرياح توقف العبّارات نحو طنجة"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-spain-king-christmas-ceuta-migration-2026.html",
-   "au": "299",
-   "img": "https://mawja7.com/microphone-address-illustrative-2026t.jpg",
-   "k": "حول العالم",
-   "title": "خطاب عيد الميلاد: سبتة والهجرة"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-culture",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/culture-encgt-defence-2026p.jpg",
+    "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
+    "title": "مناقشة أطروحة دكتوراه حول تسيير منظمات الفنون الحية بالمغرب بطنجة",
+    "whole": false,
+    "ar": "",
+    "k": "ثقافة وفن",
+    "d": "26 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/orange-grove-citrus-illustrative-2026p.jpg",
     "u": "eco-morocco-eu-agrifood-surplus-216m-2026.html",
     "title": "المغرب يسجل فائضا فلاحيا بـ216 مليون أورو مع الاتحاد الأوروبي",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "طنجة",
-    "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/electric-car-charging-port-illustrative-2026p.jpg",
-    "u": "sci-ev-battery-energy-control-settat-2026.html",
-    "title": "تحكم حسابي مغربي يقلص استهلاك بطارية السيارة الكهربائية في المحاكاة",
-    "whole": false,
-    "ar": "",
-    "k": "علوم وتكنولوجيا",
     "d": "26 دجنبر 2026"
    }
   ]
