@@ -115,7 +115,11 @@ comparison downstream is noise. The build fix is the same shape: a missing stamp
   That last class asks git when the page was added, so it is skipped in a shallow clone with a
   printed line saying so: on a shallow clone its failures are the truncated history, not the
   site, and `git fetch --unshallow` gives the real answer. `--page NEWFILE` makes the shape rules
-  fatal for the page under test.
+  fatal for the page under test. A root-level frame that carries a photographer and a licence
+  in credits.json is attributed, and does not need an images.json entry — that record is
+  what a copied library frame still needs (main, 26 Dec 2026). A Pexels licence whose source
+  is our own copy prints a note rather than failing: the credit is there, the photo page was
+  never recorded, so nobody can check the licence later.
 - `check_assets.py` — asks the live host for every photograph the pages name and every audio
   part the clip manifest says exists, and checks that clips.json and MED7_PARTS agree. A blank
   picture or a silent player is the failure this catches; both daily checks run it.

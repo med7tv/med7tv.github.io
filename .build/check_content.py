@@ -607,15 +607,34 @@ def check_credit_registry(problems, warnings):
         mm = re.search(r'<img[^>]*src="([^"]+)"', m.group(1))
         if not mm:
             continue
-        name = mm.group(1).split('/')[-1].split('?')[0]
+        src = mm.group(1)
+        name = src.split('/')[-1].split('?')[0]
+        in_library = '/images/' in src
         row = cred.get(name) or {}
         missing = []
         if not row:
             missing.append('no credit entry')
         elif not (row.get('source') or '').strip():
             missing.append('credit entry names no source')
+        # 26 Dec 2026, main: credits.json is the authoritative record for a frame we serve
+        # ourselves. A root-level frame that carries a photographer and a licence there IS
+        # attributed; only a library frame (images/<hash>.jpg) still has to appear in
+        # images.json, because that file is what records where a copied frame came from.
+        # Before this, every root-level frame was called unattributable for ever, which is
+        # the wrong fault: the credit existed and the localisation record did not.
         if name not in known:
-            missing.append('not in images.json')
+            if in_library or not (row.get('photographer') and row.get('licence')):
+                missing.append('not in images.json')
+            elif 'pexels.com' not in (row.get('source') or '') and \
+                    'pexels' in (row.get('licence') or '').lower():
+                # main, 26 Dec 2026: a contributor account named "Pixabay" on Pexels is not
+                # a mismatch - the account is Pixabay, the licence is Pexels. What matters is
+                # that the provenance is a Pexels id at all; when the source is our own host
+                # the id was never recorded and nobody can check the licence later.
+                note = ('note: %s: Pexels licence, no Pexels provenance (%s) - the source is '
+                        'our own copy, so the photo page was never recorded' % (f, name))
+                warnings.append(note)
+                print(note)
         # Drissi, 19 Dec 2026: an outlet's own photograph is allowed, but the reader must
         # see whose it is. The note under the picture is where the name goes.
         # the outlet as the credit line writes it - never the host name in the source URL,
