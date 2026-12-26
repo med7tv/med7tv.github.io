@@ -265,6 +265,42 @@ def local_image(url):
     return ''
 
 
+def first_seen():
+    """file -> the date it first appeared in git history, in one git call.
+
+    26 Dec 2026: this used to run one `git log -- <file>` per page, which is 400
+    subprocesses and about 100 s on a full site - long enough that the whole check stopped
+    finishing inside the window it is given, so a guard that was meant to run every morning
+    ran never. One `git log --diff-filter=A --name-only` over the whole history answers the
+    same question in 0.3 s: git prints commits newest first, so the last date seen for a path
+    is its first appearance. Returns None when git cannot answer, which is the same quiet
+    skip as before.
+    """
+    import subprocess
+    try:
+        # local time, not UTC: the page's «نُشر» line is written in Casablanca time, so a
+        # story published at 00:30 local is committed on the previous UTC day and would look
+        # a day early against a UTC date. 26 Dec 2026: three pages flagged for that reason.
+        out = subprocess.run(['git', 'log', 'origin/main', '--diff-filter=A',
+                              '--date=format-local:%Y-%m-%d', '--format=@%ad', '--name-only'],
+                             capture_output=True, text=True, timeout=120,
+                             env={**os.environ, 'TZ': 'Africa/Casablanca'}).stdout
+    except Exception:                                            # noqa: BLE001
+        return None
+    if not out.strip():
+        return None
+    seen, day = {}, None
+    for line in out.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        if line.startswith('@'):
+            day = line[1:]
+        elif day:
+            seen[line] = day          # newest first, so the oldest commit wins in the end
+    return seen or None
+
+
 def check_pubdate(problems, warnings):
     """A page may not be dated earlier than the day it first existed.
 
@@ -291,23 +327,22 @@ def check_pubdate(problems, warnings):
               '--diff-filter=A reads a truncated history there, and the failures it reports '
               'are that, not a site fault. Run git fetch --unshallow for the real answer.')
         return
+    seen = first_seen()
+    if seen is None:
+        return
     for f in sorted(glob.glob('*.html')):
         s = open(f, encoding='utf8').read()
         m = re.search(r'<b>نُشر:</b>\s*(\d{1,2})\s+([^\s<]+)\s+(\d{4})', s)
         if not m or m.group(2) not in MON:
             continue
         claimed = date(int(m.group(3)), MON[m.group(2)], int(m.group(1)))
-        try:
-            out = subprocess.run(['git','log','origin/main','--diff-filter=A','--format=%ad',
-                                  '--date=short','--',f], capture_output=True, text=True, timeout=10).stdout.split()
-        except Exception:
-            return
-        if not out:
+        stamp = seen.get(f)
+        if not stamp:
             continue
-        y, mo, d2 = (int(x) for x in out[-1].split('-'))
+        y, mo, d2 = (int(x) for x in stamp.split('-'))
         if claimed < date(y, mo, d2):
             line = ('pubdate: %s says نُشر %s but the page first existed %s'
-                    % (f, claimed.isoformat(), out[-1]))
+                    % (f, claimed.isoformat(), stamp))
             # The site was backfilled in the first fortnight, when pages carried the day of
             # the event rather than the day they went up. Those are history and are not
             # rewritten; the rule bites from 14 Dec 2026, the day the dating practice was set.

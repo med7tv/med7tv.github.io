@@ -61,4 +61,5 @@ PRE_PUBLISH_CHECKS = [
     '.build/check_variants.py',
 ]
 # these run against the live host, after the upload
-POST_UPLOAD_CHECKS = ['.build/check_assets.py', '.build/check_deploy.py', '.build/check_render.py']
+POST_UPLOAD_CHECKS = ['.build/check_assets.py', '.build/check_missing_assets.py',
+                       '.build/check_deploy.py', '.build/check_render.py']

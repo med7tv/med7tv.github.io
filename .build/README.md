@@ -119,6 +119,13 @@ comparison downstream is noise. The build fix is the same shape: a missing stamp
 - `check_assets.py` — asks the live host for every photograph the pages name and every audio
   part the clip manifest says exists, and checks that clips.json and MED7_PARTS agree. A blank
   picture or a silent player is the failure this catches; both daily checks run it.
+- `check_missing_assets.py` — every picture a page names must exist on the host, the
+  derived variants included. It resolves `<img src>`, the `data-img` a topic circle swaps
+  in, and any `url(...)` in an inline style against mawja7.com and names each file that is
+  not there with the pages that point at it; a 5xx is retried once before it is called
+  unstable. Written 26 Dec 2026, when the homepage's «سياسة» circle drew its background
+  from a `-c` variant that was never generated: 867 references, one missing, 3.4 s.
+  `check_assets.py` reads the `<img>` pictures only, which is why it never saw a CSS one.
 - `check_deploy.py` — compares every page on mawja7.com with the checkout, byte for byte, and
   prints both build stamps (`style.css?v=`, `app.js?v=`) so a page the host is still serving
   from the previous build is named as older rather than just "different". A clean repository
