@@ -50,7 +50,8 @@ REQUIRED = ('section', 'title', 'short', 'dek', 'body', 'summary', 'keys',
             'sources', 'slug')
 # brief: the desk's one-line attributed brief, shown in the «الأخبار باختصار» strip and
 # on brief.html when present. Without one those surfaces use the headline (24 Dec 2026).
-OPTIONAL = ('fignote', 'date', 'clip', 'brief', 'byline', 'imagereview', 'image', 'alt', 'fit', 'maxw', 'aspect', 'seealso')
+OPTIONAL = ('fignote', 'date', 'clip', 'brief', 'byline', 'imagereview', 'image', 'alt', 'fit', 'maxw', 'aspect', 'seealso',
+            'obituary')
 
 # Drissi's image rule (14 Dec 2026): every picture is looked at, pixel by pixel, before it
 # goes up, and the item records who looked and when. Items dated before that day predate

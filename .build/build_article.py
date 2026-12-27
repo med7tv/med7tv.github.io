@@ -237,9 +237,15 @@ def build_page(d, date_ar, next_row, rel_rows):
         place = 'طنجة'
     byline = 'بقلم: <b>هيئة تحرير موجة 7</b>' + (' - ' + place if place else '')
     rep(r'<div class="by">.*?</div>', lambda m: '<div class="by">%s</div>' % byline, 'byline')
-    rep(r'<a class="nextb" href="[^"]*"><b>التالي:</b>[^<]*</a>',
-        lambda m: '<a class="nextb" href="%s"><b>التالي:</b> %s</a>' % (next_row['u'], next_row['title']),
-        'next link')
+    # 27 Dec 2026 (main): a death notice is not content to browse. A data file with
+    # "obituary": true drops the next-story line and the «اقرأ أيضا» run below, and keeps the
+    # section navigation, the drawer, the audio player and the picture.
+    if d.get('obituary'):
+        rep(r'<a class="nextb" href="[^"]*"><b>التالي:</b>[^<]*</a>', lambda m: '', 'next link (obituary)')
+    else:
+        rep(r'<a class="nextb" href="[^"]*"><b>التالي:</b>[^<]*</a>',
+            lambda m: '<a class="nextb" href="%s"><b>التالي:</b> %s</a>' % (next_row['u'], next_row['title']),
+            'next link')
     rep(r'(data-sum>.*?</button><p>).*?(</p>)',
         lambda m: m.group(1) + summary + m.group(2), 'summary box')
     rep(r"<ul class='keys'>.*?</ul>",
@@ -269,7 +275,7 @@ def build_page(d, date_ar, next_row, rel_rows):
         if _u and _u not in _seen:
             _seen.add(_u)
             _also.append(_x)
-    also = ''.join(
+    also = '' if d.get('obituary') else ''.join(
         '<p class="also" dir="auto" style="font-size:15px;padding:8px 0 0">'
         'اقرأ أيضا: <a href="%s">%s</a></p>' % (x['u'], x['t'])
         for x in _also)
@@ -280,6 +286,9 @@ def build_page(d, date_ar, next_row, rel_rows):
             lambda m: srcs + also, 'sources line')
     elif also:
         rep(r'(</div>\s*(?:<div class="also")?)', lambda m: also + m.group(1), 'also line')
+    # An obituary keeps no «اقرأ أيضا» run at all, including one inherited from the template.
+    if d.get('obituary'):
+        rep(r'(?:<p class="also"[^>]*>.*?</p>\s*)+', lambda m: '', 'also run (obituary)')
     # The WhatsApp channel line ends every article (21 Dec 2026). It is injected here as
     # well as site-wide by gen_social.py so a page built from an older template still
     # carries it.
