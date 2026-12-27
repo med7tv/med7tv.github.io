@@ -109,6 +109,11 @@ def make(url, kind):
         if src_row and dst_name not in rows:
             row = dict(src_row)
             row['file'] = dst_name
+            # 26 Dec 2026: a variant copied from a row that names no source was still
+            # "a picture nobody can attribute" (check_content). Fall back to the file it
+            # was cut from, so no variant can exist without one.
+            if not row.get('source'):
+                row['source'] = HOST + rel
             rows[dst_name] = row
             json.dump(rows, open(CREDITS, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     except Exception as e:

@@ -344,10 +344,11 @@
   },
   "society.html": {
    "groups": [
-    37,
+    38,
     32
    ],
    "order": [
+    "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
     "soc-al-haouz-road-rn7-landslide-risk-2026.html",
     "soc-casablanca-rotten-hides-seizure-2026.html",
     "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
@@ -4029,6 +4030,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "society.html|soc-morocco-consumer-groups-fake-new-year-discounts-2026.html": {
+   "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
+   "dek": "رئيسا جامعتين مغربيتين يدعوان إلى التحقق من هوية البائع ومن السعر الحقيقي، ويسجلان فراغا قانونيا في التخفيضات المعروضة رقميا",
+   "img": "<img src=\"https://mawja7.com/shopping-bags-wallet-illustrative-2026.jpg\" alt=\"أكياس تسوق ومحفظة على طاولة خشبية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

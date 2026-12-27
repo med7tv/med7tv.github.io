@@ -413,3 +413,31 @@ delete route works or someone deletes them by hand:
 - 12-file commits crash the tab more often than not; 4 to 6 files land.
 - Finish a shared-block push with `.build/sweep_drawer.py`, not with a count: it fetches every
   page and lists the ones still carrying an older drawer.
+
+## The commit's file list cannot be read on a large batch — prove by blob (27 Dec 2026)
+
+`push_verified.sh` proves a small batch against the newest commit's own file list, fetched from
+`api.github.com/repos/.../commits/<sha>`. The fetch tool returns at most 50,000 characters, and a
+commit of more than ~15 page files produces a body longer than that, so the JSON is cut off and
+cannot parse. 27 Dec 2026, commit `1dec411`, 80 files: the body came back at exactly 50,000
+characters, `rc=0`, empty stderr, and `json.loads` died at column 46870. The trees API is no
+escape — the repo root alone holds 444 files and truncates at the same 50,000. Eight batches in a
+row printed "cannot read the file list" that way, and nothing was wrong with any of them.
+
+The runner now says `PROOF PENDING` and exits 3 for a batch over 15 files instead of calling it a
+failure, and the proof moves to `.build/prove_git.py`, which runs where the clone is:
+
+    tools workspace put --path /tmp/batch_files.txt
+    python3 .build/prove_git.py --batch /tmp/batch_files.txt
+
+It fetches origin and compares each file with the blob that commit holds, printing every file it
+compared and then `prove: N of N page(s) identical at origin (blob match against <sha>, committed
+<time>)`. It is a gate, not a report: an empty list, a fetch that fails, a fetch older than the
+batch, a file missing locally, a differing blob, or a count short of the list each end in a
+`FAILED` line with the number. The exit 3 is what stops the next batch, because the two boxes
+share no shell — the tools box pushes, the clone lives in the workspace box, and a file list can
+only travel one way (`tools workspace put`).
+
+`git checkout -- <path>` is not a repair in this clone: the index is stale, so it restores an old
+blob. Restore from origin instead (`git show FETCH_HEAD:<path> > <path>`), and use
+`git hash-object <path>` against `git rev-parse FETCH_HEAD:<path>` to compare, never the index.

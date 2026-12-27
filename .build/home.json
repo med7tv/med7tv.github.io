@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
+     "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/shopping-bags-wallet-illustrative-2026.jpg\" alt=\"أكياس تسوق ومحفظة على طاولة خشبية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة",
+     "date": "27 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/mountain-road-slope-illustrative-2026t.jpg\" alt=\"طريق جبلي متعرج في منطقة جبلية، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز",
      "date": "26 دجنبر 2026",
-     "dek": ""
+     "dek": "جواب كتابي لوزير التجهيز والماء والغابات يكشف جرد المقاطع المعرضة للانهيارات بعد الأمطار والفيضانات، ويتحدث عن إزالة 9318 مترا مكعبا من الانهيارات على الطريق الوطنية رقم 9 وتحرير 13 كيلومترا منها."
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "السلطات المحلية داهمت محلا بجنان اللوز في عمالة الحي الحسني يوم 25 دجنبر 2026 وحجزت جلود أبقار كانت موجهة لإعداد الوجبات ودجاجا فاسدا ومجمدين، في واقعة تعيد ملف المراقبة الغذائية إلى الواجهة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg\" alt=\"لقطة قريبة لسطح لحم أحمر طازج بملمس ليفي، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "أكادير.. إيداع صاحب شركة لتوزيع اللحوم وابنه وأربعة مستخدمين سجن أيت ملول",
      "date": "25 دجنبر 2026",
-     "dek": "وكيل الملك لدى المحكمة الابتدائية بإنزكان يتابع ستة أشخاص في حالة اعتقال ويأمر بإيداعهم السجن المحلي بأيت ملول، في قضية اللحوم الفاسدة بأكادير، بتهم الغش في منتجات موجهة للاستهلاك البشري وحيازة مواد غذائية فاسدة من أصل حيواني."
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة",
-     "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg\" alt=\"زقاق بين جدران بيضاء ومبان تقليدية في ضوء النهار مع فانوس معدني معلق، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "أكادير.. دوريتان ذكيتان للشرطة تدخلان الخدمة نهاية الأسبوع",
      "date": "25 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
+  },
+  {
    "u": "sci-adhd-visuospatial-perception-study-2026.html",
    "date": "27 دجنبر 2026",
    "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة"
@@ -543,14 +548,14 @@
    "u": "sport-botola-transfer-restrictions-2026.html",
    "date": "26 دجنبر 2026",
    "title": "العصبة الاحترافية تصنف الأندية إلى ثلاث فئات وتقيد انتقالات 22 ناديا"
-  },
-  {
-   "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز"
   }
  ],
  "ticker": [
+  {
+   "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
+  },
   {
    "u": "sci-adhd-visuospatial-perception-study-2026.html",
    "date": "27 دجنبر 2026",
@@ -665,14 +670,17 @@
    "u": "society-cndh-ceuta-evidence-denials-2026.html",
    "date": "25 دجنبر 2026",
    "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة"
-  },
-  {
-   "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
+   "au": "336",
+   "k": "مجتمع",
+   "img": "https://mawja7.com/shopping-bags-wallet-illustrative-2026.jpg",
+   "title": "جمعيتان تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
+  },
   {
    "cls": "c-tech",
    "u": "sci-adhd-visuospatial-perception-study-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/fish-market-trays-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "تعليق تصدير الأسماك البيضاء وتسقيف السردين في خمسة دراهم"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
-   "au": "310",
-   "img": "https://mawja7.com/highway-empty-daylight-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "خمسة مقاطع جديدة في طريق عين عودة ووادي زم تدخل مرحلة الأشغال"
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/shopping-bags-wallet-illustrative-2026.jpg",
+    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
+    "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "27 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/eye-macro-illustrative-2026p.jpg",
     "u": "sci-adhd-visuospatial-perception-study-2026.html",
     "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "رياضة",
-    "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/mountain-road-slope-illustrative-2026p.jpg",
-    "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
-    "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "26 دجنبر 2026"
    }
   ]
