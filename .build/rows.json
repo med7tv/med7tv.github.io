@@ -205,10 +205,11 @@
   },
   "sports.html": {
    "groups": [
-    18,
+    19,
     16
    ],
    "order": [
+    "sport-mohamed-zaman-sports-commentator-death-2026.html",
     "sport-botola-transfer-restrictions-2026.html",
     "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
     "sport-raja-wydad-derby-result-2026.html",
@@ -4079,10 +4080,18 @@
   "politics.html|pol-electoral-laws-committee-amendments-2026.html": {
    "u": "pol-electoral-laws-committee-amendments-2026.html",
    "dek": "خمسة نصوص تشريعية تصل إلى لجنة الداخلية في 28 دجنبر 2026، بينها تخفيض التوقيعات الداعمة للترشيحات من 25 إلى 15 في المائة وتجريم التضليل الانتخابي بالذكاء الاصطناعي",
-   "img": "<img src=\"https://mawja7.com/parliament-building-illustrative-2026.jpg\" alt=\"مبنى برلماني حكومي بالأبيض والأسود ينعكس على الماء، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/parliament-building-illustrative-2026t.jpg\" alt=\"مبنى برلماني حكومي بالأبيض والأسود ينعكس على الماء، صورة توضيحية\" loading=\"lazy\">",
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "sports.html|sport-mohamed-zaman-sports-commentator-death-2026.html": {
+   "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
+   "dek": "ارتبط اسمه ببرنامج «العالم الرياضي» وبالتعليق على مباريات وطنية ودولية قبل مغادرته القناة الأولى سنة 2012، وتوفي صباح الأحد 27 دجنبر 2026",
+   "img": "<img src=\"https://mawja7.com/microphone-studio-illustrative-2026.jpg\" alt=\"لقطة قريبة لميكروفون استوديو فضي على خلفية داكنة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }

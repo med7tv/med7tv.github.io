@@ -75,7 +75,7 @@
      "u": "pol-electoral-laws-committee-amendments-2026.html",
      "wrap": false,
      "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/parliament-building-illustrative-2026.jpg\" alt=\"مبنى برلماني حكومي بالأبيض والأسود ينعكس على الماء، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/parliament-building-illustrative-2026t.jpg\" alt=\"مبنى برلماني حكومي بالأبيض والأسود ينعكس على الماء، صورة توضيحية\" loading=\"lazy\">",
      "label": "سياسة",
      "k": "سياسة",
      "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين",
@@ -192,15 +192,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-botola-transfer-restrictions-2026.html",
+     "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/microphone-studio-illustrative-2026.jpg\" alt=\"لقطة قريبة لميكروفون استوديو فضي على خلفية داكنة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض",
+     "date": "27 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-botola-transfer-restrictions-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/football-pitch-ball-illustrative-2026t.jpg\" alt=\"ملعب كرة قدم من المدرجات، صورة توضيحية\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "العصبة الاحترافية تصنف الأندية إلى ثلاث فئات وتقيد انتقالات 22 ناديا",
      "date": "26 دجنبر 2026",
-     "dek": ""
+     "dek": "لجنة مراقبة التدبير أنهت دراسة ملفات الأندية: 22 ناديا في الفئة الثانية بقيود مالية والتزام بتسوية الملاحظات، وأربعة أندية من القسم الثاني ممنوعة من انتقالات يناير 2027."
     },
     {
      "type": "row",
@@ -215,26 +227,14 @@
      "dek": "العصبة الوطنية لكرة القدم الاحترافية تصنف أندية القسم الأول إلى ثلاث فئات حسب وضعها المالي والتدبيري قبل سوق الانتقالات الشتوية: ستة أندية دون قيود إضافية، وأندية تخضع لسقف مالي والتزام نموذجي، وأربعة أندية ممنوعة من الانتداب."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-raja-wydad-derby-result-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/football-goal-net-illustrative-2026t.jpg\" alt=\"شبكة مرمى كرة قدم في المقدمة ومدرجات ملعب غير واضحة في الخلفية، صورة توضيحية\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع",
-     "date": "24 دجنبر 2026",
-     "dek": "أيوب العملود سجل هدف الفوز من ضربة جزاء في الدقيقة الأولى من الوقت بدل الضائع، بعد مباراة شهدت خمسة أهداف وثلاث ضربات جزاء، وجرت في غياب لافت لأنصار الفريق الضيف."
-    },
-    {
-     "type": "card",
-     "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/football-pitch-night-illustrative-2026t.jpg\" alt=\"ملعب كرة قدم بالعشب الطبيعي ليلا مع مرمى في الخلفية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "حكيمي في المركز الخامس عشر في تصنيف سنوي لأفضل مائة لاعب في العالم",
      "date": "24 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض"
+  },
+  {
    "u": "pol-electoral-laws-committee-amendments-2026.html",
    "date": "27 دجنبر 2026",
    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
@@ -543,11 +548,6 @@
    "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
    "date": "27 دجنبر 2026",
    "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
-  },
-  {
-   "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
   }
  ],
  "ticker": [
@@ -555,6 +555,11 @@
    "u": "tan-illegal-transport-buses-impounded-2026.html",
    "date": "27 دجنبر 2026",
    "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
+  },
+  {
+   "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض"
   },
   {
    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
@@ -665,19 +670,22 @@
    "u": "eco-morocco-2027-income-tax-reform-2026.html",
    "date": "26 دجنبر 2026",
    "title": "المغرب يرفع حد الإعفاء من الضريبة على الدخل إلى 60 ألف درهم في 2027"
-  },
-  {
-   "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "أطروحة دكتوراه بطنجة حول تسيير منظمات الفنون الحية بحضور الوزير المنتدب المكلف بالشباب"
   }
  ],
  "stories": [
   {
+   "cls": "c-sports",
+   "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
+   "au": "342",
+   "img": "https://mawja7.com/microphone-studio-illustrative-2026.jpg",
+   "k": "رياضة",
+   "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض"
+  },
+  {
    "cls": "c-politics",
    "u": "pol-electoral-laws-committee-amendments-2026.html",
    "au": "341",
-   "img": "https://mawja7.com/parliament-building-illustrative-2026.jpg",
+   "img": "https://mawja7.com/parliament-building-illustrative-2026t.jpg",
    "k": "سياسة",
    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
   },
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/microchip-processor-pins-illustrative-2026t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "الصين تحذر من فوضى في سلاسل الإمداد"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-justice-rental-contracts-written-answer-2026.html",
-   "au": "317",
-   "img": "https://mawja7.com/apartment-building-facade-rental-illustrative-2026t.jpg",
-   "k": "سياسة",
-   "title": "وهبي يرصد «الساروت» ويقيّم قانوني الكراء"
   }
  ],
  "hero": {
-  "cls": "hero c-politics",
+  "cls": "hero c-sports",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/microphone-studio-illustrative-2026.jpg",
+    "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
+    "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض",
+    "whole": false,
+    "ar": "",
+    "k": "رياضة",
+    "d": "27 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/parliament-building-illustrative-2026.jpg",
     "u": "pol-electoral-laws-committee-amendments-2026.html",
     "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "27 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/adult-child-hands-illustrative-2026.jpg",
-    "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-    "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية",
-    "whole": false,
-    "ar": "",
-    "k": "سياسة",
     "d": "27 دجنبر 2026"
    }
   ]
