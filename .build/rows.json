@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    42
+    43
    ],
    "order": [
+    "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
     "tan-illegal-transport-buses-impounded-2026.html",
     "tanja-tangier-bar-association-baghil-election-2026.html",
     "tan-tarifa-port-closure-ferries-tangier-2026.html",
@@ -4133,10 +4134,18 @@
   "culture.html|culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html": {
    "u": "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
    "dek": "التصوير يتواصل بجهة الدار البيضاء إلى غاية السادس عشر من فبراير 2027، والفيلم التاسع لعيوش وأوله بالفرنسية، بدعم قدره 3.7 مليون درهم من لجنة دعم الإنتاج السينمائي",
-   "img": "<img src=\"https://mawja7.com/cinema-auditorium-illustrative-2026.jpg\" alt=\"قاعة سينما صغيرة فارغة بمقاعد كريمية، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/cinema-auditorium-illustrative-2026t.jpg\" alt=\"قاعة سينما صغيرة فارغة بمقاعد كريمية، صورة توضيحية\" loading=\"lazy\">",
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "tangier.html|tan-tangier-music-video-bladed-weapons-arrests-2026.html": {
+   "u": "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
+   "dek": "ولاية أمن طنجة أوقفت الثلاثة، بين تسعة عشر وواحد وعشرين سنة، وأخضعتهم للبحث القضائي تحت إشراف النيابة العامة، بعد مشاهد ظهرت في شريط متداول صور بحي المجمع الحسني",
+   "img": "<img src=\"https://mawja7.com/apartment-block-dusk-illustrative-2026.jpg\" alt=\"عمارات سكنية عند الغروب بنوافذ مضاءة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
