@@ -9,7 +9,7 @@
      "u": "tan-illegal-transport-buses-impounded-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/van-interior-illustrative-2026.jpg\" alt=\"مقصورة حافلة صغيرة بمقاعد وقماش أزرق، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/van-interior-illustrative-2026t.jpg\" alt=\"مقصورة حافلة صغيرة بمقاعد وقماش أزرق، صورة توضيحية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص",
@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
+     "u": "eco-onee-jerada-coal-tender-2027.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/thermal-power-station-illustrative-2026.jpg\" alt=\"محطة حرارية ببرج تبريد ومدخنة وسط تلال وأشجار، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم",
+     "date": "27 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026t.jpg\" alt=\"صورة جوية لورش بناء، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم",
      "date": "27 دجنبر 2026",
-     "dek": ""
+     "dek": "وثائق المباراة المعمارية تحدد 99 مليونا و48 ألف درهم باحتساب الرسوم للأشغال، وتخصص جناحا بمساحة 100 متر مربع للمدير العام، وفتح ملفات المهندسين المعماريين في رابع فبراير 2027"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "مذكرة المديرية العامة للضرائب عن قانون المالية 60.26 تشرح رفع الإعفاء من 40 إلى 60 ألف درهم، وتخفيض السعر الهامشي تدريجيا إلى 30 في المائة بحلول 2030، وخصما جزافيا للمصاريف المهنية بنسبة 45 في المائة."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/precision-machined-parts-illustrative-2026t.jpg\" alt=\"قطع معدنية مصنعة بدقة في ورشة صناعية، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب يحافظ على صدارة العرب في تصدير أجزاء الطائرات",
      "date": "26 دجنبر 2026",
-     "dek": "المغرب حادي عشر عالميا سنة 2025 بصادرات من أجزاء الطائرات بلغت 1.9 مليار دولار، وصادرات قطاع الطيران بمختلف مكوناته 29.93 مليار درهم بزيادة 9.8 في المائة، وفق مكتب الصرف."
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب يسجل فائضا فلاحيا بـ216 مليون أورو مع الاتحاد الأوروبي",
-     "date": "26 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/port-cranes-dusk-trade-illustrative-2026t.jpg\" alt=\"رافعات ميناء تجاري عند الغروب، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر",
      "date": "26 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-onee-jerada-coal-tender-2027.html",
+   "date": "27 دجنبر 2026",
+   "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
+  },
+  {
    "u": "tan-illegal-transport-buses-impounded-2026.html",
    "date": "27 دجنبر 2026",
    "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
@@ -543,11 +548,6 @@
    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
    "date": "27 دجنبر 2026",
    "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
-  },
-  {
-   "u": "sci-adhd-visuospatial-perception-study-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة"
   }
  ],
  "ticker": [
@@ -580,6 +580,11 @@
    "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
    "date": "27 دجنبر 2026",
    "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
+  },
+  {
+   "u": "eco-onee-jerada-coal-tender-2027.html",
+   "date": "27 دجنبر 2026",
+   "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
   },
   {
    "u": "world-port-congestion-report-december-2026.html",
@@ -665,19 +670,22 @@
    "u": "culture-jannat-egypt-singing-ban-artists-club-2026.html",
    "date": "26 دجنبر 2026",
    "title": "نادي الفنانين المغاربة يتضامن مع جنات بعد وقفها عن الغناء في مصر"
-  },
-  {
-   "u": "world-spain-king-christmas-ceuta-migration-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
   }
  ],
  "stories": [
   {
+   "cls": "c-economy",
+   "u": "eco-onee-jerada-coal-tender-2027.html",
+   "au": "340",
+   "img": "https://mawja7.com/thermal-power-station-illustrative-2026.jpg",
+   "k": "اقتصاد",
+   "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
+  },
+  {
    "cls": "c-tangier",
    "u": "tan-illegal-transport-buses-impounded-2026.html",
    "au": "339",
-   "img": "https://mawja7.com/van-interior-illustrative-2026.jpg",
+   "img": "https://mawja7.com/van-interior-illustrative-2026t.jpg",
    "k": "طنجة",
    "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
   },
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/party-leadership-meeting-room-illustrative-2026t.jpg",
    "k": "سياسة",
    "title": "شوكي يحل اللجنة التحضيرية لمؤتمر الأحرار"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
-   "au": "314",
-   "img": "https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg",
-   "k": "مجتمع",
-   "title": "ستة أشخاص في السجن بأيت ملول في قضية اللحوم الفاسدة بأكادير"
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/thermal-power-station-illustrative-2026.jpg",
+    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "27 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/van-interior-illustrative-2026.jpg",
     "u": "tan-illegal-transport-buses-impounded-2026.html",
     "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "27 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/eye-macro-illustrative-2026p.jpg",
-    "u": "sci-adhd-visuospatial-perception-study-2026.html",
-    "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة",
-    "whole": false,
-    "ar": "",
-    "k": "علوم وتكنولوجيا",
     "d": "27 دجنبر 2026"
    }
   ]
