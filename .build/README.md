@@ -156,6 +156,14 @@ comparison downstream is noise. The build fix is the same shape: a missing stamp
   unstable. Written 26 Dec 2026, when the homepage's «سياسة» circle drew its background
   from a `-c` variant that was never generated: 867 references, one missing, 3.4 s.
   `check_assets.py` reads the `<img>` pictures only, which is why it never saw a CSS one.
+  It also carries the credits rule (27 Dec 2026, main 26 Dec 21:12), both halves printed every
+  run so a green first half cannot be read as the whole rule: every credits row must resolve at
+  the root or under `images/`, and a row that names a photographer must name a licence. A row
+  that passes the first and fails the second is the licence debt, not a pass. The `images/` half
+  is the trap — a library frame is keyed by its bare name (`414b1b559c.jpg`) while the page
+  serves `images/414b1b559c.jpg`, so a check at the root alone calls 49 live rows dead. A row
+  naming a variant that was never generated is a real failure: the credit exists for a picture
+  that is not there.
 - `check_deploy.py` — compares every page on mawja7.com with the checkout, byte for byte, and
   prints both build stamps (`style.css?v=`, `app.js?v=`) so a page the host is still serving
   from the previous build is named as older rather than just "different". A clean repository
