@@ -222,12 +222,19 @@ body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
 .briefp a b.dl{display:block;font-weight:600;color:#fff}
 .briefp .bd{display:block;color:#b9b9b9;font-size:13px;margin:2px 0 10px;line-height:1.5}
 
-/* video pages, 27 Dec 2026: native player only, no library, nothing loaded before a tap */
-.vwrap{margin:14px auto;max-width:420px}
+/* video pages, 27 Dec 2026: native player only, no library, nothing loaded before a tap.
+   The column is the page: player, title and caption share one measure so a portrait clip
+   on a landscape page leaves deliberate space rather than an accidental void (main). */
+.vcol{max-width:560px;margin:0 auto}
+.vcol .sh{text-align:right}
+.vwrap{max-width:420px;margin:16px auto 10px}
 .vwrap video{display:block;width:100%;height:auto;border-radius:12px;background:#000}
-.vcap{color:var(--mut);font-size:15px;line-height:1.7;margin:10px 0}
-.vlist{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.vcap{color:var(--mut);font-size:15px;line-height:1.75;margin:8px 0;text-align:right}
+.vintro{max-width:62ch;margin:6px 0 22px;color:var(--mut);line-height:1.8;text-align:right}
+.vlist{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,250px));gap:22px;justify-content:start}
+.vlist li{min-width:0}
 .vlist a{display:block;text-decoration:none;color:inherit}
-.vlist img{width:100%;height:auto;border-radius:10px;display:block}
-.vlist span{display:block;font-weight:700;margin-top:8px;line-height:1.5}
-.vlist .vmeta{font-weight:400;color:var(--mut);font-size:13px;margin-top:4px}
+.vlist img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:10px;display:block;background:#0b1220}
+.vlist .vt{display:block;font-weight:700;margin-top:10px;line-height:1.55}
+.vlist .vmeta{display:block;font-weight:400;color:var(--mut);font-size:13px;margin-top:5px}
+@media(max-width:520px){.vlist{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
