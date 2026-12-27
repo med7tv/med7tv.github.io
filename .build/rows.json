@@ -85,9 +85,10 @@
   },
   "economy.html": {
    "groups": [
-    107
+    108
    ],
    "order": [
+    "eco-srm-oriental-oujda-headquarters-competition-2026.html",
     "eco-morocco-2027-income-tax-reform-2026.html",
     "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
     "eco-morocco-eu-agrifood-surplus-216m-2026.html",
@@ -4043,10 +4044,18 @@
   "politics.html|pol-dutch-bill-international-family-benefits-morocco-2026.html": {
    "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
    "dek": "النص رقم 37087 أحيل على مجلس النواب في فاتح دجنبر 2026، ويأتي في وقت تتحدث فيه تقارير عن مراجعة التعويضات المرتبطة بالاتفاقية الثنائية لسنة 1972",
-   "img": "<img src=\"https://mawja7.com/adult-child-hands-illustrative-2026.jpg\" alt=\"يد شخص بالغ تمسك بذراع طفل، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/adult-child-hands-illustrative-2026t.jpg\" alt=\"يد شخص بالغ تمسك بذراع طفل، صورة توضيحية\" loading=\"lazy\">",
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "economy.html|eco-srm-oriental-oujda-headquarters-competition-2026.html": {
+   "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
+   "dek": "وثائق المباراة المعمارية تحدد 99 مليونا و48 ألف درهم باحتساب الرسوم للأشغال، وتخصص جناحا بمساحة 100 متر مربع للمدير العام، وفتح ملفات المهندسين المعماريين في رابع فبراير 2027",
+   "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026.jpg\" alt=\"صورة جوية لورش بناء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

@@ -75,7 +75,7 @@
      "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
      "wrap": false,
      "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/adult-child-hands-illustrative-2026.jpg\" alt=\"يد شخص بالغ تمسك بذراع طفل، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/adult-child-hands-illustrative-2026t.jpg\" alt=\"يد شخص بالغ تمسك بذراع طفل، صورة توضيحية\" loading=\"lazy\">",
      "label": "سياسة",
      "k": "سياسة",
      "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية",
@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-morocco-2027-income-tax-reform-2026.html",
+     "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026.jpg\" alt=\"صورة جوية لورش بناء، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم",
+     "date": "27 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-morocco-2027-income-tax-reform-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/piggy-bank-coins-illustrative-2026t.jpg\" alt=\"يد تضع قطعة نقدية في حصالة، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب يرفع حد الإعفاء من الضريبة على الدخل إلى 60 ألف درهم في 2027",
      "date": "26 دجنبر 2026",
-     "dek": ""
+     "dek": "مذكرة المديرية العامة للضرائب عن قانون المالية 60.26 تشرح رفع الإعفاء من 40 إلى 60 ألف درهم، وتخفيض السعر الهامشي تدريجيا إلى 30 في المائة بحلول 2030، وخصما جزافيا للمصاريف المهنية بنسبة 45 في المائة."
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "المغرب حادي عشر عالميا سنة 2025 بصادرات من أجزاء الطائرات بلغت 1.9 مليار دولار، وصادرات قطاع الطيران بمختلف مكوناته 29.93 مليار درهم بزيادة 9.8 في المائة، وفق مكتب الصرف."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-morocco-eu-agrifood-surplus-216m-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/orange-grove-citrus-illustrative-2026t.jpg\" alt=\"برتقال على شجرة في بستان حمضيات، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب يسجل فائضا فلاحيا بـ216 مليون أورو مع الاتحاد الأوروبي",
      "date": "26 دجنبر 2026",
-     "dek": "معطيات المفوضية الأوروبية للأشهر العشرة الأولى من سنة 2026 تظهر انتقالا من عجز 137 مليون أورو إلى فائض 216 مليون أورو، بعد تراجع الواردات الأوروبية بنسبة تسعة في المائة وارتفاع الصادرات المغربية بنسبة اثنين في المائة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -170,18 +182,6 @@
      "k": "اقتصاد",
      "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر",
      "date": "26 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/fish-market-trays-illustrative-2026t.jpg\" alt=\"صواني معدنية تعرض أسماكا صغيرة على الثلج في واجهة بيع داخل سوق للسمك، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الحكومة تعلن تعليق تصدير نحو عشرين نوعا من الأسماك البيضاء وتسقيف سعر السردين في خمسة دراهم",
-     "date": "25 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
+  },
+  {
    "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
    "date": "27 دجنبر 2026",
    "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
@@ -543,11 +548,6 @@
    "u": "health-leishmaniasis-essaouira-study-2026.html",
    "date": "27 دجنبر 2026",
    "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان"
-  },
-  {
-   "u": "culture-jannat-egypt-singing-ban-artists-club-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "نادي الفنانين المغاربة يتضامن مع جنات بعد وقفها عن الغناء في مصر"
   }
  ],
  "ticker": [
@@ -570,6 +570,11 @@
    "u": "health-leishmaniasis-essaouira-study-2026.html",
    "date": "27 دجنبر 2026",
    "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان"
+  },
+  {
+   "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
   },
   {
    "u": "world-port-congestion-report-december-2026.html",
@@ -665,19 +670,22 @@
    "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
-  },
-  {
-   "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي"
   }
  ],
  "stories": [
   {
+   "cls": "c-economy",
+   "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
+   "au": "338",
+   "img": "https://mawja7.com/aerial-construction-site-illustrative-2026.jpg",
+   "k": "اقتصاد",
+   "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
+  },
+  {
    "cls": "c-politics",
    "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
    "au": "337",
-   "img": "https://mawja7.com/adult-child-hands-illustrative-2026.jpg",
+   "img": "https://mawja7.com/adult-child-hands-illustrative-2026t.jpg",
    "k": "سياسة",
    "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
   },
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/customs-museum-scale-illustrative-2026t.jpg",
    "k": "ثقافة وفن",
    "title": "متحف جديد للجمارك بالرباط يوثق أكثر من اثني عشر قرنا"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
-   "au": "312",
-   "img": "https://mawja7.com/hospital-ward-empty-illustrative-2026t.jpg",
-   "k": "صحة",
-   "title": "مستشفى جهوي جديد بالداخلة بطاقة مائة وواحد سرير"
   }
  ],
  "hero": {
-  "cls": "hero c-politics",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/aerial-construction-site-illustrative-2026.jpg",
+    "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
+    "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "27 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/adult-child-hands-illustrative-2026.jpg",
     "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
     "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية",
@@ -916,16 +926,6 @@
     "ar": "",
     "k": "صحة",
     "d": "27 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/microphone-stage-blue-light-illustrative-2026p.jpg",
-    "u": "culture-jannat-egypt-singing-ban-artists-club-2026.html",
-    "title": "نادي الفنانين المغاربة يتضامن مع جنات بعد وقفها عن الغناء في مصر",
-    "whole": false,
-    "ar": "",
-    "k": "ثقافة وفن",
-    "d": "26 دجنبر 2026"
    }
   ]
  }
