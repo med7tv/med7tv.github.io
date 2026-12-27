@@ -45,8 +45,50 @@ def load():
                      'photographer': (row.get('photographer') or '').strip(),
                      'licence': (row.get('licence') or '').strip(),
                      'source': source})
+    rows = group_by_photograph(rows)
     rows.sort(key=lambda r: (r['photographer'].lower(), r['file']))
     return rows
+
+
+VARIANT_SUFFIXES = ('-p-c.jpg', 'p-c.jpg', '-c.jpg', 't.jpg', 'b.jpg', 'p.jpg')
+
+
+def base_frame(name, known):
+    """The photograph a file belongs to, or the file itself.
+
+    card_thumbs writes a row for every derivative (t, b, p) and gen_topics cuts a -c circle
+    without writing one. The registry keeps a row per FILE because that is the record; the
+    page prints one line per PHOTOGRAPH. A file is only folded into a base when that base is
+    itself a registered file, so a real name that happens to end in p, t or b is never
+    swallowed by a neighbour that does not exist.
+
+    27 Dec 2026: built this way on main's rule — adding a file to the registry must not change
+    what a reader sees on the page, and that has to stay true for the next variant anyone
+    invents.
+    """
+    for suf in VARIANT_SUFFIXES:
+        if name.endswith(suf):
+            cand = name[:-len(suf)] + '.jpg'
+            if cand in known and cand != name:
+                return cand
+    return name
+
+
+def group_by_photograph(rows):
+    known = {r['file'] for r in rows}
+    groups = {}
+    for r in rows:
+        groups.setdefault(base_frame(r['file'], known), []).append(r)
+    out = []
+    for base, members in groups.items():
+        # the line a reader sees comes from the photograph's own record, never from a
+        # derivative: that is what keeps a new variant invisible on this page
+        head = next((m for m in members if m['file'] == base), None)
+        if head is None or not (head['photographer'] or head['licence']):
+            head = max(members, key=lambda m: (bool(m['photographer']) + bool(m['licence']) + bool(m['source']),
+                                               m['file'] == base))
+        out.append(dict(head, file=base))
+    return out
 
 
 def rows_html(rows):
