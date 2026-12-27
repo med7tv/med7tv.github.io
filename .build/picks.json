@@ -2,34 +2,34 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "u": "pol-electoral-laws-committee-amendments-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
+   },
+   {
+    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
    },
    {
     "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
    },
    {
     "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "سياسة",
     "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
    },
    {
     "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
-   },
-   {
-    "u": "sci-adhd-visuospatial-perception-study-2026.html",
-    "n": "5",
-    "k": "علوم وتكنولوجيا",
-    "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة"
    }
   ],
   "politics.html": [
@@ -66,202 +66,202 @@
   ],
   "economy.html": [
    {
-    "u": "tan-illegal-transport-buses-impounded-2026.html",
+    "u": "pol-electoral-laws-committee-amendments-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
+   },
+   {
+    "u": "tan-illegal-transport-buses-impounded-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
    },
    {
     "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
-   },
-   {
-    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
-    "n": "3",
-    "k": "مجتمع",
-    "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
    }
   ],
   "sports.html": [
    {
-    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "u": "pol-electoral-laws-committee-amendments-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
+   },
+   {
+    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
    },
    {
     "u": "tan-illegal-transport-buses-impounded-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
    },
    {
     "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
    },
    {
     "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "سياسة",
     "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
-   },
-   {
-    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
    }
   ],
   "culture.html": [
    {
-    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "u": "pol-electoral-laws-committee-amendments-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
+   },
+   {
+    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
    },
    {
     "u": "tan-illegal-transport-buses-impounded-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
    },
    {
     "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
-   },
-   {
-    "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-    "n": "4",
-    "k": "سياسة",
-    "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
    }
   ],
   "world.html": [
    {
-    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "u": "pol-electoral-laws-committee-amendments-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
+   },
+   {
+    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
    },
    {
     "u": "tan-illegal-transport-buses-impounded-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
    },
    {
     "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
    },
    {
     "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "سياسة",
     "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
-   },
-   {
-    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
    }
   ],
   "society.html": [
    {
-    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "u": "pol-electoral-laws-committee-amendments-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
+   },
+   {
+    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
    },
    {
     "u": "tan-illegal-transport-buses-impounded-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
    },
    {
     "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
-   },
-   {
-    "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-    "n": "4",
-    "k": "سياسة",
-    "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
    }
   ],
   "health.html": [
    {
-    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "u": "pol-electoral-laws-committee-amendments-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
+   },
+   {
+    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
    },
    {
     "u": "tan-illegal-transport-buses-impounded-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
    },
    {
     "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
    },
    {
     "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "سياسة",
     "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
-   },
-   {
-    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
    }
   ],
   "tech.html": [
    {
-    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "u": "pol-electoral-laws-committee-amendments-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
+   },
+   {
+    "u": "eco-onee-jerada-coal-tender-2027.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
    },
    {
     "u": "tan-illegal-transport-buses-impounded-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
    },
    {
     "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
    },
    {
     "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "سياسة",
     "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
-   },
-   {
-    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
    }
   ]
  }
