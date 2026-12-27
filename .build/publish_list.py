@@ -78,9 +78,24 @@ def sitemap_urls():
     return set(re.findall(r'<loc>https://mawja7\.com/([^<]*)</loc>', s))
 
 
+def videos():
+    """The reels we make ourselves. They are not articles, so they never appear in the
+    article scan; without this block a video page would be published and unlisted.
+    27 Dec 2026: the first one went up, so the list had to learn the word."""
+    try:
+        return json.load(open('.build/videos.json', encoding='utf8')).get('videos', [])
+    except Exception:
+        return []
+
+
 def build():
     arts, cl = articles(), clips()
     rows = []
+    for v in sorted(videos(), key=lambda v: v.get('published', ''), reverse=True):
+        rows.append(
+            '<div class="pubrow"><small>%s</small><span class="k">فيديو</span>'
+            '<a href="%s">%s</a><span class="pcl">ريل %d ثانية</span></div>' % (
+                v.get('published', ''), v.get('page', ''), v.get('title', ''), int(v.get('seconds') or 0)))
     for a in arts:
         n = cl.get(a['u'])
         rows.append(
