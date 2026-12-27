@@ -52,9 +52,10 @@
   },
   "politics.html": {
    "groups": [
-    23
+    24
    ],
    "order": [
+    "pol-dutch-bill-international-family-benefits-morocco-2026.html",
     "pol-justice-rental-contracts-written-answer-2026.html",
     "pol-ahrar-party-congress-committee-dissolved-2026.html",
     "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
@@ -4034,10 +4035,18 @@
   "society.html|soc-morocco-consumer-groups-fake-new-year-discounts-2026.html": {
    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
    "dek": "رئيسا جامعتين مغربيتين يدعوان إلى التحقق من هوية البائع ومن السعر الحقيقي، ويسجلان فراغا قانونيا في التخفيضات المعروضة رقميا",
-   "img": "<img src=\"https://mawja7.com/shopping-bags-wallet-illustrative-2026.jpg\" alt=\"أكياس تسوق ومحفظة على طاولة خشبية، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/shopping-bags-wallet-illustrative-2026t.jpg\" alt=\"أكياس تسوق ومحفظة على طاولة خشبية، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "politics.html|pol-dutch-bill-international-family-benefits-morocco-2026.html": {
+   "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
+   "dek": "النص رقم 37087 أحيل على مجلس النواب في فاتح دجنبر 2026، ويأتي في وقت تتحدث فيه تقارير عن مراجعة التعويضات المرتبطة بالاتفاقية الثنائية لسنة 1972",
+   "img": "<img src=\"https://mawja7.com/adult-child-hands-illustrative-2026.jpg\" alt=\"يد شخص بالغ تمسك بذراع طفل، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }

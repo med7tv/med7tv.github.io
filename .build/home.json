@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/adult-child-hands-illustrative-2026.jpg\" alt=\"يد شخص بالغ تمسك بذراع طفل، صورة توضيحية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية",
+     "date": "27 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-justice-rental-contracts-written-answer-2026.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -104,18 +116,6 @@
      "k": "سياسة",
      "title": "إسرائيل تعلن افتتاح سفارتها بالرباط وقنصلية عامة بالداخلة في غشت 2027",
      "date": "24 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-rahou-kellaa-competences-decision-2026.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/gov-facade-3-illustrative-2026t.jpg\" alt=\"واجهة مبنى أبيض بزوايا هندسية تحت سماء زرقاء\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "قرار رسمي ينهي جدل الصلاحيات: رحو يفوض الكلاع تدبير قطاع إصلاح الإدارة ويحتفظ بالرقمنة",
-     "date": "23 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -381,7 +381,7 @@
      "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/shopping-bags-wallet-illustrative-2026.jpg\" alt=\"أكياس تسوق ومحفظة على طاولة خشبية، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/shopping-bags-wallet-illustrative-2026t.jpg\" alt=\"أكياس تسوق ومحفظة على طاولة خشبية، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة",
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
+  },
+  {
    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
    "date": "27 دجنبر 2026",
    "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
@@ -543,11 +548,6 @@
    "u": "culture-jannat-egypt-singing-ban-artists-club-2026.html",
    "date": "26 دجنبر 2026",
    "title": "نادي الفنانين المغاربة يتضامن مع جنات بعد وقفها عن الغناء في مصر"
-  },
-  {
-   "u": "sport-botola-transfer-restrictions-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "العصبة الاحترافية تصنف الأندية إلى ثلاث فئات وتقيد انتقالات 22 ناديا"
   }
  ],
  "ticker": [
@@ -560,6 +560,11 @@
    "u": "sci-adhd-visuospatial-perception-study-2026.html",
    "date": "27 دجنبر 2026",
    "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة"
+  },
+  {
+   "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
   },
   {
    "u": "health-leishmaniasis-essaouira-study-2026.html",
@@ -665,84 +670,87 @@
    "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
    "date": "25 دجنبر 2026",
    "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي"
-  },
-  {
-   "u": "society-cndh-ceuta-evidence-denials-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة"
   }
  ],
  "stories": [
   {
+   "cls": "c-politics",
+   "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
+   "au": "337",
+   "img": "https://mawja7.com/adult-child-hands-illustrative-2026.jpg",
+   "k": "سياسة",
+   "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
+  },
+  {
    "cls": "c-society",
    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
    "au": "336",
+   "img": "https://mawja7.com/shopping-bags-wallet-illustrative-2026t.jpg",
    "k": "مجتمع",
-   "img": "https://mawja7.com/shopping-bags-wallet-illustrative-2026.jpg",
    "title": "جمعيتان تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
   },
   {
    "cls": "c-tech",
    "u": "sci-adhd-visuospatial-perception-study-2026.html",
    "au": "335",
-   "k": "علوم وتكنولوجيا",
    "img": "https://mawja7.com/eye-macro-illustrative-2026t.jpg",
+   "k": "علوم وتكنولوجيا",
    "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة"
   },
   {
    "cls": "c-health",
    "u": "health-leishmaniasis-essaouira-study-2026.html",
    "au": "334",
-   "k": "صحة",
    "img": "https://mawja7.com/lab-filtration-illustrative-2026t.jpg",
+   "k": "صحة",
    "title": "الليشمانيا الجلدية تتركز في خمس جماعات بالصويرة والحنشان في المقدمة"
   },
   {
    "cls": "c-culture",
    "u": "culture-jannat-egypt-singing-ban-artists-club-2026.html",
    "au": "333",
-   "k": "ثقافة وفن",
    "img": "https://mawja7.com/microphone-stage-blue-light-illustrative-2026t.jpg",
+   "k": "ثقافة وفن",
    "title": "تضامن نادي الفنانين المغاربة مع جنات بعد وقفها عن الغناء في مصر"
   },
   {
    "cls": "c-sports",
    "u": "sport-botola-transfer-restrictions-2026.html",
    "au": "332",
-   "k": "رياضة",
    "img": "https://mawja7.com/football-pitch-ball-illustrative-2026t.jpg",
+   "k": "رياضة",
    "title": "تصنيف أندية البطولة إلى ثلاث فئات وتقييد انتقالات 22 ناديا"
   },
   {
    "cls": "c-society",
    "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
    "au": "331",
-   "k": "مجتمع",
    "img": "https://mawja7.com/mountain-road-slope-illustrative-2026t.jpg",
+   "k": "مجتمع",
    "title": "134 مقطعا غير مستقر على الطريق الوطنية رقم 7 بالحوز"
   },
   {
    "cls": "c-society",
    "u": "soc-casablanca-rotten-hides-seizure-2026.html",
    "au": "330",
-   "k": "مجتمع",
    "img": "https://mawja7.com/raw-chicken-illustrative-2026t.jpg",
+   "k": "مجتمع",
    "title": "حجز جلود أبقار ودجاج فاسد بمحل في الحي الحسني بالدار البيضاء"
   },
   {
    "cls": "c-world",
    "u": "world-port-congestion-report-december-2026.html",
    "au": "329",
-   "k": "حول العالم",
    "img": "https://mawja7.com/port-crane-illustrative-2026t.jpg",
+   "k": "حول العالم",
    "title": "اضطرابات في موانئ إفريقية وأوروبية بسبب الحاويات والهجمات السيبرانية"
   },
   {
    "cls": "c-economy",
    "u": "eco-morocco-2027-income-tax-reform-2026.html",
    "au": "328",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/piggy-bank-coins-illustrative-2026t.jpg",
+   "k": "اقتصاد",
    "title": "رفع حد الإعفاء من الضريبة على الدخل إلى 60 ألف درهم في 2027"
   },
   {
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/hospital-ward-empty-illustrative-2026t.jpg",
    "k": "صحة",
    "title": "مستشفى جهوي جديد بالداخلة بطاقة مائة وواحد سرير"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
-   "au": "311",
-   "img": "https://mawja7.com/fish-market-trays-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "تعليق تصدير الأسماك البيضاء وتسقيف السردين في خمسة دراهم"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-politics",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/adult-child-hands-illustrative-2026.jpg",
+    "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
+    "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية",
+    "whole": false,
+    "ar": "",
+    "k": "سياسة",
+    "d": "27 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/shopping-bags-wallet-illustrative-2026.jpg",
     "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
     "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "ثقافة وفن",
-    "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/football-pitch-ball-illustrative-2026p.jpg",
-    "u": "sport-botola-transfer-restrictions-2026.html",
-    "title": "العصبة الاحترافية تصنف الأندية إلى ثلاث فئات وتقيد انتقالات 22 ناديا",
-    "whole": false,
-    "ar": "",
-    "k": "رياضة",
     "d": "26 دجنبر 2026"
    }
   ]
