@@ -163,7 +163,10 @@ comparison downstream is noise. The build fix is the same shape: a missing stamp
   is the trap — a library frame is keyed by its bare name (`414b1b559c.jpg`) while the page
   serves `images/414b1b559c.jpg`, so a check at the root alone calls 49 live rows dead. A row
   naming a variant that was never generated is a real failure: the credit exists for a picture
-  that is not there.
+  that is not there. Severity is split (main, 27 Dec 2026 06:52): a dead row that a page names
+  fails the run, because that reader meets a picture that is not there; a dead row nothing
+  names is printed every run and does not fail it, because a check that blocks publishing over
+  an invisible row gets switched off within a week. Both are printed until they are cleared.
 - `check_deploy.py` — compares every page on mawja7.com with the checkout, byte for byte, and
   prints both build stamps (`style.css?v=`, `app.js?v=`) so a page the host is still serving
   from the previous build is named as older rather than just "different". A clean repository
