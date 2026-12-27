@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tanja-tangier-bar-association-baghil-election-2026.html",
+     "u": "tan-illegal-transport-buses-impounded-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/van-interior-illustrative-2026.jpg\" alt=\"مقصورة حافلة صغيرة بمقاعد وقماش أزرق، صورة توضيحية\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص",
+     "date": "27 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tanja-tangier-bar-association-baghil-election-2026.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg\" alt=\"مطرقة قاض خشبية على مكتب داكن، صورة توضيحية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات",
      "date": "26 دجنبر 2026",
-     "dek": ""
+     "dek": "اقتراع جرى يوم الجمعة 25 دجنبر 2026 بمحكمة الاستئناف أسفر عن فوز عزيز البغيل بمنصب النقيب خلفا لأنوار البلوقي، في أول انتخابات بموجب القانون الجديد لمهنة المحاماة."
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "إغلاق ميناء طريفة عند الواحدة بعد الزوال من الرابع والعشرين من دجنبر مع تحذير برتقالي في مضيق جبل طارق ورياح بقوة ثمانية، ورحلتان ملغيتان من طريفة وطنجة نُقلتا إلى يوم عيد الميلاد، والجزيرة الخضراء تواصل رهنا بالطقس، من دون إعلان وقت لاستئناف الرحلات."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tan-btr-tender-us-export-rules-2026.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"https://mawja7.com/tanger-tech-cranes-illustrative-2026t.jpg\" alt=\"رافعات برجية صفراء في سماء زرقاء صافية، صورة توضيحية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية",
      "date": "24 دجنبر 2026",
-     "dek": "الشركة الصينية المكلفة بالأشغال تقول إنها مدرجة على قائمة رقابة تجارية أمريكية وتطلب من الموردين ضمان ألا تكون منتجاتهم وبرمجياتهم خاضعة لتلك القواعد، في مشروع بمدينة محمد السادس طنجة تيك."
+     "dek": ""
     },
     {
      "type": "card",
@@ -50,18 +62,6 @@
      "k": "طنجة",
      "title": "استنفار أمني بين باب سبتة وبليونش وتمارين لمحاكاة محاولات الاقتحام قبيل رأس السنة",
      "date": "24 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-tangier-airport-traffic-november-2026.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"tan-tangier-airport-terminal-illustrative-2026t.jpg\" alt=\"واجهة مبنى مطار حديث بقاعة زجاجية وسقف معدني منحنٍ وأرضية خالية\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "مطار طنجة يقترب من ثلاثة ملايين مسافر بعد ارتفاع الحركة 8,3 في المائة",
-     "date": "23 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -129,7 +129,7 @@
      "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026.jpg\" alt=\"صورة جوية لورش بناء، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026t.jpg\" alt=\"صورة جوية لورش بناء، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم",
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "tan-illegal-transport-buses-impounded-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
+  },
+  {
    "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
    "date": "27 دجنبر 2026",
    "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
@@ -543,14 +548,14 @@
    "u": "sci-adhd-visuospatial-perception-study-2026.html",
    "date": "27 دجنبر 2026",
    "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة"
-  },
-  {
-   "u": "health-leishmaniasis-essaouira-study-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان"
   }
  ],
  "ticker": [
+  {
+   "u": "tan-illegal-transport-buses-impounded-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
+  },
   {
    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
    "date": "27 دجنبر 2026",
@@ -665,19 +670,22 @@
    "u": "world-spain-king-christmas-ceuta-migration-2026.html",
    "date": "25 دجنبر 2026",
    "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة"
-  },
-  {
-   "u": "tan-tarifa-port-closure-ferries-tangier-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد"
   }
  ],
  "stories": [
   {
+   "cls": "c-tangier",
+   "u": "tan-illegal-transport-buses-impounded-2026.html",
+   "au": "339",
+   "img": "https://mawja7.com/van-interior-illustrative-2026.jpg",
+   "k": "طنجة",
+   "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
+  },
+  {
    "cls": "c-economy",
    "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
    "au": "338",
-   "img": "https://mawja7.com/aerial-construction-site-illustrative-2026.jpg",
+   "img": "https://mawja7.com/aerial-construction-site-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
   },
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg",
    "k": "مجتمع",
    "title": "ستة أشخاص في السجن بأيت ملول في قضية اللحوم الفاسدة بأكادير"
-  },
-  {
-   "cls": "c-culture",
-   "u": "culture-customs-museum-rabat-2026.html",
-   "au": "313",
-   "img": "https://mawja7.com/customs-museum-scale-illustrative-2026t.jpg",
-   "k": "ثقافة وفن",
-   "title": "متحف جديد للجمارك بالرباط يوثق أكثر من اثني عشر قرنا"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-tangier",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/van-interior-illustrative-2026.jpg",
+    "u": "tan-illegal-transport-buses-impounded-2026.html",
+    "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص",
+    "whole": false,
+    "ar": "",
+    "k": "طنجة",
+    "d": "27 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/aerial-construction-site-illustrative-2026.jpg",
     "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
     "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "علوم وتكنولوجيا",
-    "d": "27 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/lab-filtration-illustrative-2026p.jpg",
-    "u": "health-leishmaniasis-essaouira-study-2026.html",
-    "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان",
-    "whole": false,
-    "ar": "",
-    "k": "صحة",
     "d": "27 دجنبر 2026"
    }
   ]

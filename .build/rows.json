@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    41
+    42
    ],
    "order": [
+    "tan-illegal-transport-buses-impounded-2026.html",
     "tanja-tangier-bar-association-baghil-election-2026.html",
     "tan-tarifa-port-closure-ferries-tangier-2026.html",
     "tan-btr-tender-us-export-rules-2026.html",
@@ -4052,10 +4053,18 @@
   "economy.html|eco-srm-oriental-oujda-headquarters-competition-2026.html": {
    "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
    "dek": "وثائق المباراة المعمارية تحدد 99 مليونا و48 ألف درهم باحتساب الرسوم للأشغال، وتخصص جناحا بمساحة 100 متر مربع للمدير العام، وفتح ملفات المهندسين المعماريين في رابع فبراير 2027",
-   "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026.jpg\" alt=\"صورة جوية لورش بناء، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026t.jpg\" alt=\"صورة جوية لورش بناء، صورة توضيحية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "tangier.html|tan-illegal-transport-buses-impounded-2026.html": {
+   "u": "tan-illegal-transport-buses-impounded-2026.html",
+   "dek": "الحافلات أودعت بالمحجز البلدي في انتظار استكمال المساطر، وقد تصل مدة الحجز إلى ستة أشهر، بعد توقيف السائقين والاستماع إلى المالكين",
+   "img": "<img src=\"https://mawja7.com/van-interior-illustrative-2026.jpg\" alt=\"مقصورة حافلة صغيرة بمقاعد وقماش أزرق، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
