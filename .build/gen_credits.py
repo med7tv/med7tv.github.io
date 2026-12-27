@@ -50,7 +50,8 @@ def load():
     return rows
 
 
-VARIANT_SUFFIXES = ('-p-c.jpg', 'p-c.jpg', '-c.jpg', 't.jpg', 'b.jpg', 'p.jpg')
+VARIANT_SUFFIXES = ('-p-c.jpg', 'p-c.jpg', 't-c.jpg', 'b-c.jpg', '-c.jpg', '-t.jpg',
+                    '-b.jpg', '-p.jpg', 't.jpg', 'b.jpg', 'p.jpg')
 
 
 def base_frame(name, known):
@@ -66,12 +67,18 @@ def base_frame(name, known):
     what a reader sees on the page, and that has to stay true for the next variant anyone
     invents.
     """
-    for suf in VARIANT_SUFFIXES:
-        if name.endswith(suf):
-            cand = name[:-len(suf)] + '.jpg'
-            if cand in known and cand != name:
-                return cand
-    return name
+    cur = name
+    moved = True
+    while moved:
+        moved = False
+        for suf in VARIANT_SUFFIXES:
+            if cur.endswith(suf):
+                cand = cur[:-len(suf)] + '.jpg'
+                if cand in known and cand != cur:
+                    cur = cand
+                    moved = True
+                    break
+    return cur
 
 
 def group_by_photograph(rows):

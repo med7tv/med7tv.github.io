@@ -50,6 +50,27 @@ CIRCLE_PX = 160        # the box is 72px round; 160 keeps it crisp on a 2x scree
 HOST = 'https://mawja7.com/'
 
 
+def ensure_credits_row(out, rel):
+    """Give the circle its own registry row, copied from the frame it was cut from.
+
+    gen_topics has always cut <name>-c.jpg and written nothing, so 154 circles sat on the
+    host with no attribution at all. The registry keeps one row per FILE (that is the
+    record); gen_credits prints one line per PHOTOGRAPH, so this row never changes what a
+    reader sees. 27 Dec 2026, main's sequence: grouping first, then this backfill.
+    """
+    path = SITE + '.build/credits.json'
+    try:
+        rows = json.load(open(path, encoding='utf8'))
+    except Exception:
+        return
+    if out in rows or rel not in rows:
+        return                      # already recorded, or nothing honest to copy
+    row = dict(rows[rel])
+    row['file'] = out
+    rows[out] = row
+    json.dump(rows, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+
+
 def thumb(url):
     """The circle's own picture: <name>-c.jpg, a 160px square, made here when it is missing.
 
@@ -70,6 +91,7 @@ def thumb(url):
         px = min(CIRCLE_PX, side)   # never blow a small frame up for the circle (18 Dec)
         im = im.crop((left, top, left + side, top + side)).resize((px, px), Image.LANCZOS)
         im.save(SITE + out, 'JPEG', quality=78, optimize=True, progressive=True)
+    ensure_credits_row(out, rel)
     return HOST + out
 
 
