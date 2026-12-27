@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
+     "u": "health-leishmaniasis-essaouira-study-2026.html",
      "wrap": false,
      "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/lab-filtration-illustrative-2026t.jpg\" alt=\"قمع زجاجي في مختبر تحته قارورة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان",
+     "date": "27 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026t.jpg\" alt=\"خضر وفواكه على خلفية داكنة، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "باحث مغربي يقترح أداة من أربعة وثمانين سؤالا لتقييم أنماط عيش العاملين",
      "date": "26 دجنبر 2026",
-     "dek": ""
+     "dek": "دراسة منشورة في 23 دجنبر 2026 تعرض أداة من 84 سؤالا في سبعة محاور لأنماط عيش العاملين، اجتازت اختبار الصياغة بالعربية والفرنسية وتقييم سبعة خبراء، ويؤكد صاحبها أنها ليست معدة بعد للاستعمال بالدرجات."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/hospital-ward-empty-illustrative-2026t.jpg\" alt=\"غرفة استشفاء حديثة فارغة بأسرّة بيضاء وستائر عزل زرقاء وضوء نهاري، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير",
      "date": "25 دجنبر 2026",
-     "dek": "وزير الصحة يونس بجيجو يعطي انطلاقة خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بالداخلة، على مساحة عشرين ألف متر مربع تقريبا وبكلفة تناهز ثلاثمائة وأربعة ملايين درهم، بطاقة مائة وواحد سرير وعشرين تخصصا طبيا."
+     "dek": ""
     },
     {
      "type": "card",
@@ -476,18 +488,6 @@
      "k": "صحة",
      "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة",
      "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-maternal-mortality-survey-seventh-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/pregnancy-maternity-illustrative-2026t.jpg\" alt=\"امرأة حامل بفستان برتقالي تضع يدها على بطنها، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "وفيات الأمهات تنزل إلى تسع وأربعين وفاة لكل مائة ألف ولادة حية",
-     "date": "24 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "health-leishmaniasis-essaouira-study-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان"
+  },
+  {
    "u": "culture-jannat-egypt-singing-ban-artists-club-2026.html",
    "date": "26 دجنبر 2026",
    "title": "نادي الفنانين المغاربة يتضامن مع جنات بعد وقفها عن الغناء في مصر"
@@ -543,14 +548,14 @@
    "u": "soc-casablanca-rotten-hides-seizure-2026.html",
    "date": "26 دجنبر 2026",
    "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء"
-  },
-  {
-   "u": "world-port-congestion-report-december-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "اضطرابات في موانئ إفريقية وأوروبية وآسيوية بسبب الحاويات والهجمات السيبرانية"
   }
  ],
  "ticker": [
+  {
+   "u": "health-leishmaniasis-essaouira-study-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان"
+  },
   {
    "u": "world-port-congestion-report-december-2026.html",
    "date": "26 دجنبر 2026",
@@ -665,14 +670,17 @@
    "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
    "date": "25 دجنبر 2026",
    "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
-  },
-  {
-   "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "الدار البيضاء: السلطات تمنع وقفة تضامنية مع البروفيسور رشيد شرقاب أمام ابن رشد"
   }
  ],
  "stories": [
+  {
+   "cls": "c-health",
+   "u": "health-leishmaniasis-essaouira-study-2026.html",
+   "au": "334",
+   "k": "صحة",
+   "img": "https://mawja7.com/lab-filtration-illustrative-2026t.jpg",
+   "title": "الليشمانيا الجلدية تتركز في خمس جماعات بالصويرة والحنشان في المقدمة"
+  },
   {
    "cls": "c-culture",
    "u": "culture-jannat-egypt-singing-ban-artists-club-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg",
    "k": "مجتمع",
    "title": "دوريتا «أمان» و«مدار» تدخلان الخدمة في أكادير نهاية الأسبوع"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-   "au": "308",
-   "img": "https://mawja7.com/school-corridor-empty-illustrative-2026t.jpg",
-   "k": "مجتمع",
-   "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
   }
  ],
  "hero": {
-  "cls": "hero c-culture",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/lab-filtration-illustrative-2026p.jpg",
+    "u": "health-leishmaniasis-essaouira-study-2026.html",
+    "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان",
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "27 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/microphone-stage-blue-light-illustrative-2026p.jpg",
     "u": "culture-jannat-egypt-singing-ban-artists-club-2026.html",
     "title": "نادي الفنانين المغاربة يتضامن مع جنات بعد وقفها عن الغناء في مصر",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/port-crane-illustrative-2026p.jpg",
-    "u": "world-port-congestion-report-december-2026.html",
-    "title": "اضطرابات في موانئ إفريقية وأوروبية وآسيوية بسبب الحاويات والهجمات السيبرانية",
-    "whole": false,
-    "ar": "",
-    "k": "حول العالم",
     "d": "26 دجنبر 2026"
    }
   ]

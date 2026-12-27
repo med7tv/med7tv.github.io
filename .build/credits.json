@@ -5664,5 +5664,52 @@
   "licence": "Pexels License",
   "source": "",
   "provenance": "desk"
+ },
+ "lab-filtration-illustrative-2026.jpg": {
+  "file": "lab-filtration-illustrative-2026.jpg",
+  "photographer": "Mikhail Nilov",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/9243559/",
+  "provenance": "pexels:9243559"
+ },
+ "lab-filtration-illustrative-2026t.jpg": {
+  "file": "lab-filtration-illustrative-2026t.jpg",
+  "photographer": "Mikhail Nilov",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/9243559/",
+  "provenance": "pexels:9243559",
+  "pages": [
+   "health-leishmaniasis-essaouira-study-2026"
+  ]
+ },
+ "lab-filtration-illustrative-2026b.jpg": {
+  "file": "lab-filtration-illustrative-2026b.jpg",
+  "photographer": "Mikhail Nilov",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/9243559/",
+  "provenance": "pexels:9243559",
+  "pages": [
+   "health-leishmaniasis-essaouira-study-2026"
+  ]
+ },
+ "lab-filtration-illustrative-2026p.jpg": {
+  "file": "lab-filtration-illustrative-2026p.jpg",
+  "photographer": "Mikhail Nilov",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/9243559/",
+  "provenance": "pexels:9243559",
+  "pages": [
+   "health-leishmaniasis-essaouira-study-2026"
+  ]
+ },
+ "lab-filtration-illustrative-2026p-c.jpg": {
+  "file": "lab-filtration-illustrative-2026p-c.jpg",
+  "photographer": "Mikhail Nilov",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/9243559/",
+  "provenance": "pexels:9243559",
+  "pages": [
+   "health-leishmaniasis-essaouira-study-2026"
+  ]
  }
 }

@@ -423,9 +423,10 @@
   },
   "health.html": {
    "groups": [
-    48
+    49
    ],
    "order": [
+    "health-leishmaniasis-essaouira-study-2026.html",
     "health-el-oirdi-lifestyle-scale-workers-2026.html",
     "health-dakhla-regional-hospital-oued-eddahab-2026.html",
     "health-hospitals-47-measures-circular-82-2026.html",
@@ -4011,6 +4012,14 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "health.html|health-leishmaniasis-essaouira-study-2026.html": {
+   "u": "health-leishmaniasis-essaouira-study-2026.html",
+   "dek": "تحليل 984 حالة مشتبهة بين 2020 و2024: السكن في بؤرة معروفة أقوى ارتباط بالنتيجة الإيجابية، والمؤشرات المناخية لم تظهر أثرا مستقلا واضحا",
+   "img": "<img src=\"https://mawja7.com/lab-filtration-illustrative-2026t.jpg\" alt=\"قمع زجاجي في مختبر تحته قارورة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
