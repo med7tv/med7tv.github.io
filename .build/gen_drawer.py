@@ -23,7 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE) + '/'
 CHECK = '--check' in sys.argv
 KEEP = 6
-CSS_V = '88'        # stylesheet version this pass stamps into every page (27 Dec 2026)
+CSS_V = '89'        # stylesheet version this pass stamps into every page (27 Dec 2026)
 MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز', 'غشت',
           'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
 LIST_PAGES = {'index.html', 'brief.html', 'radio.html', 'audio.html', 'video.html',
