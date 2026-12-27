@@ -192,7 +192,7 @@ body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
 @media(max-width:520px){.tt a small{display:none}.tt a{padding:10px 12px}}
 
 /* فيديو: القسم يفتح حين يُنشر أول فيديو. لا رابط قسم فارغ في القائمة حتى ذلك الحين. */
-.nav a[href="video.html"],.dp a[href="video.html"],.ft a[href="video.html"]{display:none}
+.nav a[href="video.html"],.dp a[href="video.html"],.ft a[href="video.html"]{display:inline-block}
 
 /* The credit rides on the picture (Drissi, 15 Dec 2026): a small overlay, never a
    caption under the image. The section badge sits at the flex start, which in this
@@ -221,3 +221,13 @@ body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
 .briefp a{display:block}
 .briefp a b.dl{display:block;font-weight:600;color:#fff}
 .briefp .bd{display:block;color:#b9b9b9;font-size:13px;margin:2px 0 10px;line-height:1.5}
+
+/* video pages, 27 Dec 2026: native player only, no library, nothing loaded before a tap */
+.vwrap{margin:14px auto;max-width:420px}
+.vwrap video{display:block;width:100%;height:auto;border-radius:12px;background:#000}
+.vcap{color:var(--mut);font-size:15px;line-height:1.7;margin:10px 0}
+.vlist{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.vlist a{display:block;text-decoration:none;color:inherit}
+.vlist img{width:100%;height:auto;border-radius:10px;display:block}
+.vlist span{display:block;font-weight:700;margin-top:8px;line-height:1.5}
+.vlist .vmeta{font-weight:400;color:var(--mut);font-size:13px;margin-top:4px}
