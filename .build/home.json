@@ -498,6 +498,18 @@
    "items": [
     {
      "type": "big",
+     "u": "sci-adhd-visuospatial-perception-study-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/eye-macro-illustrative-2026t.jpg\" alt=\"لقطة قريبة لعين بشرية زرقاء، صورة توضيحية\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة",
+     "date": "27 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "sci-morocco-china-disaster-early-warning-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -507,23 +519,16 @@
      "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر",
      "date": "26 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "sci-alpine-a390-recall-fire-risk-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/copper-windings-electric-motor-illustrative-2026t.jpg\" alt=\"لفائف نحاسية لمحرك كهربائي، صورة توضيحية\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "ألبين توقف أكثر من 1100 سيارة كهربائية بسبب خطر حريق",
-     "date": "26 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "sci-adhd-visuospatial-perception-study-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة"
+  },
   {
    "u": "health-leishmaniasis-essaouira-study-2026.html",
    "date": "27 دجنبر 2026",
@@ -543,14 +548,14 @@
    "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
    "date": "26 دجنبر 2026",
    "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز"
-  },
-  {
-   "u": "soc-casablanca-rotten-hides-seizure-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء"
   }
  ],
  "ticker": [
+  {
+   "u": "sci-adhd-visuospatial-perception-study-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة"
+  },
   {
    "u": "health-leishmaniasis-essaouira-study-2026.html",
    "date": "27 دجنبر 2026",
@@ -665,14 +670,17 @@
    "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
    "date": "25 دجنبر 2026",
    "title": "الحد الأدنى للمعاش يدخل حيز التنفيذ في يناير والمتقاعدون يطالبون بزيادة تشمل الجميع"
-  },
-  {
-   "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
-   "date": "25 دجنبر 2026",
-   "title": "ثلاثة تلاميذ جرحى في أحداث عنف بثانوية الخوارزمي بمولاي إدريس زرهون"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tech",
+   "u": "sci-adhd-visuospatial-perception-study-2026.html",
+   "au": "335",
+   "k": "علوم وتكنولوجيا",
+   "img": "https://mawja7.com/eye-macro-illustrative-2026t.jpg",
+   "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة"
+  },
   {
    "cls": "c-health",
    "u": "health-leishmaniasis-essaouira-study-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/highway-empty-daylight-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "خمسة مقاطع جديدة في طريق عين عودة ووادي زم تدخل مرحلة الأشغال"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
-   "au": "309",
-   "img": "https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg",
-   "k": "مجتمع",
-   "title": "دوريتا «أمان» و«مدار» تدخلان الخدمة في أكادير نهاية الأسبوع"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/eye-macro-illustrative-2026p.jpg",
+    "u": "sci-adhd-visuospatial-perception-study-2026.html",
+    "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
+    "d": "27 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/lab-filtration-illustrative-2026p.jpg",
     "u": "health-leishmaniasis-essaouira-study-2026.html",
     "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان",
@@ -912,16 +922,6 @@
     "img": "https://mawja7.com/mountain-road-slope-illustrative-2026p.jpg",
     "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
     "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
-    "d": "26 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/raw-chicken-illustrative-2026p.jpg",
-    "u": "soc-casablanca-rotten-hides-seizure-2026.html",
-    "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء",
     "whole": false,
     "ar": "",
     "k": "مجتمع",

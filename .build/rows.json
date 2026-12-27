@@ -481,9 +481,10 @@
   },
   "tech.html": {
    "groups": [
-    24
+    25
    ],
    "order": [
+    "sci-adhd-visuospatial-perception-study-2026.html",
     "sci-morocco-china-disaster-early-warning-2026.html",
     "sci-alpine-a390-recall-fire-risk-2026.html",
     "sci-ev-battery-energy-control-settat-2026.html",
@@ -4020,6 +4021,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "tech.html|sci-adhd-visuospatial-perception-study-2026.html": {
+   "u": "sci-adhd-visuospatial-perception-study-2026.html",
+   "dek": "بحث على 81 طفلا نشرته مجلة «Life»: اختبار الفرز لا يتأثر بفرط الحركة لكن أداءه يضطرب في النمط الانتباهي، واضطراب تتبع العين أثناء القراءة ظهر في كل الأنماط",
+   "img": "<img src=\"https://mawja7.com/eye-macro-illustrative-2026t.jpg\" alt=\"لقطة قريبة لعين بشرية زرقاء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }
