@@ -2,7 +2,7 @@
 """Build one article, and every place it appears, from a data file.
 
 Usage:
-    python3 .build/build_article.py .build/articles/<slug>.json [--clip /downloads/clipN-xxxx.mp3]
+    python3 .build/build_article.py .build/articles/<slug>.json [--clip /downloads/clipN-xxxx.mp3 --voice <name>]
 
 The data file is validated first (see article_schema.py); if it fails, nothing is
 written. Then, from that one file: the article page, its audio parts, the clip
@@ -620,6 +620,25 @@ def _figure_img(url):
     return v if os.path.exists(SITE + rel) else url
 
 
+def record_voice(n, section, voice):
+    """Record the voice a clip was delivered in, and refuse a delivery in the wrong voice.
+
+    Main, 27 Dec 2026: the record comes from the delivery. voices.json is consulted only as a
+    cross-check, so a clip rendered in another section's voice fails the build instead of being
+    written down as if it were right. An empty section or voice is a failure, never a pass.
+    """
+    assert voice, 'clip %d: no voice given' % n
+    V = json.load(open(SITE + '.build/voices.json', encoding='utf8'))
+    want = V['sections'].get(section)
+    assert want, 'no voice is set for section %r' % section
+    assert voice == want, 'clip %d was delivered in %s but %s speaks in %s' % (n, voice, section, want)
+    p = SITE + '.build/clip_voices.json'
+    cv = json.load(open(p, encoding='utf8'))
+    cv['clips'][str(n)] = voice
+    json.dump(cv, open(p, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    print('voice    ', n, voice, '| recorded at delivery')
+
+
 def main(argv):
     if len(argv) < 2:
         print('usage: build_article.py <data.json> [--clip /downloads/clipN.mp3]')
@@ -760,6 +779,11 @@ def main(argv):
         if n != top + 1:
             print('warn: clip %d leaves a gap after %d; the player reads parts by number, '
                   'so the gap is harmless, but the numbers no longer run in a row' % (n, top))
+        # 27 Dec 2026 (main): the voice is recorded from the delivery, at the build, and never
+        # filled in afterwards from the section map — the map is the thing that can drift.
+        # A clip build without --voice is refused before anything is written.
+        assert '--voice' in argv, ('a clip build must state the voice it was delivered in: '
+                                  '--voice <name>')
     else:
         # no clip yet: the card carries data-au="0", no listen row is written, and the
         # story waits for its clip (Drissi, 17 Dec 2026)
@@ -780,6 +804,7 @@ def main(argv):
     if clip_path:
         names, k = write_audio(n, clip_path)
         print('audio    ', ', '.join(names), '| %d part(s)' % k)
+        record_voice(n, d['section'], argv[argv.index('--voice') + 1])
         add_clip_row(d, n, date_ar)
     add_home(d, n, date_ar)
     add_section_row(d)

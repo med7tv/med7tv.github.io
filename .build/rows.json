@@ -88,9 +88,10 @@
   },
   "economy.html": {
    "groups": [
-    109
+    110
    ],
    "order": [
+    "eco-tichka-tunnel-studies-cost-2026.html",
     "eco-onee-jerada-coal-tender-2027.html",
     "eco-srm-oriental-oujda-headquarters-competition-2026.html",
     "eco-morocco-2027-income-tax-reform-2026.html",
@@ -4142,10 +4143,18 @@
   "tangier.html|tan-tangier-music-video-bladed-weapons-arrests-2026.html": {
    "u": "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
    "dek": "ولاية أمن طنجة أوقفت الثلاثة، بين تسعة عشر وواحد وعشرين سنة، وأخضعتهم للبحث القضائي تحت إشراف النيابة العامة، بعد مشاهد ظهرت في شريط متداول صور بحي المجمع الحسني",
-   "img": "<img src=\"https://mawja7.com/apartment-block-dusk-illustrative-2026.jpg\" alt=\"عمارات سكنية عند الغروب بنوافذ مضاءة، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/apartment-block-dusk-illustrative-2026t.jpg\" alt=\"عمارات سكنية عند الغروب بنوافذ مضاءة، صورة توضيحية\" loading=\"lazy\">",
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "economy.html|eco-tichka-tunnel-studies-cost-2026.html": {
+   "u": "eco-tichka-tunnel-studies-cost-2026.html",
+   "dek": "وزير التجهيز والماء والغابات قال في جواب كتابي إن أربعة وثلاثين مليون درهم خصصت للدراسات الجيوتقنية دون أن تتمكن آليات الحفر من الوصول إلى الموقع، وإن الوزارة تراهن على خبرات دولية لاستكمال الدراسات في 2027",
+   "img": "<img src=\"https://mawja7.com/mountain-road-tichka-illustrative-2026.jpg\" alt=\"طريق جبلي منعطف بمنحدرات مدرجة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
