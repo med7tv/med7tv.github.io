@@ -474,3 +474,22 @@ story was cut, `index.html` pointed at it, and it was left out of the batch that
 an asset inside the batch reads OK, the same asset absent reads `… exists locally but is NOT in
 this batch and NOT at origin`. Any new way of writing an asset reference has to go into both
 patterns on the same day, or it is invisible to the guard.
+
+## After the last batch: ask the served page what it loads (27 Dec 2026)
+
+`check_served_assets.py` is the guard that cannot go blind, because it starts from the document
+the host actually returns instead of from the patterns we remembered to match. It parses the
+served HTML, takes every reference a browser would try to load — `src`, `href`, `srcset`, `poster`,
+`data-src`, `data-href`, and every `url(...)` in the markup or in a style attribute — keeps the
+ones on mawja7.com, and asks each for a status.
+
+    python3 .build/check_served_assets.py <page> [page ...]
+    python3 .build/check_served_assets.py --batch /tmp/batch_root.txt
+
+Three pages, 272 references, 203 unique, about three seconds, so it runs after the last batch of a
+slot rather than after every batch. It prints `served assets: OK — N reference(s), U unique, all
+200, across M page(s)`, and on failure names each reference with its status and the page that asked
+for it. Two deliberate refusals to pass: a page that returns no references at all reads FAILED
+(a blank or half-parsed page is not a clean page), and a page it cannot read at all exits 2. The
+27 Dec `url()` circle would have been caught by this on the first push, before anyone curled a URL
+on a hunch.
