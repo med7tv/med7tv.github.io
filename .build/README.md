@@ -441,3 +441,25 @@ only travel one way (`tools workspace put`).
 `git checkout -- <path>` is not a repair in this clone: the index is stale, so it restores an old
 blob. Restore from origin instead (`git show FETCH_HEAD:<path> > <path>`), and use
 `git hash-object <path>` against `git rev-parse FETCH_HEAD:<path>` to compare, never the index.
+
+## The push batch is built from what the build wrote, not from a hand-kept list (27 Dec 2026)
+
+Twice in one week a picture variant was cut for a card on a page that was rebuilt in the same
+run, the page started asking for it, and the variant was not in the push: three eye-macro frames
+(tech.html and credits.html served 404s for hours) and then the adult-child-hands `-t`/`-b` pair
+on the homepage. `prepush_check.py` caught the second one, which is the guard working, but a
+guard that has to fire every time means the cause was never removed.
+
+So `publish_batch.py` assembles the batch from the build's own output. Pages, registries, data
+files and scripts go in whenever they differ from origin; a picture or an audio part goes in only
+when a page in this clone references it, so an unused leftover is never pushed and a variant
+cannot exist in a page without travelling with it. It then runs `prepush_check.py` over the whole
+batch (pages *and* assets — passing only the pages makes prepush reject a batch that is actually
+complete), and fails loudly if any referenced asset exists neither locally nor at origin.
+
+    python3 .build/publish_batch.py            # report the batch
+    python3 .build/publish_batch.py --write    # write /tmp/batch_*.txt for push_verified.sh
+
+The three answers it must give: a list with a count per folder, `prepush: OK — N asset
+reference(s) across M page(s)`, and `batch: N file(s) in K folder(s)`. A `FAILED` line, or no
+count at all, means nothing is ready to push.
