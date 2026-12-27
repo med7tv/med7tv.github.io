@@ -23,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE) + '/'
 CHECK = '--check' in sys.argv
 KEEP = 6
+CSS_V = '88'        # stylesheet version this pass stamps into every page (27 Dec 2026)
 MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز', 'غشت',
           'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
 LIST_PAGES = {'index.html', 'brief.html', 'radio.html', 'audio.html', 'video.html',
@@ -89,6 +90,26 @@ def newest(missing=None):
     return out[:KEEP]
 
 
+def stamp_css_version():
+    """Point every page at the current stylesheet.
+
+    27 Dec 2026: the video rules (a native player, and the nav link no longer hidden) needed
+    a new stylesheet URL, but a site-wide version bump by hand is a 441-page push for a nav
+    link. The drawer pass already rewrites every page, so it carries the version with it: one
+    pass, one reason to touch the tree, and the two can never drift apart.
+    """
+    n = 0
+    for f in sorted(os.listdir(SITE)):
+        if not f.endswith('.html'):
+            continue
+        t = open(SITE + f, encoding='utf8').read()
+        u = re.sub(r'style\.css\?v=\d+', 'style.css?v=%s' % CSS_V, t)
+        if u != t:
+            open(SITE + f, 'w', encoding='utf8').write(u)
+            n += 1
+    return n
+
+
 def main():
     t0 = time.time()
     missing = []
@@ -118,6 +139,10 @@ def main():
         changed += 1
         if not CHECK:
             open(p, 'w', encoding='utf8').write(s[:m.start(2)] + inner + s[m.end(2):])
+    if not CHECK:
+        bumped = stamp_css_version()
+        if bumped:
+            print('stylesheet version: %d page(s) moved to v=%s' % (bumped, CSS_V))
     print('drawer: newest %s (%s)' % (rows[0][1], rows[0][3]))
     print('drawer: %d row(s); pages off the drawer: %d' % (len(rows), changed))
     print('drawer: %.1f s %s' % (time.time() - t0, '(check only)' if CHECK else '(written)'))
