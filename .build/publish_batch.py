@@ -31,7 +31,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WRITE = '--write' in sys.argv
 MEDIA = ('.jpg', '.jpeg', '.png', '.webp', '.mp3')
 PAGE = ('.html',)
-ASSET_REF = re.compile(r'(?:src|href)="(?:https://mawja7\.com/)?([A-Za-z0-9._\-]+\.(?:jpg|jpeg|png|webp|mp3|js|css))"')
+ASSET_REF = re.compile(r'(?:src|href)="(?:https://mawja7\.com/)?([A-Za-z0-9._\-]+\.(?:jpg|jpeg|png|webp|mp3|js|css))"'
+                       r'|url\(\s*[\"\']?(?:https://mawja7\.com/)?([A-Za-z0-9._\-]+\.(?:jpg|jpeg|png|webp|mp3|js|css))')
 
 
 def git(*args):
@@ -67,7 +68,9 @@ def references():
             except OSError:
                 continue
             for m in ASSET_REF.finditer(text):
-                refs.setdefault(m.group(1), set()).add(page)
+                name = m.group(1) or m.group(2)
+                if name:
+                    refs.setdefault(name, set()).add(page)
     return refs
 
 

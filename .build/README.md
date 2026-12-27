@@ -463,3 +463,14 @@ complete), and fails loudly if any referenced asset exists neither locally nor a
 The three answers it must give: a list with a count per folder, `prepush: OK — N asset
 reference(s) across M page(s)`, and `batch: N file(s) in K folder(s)`. A `FAILED` line, or no
 count at all, means nothing is ready to push.
+
+### The topic circles are background images, so the scanner must read url() (27 Dec 2026)
+
+`gen_topics.py` writes each section circle as `<i style="background-image:url(https://mawja7.com/…-c.jpg)">`,
+not as an `<img src>`. Both scanners matched only `src=`/`href=`, so the طنجة circle for the buses
+story was cut, `index.html` pointed at it, and it was left out of the batch that carried
+`index.html`: a live 404 on the homepage for one push, fixed by a one-file batch two minutes later.
+`prepush_check.py` and `publish_batch.py` now match `url(…)` as well, tested in both directions —
+an asset inside the batch reads OK, the same asset absent reads `… exists locally but is NOT in
+this batch and NOT at origin`. Any new way of writing an asset reference has to go into both
+patterns on the same day, or it is invisible to the guard.
