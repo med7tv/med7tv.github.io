@@ -253,10 +253,11 @@
   },
   "culture.html": {
    "groups": [
-    17,
+    18,
     20
    ],
    "order": [
+    "culture-toutou-concert-ministry-denial-2026.html",
     "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
     "culture-jannat-egypt-singing-ban-artists-club-2026.html",
     "culture-morocco-live-arts-management-thesis-defence-2026.html",
@@ -4151,10 +4152,18 @@
   "economy.html|eco-tichka-tunnel-studies-cost-2026.html": {
    "u": "eco-tichka-tunnel-studies-cost-2026.html",
    "dek": "وزير التجهيز والماء والغابات قال في جواب كتابي إن أربعة وثلاثين مليون درهم خصصت للدراسات الجيوتقنية دون أن تتمكن آليات الحفر من الوصول إلى الموقع، وإن الوزارة تراهن على خبرات دولية لاستكمال الدراسات في 2027",
-   "img": "<img src=\"https://mawja7.com/mountain-road-tichka-illustrative-2026.jpg\" alt=\"طريق جبلي منعطف بمنحدرات مدرجة، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/mountain-road-tichka-illustrative-2026t.jpg\" alt=\"طريق جبلي منعطف بمنحدرات مدرجة، صورة توضيحية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "culture.html|culture-toutou-concert-ministry-denial-2026.html": {
+   "u": "culture-toutou-concert-ministry-denial-2026.html",
+   "dek": "مصدر في وزارة الشباب والثقافة والرياضة قال إن الوزارة لم تنظم ولم تدعم أي سهرة للفنان، وإن تنظيم الحفلات لا يتطلب ترخيصا خاصا منها",
+   "img": "<img src=\"https://mawja7.com/concert-stage-lighting-illustrative-2026.jpg\" alt=\"هيكل إضاءة فوق منصة حفل موسيقي، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }
