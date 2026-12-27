@@ -205,10 +205,11 @@
   },
   "sports.html": {
    "groups": [
-    19,
+    20,
     16
    ],
    "order": [
+    "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
     "sport-mohamed-zaman-sports-commentator-death-2026.html",
     "sport-botola-transfer-restrictions-2026.html",
     "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
@@ -4115,10 +4116,18 @@
   "world.html|world-yaounde-stadium-crush-tiakola-concert-2026.html": {
    "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
    "dek": "بيان مكتب الرئيس الكاميروني يعلن 21 قتيلا و31 جريحا حالتهم لا تدعو للخطر، والوزير بول أتانغا نجي يؤكد وقوع التدافع عند المدخل دون حصيلة، والسلطات تفتح تحقيقا",
-   "img": "<img src=\"https://mawja7.com/stadium-stands-illustrative-2026.jpg\" alt=\"مدرجات ملعب فارغة، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/stadium-stands-illustrative-2026t.jpg\" alt=\"مدرجات ملعب فارغة، صورة توضيحية\" loading=\"lazy\">",
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "sports.html|sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html": {
+   "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
+   "dek": "الجهة المانحة تعلن النتائج يوم 7 يناير 2027، والمدرب المغربي نال الجائزة سنة 2023، وترشيحه هذه السنة هو الرابع على التوالي حسب أحد التقارير",
+   "img": "<img src=\"https://mawja7.com/futsal-court-illustrative-2026.jpg\" alt=\"مرمى أبيض على جدار أزرق في ملعب صغير فارغ، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }

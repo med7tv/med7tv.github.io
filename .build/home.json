@@ -192,15 +192,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
+     "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/futsal-court-illustrative-2026.jpg\" alt=\"مرمى أبيض على جدار أزرق في ملعب صغير فارغ، صورة توضيحية\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "هشام الدكيك مرشح لجائزة أفضل مدرب للمنتخبات في العالم لسنة 2026",
+     "date": "27 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/microphone-studio-illustrative-2026t.jpg\" alt=\"لقطة قريبة لميكروفون استوديو فضي على خلفية داكنة، صورة توضيحية\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض",
      "date": "27 دجنبر 2026",
-     "dek": ""
+     "dek": "ارتبط اسمه ببرنامج «العالم الرياضي» وبالتعليق على مباريات وطنية ودولية قبل مغادرته القناة الأولى سنة 2012، وتوفي صباح الأحد 27 دجنبر 2026"
     },
     {
      "type": "row",
@@ -215,27 +227,15 @@
      "dek": "لجنة مراقبة التدبير أنهت دراسة ملفات الأندية: 22 ناديا في الفئة الثانية بقيود مالية والتزام بتسوية الملاحظات، وأربعة أندية من القسم الثاني ممنوعة من انتقالات يناير 2027."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/football-goal-net-stadium-illustrative-2026t.jpg\" alt=\"شبكة مرمى كرة قدم عن قرب ومدرجات ملعب في الخلفية، صورة توضيحية\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "العصبة الاحترافية تصنف الأندية وتمنع أربعة منها من الانتداب في الميركاتو الشتوي",
      "date": "25 دجنبر 2026",
-     "dek": "العصبة الوطنية لكرة القدم الاحترافية تصنف أندية القسم الأول إلى ثلاث فئات حسب وضعها المالي والتدبيري قبل سوق الانتقالات الشتوية: ستة أندية دون قيود إضافية، وأندية تخضع لسقف مالي والتزام نموذجي، وأربعة أندية ممنوعة من الانتداب."
-    },
-    {
-     "type": "card",
-     "u": "sport-raja-wydad-derby-result-2026.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/football-goal-net-illustrative-2026t.jpg\" alt=\"شبكة مرمى كرة قدم في المقدمة ومدرجات ملعب غير واضحة في الخلفية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "الرجاء يحسم ديربي البيضاء أمام الوداد بثلاثة أهداف لهدفين في الوقت بدل الضائع",
-     "date": "24 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -315,7 +315,7 @@
      "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
      "wrap": false,
      "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/stadium-stands-illustrative-2026.jpg\" alt=\"مدرجات ملعب فارغة، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/stadium-stands-illustrative-2026t.jpg\" alt=\"مدرجات ملعب فارغة، صورة توضيحية\" loading=\"lazy\">",
      "label": "حول العالم",
      "k": "حول العالم",
      "title": "واحد وعشرون قتيلا على الأقل في تدافع عند مدخل ملعب بياوندي قبيل حفل لمغني الراب تياكولا",
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "هشام الدكيك مرشح لجائزة أفضل مدرب للمنتخبات في العالم لسنة 2026"
+  },
+  {
    "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
    "date": "27 دجنبر 2026",
    "title": "واحد وعشرون قتيلا على الأقل في تدافع عند مدخل ملعب بياوندي قبيل حفل لمغني الراب تياكولا"
@@ -543,11 +548,6 @@
    "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
    "date": "27 دجنبر 2026",
    "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض"
-  },
-  {
-   "u": "pol-electoral-laws-committee-amendments-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
   }
  ],
  "ticker": [
@@ -565,6 +565,11 @@
    "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
    "date": "27 دجنبر 2026",
    "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض"
+  },
+  {
+   "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "هشام الدكيك مرشح لجائزة أفضل مدرب للمنتخبات في العالم لسنة 2026"
   },
   {
    "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
@@ -665,28 +670,31 @@
    "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
    "date": "26 دجنبر 2026",
    "title": "باحث مغربي يقترح أداة من أربعة وثمانين سؤالا لتقييم أنماط عيش العاملين"
-  },
-  {
-   "u": "eco-morocco-eu-agrifood-surplus-216m-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "المغرب يسجل فائضا فلاحيا بـ216 مليون أورو مع الاتحاد الأوروبي"
   }
  ],
  "stories": [
   {
+   "cls": "c-sports",
+   "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
+   "au": "346",
+   "img": "https://mawja7.com/futsal-court-illustrative-2026.jpg",
+   "k": "رياضة",
+   "title": "هشام الدكيك مرشح لجائزة أفضل مدرب للمنتخبات في العالم"
+  },
+  {
    "cls": "c-world",
    "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
    "au": "345",
+   "img": "https://mawja7.com/stadium-stands-illustrative-2026t.jpg",
    "k": "حول العالم",
-   "img": "https://mawja7.com/stadium-stands-illustrative-2026.jpg",
    "title": "واحد وعشرون قتيلا على الأقل في تدافع عند مدخل ملعب بياوندي"
   },
   {
    "cls": "c-society",
    "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
    "au": "344",
-   "k": "مجتمع",
    "img": "https://mawja7.com/sea-sunset-illustrative-2026t.jpg",
+   "k": "مجتمع",
    "title": "3985 قاصرا في سبتة مقابل 29 مكانا و3713 في الكناري مقابل 782"
   },
   {
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/port-cranes-dusk-trade-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "المبادلات التجارية بين المغرب والصين تقترب من عشرة مليارات دولار"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tanja-tangier-bar-association-baghil-election-2026.html",
-   "au": "321",
-   "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg",
-   "k": "طنجة",
-   "title": "عزيز البغيل نقيبا لهيئة المحامين بطنجة"
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-sports",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/futsal-court-illustrative-2026.jpg",
+    "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
+    "title": "هشام الدكيك مرشح لجائزة أفضل مدرب للمنتخبات في العالم لسنة 2026",
+    "whole": false,
+    "ar": "",
+    "k": "رياضة",
+    "d": "27 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/stadium-stands-illustrative-2026.jpg",
     "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
     "title": "واحد وعشرون قتيلا على الأقل في تدافع عند مدخل ملعب بياوندي قبيل حفل لمغني الراب تياكولا",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "رياضة",
-    "d": "27 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/parliament-building-illustrative-2026.jpg",
-    "u": "pol-electoral-laws-committee-amendments-2026.html",
-    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين",
-    "whole": false,
-    "ar": "",
-    "k": "سياسة",
     "d": "27 دجنبر 2026"
    }
   ]
