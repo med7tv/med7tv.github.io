@@ -240,12 +240,22 @@ def build_page(d, date_ar, next_row, rel_rows):
     # 27 Dec 2026 (main): a death notice is not content to browse. A data file with
     # "obituary": true drops the next-story line and the «اقرأ أيضا» run below, and keeps the
     # section navigation, the drawer, the audio player and the picture.
+    # The template is the newest page, and the newest page may itself be an obituary, which
+    # carries no next link (27 Dec 2026: the first story built after the Zaman page failed on
+    # "template: next link not found"). So both directions are conditional: remove when there is
+    # one and the item is an obituary, fill when there is one and it is not, and insert when the
+    # template had none and this item wants one.
+    NB = r'<a class="nextb" href="[^"]*"><b>التالي:</b>[^<]*</a>'
     if d.get('obituary'):
-        rep(r'<a class="nextb" href="[^"]*"><b>التالي:</b>[^<]*</a>', lambda m: '', 'next link (obituary)')
-    else:
-        rep(r'<a class="nextb" href="[^"]*"><b>التالي:</b>[^<]*</a>',
-            lambda m: '<a class="nextb" href="%s"><b>التالي:</b> %s</a>' % (next_row['u'], next_row['title']),
+        if re.search(NB, s):
+            rep(NB, lambda m: '', 'next link (obituary)')
+    elif re.search(NB, s):
+        rep(NB, lambda m: '<a class="nextb" href="%s"><b>التالي:</b> %s</a>' % (next_row['u'], next_row['title']),
             'next link')
+    else:
+        rep(r'(<div class="by">.*?</div>)',
+            lambda m: m.group(1) + '<a class="nextb" href="%s"><b>التالي:</b> %s</a>' % (next_row['u'], next_row['title']),
+            'next link (inserted)')
     rep(r'(data-sum>.*?</button><p>).*?(</p>)',
         lambda m: m.group(1) + summary + m.group(2), 'summary box')
     rep(r"<ul class='keys'>.*?</ul>",

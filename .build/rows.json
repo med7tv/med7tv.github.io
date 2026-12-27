@@ -430,9 +430,10 @@
   },
   "health.html": {
    "groups": [
-    49
+    50
    ],
    "order": [
+    "health-khenifra-hospital-2028-appointment-2026.html",
     "health-leishmaniasis-essaouira-study-2026.html",
     "health-el-oirdi-lifestyle-scale-workers-2026.html",
     "health-dakhla-regional-hospital-oued-eddahab-2026.html",
@@ -4092,6 +4093,14 @@
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "health.html|health-khenifra-hospital-2028-appointment-2026.html": {
+   "u": "health-khenifra-hospital-2028-appointment-2026.html",
+   "dek": "وثيقة المستشفى الإقليمي بخنيفرة حملت موعدا في 2 فبراير 2028، وإدارة المؤسسة تقول إن النظام المعلوماتي برمج التاريخ تلقائيا وإن المعنية ستستقبل في 28 دجنبر 2026",
+   "img": "<img src=\"https://mawja7.com/waiting-room-chairs-illustrative-2026.jpg\" alt=\"صف من كراسي انتظار برتقالية في قاعة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }

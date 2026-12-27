@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-leishmaniasis-essaouira-study-2026.html",
+     "u": "health-khenifra-hospital-2028-appointment-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/lab-filtration-illustrative-2026t.jpg\" alt=\"قمع زجاجي في مختبر تحته قارورة، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/waiting-room-chairs-illustrative-2026.jpg\" alt=\"صف من كراسي انتظار برتقالية في قاعة، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان",
+     "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة.. والمستشفى يعد بإعادة برمجته",
      "date": "27 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
+     "u": "health-leishmaniasis-essaouira-study-2026.html",
      "wrap": true,
      "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/lab-filtration-illustrative-2026t.jpg\" alt=\"قمع زجاجي في مختبر تحته قارورة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان",
+     "date": "27 دجنبر 2026",
+     "dek": "تحليل 984 حالة مشتبهة بين 2020 و2024: السكن في بؤرة معروفة أقوى ارتباط بالنتيجة الإيجابية، والمؤشرات المناخية لم تظهر أثرا مستقلا واضحا"
+    },
+    {
+     "type": "card",
+     "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026t.jpg\" alt=\"خضر وفواكه على خلفية داكنة، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "باحث مغربي يقترح أداة من أربعة وثمانين سؤالا لتقييم أنماط عيش العاملين",
      "date": "26 دجنبر 2026",
-     "dek": "دراسة منشورة في 23 دجنبر 2026 تعرض أداة من 84 سؤالا في سبعة محاور لأنماط عيش العاملين، اجتازت اختبار الصياغة بالعربية والفرنسية وتقييم سبعة خبراء، ويؤكد صاحبها أنها ليست معدة بعد للاستعمال بالدرجات."
+     "dek": ""
     },
     {
      "type": "card",
@@ -475,18 +487,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "الداخلة.. انطلاق خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بطاقة مائة وواحد سرير",
-     "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-hospitals-47-measures-circular-82-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/clinic-waiting-chairs-illustrative-2026t.jpg\" alt=\"صف من كراسي انتظار برتقالية في فضاء صحي، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "وزير الصحة يتابع تنفيذ التدابير السبعة والأربعين ويضع تقليص آجال المواعيد في المقدمة",
      "date": "25 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "health-khenifra-hospital-2028-appointment-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة.. والمستشفى يعد بإعادة برمجته"
+  },
+  {
    "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
    "date": "27 دجنبر 2026",
    "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض"
@@ -543,11 +548,6 @@
    "u": "tan-illegal-transport-buses-impounded-2026.html",
    "date": "27 دجنبر 2026",
    "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
-  },
-  {
-   "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
   }
  ],
  "ticker": [
@@ -585,6 +585,11 @@
    "u": "health-leishmaniasis-essaouira-study-2026.html",
    "date": "27 دجنبر 2026",
    "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان"
+  },
+  {
+   "u": "health-khenifra-hospital-2028-appointment-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة.. والمستشفى يعد بإعادة برمجته"
   },
   {
    "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
@@ -665,14 +670,17 @@
    "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
    "date": "26 دجنبر 2026",
    "title": "المغرب يحافظ على صدارة العرب في تصدير أجزاء الطائرات"
-  },
-  {
-   "u": "eco-morocco-2027-income-tax-reform-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "المغرب يرفع حد الإعفاء من الضريبة على الدخل إلى 60 ألف درهم في 2027"
   }
  ],
  "stories": [
+  {
+   "cls": "c-health",
+   "u": "health-khenifra-hospital-2028-appointment-2026.html",
+   "au": "343",
+   "k": "صحة",
+   "img": "https://mawja7.com/waiting-room-chairs-illustrative-2026.jpg",
+   "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة"
+  },
   {
    "cls": "c-sports",
    "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026t.jpg",
    "k": "صحة",
    "title": "أداة من 84 سؤالا لأنماط عيش العاملين"
-  },
-  {
-   "cls": "c-tech",
-   "u": "sci-china-us-chip-export-controls-2026.html",
-   "au": "318",
-   "img": "https://mawja7.com/microchip-processor-pins-illustrative-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "الصين تحذر من فوضى في سلاسل الإمداد"
   }
  ],
  "hero": {
-  "cls": "hero c-sports",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/waiting-room-chairs-illustrative-2026.jpg",
+    "u": "health-khenifra-hospital-2028-appointment-2026.html",
+    "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة.. والمستشفى يعد بإعادة برمجته",
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "27 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/microphone-studio-illustrative-2026.jpg",
     "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
     "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "طنجة",
-    "d": "27 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/aerial-construction-site-illustrative-2026.jpg",
-    "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
-    "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "27 دجنبر 2026"
    }
   ]
