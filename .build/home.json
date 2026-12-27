@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
+     "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/sea-sunset-illustrative-2026.jpg\" alt=\"أفق بحري عند الغروب مع ظل سفينة بعيدة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "نحو ستة آلاف قاصر مهاجر ينتظرون نقلهم من سبتة وجزر الكناري إلى مناطق إسبانية أخرى",
+     "date": "27 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/shopping-bags-wallet-illustrative-2026t.jpg\" alt=\"أكياس تسوق ومحفظة على طاولة خشبية، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة",
      "date": "27 دجنبر 2026",
-     "dek": ""
+     "dek": "رئيسا جامعتين مغربيتين يدعوان إلى التحقق من هوية البائع ومن السعر الحقيقي، ويسجلان فراغا قانونيا في التخفيضات المعروضة رقميا"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "جواب كتابي لوزير التجهيز والماء والغابات يكشف جرد المقاطع المعرضة للانهيارات بعد الأمطار والفيضانات، ويتحدث عن إزالة 9318 مترا مكعبا من الانهيارات على الطريق الوطنية رقم 9 وتحرير 13 كيلومترا منها."
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-casablanca-rotten-hides-seizure-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/raw-chicken-illustrative-2026t.jpg\" alt=\"لحوم معروضة في واجهة محل، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء",
      "date": "26 دجنبر 2026",
-     "dek": "السلطات المحلية داهمت محلا بجنان اللوز في عمالة الحي الحسني يوم 25 دجنبر 2026 وحجزت جلود أبقار كانت موجهة لإعداد الوجبات ودجاجا فاسدا ومجمدين، في واقعة تعيد ملف المراقبة الغذائية إلى الواجهة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "أكادير.. إيداع صاحب شركة لتوزيع اللحوم وابنه وأربعة مستخدمين سجن أيت ملول",
-     "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "society-cndh-ceuta-evidence-denials-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg\" alt=\"عنبر مستشفى فارغ وحوامل محاليل، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "تقرير حقوقي يضيف تسجيلات صوتية وتقارير طبية إلى خلاصاته عن العبور الجماعي إلى سبتة",
      "date": "25 دجنبر 2026",
      "dek": ""
     }
@@ -447,7 +447,7 @@
      "u": "health-khenifra-hospital-2028-appointment-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/waiting-room-chairs-illustrative-2026.jpg\" alt=\"صف من كراسي انتظار برتقالية في قاعة، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/waiting-room-chairs-illustrative-2026t.jpg\" alt=\"صف من كراسي انتظار برتقالية في قاعة، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة.. والمستشفى يعد بإعادة برمجته",
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "نحو ستة آلاف قاصر مهاجر ينتظرون نقلهم من سبتة وجزر الكناري إلى مناطق إسبانية أخرى"
+  },
+  {
    "u": "health-khenifra-hospital-2028-appointment-2026.html",
    "date": "27 دجنبر 2026",
    "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة.. والمستشفى يعد بإعادة برمجته"
@@ -543,11 +548,6 @@
    "u": "eco-onee-jerada-coal-tender-2027.html",
    "date": "27 دجنبر 2026",
    "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
-  },
-  {
-   "u": "tan-illegal-transport-buses-impounded-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
   }
  ],
  "ticker": [
@@ -560,6 +560,11 @@
    "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
    "date": "27 دجنبر 2026",
    "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض"
+  },
+  {
+   "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
+   "date": "27 دجنبر 2026",
+   "title": "نحو ستة آلاف قاصر مهاجر ينتظرون نقلهم من سبتة وجزر الكناري إلى مناطق إسبانية أخرى"
   },
   {
    "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
@@ -665,28 +670,31 @@
    "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
    "date": "26 دجنبر 2026",
    "title": "سفيرة الصين بالرباط: المبادلات التجارية تقترب من عشرة مليارات دولار في تسعة أشهر"
-  },
-  {
-   "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "المغرب يحافظ على صدارة العرب في تصدير أجزاء الطائرات"
   }
  ],
  "stories": [
   {
+   "cls": "c-society",
+   "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
+   "au": "344",
+   "img": "https://mawja7.com/sea-sunset-illustrative-2026.jpg",
+   "k": "مجتمع",
+   "title": "نحو ستة آلاف قاصر مهاجر ينتظرون نقلهم من سبتة وجزر الكناري"
+  },
+  {
    "cls": "c-health",
    "u": "health-khenifra-hospital-2028-appointment-2026.html",
    "au": "343",
+   "img": "https://mawja7.com/waiting-room-chairs-illustrative-2026t.jpg",
    "k": "صحة",
-   "img": "https://mawja7.com/waiting-room-chairs-illustrative-2026.jpg",
    "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة"
   },
   {
    "cls": "c-sports",
    "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
    "au": "342",
-   "k": "رياضة",
    "img": "https://mawja7.com/microphone-studio-illustrative-2026t.jpg",
+   "k": "رياضة",
    "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض"
   },
   {
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/electric-car-charging-port-illustrative-2026t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "تحكم حسابي يقلص استهلاك بطارية السيارة الكهربائية"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
-   "au": "319",
-   "img": "https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026t.jpg",
-   "k": "صحة",
-   "title": "أداة من 84 سؤالا لأنماط عيش العاملين"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/sea-sunset-illustrative-2026.jpg",
+    "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
+    "title": "نحو ستة آلاف قاصر مهاجر ينتظرون نقلهم من سبتة وجزر الكناري إلى مناطق إسبانية أخرى",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "27 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/waiting-room-chairs-illustrative-2026.jpg",
     "u": "health-khenifra-hospital-2028-appointment-2026.html",
     "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة.. والمستشفى يعد بإعادة برمجته",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "27 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/van-interior-illustrative-2026.jpg",
-    "u": "tan-illegal-transport-buses-impounded-2026.html",
-    "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص",
-    "whole": false,
-    "ar": "",
-    "k": "طنجة",
     "d": "27 دجنبر 2026"
    }
   ]

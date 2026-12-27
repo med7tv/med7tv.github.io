@@ -350,10 +350,11 @@
   },
   "society.html": {
    "groups": [
-    38,
+    39,
     32
    ],
    "order": [
+    "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
     "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
     "soc-al-haouz-road-rn7-landslide-risk-2026.html",
     "soc-casablanca-rotten-hides-seizure-2026.html",
@@ -4097,10 +4098,18 @@
   "health.html|health-khenifra-hospital-2028-appointment-2026.html": {
    "u": "health-khenifra-hospital-2028-appointment-2026.html",
    "dek": "وثيقة المستشفى الإقليمي بخنيفرة حملت موعدا في 2 فبراير 2028، وإدارة المؤسسة تقول إن النظام المعلوماتي برمج التاريخ تلقائيا وإن المعنية ستستقبل في 28 دجنبر 2026",
-   "img": "<img src=\"https://mawja7.com/waiting-room-chairs-illustrative-2026.jpg\" alt=\"صف من كراسي انتظار برتقالية في قاعة، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/waiting-room-chairs-illustrative-2026t.jpg\" alt=\"صف من كراسي انتظار برتقالية في قاعة، صورة توضيحية\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "society.html|soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html": {
+   "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
+   "dek": "سبتة تتكفل بـ3985 قاصرا في مقابل 29 مكانا، وجزر الكناري بـ3713 في مقابل 782، وأكثر من 600 طعن قضائي يعرقل عمليات النقل، ومفاوضات اليمين قد تُسقط نظام التوزيع الإلزامي",
+   "img": "<img src=\"https://mawja7.com/sea-sunset-illustrative-2026.jpg\" alt=\"أفق بحري عند الغروب مع ظل سفينة بعيدة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
