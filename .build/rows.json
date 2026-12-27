@@ -251,10 +251,11 @@
   },
   "culture.html": {
    "groups": [
-    16,
+    17,
     20
    ],
    "order": [
+    "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
     "culture-jannat-egypt-singing-ban-artists-club-2026.html",
     "culture-morocco-live-arts-management-thesis-defence-2026.html",
     "culture-customs-museum-rabat-2026.html",
@@ -4124,10 +4125,18 @@
   "sports.html|sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html": {
    "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
    "dek": "الجهة المانحة تعلن النتائج يوم 7 يناير 2027، والمدرب المغربي نال الجائزة سنة 2023، وترشيحه هذه السنة هو الرابع على التوالي حسب أحد التقارير",
-   "img": "<img src=\"https://mawja7.com/futsal-court-illustrative-2026.jpg\" alt=\"مرمى أبيض على جدار أزرق في ملعب صغير فارغ، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/futsal-court-illustrative-2026t.jpg\" alt=\"مرمى أبيض على جدار أزرق في ملعب صغير فارغ، صورة توضيحية\" loading=\"lazy\">",
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "culture.html|culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html": {
+   "u": "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
+   "dek": "التصوير يتواصل بجهة الدار البيضاء إلى غاية السادس عشر من فبراير 2027، والفيلم التاسع لعيوش وأوله بالفرنسية، بدعم قدره 3.7 مليون درهم من لجنة دعم الإنتاج السينمائي",
+   "img": "<img src=\"https://mawja7.com/cinema-auditorium-illustrative-2026.jpg\" alt=\"قاعة سينما صغيرة فارغة بمقاعد كريمية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }
