@@ -296,9 +296,10 @@
   },
   "world.html": {
    "groups": [
-    45
+    46
    ],
    "order": [
+    "world-yaounde-stadium-crush-tiakola-concert-2026.html",
     "world-port-congestion-report-december-2026.html",
     "world-spain-king-christmas-ceuta-migration-2026.html",
     "world-un-caretaker-secretary-general-pollard-2026.html",
@@ -4110,6 +4111,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "world.html|world-yaounde-stadium-crush-tiakola-concert-2026.html": {
+   "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
+   "dek": "بيان مكتب الرئيس الكاميروني يعلن 21 قتيلا و31 جريحا حالتهم لا تدعو للخطر، والوزير بول أتانغا نجي يؤكد وقوع التدافع عند المدخل دون حصيلة، والسلطات تفتح تحقيقا",
+   "img": "<img src=\"https://mawja7.com/stadium-stands-illustrative-2026.jpg\" alt=\"مدرجات ملعب فارغة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
   }
  }
 }
