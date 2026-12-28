@@ -448,9 +448,10 @@
   },
   "health.html": {
    "groups": [
-    50
+    51
    ],
    "order": [
+    "health-drug-supplies-8000-posts-house-2026.html",
     "health-khenifra-hospital-2028-appointment-2026.html",
     "health-leishmaniasis-essaouira-study-2026.html",
     "health-el-oirdi-lifestyle-scale-workers-2026.html",
@@ -4272,6 +4273,14 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "health.html|health-drug-supplies-8000-posts-house-2026.html": {
+   "u": "health-drug-supplies-8000-posts-house-2026.html",
+   "dek": "وزير الصحة والحماية الاجتماعية يعرض بمجلس النواب تدابير استعجالية لتوفير الأدوية والمستلزمات داخل المستشفيات، ويربط بين توسيع التغطية الصحية والولوج الفعلي إلى العلاج",
+   "img": "<img src=\"https://mawja7.com/hospital-ward-illustrative-2026-12-28t.jpg\" alt=\"جناح بمستشفى بأسرّة فارغة وستائر عزل، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
