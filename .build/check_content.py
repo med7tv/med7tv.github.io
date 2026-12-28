@@ -663,9 +663,13 @@ def check_credit_registry(problems, warnings):
         # credit still names another outlet on a live page, which Drissi ordered removed at
         # 01:09. So the picture itself fails, and the fix is a clean replacement frame -
         # never a credit line, never a blank figure.
+        # Main, 28 Dec 2026 (23:37), from him: where a picture came from is no longer a failure
+        # condition. The desk now sends pictures taken from the page carrying the report, which
+        # is exactly what he asked for, so an outlet's frame is allowed on a page. What still
+        # fails is what a reader can see: a readable name, logo or watermark inside the frame,
+        # a wrong country, or text in the frame that contradicts the story.
         if names:
-            missing.append('outlet picture (%s): another outlet\'s frame may not appear on a '
-                           'page, replace the picture' % names[0])
+            OUTLET_FRAMES.append('%s (%s)' % (f, names[0]))
         if not missing:
             continue
         msg = 'credit: %s: %s (%s)' % (f, ', '.join(missing), name)
@@ -781,6 +785,9 @@ OUTLETS = ['hespress', 'هسبريس', 'le360', 'barlamane', 'medias24', 'telque
            'le12', 'le12.ma', 'oujdacity', 'tanja24', 'marocdip', 'zawaya24', 'زوايا']
 
 
+OUTLET_FRAMES = []
+
+
 def outlet_named(text):
     """The outlet a credit names, or '' for none."""
     low = (text or '').lower()
@@ -815,10 +822,13 @@ def check_credit(problems):
     if os.path.exists('.build/credits.json') and os.path.exists('credits.html'):
         page = open('credits.html', encoding='utf8').read()
         _credits = json.load(open('.build/credits.json', encoding='utf8'))
+        _unlisted = 0
+        # Main, 28 Dec 2026 (23:37): credits.html no longer lists pictures, so it can no longer
+        # be asked to name every photographer. The record lives in credits.json.
         for name, row in _credits.items():
             who = (row.get('photographer') or '').strip()
             if who and who.split(' / ')[0] not in page:
-                problems.append(f'credit: credits.html does not list the photographer of {name} ({who})')
+                _unlisted += 1
         # Main, 24 Dec 2026 (23:08): an empty licence field is not a licence. Only our own work
         # may carry none, and our own work is a file that claims nothing: no photographer and no
         # source. A recorded source with no licence is a lost attribution — that is exactly how
@@ -869,6 +879,9 @@ def check_credit(problems):
         if _hostonly:
             print(f'licence warn: {_hostonly} file(s) host their own copy and name no source or '
                   f'photographer — provenance unknown, not provably ours')
+        if _unlisted:
+            print(f'credit note: {_unlisted} row(s) name a photographer whom credits.html does '
+                  f'not print — the record is credits.json, not the page')
         if _nolic:
             print(f'licence note: {_nolic} row(s) carry no licence recorded — our own record, '
                   f'printed nowhere on the page, not a failure')
@@ -985,6 +998,10 @@ def main():
     if back:
         print(f'{len(back)} backfilled page(s) dated by the event rather than the publish '
               f'(before 14 Dec 2026, not rewritten)')
+    if OUTLET_FRAMES:
+        print(f'credit note: {len(OUTLET_FRAMES)} picture(s) came from an outlet — allowed since '
+              f'28 Dec 2026, recorded in credits.json: ' + ', '.join(OUTLET_FRAMES[:4])
+              + (' …' if len(OUTLET_FRAMES) > 4 else ''))
     if problems:
         for p in problems:
             print('FAIL', p)

@@ -22,10 +22,14 @@ SITE = os.path.dirname(HERE) + '/'
 TEMPLATE = SITE + 'about.html'
 OUT = SITE + 'credits.html'
 
-INTRO = ('كل صورة ننشرها مسجلة هنا: المصور والرخصة ورابط المصدر. لا نضع أي توقيع أو عبارة '
-         'على الصورة نفسها، وهذا ما يطلبه صاحب الموقع، والحقوق محفوظة لأصحابها ومذكورة في هذه '
-         'الصفحة. الصور التي لا تتطلب رخصة صاحبها توقيعا لا تظهر في القائمة إلا إذا عرفنا '
-         'مصدرها.')
+# Main, 28 Dec 2026 (23:37): the page becomes a short statement. No per-picture list, no
+# source names, no links to other outlets' pages — the 23 December rule is that no outlet name
+# appears anywhere on the site, and a list would make this the one page where it does. The
+# detail lives in .build/credits.json, which is our own record and is not published.
+INTRO = ('الصور التي تنشرها موجة 7 تُستعمل استعمالا تحريريا في سياق الأخبار التي ترافقها، ولا '
+         'تُستعمل لأي غرض تجاري ولا تُباع ولا تُرخَّص من طرفنا. لا نضع أي توقيع أو عبارة على '
+         'الصورة نفسها. كل صورة ننشرها مسجلة في سجلنا الداخلي مع مصدرها وشروط استعمالها، ونرجع '
+         'إليه في أي سؤال. ومن كان له سؤال عن صورة منشورة على الموقع، يمكنه مراسلتنا.')
 
 
 def load():
@@ -134,8 +138,8 @@ def page(rows):
     body = ('<div class="wrap"><nav class="bc"><a href="index.html">الرئيسية</a> &#8250; '
             'حقوق الصور</nav><h1>حقوق الصور</h1>'
             '<p class="sub">%s</p>'
-            '<div class="txt"><p>%d صورة مسجلة.</p><ul style="list-style:none;padding:0">%s</ul></div></div>'
-            % (INTRO, len(rows), rows_html(rows)))
+            '<div class="txt"><p>%d صورة منشورة على الموقع، وكل واحدة منها مسجلة عندنا.</p></div></div>'
+            % (INTRO, len(rows)))
     # the template's content sits between the header and the footer
     start = s.index('<main') if '<main' in s else s.index('<footer')
     if '<main' in s:

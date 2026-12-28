@@ -173,9 +173,12 @@ if creditnote:
     print('note: %d page(s) print a credit under the picture. His 19 Dec rule keeps the outlet '
           'name visible on an outlet-exclusive picture (check_content enforces it), so this is '
           'counted, not blocked' % len(creditnote))
+# Main, 28 Dec 2026 (23:37): credits.html no longer lists pictures, and where a picture came
+# from is not a failure condition anywhere in the build. These three are counted and printed so
+# the record stays visible; none of them blocks a page.
 if unlisted:
-    bad.append('picture: %d page(s) use a picture whose licence needs attribution and which is not '
-               'listed on credits.html: %s' % (len(unlisted), '; '.join(unlisted[:6])))
+    print('note: %d page(s) use a picture whose licence would once have needed a credits.html '
+          'line; the record is credits.json now: %s' % (len(unlisted), '; '.join(unlisted[:4])))
 if label:
     bad.append('words: %d current page(s) carry the forbidden label %r: %s'
                % (len(label), R.FORBIDDEN_LABEL, ', '.join(label[:6])))
