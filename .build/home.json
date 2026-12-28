@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
+     "u": "soc-fayed-trial-benslimane-25-january-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمقاعد القضاة ومكبرات صوت، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "محكمة بنسليمان تعتبر ملف محاكمة محمد الفايد جاهزا وتحدد 25 يناير لمناقشته",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/lecture-hall-empty-illustrative-2026t.jpg\" alt=\"مدرج جامعي فارغ بمقاعد خشبية، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد",
      "date": "28 دجنبر 2026",
-     "dek": ""
+     "dek": "رئيس شعبة علوم التربية والفلسفة بالمركز الجهوي بطنجة-تطوان-الحسيمة يقول إن 500 مقعد خصصت للفلسفة موزعة على خمسة مقرات ولم تحصل سبع جهات على أي مقعد، وإن التأهيلي بالجهة لم يستفد سوى من ثلاثين مقعدا كلها للعربية"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "سبتة تتكفل بـ3985 قاصرا في مقابل 29 مكانا، وجزر الكناري بـ3713 في مقابل 782، وأكثر من 600 طعن قضائي يعرقل عمليات النقل، ومفاوضات اليمين قد تُسقط نظام التوزيع الإلزامي"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/shopping-bags-wallet-illustrative-2026t.jpg\" alt=\"أكياس تسوق ومحفظة على طاولة خشبية، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة",
      "date": "27 دجنبر 2026",
-     "dek": "رئيسا جامعتين مغربيتين يدعوان إلى التحقق من هوية البائع ومن السعر الحقيقي، ويسجلان فراغا قانونيا في التخفيضات المعروضة رقميا"
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز",
-     "date": "26 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-casablanca-rotten-hides-seizure-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/raw-chicken-illustrative-2026t.jpg\" alt=\"لحوم معروضة في واجهة محل، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء",
      "date": "26 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-fayed-trial-benslimane-25-january-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "محكمة بنسليمان تعتبر ملف محاكمة محمد الفايد جاهزا وتحدد 25 يناير لمناقشته"
+  },
+  {
    "u": "world-cuba-havana-response-sovereignty-2026.html",
    "date": "28 دجنبر 2026",
    "title": "هافانا تطالب باحترام سيادتها وترفض حجة الأمن القومي وترامب يقول إن النظام «مستعد للتفاوض»"
@@ -543,11 +548,6 @@
    "u": "eco-housing-stock-vacancy-deficit-2026.html",
    "date": "28 دجنبر 2026",
    "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء"
-  },
-  {
-   "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد"
   }
  ],
  "ticker": [
@@ -565,6 +565,11 @@
    "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
    "date": "28 دجنبر 2026",
    "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد"
+  },
+  {
+   "u": "soc-fayed-trial-benslimane-25-january-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "محكمة بنسليمان تعتبر ملف محاكمة محمد الفايد جاهزا وتحدد 25 يناير لمناقشته"
   },
   {
    "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
@@ -665,14 +670,17 @@
    "u": "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
    "date": "27 دجنبر 2026",
    "title": "نبيل عيوش يبدأ في الرابع من يناير تصوير فيلمه الجديد عن زوجين من امرأتين يتبنيان طفلا"
-  },
-  {
-   "u": "world-port-congestion-report-december-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "اضطرابات في موانئ إفريقية وأوروبية وآسيوية بسبب الحاويات والهجمات السيبرانية"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-fayed-trial-benslimane-25-january-2026.html",
+   "au": "357",
+   "img": "https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg",
+   "k": "مجتمع",
+   "title": "محكمة بنسليمان تحدد 25 يناير لمحاكمة محمد الفايد"
+  },
   {
    "cls": "c-world",
    "u": "world-cuba-havana-response-sovereignty-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/microphone-stage-blue-light-illustrative-2026t.jpg",
    "k": "ثقافة وفن",
    "title": "تضامن نادي الفنانين المغاربة مع جنات بعد وقفها عن الغناء في مصر"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-botola-transfer-restrictions-2026.html",
-   "au": "332",
-   "img": "https://mawja7.com/football-pitch-ball-illustrative-2026t.jpg",
-   "k": "رياضة",
-   "title": "تصنيف أندية البطولة إلى ثلاث فئات وتقييد انتقالات 22 ناديا"
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/courtroom-chamber-empty-illustrative-2026.jpg",
+    "u": "soc-fayed-trial-benslimane-25-january-2026.html",
+    "title": "محكمة بنسليمان تعتبر ملف محاكمة محمد الفايد جاهزا وتحدد 25 يناير لمناقشته",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/havana-plaza-vieja-illustrative-2026.jpg",
     "u": "world-cuba-havana-response-sovereignty-2026.html",
     "title": "هافانا تطالب باحترام سيادتها وترفض حجة الأمن القومي وترامب يقول إن النظام «مستعد للتفاوض»",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/lecture-hall-empty-illustrative-2026.jpg",
-    "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
-    "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "28 دجنبر 2026"
    }
   ]

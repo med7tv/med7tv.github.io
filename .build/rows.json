@@ -360,10 +360,11 @@
   },
   "society.html": {
    "groups": [
-    40,
+    41,
     32
    ],
    "order": [
+    "soc-fayed-trial-benslimane-25-january-2026.html",
     "soc-philosophy-training-seats-territorial-equity-2026.html",
     "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
     "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
@@ -4218,6 +4219,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "society.html|soc-fayed-trial-benslimane-25-january-2026.html": {
+   "u": "soc-fayed-trial-benslimane-25-january-2026.html",
+   "dek": "المحكمة الابتدائية ببنسليمان ترفض منح مهلة جديدة وتعتبر المهلة الممنوحة للدفاع الأخيرة، وتحدد الخامس والعشرين من يناير لمناقشة ملف يتضمن تهما تتعلق بإهانة موظف عمومي والسب والقذف والتحريض على الكراهية والإساءة إلى الدين الإسلامي، بناء على شكايات أحد عشر شخصا",
+   "img": "<img src=\"https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمقاعد القضاة ومكبرات صوت، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
