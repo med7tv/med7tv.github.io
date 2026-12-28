@@ -493,3 +493,16 @@ for it. Two deliberate refusals to pass: a page that returns no references at al
 (a blank or half-parsed page is not a clean page), and a page it cannot read at all exits 2. The
 27 Dec `url()` circle would have been caught by this on the first push, before anyone curled a URL
 on a hunch.
+
+## The push runner is pinned (28 Dec 2026)
+
+`.build/push.sh` is the uploader. It stages each file on the GitHub upload page, refuses a renamed
+file, checks every basename is visible on the page before it commits, fills the commit summary so a
+commit says why it happened, and prints `PUSH SENT — this is not a proof`. Only the blob proof after
+a push counts: `prove_git.py --batch <list>`.
+
+Its sha256 is `baa0185a97d16a6a30b78a048930d81f518666f8c4a2e119d4eab56a113a04ba`. The copy that runs
+lives in the tools box at `~/med7-push/push.sh`, with the same value in `~/med7-push/push.sha256`,
+and it refuses to run when its own hash does not match (and refuses with no pin at all unless
+`RUNNER_UNPINNED=1`). After an environment rebuild the tools box and the clone can both vanish: this
+file and this hash are the durable record, so restore from here and compare before the first push.
