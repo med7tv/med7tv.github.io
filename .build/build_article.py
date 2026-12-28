@@ -149,6 +149,12 @@ def build_page(d, date_ar, next_row, rel_rows):
     sec_page, sec_cls = schema.SECTIONS[d['section']]
     sec_name = d['section']
     title = d['title'].strip()
+    # Main, 28 Dec 2026 (23:48), from him via the comparison: a headline runs to 65 characters
+    # at most, and a build over that is refused rather than published long. The archive is dealt
+    # with separately; this stops anything new from breaking the line.
+    assert len(title) <= 65, ('headline is %d characters, the limit is 65: %r — shorten it in '
+                              'the batch JSON; the slug and the URL do not change'
+                              % (len(title), title))
     dek = d['dek'].strip()
     summary = d['summary'].strip()
     pic = d.get('image') or {}
