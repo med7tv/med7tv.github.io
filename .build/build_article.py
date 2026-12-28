@@ -710,6 +710,15 @@ def main(argv):
                 _i = _note.find(_w, _start)
                 if _i < 0:
                     break
+                # 28 Dec 2026: the word must stand alone. «مقر» was matching inside «مقربة»
+                # (a close-up), which failed a picture of an eye for naming a headquarters it
+                # never mentioned. A following Arabic letter means the match is part of a
+                # longer word, so it is not a mention of the place; a proclitic before it
+                # («بمقر», «المقر») still counts, so only the character after is tested.
+                _after = _note[_i + len(_w):_i + len(_w) + 1]
+                if re.match(r'[\u0621-\u064A]', _after or ''):
+                    _start = _i + len(_w)
+                    continue
                 _before = _note[max(0, _i - 25):_i]
                 if not any(_n in _before for _n in ('ليست', 'ليس', 'لا ', 'غير', 'دون')):
                     errors.append('fignote: an illustrative frame is captioned as %r, which it '

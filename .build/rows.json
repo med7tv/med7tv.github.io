@@ -496,9 +496,10 @@
   },
   "tech.html": {
    "groups": [
-    25
+    26
    ],
    "order": [
+    "sci-moroccan-ai-retinal-disease-model-2026.html",
     "sci-adhd-visuospatial-perception-study-2026.html",
     "sci-morocco-china-disaster-early-warning-2026.html",
     "sci-alpine-a390-recall-fire-risk-2026.html",
@@ -4160,10 +4161,18 @@
   "culture.html|culture-toutou-concert-ministry-denial-2026.html": {
    "u": "culture-toutou-concert-ministry-denial-2026.html",
    "dek": "مصدر في وزارة الشباب والثقافة والرياضة قال إن الوزارة لم تنظم ولم تدعم أي سهرة للفنان، وإن تنظيم الحفلات لا يتطلب ترخيصا خاصا منها",
-   "img": "<img src=\"https://mawja7.com/concert-stage-lighting-illustrative-2026.jpg\" alt=\"هيكل إضاءة فوق منصة حفل موسيقي، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/concert-stage-lighting-illustrative-2026t.jpg\" alt=\"هيكل إضاءة فوق منصة حفل موسيقي، صورة توضيحية\" loading=\"lazy\">",
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "tech.html|sci-moroccan-ai-retinal-disease-model-2026.html": {
+   "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
+   "dek": "النموذج يجمع بين شبكة التفافية ومحوّل بصري عبر انتباه متقاطع، ويصنف صور قاع العين ودرجات شدة الإصابة، وأصحاب الدراسة يشددون على ضرورة اختباره على بيانات مستقلة قبل أي استخدام طبي",
+   "img": "<img src=\"https://mawja7.com/ai-retinal-eye-illustrative-2026.jpg\" alt=\"صورة مقربة لعين إنسان، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }

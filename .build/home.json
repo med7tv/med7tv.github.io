@@ -249,7 +249,7 @@
      "u": "culture-toutou-concert-ministry-denial-2026.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/concert-stage-lighting-illustrative-2026.jpg\" alt=\"هيكل إضاءة فوق منصة حفل موسيقي، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/concert-stage-lighting-illustrative-2026t.jpg\" alt=\"هيكل إضاءة فوق منصة حفل موسيقي، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "الوزارة تنفي علاقتها بحفل منسوب إلى «طوطو» وتقول إن المقاطع المتداولة من سهرة خارج المغرب",
@@ -498,6 +498,18 @@
    "items": [
     {
      "type": "big",
+     "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/ai-retinal-eye-illustrative-2026.jpg\" alt=\"صورة مقربة لعين إنسان، صورة توضيحية\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "sci-adhd-visuospatial-perception-study-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -507,23 +519,16 @@
      "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة",
      "date": "27 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "sci-morocco-china-disaster-early-warning-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/dam-reservoir-illustrative-2026t.jpg\" alt=\"مياه فيضان تغمر طريقا، صورة توضيحية\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر",
-     "date": "26 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة"
+  },
   {
    "u": "culture-toutou-concert-ministry-denial-2026.html",
    "date": "27 دجنبر 2026",
@@ -543,14 +548,14 @@
    "u": "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
    "date": "27 دجنبر 2026",
    "title": "نبيل عيوش يبدأ في الرابع من يناير تصوير فيلمه الجديد عن زوجين من امرأتين يتبنيان طفلا"
-  },
-  {
-   "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "هشام الدكيك مرشح لجائزة أفضل مدرب للمنتخبات في العالم لسنة 2026"
   }
  ],
  "ticker": [
+  {
+   "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة"
+  },
   {
    "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
    "date": "27 دجنبر 2026",
@@ -665,28 +670,31 @@
    "u": "sci-morocco-china-disaster-early-warning-2026.html",
    "date": "26 دجنبر 2026",
    "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر"
-  },
-  {
-   "u": "sci-ev-battery-energy-control-settat-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "تحكم حسابي مغربي يقلص استهلاك بطارية السيارة الكهربائية في المحاكاة"
   }
  ],
  "stories": [
   {
+   "cls": "c-tech",
+   "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
+   "au": "351",
+   "img": "https://mawja7.com/ai-retinal-eye-illustrative-2026.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "نموذج ذكاء اصطناعي مغربي يرصد أمراض العيون"
+  },
+  {
    "cls": "c-culture",
    "u": "culture-toutou-concert-ministry-denial-2026.html",
    "au": "350",
+   "img": "https://mawja7.com/concert-stage-lighting-illustrative-2026t.jpg",
    "k": "ثقافة وفن",
-   "img": "https://mawja7.com/concert-stage-lighting-illustrative-2026.jpg",
    "title": "الوزارة تنفي علاقتها بحفل منسوب إلى طوطو"
   },
   {
    "cls": "c-economy",
    "u": "eco-tichka-tunnel-studies-cost-2026.html",
    "au": "349",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/mountain-road-tichka-illustrative-2026t.jpg",
+   "k": "اقتصاد",
    "title": "نفق تيشكا: كلفة نحو اثني عشر مليار درهم ودراسات متأخرة"
   },
   {
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/precision-machined-parts-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "المغرب أول مصدر عربي لأجزاء الطائرات وحادي عشر عالميا"
-  },
-  {
-   "cls": "c-tech",
-   "u": "sci-morocco-china-disaster-early-warning-2026.html",
-   "au": "326",
-   "img": "https://mawja7.com/dam-reservoir-illustrative-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "شراكة مغربية صينية في رصد المخاطر الطبيعية والإنذار المبكر"
   }
  ],
  "hero": {
-  "cls": "hero c-culture",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/ai-retinal-eye-illustrative-2026.jpg",
+    "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
+    "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/concert-stage-lighting-illustrative-2026.jpg",
     "u": "culture-toutou-concert-ministry-denial-2026.html",
     "title": "الوزارة تنفي علاقتها بحفل منسوب إلى «طوطو» وتقول إن المقاطع المتداولة من سهرة خارج المغرب",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "ثقافة وفن",
-    "d": "27 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/futsal-court-illustrative-2026.jpg",
-    "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
-    "title": "هشام الدكيك مرشح لجائزة أفضل مدرب للمنتخبات في العالم لسنة 2026",
-    "whole": false,
-    "ar": "",
-    "k": "رياضة",
     "d": "27 دجنبر 2026"
    }
   ]
