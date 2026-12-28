@@ -90,9 +90,10 @@
   },
   "economy.html": {
    "groups": [
-    113
+    114
    ],
    "order": [
+    "eco-domestic-tourism-prices-house-2026.html",
     "eco-cmc-audit-cities-trades-skills-tender-2026.html",
     "eco-dirham-import-bill-reserves-2026.html",
     "eco-housing-stock-vacancy-deficit-2026.html",
@@ -4281,6 +4282,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "economy.html|eco-domestic-tourism-prices-house-2026.html": {
+   "u": "eco-domestic-tourism-prices-house-2026.html",
+   "dek": "جلسة الأسئلة الشفهية بمجلس النواب: شكاوى من تضاعف ثمن المبيت على المغربي وتشتت معايير التراخيص، والوزير جلال شرف يعرض مكوني برنامج وطني للسياحة الداخلية",
+   "img": "<img src=\"https://mawja7.com/hotel-room-illustrative-2026-12-28t.jpg\" alt=\"غرفة فندقية بسرير وأباجورتين ونافذة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

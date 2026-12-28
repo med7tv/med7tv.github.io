@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
+     "u": "eco-domestic-tourism-prices-house-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/hotel-room-illustrative-2026-12-28t.jpg\" alt=\"غرفة فندقية بسرير وأباجورتين ونافذة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "نواب ينتقدون أسعار السياحة الداخلية وتعثر تراخيص المشاريع الصغيرة.. ووزير السياحة يعلن برنامجاً وطنياً بمنصة رقمية بلا عمولات",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/concrete-frame-construction-illustrative-2026t.jpg\" alt=\"إطار خرساني عارٍ بأعمدة وعوارض في ورش بناء، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات بغلاف إجمالي يفوق 5,4 مليارات درهم",
      "date": "28 دجنبر 2026",
-     "dek": ""
+     "dek": "الشركة العقارية المشتركة بين مكتب التكوين المهني وصندوق الحسن الثاني تفتح منافسة دولية لتدقيق مالي وتقني وتدبيري لبرنامج إحداث اثنتي عشرة مدينة للمهن والكفاءات، بغلاف تقديري لمهمة الافتحاص يبلغ مليونا و700 ألف درهم وفتح الأظرفة في 30 دجنبر"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "جواب كتابي لوزير الاقتصاد والمالية عن سؤال برلماني يقول إن الدرهم تراجع بنسبة 11,2 في المائة أمام الدولار و2,8 في المائة أمام الأورو بين فاتح يناير و7 دجنبر، وإن الاحتياطيات بلغت 525,5 مليار درهم في 27 نونبر، مع استمرار الدعم ومراقبة الأسواق"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-housing-stock-vacancy-deficit-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/apartment-building-balconies-illustrative-2026t.jpg\" alt=\"واجهة عمارة سكنية حديثة بشرفات زجاجية، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء",
      "date": "28 دجنبر 2026",
-     "dek": "مذكرة للمندوبية السامية للتخطيط تقول إن المساكن الشاغرة تمثل 13,4 في المائة من الرصيد الحضري والمساكن الثانوية والموسمية 15,5 في المائة، فيما يقدر المهنيون العجز السكني بنحو 334 ألف وحدة ويعدون ميثاقا جديدا لقطاعهم"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "بركة: نفق تيشكا بكلفة نحو اثني عشر مليار درهم ودراساته لم تتجاوز مرحلة ما قبل المشروع التفصيلي",
-     "date": "27 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-onee-jerada-coal-tender-2027.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/thermal-power-station-illustrative-2026t.jpg\" alt=\"محطة حرارية ببرج تبريد ومدخنة وسط تلال وأشجار، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم",
      "date": "27 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-domestic-tourism-prices-house-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "نواب ينتقدون أسعار السياحة الداخلية وتعثر تراخيص المشاريع الصغيرة.. ووزير السياحة يعلن برنامجاً وطنياً بمنصة رقمية بلا عمولات"
+  },
+  {
    "u": "health-drug-supplies-8000-posts-house-2026.html",
    "date": "28 دجنبر 2026",
    "title": "بجيجو: 78 مليون درهم أدوية ومستلزمات في أسبوعين وثمانية آلاف منصب صحي برسم 2027"
@@ -543,11 +548,6 @@
    "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
    "date": "28 دجنبر 2026",
    "title": "استئنافية الرباط تدين ثلاثة قضاة في ملف التلاعب في أحكام قضائية بعقوبات يبلغ مجموعها خمس سنوات ونصف السنة"
-  },
-  {
-   "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات بغلاف إجمالي يفوق 5,4 مليارات درهم"
   }
  ],
  "ticker": [
@@ -600,6 +600,11 @@
    "u": "eco-housing-stock-vacancy-deficit-2026.html",
    "date": "28 دجنبر 2026",
    "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء"
+  },
+  {
+   "u": "eco-domestic-tourism-prices-house-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "نواب ينتقدون أسعار السياحة الداخلية وتعثر تراخيص المشاريع الصغيرة.. ووزير السياحة يعلن برنامجاً وطنياً بمنصة رقمية بلا عمولات"
   },
   {
    "u": "eco-dirham-import-bill-reserves-2026.html",
@@ -665,14 +670,17 @@
    "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
    "date": "27 دجنبر 2026",
    "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
-  },
-  {
-   "u": "health-leishmaniasis-essaouira-study-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-domestic-tourism-prices-house-2026.html",
+   "au": "364",
+   "img": "https://mawja7.com/hotel-room-illustrative-2026-12-28t.jpg",
+   "k": "اقتصاد",
+   "title": "نواب ينتقدون أسعار السياحة الداخلية"
+  },
   {
    "cls": "c-health",
    "u": "health-drug-supplies-8000-posts-house-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/thermal-power-station-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-illegal-transport-buses-impounded-2026.html",
-   "au": "339",
-   "img": "https://mawja7.com/van-interior-illustrative-2026t.jpg",
-   "k": "طنجة",
-   "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/hotel-room-illustrative-2026-12-28.jpg",
+    "u": "eco-domestic-tourism-prices-house-2026.html",
+    "title": "نواب ينتقدون أسعار السياحة الداخلية وتعثر تراخيص المشاريع الصغيرة.. ووزير السياحة يعلن برنامجاً وطنياً بمنصة رقمية بلا عمولات",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/hospital-ward-illustrative-2026-12-28.jpg",
     "u": "health-drug-supplies-8000-posts-house-2026.html",
     "title": "بجيجو: 78 مليون درهم أدوية ومستلزمات في أسبوعين وثمانية آلاف منصب صحي برسم 2027",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "سياسة",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/concrete-frame-construction-illustrative-2026.jpg",
-    "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
-    "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات بغلاف إجمالي يفوق 5,4 مليارات درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "28 دجنبر 2026"
    }
   ]
