@@ -88,9 +88,10 @@
   },
   "economy.html": {
    "groups": [
-    110
+    111
    ],
    "order": [
+    "eco-housing-stock-vacancy-deficit-2026.html",
     "eco-tichka-tunnel-studies-cost-2026.html",
     "eco-onee-jerada-coal-tender-2027.html",
     "eco-srm-oriental-oujda-headquarters-competition-2026.html",
@@ -4178,10 +4179,18 @@
   "society.html|soc-philosophy-training-seats-territorial-equity-2026.html": {
    "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
    "dek": "رئيس شعبة علوم التربية والفلسفة بالمركز الجهوي بطنجة-تطوان-الحسيمة يقول إن 500 مقعد خصصت للفلسفة موزعة على خمسة مقرات ولم تحصل سبع جهات على أي مقعد، وإن التأهيلي بالجهة لم يستفد سوى من ثلاثين مقعدا كلها للعربية",
-   "img": "<img src=\"https://mawja7.com/lecture-hall-empty-illustrative-2026.jpg\" alt=\"مدرج جامعي فارغ بمقاعد خشبية، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/lecture-hall-empty-illustrative-2026t.jpg\" alt=\"مدرج جامعي فارغ بمقاعد خشبية، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "economy.html|eco-housing-stock-vacancy-deficit-2026.html": {
+   "u": "eco-housing-stock-vacancy-deficit-2026.html",
+   "dek": "مذكرة للمندوبية السامية للتخطيط تقول إن المساكن الشاغرة تمثل 13,4 في المائة من الرصيد الحضري والمساكن الثانوية والموسمية 15,5 في المائة، فيما يقدر المهنيون العجز السكني بنحو 334 ألف وحدة ويعدون ميثاقا جديدا لقطاعهم",
+   "img": "<img src=\"https://mawja7.com/apartment-building-balconies-illustrative-2026.jpg\" alt=\"واجهة عمارة سكنية حديثة بشرفات زجاجية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

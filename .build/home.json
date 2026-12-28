@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-tichka-tunnel-studies-cost-2026.html",
+     "u": "eco-housing-stock-vacancy-deficit-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/apartment-building-balconies-illustrative-2026.jpg\" alt=\"واجهة عمارة سكنية حديثة بشرفات زجاجية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-tichka-tunnel-studies-cost-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/mountain-road-tichka-illustrative-2026t.jpg\" alt=\"طريق جبلي منعطف بمنحدرات مدرجة، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "بركة: نفق تيشكا بكلفة نحو اثني عشر مليار درهم ودراساته لم تتجاوز مرحلة ما قبل المشروع التفصيلي",
      "date": "27 دجنبر 2026",
-     "dek": ""
+     "dek": "وزير التجهيز والماء والغابات قال في جواب كتابي إن أربعة وثلاثين مليون درهم خصصت للدراسات الجيوتقنية دون أن تتمكن آليات الحفر من الوصول إلى الموقع، وإن الوزارة تراهن على خبرات دولية لاستكمال الدراسات في 2027"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "الشحنات الإحدى عشرة تسلم بميناء الناظور بني أنصار من مارس إلى دجنبر 2027، وآخر أجل لإيداع العروض هو سابع يناير 2027، مع خيار بديل بكمية أقل وسعر ثابت"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026t.jpg\" alt=\"صورة جوية لورش بناء، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم",
      "date": "27 دجنبر 2026",
-     "dek": "وثائق المباراة المعمارية تحدد 99 مليونا و48 ألف درهم باحتساب الرسوم للأشغال، وتخصص جناحا بمساحة 100 متر مربع للمدير العام، وفتح ملفات المهندسين المعماريين في رابع فبراير 2027"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المغرب يرفع حد الإعفاء من الضريبة على الدخل إلى 60 ألف درهم في 2027",
-     "date": "26 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/precision-machined-parts-illustrative-2026t.jpg\" alt=\"قطع معدنية مصنعة بدقة في ورشة صناعية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "المغرب يحافظ على صدارة العرب في تصدير أجزاء الطائرات",
      "date": "26 دجنبر 2026",
      "dek": ""
     }
@@ -381,7 +381,7 @@
      "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/lecture-hall-empty-illustrative-2026.jpg\" alt=\"مدرج جامعي فارغ بمقاعد خشبية، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/lecture-hall-empty-illustrative-2026t.jpg\" alt=\"مدرج جامعي فارغ بمقاعد خشبية، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد",
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-housing-stock-vacancy-deficit-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء"
+  },
+  {
    "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
    "date": "28 دجنبر 2026",
    "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد"
@@ -543,11 +548,6 @@
    "u": "eco-tichka-tunnel-studies-cost-2026.html",
    "date": "27 دجنبر 2026",
    "title": "بركة: نفق تيشكا بكلفة نحو اثني عشر مليار درهم ودراساته لم تتجاوز مرحلة ما قبل المشروع التفصيلي"
-  },
-  {
-   "u": "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "توقيف ثلاثة شبان بطنجة بعد تداول مشاهد لأسلحة بيضاء تبيّن أنها من تصوير كليب غنائي"
   }
  ],
  "ticker": [
@@ -560,6 +560,11 @@
    "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
    "date": "28 دجنبر 2026",
    "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة"
+  },
+  {
+   "u": "eco-housing-stock-vacancy-deficit-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء"
   },
   {
    "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
@@ -665,19 +670,22 @@
    "u": "soc-casablanca-rotten-hides-seizure-2026.html",
    "date": "26 دجنبر 2026",
    "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء"
-  },
-  {
-   "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز"
   }
  ],
  "stories": [
   {
+   "cls": "c-economy",
+   "u": "eco-housing-stock-vacancy-deficit-2026.html",
+   "au": "353",
+   "img": "https://mawja7.com/apartment-building-balconies-illustrative-2026.jpg",
+   "k": "اقتصاد",
+   "title": "مليون مسكن شاغر في المدن المغربية"
+  },
+  {
    "cls": "c-society",
    "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
    "au": "352",
-   "img": "https://mawja7.com/lecture-hall-empty-illustrative-2026.jpg",
+   "img": "https://mawja7.com/lecture-hall-empty-illustrative-2026t.jpg",
    "k": "مجتمع",
    "title": "نقاش العدالة المجالية في مقاعد تكوين الفلسفة"
   },
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/port-crane-illustrative-2026t.jpg",
    "k": "حول العالم",
    "title": "اضطرابات في موانئ إفريقية وأوروبية بسبب الحاويات والهجمات السيبرانية"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-morocco-2027-income-tax-reform-2026.html",
-   "au": "328",
-   "img": "https://mawja7.com/piggy-bank-coins-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "رفع حد الإعفاء من الضريبة على الدخل إلى 60 ألف درهم في 2027"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/apartment-building-balconies-illustrative-2026.jpg",
+    "u": "eco-housing-stock-vacancy-deficit-2026.html",
+    "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/lecture-hall-empty-illustrative-2026.jpg",
     "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
     "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "27 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/apartment-block-dusk-illustrative-2026.jpg",
-    "u": "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
-    "title": "توقيف ثلاثة شبان بطنجة بعد تداول مشاهد لأسلحة بيضاء تبيّن أنها من تصوير كليب غنائي",
-    "whole": false,
-    "ar": "",
-    "k": "طنجة",
     "d": "27 دجنبر 2026"
    }
   ]
