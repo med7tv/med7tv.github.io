@@ -129,7 +129,7 @@
      "u": "eco-housing-stock-vacancy-deficit-2026.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/apartment-building-balconies-illustrative-2026.jpg\" alt=\"واجهة عمارة سكنية حديثة بشرفات زجاجية، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/apartment-building-balconies-illustrative-2026t.jpg\" alt=\"واجهة عمارة سكنية حديثة بشرفات زجاجية، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء",
@@ -312,6 +312,18 @@
    "items": [
     {
      "type": "big",
+     "u": "world-cuba-havana-strike-drone-programme-2026.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://mawja7.com/havana-bay-old-havana-illustrative-2026.jpg\" alt=\"منظر علوي لأسطح هافانا القديمة وخليجها وميناءها، صورة توضيحية\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "ترامب يعلن ضربة أميركية على برنامج المسيّرات في كوبا استهدفت منشأة عسكرية وورشة سفن في ميناء هافانا",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
      "wrap": false,
      "cls": "c-world ",
@@ -356,18 +368,6 @@
      "k": "حول العالم",
      "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة",
      "date": "24 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-beirut-roads-closure-hezbollah-2026-12-23.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"road-closure-barriers-illustrative-2026t.jpg\" alt=\"حواجز خرسانية صفراء تعترض ممرا للراجلين على طريق خالٍ.\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "بيروت: إغلاق طرقات بينها طريق المطار صباحا وفتحها قبل منتصف النهار",
-     "date": "23 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "world-cuba-havana-strike-drone-programme-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "ترامب يعلن ضربة أميركية على برنامج المسيّرات في كوبا استهدفت منشأة عسكرية وورشة سفن في ميناء هافانا"
+  },
+  {
    "u": "eco-housing-stock-vacancy-deficit-2026.html",
    "date": "28 دجنبر 2026",
    "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء"
@@ -543,14 +548,14 @@
    "u": "culture-toutou-concert-ministry-denial-2026.html",
    "date": "27 دجنبر 2026",
    "title": "الوزارة تنفي علاقتها بحفل منسوب إلى «طوطو» وتقول إن المقاطع المتداولة من سهرة خارج المغرب"
-  },
-  {
-   "u": "eco-tichka-tunnel-studies-cost-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "بركة: نفق تيشكا بكلفة نحو اثني عشر مليار درهم ودراساته لم تتجاوز مرحلة ما قبل المشروع التفصيلي"
   }
  ],
  "ticker": [
+  {
+   "u": "world-cuba-havana-strike-drone-programme-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "ترامب يعلن ضربة أميركية على برنامج المسيّرات في كوبا استهدفت منشأة عسكرية وورشة سفن في ميناء هافانا"
+  },
   {
    "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
    "date": "28 دجنبر 2026",
@@ -665,19 +670,22 @@
    "u": "sport-botola-transfer-restrictions-2026.html",
    "date": "26 دجنبر 2026",
    "title": "العصبة الاحترافية تصنف الأندية إلى ثلاث فئات وتقيد انتقالات 22 ناديا"
-  },
-  {
-   "u": "soc-casablanca-rotten-hides-seizure-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء"
   }
  ],
  "stories": [
   {
+   "cls": "c-world",
+   "u": "world-cuba-havana-strike-drone-programme-2026.html",
+   "au": "354",
+   "img": "https://mawja7.com/havana-bay-old-havana-illustrative-2026.jpg",
+   "k": "حول العالم",
+   "title": "ترامب يعلن ضربة على برنامج مسيّرات كوبا"
+  },
+  {
    "cls": "c-economy",
    "u": "eco-housing-stock-vacancy-deficit-2026.html",
    "au": "353",
-   "img": "https://mawja7.com/apartment-building-balconies-illustrative-2026.jpg",
+   "img": "https://mawja7.com/apartment-building-balconies-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "مليون مسكن شاغر في المدن المغربية"
   },
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/raw-chicken-illustrative-2026t.jpg",
    "k": "مجتمع",
    "title": "حجز جلود أبقار ودجاج فاسد بمحل في الحي الحسني بالدار البيضاء"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-port-congestion-report-december-2026.html",
-   "au": "329",
-   "img": "https://mawja7.com/port-crane-illustrative-2026t.jpg",
-   "k": "حول العالم",
-   "title": "اضطرابات في موانئ إفريقية وأوروبية بسبب الحاويات والهجمات السيبرانية"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-world",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/havana-bay-old-havana-illustrative-2026.jpg",
+    "u": "world-cuba-havana-strike-drone-programme-2026.html",
+    "title": "ترامب يعلن ضربة أميركية على برنامج المسيّرات في كوبا استهدفت منشأة عسكرية وورشة سفن في ميناء هافانا",
+    "whole": false,
+    "ar": "",
+    "k": "حول العالم",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/apartment-building-balconies-illustrative-2026.jpg",
     "u": "eco-housing-stock-vacancy-deficit-2026.html",
     "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "ثقافة وفن",
-    "d": "27 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/mountain-road-tichka-illustrative-2026.jpg",
-    "u": "eco-tichka-tunnel-studies-cost-2026.html",
-    "title": "بركة: نفق تيشكا بكلفة نحو اثني عشر مليار درهم ودراساته لم تتجاوز مرحلة ما قبل المشروع التفصيلي",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "27 دجنبر 2026"
    }
   ]
