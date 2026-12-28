@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-drug-supplies-8000-posts-house-2026.html",
+     "u": "health-nurses-union-escalation-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/hospital-ward-illustrative-2026-12-28t.jpg\" alt=\"جناح بمستشفى بأسرّة فارغة وستائر عزل، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28t.jpg\" alt=\"كراسي انتظار برتقالية فارغة في مؤسسة صحية، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "بجيجو: 78 مليون درهم أدوية ومستلزمات في أسبوعين وثمانية آلاف منصب صحي برسم 2027",
+     "title": "الممرضون وتقنيو الصحة يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق يوليوز 2024",
      "date": "28 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "health-khenifra-hospital-2028-appointment-2026.html",
+     "u": "health-drug-supplies-8000-posts-house-2026.html",
      "wrap": true,
      "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/hospital-ward-illustrative-2026-12-28t.jpg\" alt=\"جناح بمستشفى بأسرّة فارغة وستائر عزل، صورة توضيحية\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "بجيجو: 78 مليون درهم أدوية ومستلزمات في أسبوعين وثمانية آلاف منصب صحي برسم 2027",
+     "date": "28 دجنبر 2026",
+     "dek": "وزير الصحة والحماية الاجتماعية يعرض بمجلس النواب تدابير استعجالية لتوفير الأدوية والمستلزمات داخل المستشفيات، ويربط بين توسيع التغطية الصحية والولوج الفعلي إلى العلاج"
+    },
+    {
+     "type": "card",
+     "u": "health-khenifra-hospital-2028-appointment-2026.html",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/waiting-room-chairs-illustrative-2026t.jpg\" alt=\"صف من كراسي انتظار برتقالية في قاعة، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة.. والمستشفى يعد بإعادة برمجته",
      "date": "27 دجنبر 2026",
-     "dek": "وثيقة المستشفى الإقليمي بخنيفرة حملت موعدا في 2 فبراير 2028، وإدارة المؤسسة تقول إن النظام المعلوماتي برمج التاريخ تلقائيا وإن المعنية ستستقبل في 28 دجنبر 2026"
+     "dek": ""
     },
     {
      "type": "card",
@@ -476,18 +488,6 @@
      "k": "صحة",
      "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان",
      "date": "27 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026t.jpg\" alt=\"خضر وفواكه على خلفية داكنة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "باحث مغربي يقترح أداة من أربعة وثمانين سؤالا لتقييم أنماط عيش العاملين",
-     "date": "26 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "health-nurses-union-escalation-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "الممرضون وتقنيو الصحة يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق يوليوز 2024"
+  },
+  {
    "u": "eco-domestic-tourism-prices-house-2026.html",
    "date": "28 دجنبر 2026",
    "title": "نواب ينتقدون أسعار السياحة الداخلية وتعثر تراخيص المشاريع الصغيرة.. ووزير السياحة يعلن برنامجاً وطنياً بمنصة رقمية بلا عمولات"
@@ -543,11 +548,6 @@
    "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
    "date": "28 دجنبر 2026",
    "title": "وهبي يعرض بمجلس النواب تشديد ضوابط زواج القاصرين: منع التعدد وإلزامية الخبرة الطبية وإنهاء الأذون المفتوحة"
-  },
-  {
-   "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "استئنافية الرباط تدين ثلاثة قضاة في ملف التلاعب في أحكام قضائية بعقوبات يبلغ مجموعها خمس سنوات ونصف السنة"
   }
  ],
  "ticker": [
@@ -590,6 +590,11 @@
    "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
    "date": "28 دجنبر 2026",
    "title": "استئنافية الرباط تدين ثلاثة قضاة في ملف التلاعب في أحكام قضائية بعقوبات يبلغ مجموعها خمس سنوات ونصف السنة"
+  },
+  {
+   "u": "health-nurses-union-escalation-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "الممرضون وتقنيو الصحة يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق يوليوز 2024"
   },
   {
    "u": "health-drug-supplies-8000-posts-house-2026.html",
@@ -665,14 +670,17 @@
    "u": "pol-electoral-laws-committee-amendments-2026.html",
    "date": "27 دجنبر 2026",
    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
-  },
-  {
-   "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
   }
  ],
  "stories": [
+  {
+   "cls": "c-health",
+   "u": "health-nurses-union-escalation-2026.html",
+   "au": "365",
+   "img": "https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28t.jpg",
+   "k": "صحة",
+   "title": "تصعيد الممرضين وتقنيي الصحة"
+  },
   {
    "cls": "c-economy",
    "u": "eco-domestic-tourism-prices-house-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/parliament-building-illustrative-2026t.jpg",
    "k": "سياسة",
    "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-onee-jerada-coal-tender-2027.html",
-   "au": "340",
-   "img": "https://mawja7.com/thermal-power-station-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28.jpg",
+    "u": "health-nurses-union-escalation-2026.html",
+    "title": "الممرضون وتقنيو الصحة يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق يوليوز 2024",
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/hotel-room-illustrative-2026-12-28.jpg",
     "u": "eco-domestic-tourism-prices-house-2026.html",
     "title": "نواب ينتقدون أسعار السياحة الداخلية وتعثر تراخيص المشاريع الصغيرة.. ووزير السياحة يعلن برنامجاً وطنياً بمنصة رقمية بلا عمولات",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/gavel-desk-documents-illustrative-2026-12-28.jpg",
-    "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
-    "title": "استئنافية الرباط تدين ثلاثة قضاة في ملف التلاعب في أحكام قضائية بعقوبات يبلغ مجموعها خمس سنوات ونصف السنة",
-    "whole": false,
-    "ar": "",
-    "k": "سياسة",
     "d": "28 دجنبر 2026"
    }
   ]

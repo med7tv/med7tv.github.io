@@ -6543,43 +6543,71 @@
  "gov-corridor-1-illustrative-2026.jpg": {
   "file": "gov-corridor-1-illustrative-2026.jpg",
   "photographer": "",
-  "licence": "",
+  "licence": "Pexels",
   "source": "https://www.pexels.com/photo/24907117/",
   "provenance": "pexels:24907117"
  },
  "gov-corridor-2-illustrative-2026.jpg": {
   "file": "gov-corridor-2-illustrative-2026.jpg",
   "photographer": "",
-  "licence": "",
+  "licence": "Pexels",
   "source": "https://www.pexels.com/photo/9358725/",
   "provenance": "pexels:9358725"
  },
  "city-dusk-illustrative-2026.jpg": {
   "file": "city-dusk-illustrative-2026.jpg",
   "photographer": "",
-  "licence": "",
+  "licence": "Pexels",
   "source": "https://www.pexels.com/photo/618610/",
   "provenance": "pexels:618610"
  },
  "road-night-illustrative-2026.jpg": {
   "file": "road-night-illustrative-2026.jpg",
   "photographer": "",
-  "licence": "",
+  "licence": "Pexels",
   "source": "https://www.pexels.com/photo/10747740/",
   "provenance": "pexels:10747740"
  },
  "border-wire-illustrative-2026.jpg": {
   "file": "border-wire-illustrative-2026.jpg",
   "photographer": "",
-  "licence": "",
+  "licence": "Pexels",
   "source": "https://www.pexels.com/photo/13782614/",
   "provenance": "pexels:13782614"
  },
  "border-fence-illustrative-2026.jpg": {
   "file": "border-fence-illustrative-2026.jpg",
   "photographer": "",
-  "licence": "",
+  "licence": "Pexels",
   "source": "https://www.pexels.com/photo/35382732/",
   "provenance": "pexels:35382732"
+ },
+ "hospital-waiting-chairs-illustrative-2026-12-28.jpg": {
+  "file": "hospital-waiting-chairs-illustrative-2026-12-28.jpg",
+  "photographer": "",
+  "licence": "",
+  "source": "https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28.jpg",
+  "provenance": "pexels:295480"
+ },
+ "hospital-waiting-chairs-illustrative-2026-12-28-c.jpg": {
+  "file": "hospital-waiting-chairs-illustrative-2026-12-28-c.jpg",
+  "photographer": "",
+  "licence": "",
+  "source": "https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28.jpg",
+  "provenance": "pexels:295480"
+ },
+ "hospital-waiting-chairs-illustrative-2026-12-28t.jpg": {
+  "file": "hospital-waiting-chairs-illustrative-2026-12-28t.jpg",
+  "photographer": "",
+  "licence": "",
+  "source": "https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28.jpg",
+  "provenance": "pexels:295480"
+ },
+ "hospital-waiting-chairs-illustrative-2026-12-28b.jpg": {
+  "file": "hospital-waiting-chairs-illustrative-2026-12-28b.jpg",
+  "photographer": "",
+  "licence": "",
+  "source": "https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28.jpg",
+  "provenance": "pexels:295480"
  }
 }

@@ -449,9 +449,10 @@
   },
   "health.html": {
    "groups": [
-    51
+    52
    ],
    "order": [
+    "health-nurses-union-escalation-2026.html",
     "health-drug-supplies-8000-posts-house-2026.html",
     "health-khenifra-hospital-2028-appointment-2026.html",
     "health-leishmaniasis-essaouira-study-2026.html",
@@ -4290,6 +4291,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "health.html|health-nurses-union-escalation-2026.html": {
+   "u": "health-nurses-union-escalation-2026.html",
+   "dek": "النقابة المستقلة للممرضين وتقنيي الصحة تعقد ندوة صحفية بالرباط وتصدر بلاغا تطالب فيه بتفعيل الاتفاق وإخراج الهيئة الوطنية ومصنف الأعمال، محذرة من تدهور المستشفى العمومي",
+   "img": "<img src=\"https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28t.jpg\" alt=\"كراسي انتظار برتقالية فارغة في مؤسسة صحية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
