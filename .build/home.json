@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-dirham-import-bill-reserves-2026.html",
+     "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/concrete-frame-construction-illustrative-2026t.jpg\" alt=\"إطار خرساني عارٍ بأعمدة وعوارض في ورش بناء، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات بغلاف إجمالي يفوق 5,4 مليارات درهم",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-dirham-import-bill-reserves-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مفتوح بأوراق بيضاء وقلم على سطح فاتح، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "لقجع: الدولار يرتفع 11,2 في المائة أمام الدرهم في 2026 والاحتياطيات تبلغ 525,5 مليار درهم",
      "date": "28 دجنبر 2026",
-     "dek": ""
+     "dek": "جواب كتابي لوزير الاقتصاد والمالية عن سؤال برلماني يقول إن الدرهم تراجع بنسبة 11,2 في المائة أمام الدولار و2,8 في المائة أمام الأورو بين فاتح يناير و7 دجنبر، وإن الاحتياطيات بلغت 525,5 مليار درهم في 27 نونبر، مع استمرار الدعم ومراقبة الأسواق"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "مذكرة للمندوبية السامية للتخطيط تقول إن المساكن الشاغرة تمثل 13,4 في المائة من الرصيد الحضري والمساكن الثانوية والموسمية 15,5 في المائة، فيما يقدر المهنيون العجز السكني بنحو 334 ألف وحدة ويعدون ميثاقا جديدا لقطاعهم"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-tichka-tunnel-studies-cost-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/mountain-road-tichka-illustrative-2026t.jpg\" alt=\"طريق جبلي منعطف بمنحدرات مدرجة، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "بركة: نفق تيشكا بكلفة نحو اثني عشر مليار درهم ودراساته لم تتجاوز مرحلة ما قبل المشروع التفصيلي",
      "date": "27 دجنبر 2026",
-     "dek": "وزير التجهيز والماء والغابات قال في جواب كتابي إن أربعة وثلاثين مليون درهم خصصت للدراسات الجيوتقنية دون أن تتمكن آليات الحفر من الوصول إلى الموقع، وإن الوزارة تراهن على خبرات دولية لاستكمال الدراسات في 2027"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم",
-     "date": "27 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026t.jpg\" alt=\"صورة جوية لورش بناء، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم",
      "date": "27 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات بغلاف إجمالي يفوق 5,4 مليارات درهم"
+  },
+  {
    "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
    "date": "28 دجنبر 2026",
    "title": "الداخلية: 31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية ولوائح الغرف المهنية برسم 2027"
@@ -543,11 +548,6 @@
    "u": "eco-dirham-import-bill-reserves-2026.html",
    "date": "28 دجنبر 2026",
    "title": "لقجع: الدولار يرتفع 11,2 في المائة أمام الدرهم في 2026 والاحتياطيات تبلغ 525,5 مليار درهم"
-  },
-  {
-   "u": "world-cuba-havana-strike-drone-programme-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "ترامب يعلن ضربة أميركية على برنامج المسيّرات في كوبا استهدفت منشأة عسكرية وورشة سفن في ميناء هافانا"
   }
  ],
  "ticker": [
@@ -590,6 +590,11 @@
    "u": "eco-dirham-import-bill-reserves-2026.html",
    "date": "28 دجنبر 2026",
    "title": "لقجع: الدولار يرتفع 11,2 في المائة أمام الدرهم في 2026 والاحتياطيات تبلغ 525,5 مليار درهم"
+  },
+  {
+   "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات بغلاف إجمالي يفوق 5,4 مليارات درهم"
   },
   {
    "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
@@ -665,14 +670,17 @@
    "u": "eco-onee-jerada-coal-tender-2027.html",
    "date": "27 دجنبر 2026",
    "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
-  },
-  {
-   "u": "culture-toutou-concert-ministry-denial-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "الوزارة تنفي علاقتها بحفل منسوب إلى «طوطو» وتقول إن المقاطع المتداولة من سهرة خارج المغرب"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
+   "au": "359",
+   "img": "https://mawja7.com/concrete-frame-construction-illustrative-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "افتحاص شامل لبرنامج مدن المهن والكفاءات"
+  },
   {
    "cls": "c-politics",
    "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/eye-macro-illustrative-2026t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-leishmaniasis-essaouira-study-2026.html",
-   "au": "334",
-   "img": "https://mawja7.com/lab-filtration-illustrative-2026t.jpg",
-   "k": "صحة",
-   "title": "الليشمانيا الجلدية تتركز في خمس جماعات بالصويرة والحنشان في المقدمة"
   }
  ],
  "hero": {
-  "cls": "hero c-politics",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/concrete-frame-construction-illustrative-2026.jpg",
+    "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
+    "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات بغلاف إجمالي يفوق 5,4 مليارات درهم",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/stone-institution-building-illustrative-2026.jpg",
     "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
     "title": "الداخلية: 31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية ولوائح الغرف المهنية برسم 2027",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/havana-bay-old-havana-illustrative-2026.jpg",
-    "u": "world-cuba-havana-strike-drone-programme-2026.html",
-    "title": "ترامب يعلن ضربة أميركية على برنامج المسيّرات في كوبا استهدفت منشأة عسكرية وورشة سفن في ميناء هافانا",
-    "whole": false,
-    "ar": "",
-    "k": "حول العالم",
     "d": "28 دجنبر 2026"
    }
   ]

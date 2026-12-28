@@ -89,9 +89,10 @@
   },
   "economy.html": {
    "groups": [
-    112
+    113
    ],
    "order": [
+    "eco-cmc-audit-cities-trades-skills-tender-2026.html",
     "eco-dirham-import-bill-reserves-2026.html",
     "eco-housing-stock-vacancy-deficit-2026.html",
     "eco-tichka-tunnel-studies-cost-2026.html",
@@ -4236,6 +4237,14 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "economy.html|eco-cmc-audit-cities-trades-skills-tender-2026.html": {
+   "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
+   "dek": "الشركة العقارية المشتركة بين مكتب التكوين المهني وصندوق الحسن الثاني تفتح منافسة دولية لتدقيق مالي وتقني وتدبيري لبرنامج إحداث اثنتي عشرة مدينة للمهن والكفاءات، بغلاف تقديري لمهمة الافتحاص يبلغ مليونا و700 ألف درهم وفتح الأظرفة في 30 دجنبر",
+   "img": "<img src=\"https://mawja7.com/concrete-frame-construction-illustrative-2026t.jpg\" alt=\"إطار خرساني عارٍ بأعمدة وعوارض في ورش بناء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
