@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    43
+    44
    ],
    "order": [
+    "tan-mghogha-eviction-ruling-2027.html",
     "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
     "tan-illegal-transport-buses-impounded-2026.html",
     "tanja-tangier-bar-association-baghil-election-2026.html",
@@ -4299,6 +4300,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "tangier.html|tan-mghogha-eviction-ruling-2027.html": {
+   "u": "tan-mghogha-eviction-ruling-2027.html",
+   "dek": "الدفاع يدفع بعدم اختصاص القضاء الاستعجالي وبشبهات في عقد بيع أُبرم بفرنسا، والشركة تطالب بإخلاء المنطقة، والحكم يُنتظر في الرابع من يناير 2027",
+   "img": "<img src=\"https://mawja7.com/tangier-hillside-houses-illustrative-2026-12-28t.jpg\" alt=\"منازل بيضاء متقاربة في حي قديم بطنجة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }

@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
+     "u": "tan-mghogha-eviction-ruling-2027.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/tangier-hillside-houses-illustrative-2026-12-28t.jpg\" alt=\"منازل بيضاء متقاربة في حي قديم بطنجة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "محكمة طنجة تؤجل النطق بالحكم في شكاية طرد سكان مغوغة الصغيرة إلى 4 يناير",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/apartment-block-dusk-illustrative-2026t.jpg\" alt=\"عمارات سكنية عند الغروب بنوافذ مضاءة، صورة توضيحية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "توقيف ثلاثة شبان بطنجة بعد تداول مشاهد لأسلحة بيضاء تبيّن أنها من تصوير كليب غنائي",
      "date": "27 دجنبر 2026",
-     "dek": ""
+     "dek": "ولاية أمن طنجة أوقفت الثلاثة، بين تسعة عشر وواحد وعشرين سنة، وأخضعتهم للبحث القضائي تحت إشراف النيابة العامة، بعد مشاهد ظهرت في شريط متداول صور بحي المجمع الحسني"
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "الحافلات أودعت بالمحجز البلدي في انتظار استكمال المساطر، وقد تصل مدة الحجز إلى ستة أشهر، بعد توقيف السائقين والاستماع إلى المالكين"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tanja-tangier-bar-association-baghil-election-2026.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg\" alt=\"مطرقة قاض خشبية على مكتب داكن، صورة توضيحية\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات",
      "date": "26 دجنبر 2026",
-     "dek": "اقتراع جرى يوم الجمعة 25 دجنبر 2026 بمحكمة الاستئناف أسفر عن فوز عزيز البغيل بمنصب النقيب خلفا لأنوار البلوقي، في أول انتخابات بموجب القانون الجديد لمهنة المحاماة."
+     "dek": ""
     },
     {
      "type": "card",
@@ -50,18 +62,6 @@
      "k": "طنجة",
      "title": "الرياح تغلق ميناء طريفة وتوقف العبّارات نحو طنجة عشية عيد الميلاد",
      "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-btr-tender-us-export-rules-2026.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/tanger-tech-cranes-illustrative-2026t.jpg\" alt=\"رافعات برجية صفراء في سماء زرقاء صافية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "طلب عروض لمصنع بطاريات صيني بطنجة يشترط معدات غير خاضعة للقيود الأمريكية",
-     "date": "24 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "tan-mghogha-eviction-ruling-2027.html",
+   "date": "28 دجنبر 2026",
+   "title": "محكمة طنجة تؤجل النطق بالحكم في شكاية طرد سكان مغوغة الصغيرة إلى 4 يناير"
+  },
+  {
    "u": "health-nurses-union-escalation-2026.html",
    "date": "28 دجنبر 2026",
    "title": "الممرضون وتقنيو الصحة يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق يوليوز 2024"
@@ -543,11 +548,6 @@
    "u": "culture-kasbah-heritage-protection-house-2026.html",
    "date": "28 دجنبر 2026",
    "title": "بنسعيد: تسع مدن ومواقع أثرية في التراث العالمي وستة عشر عنصرا لاماديا وترميم القصور والقصبات بشراكة مع الإسكان"
-  },
-  {
-   "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "وهبي يعرض بمجلس النواب تشديد ضوابط زواج القاصرين: منع التعدد وإلزامية الخبرة الطبية وإنهاء الأذون المفتوحة"
   }
  ],
  "ticker": [
@@ -560,6 +560,11 @@
    "u": "world-cuba-havana-response-sovereignty-2026.html",
    "date": "28 دجنبر 2026",
    "title": "هافانا تطالب باحترام سيادتها وترفض حجة الأمن القومي وترامب يقول إن النظام «مستعد للتفاوض»"
+  },
+  {
+   "u": "tan-mghogha-eviction-ruling-2027.html",
+   "date": "28 دجنبر 2026",
+   "title": "محكمة طنجة تؤجل النطق بالحكم في شكاية طرد سكان مغوغة الصغيرة إلى 4 يناير"
   },
   {
    "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
@@ -665,14 +670,17 @@
    "u": "sci-adhd-visuospatial-perception-study-2026.html",
    "date": "27 دجنبر 2026",
    "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة"
-  },
-  {
-   "u": "pol-electoral-laws-committee-amendments-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tangier",
+   "u": "tan-mghogha-eviction-ruling-2027.html",
+   "au": "366",
+   "img": "https://mawja7.com/tangier-hillside-houses-illustrative-2026-12-28t.jpg",
+   "k": "طنجة",
+   "title": "تأجيل الحكم في شكاية طرد سكان مغوغة"
+  },
   {
    "cls": "c-health",
    "u": "health-nurses-union-escalation-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/microphone-studio-illustrative-2026t.jpg",
    "k": "رياضة",
    "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-electoral-laws-committee-amendments-2026.html",
-   "au": "341",
-   "img": "https://mawja7.com/parliament-building-illustrative-2026t.jpg",
-   "k": "سياسة",
-   "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-tangier",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/tangier-hillside-houses-illustrative-2026-12-28.jpg",
+    "u": "tan-mghogha-eviction-ruling-2027.html",
+    "title": "محكمة طنجة تؤجل النطق بالحكم في شكاية طرد سكان مغوغة الصغيرة إلى 4 يناير",
+    "whole": false,
+    "ar": "",
+    "k": "طنجة",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28.jpg",
     "u": "health-nurses-union-escalation-2026.html",
     "title": "الممرضون وتقنيو الصحة يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق يوليوز 2024",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "ثقافة وفن",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28.jpg",
-    "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
-    "title": "وهبي يعرض بمجلس النواب تشديد ضوابط زواج القاصرين: منع التعدد وإلزامية الخبرة الطبية وإنهاء الأذون المفتوحة",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "28 دجنبر 2026"
    }
   ]
