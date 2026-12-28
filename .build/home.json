@@ -498,6 +498,18 @@
    "items": [
     {
      "type": "big",
+     "u": "sci-forensic-police-lab-accreditation-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28t.jpg\" alt=\"قوارير وأنابيب اختبار زجاجية في مختبر، صورة توضيحية\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -507,23 +519,16 @@
      "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة",
      "date": "28 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "sci-adhd-visuospatial-perception-study-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/eye-macro-illustrative-2026t.jpg\" alt=\"لقطة قريبة لعين بشرية زرقاء، صورة توضيحية\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة",
-     "date": "27 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "sci-forensic-police-lab-accreditation-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه"
+  },
   {
    "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
    "date": "28 دجنبر 2026",
@@ -543,11 +548,6 @@
    "u": "eco-domestic-tourism-prices-house-2026.html",
    "date": "28 دجنبر 2026",
    "title": "نواب ينتقدون أسعار السياحة الداخلية وتعثر تراخيص المشاريع الصغيرة.. ووزير السياحة يعلن برنامجاً وطنياً بمنصة رقمية بلا عمولات"
-  },
-  {
-   "u": "health-drug-supplies-8000-posts-house-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "بجيجو: 78 مليون درهم أدوية ومستلزمات في أسبوعين وثمانية آلاف منصب صحي برسم 2027"
   }
  ],
  "ticker": [
@@ -590,6 +590,11 @@
    "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
    "date": "28 دجنبر 2026",
    "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة"
+  },
+  {
+   "u": "sci-forensic-police-lab-accreditation-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه"
   },
   {
    "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
@@ -665,14 +670,17 @@
    "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
    "date": "27 دجنبر 2026",
    "title": "سبتة تتكفل بـ3985 قاصرا في 29 مكانا وجزر الكناري بـ3713 في 782.. آلاف القاصرين ينتظرون التوزيع"
-  },
-  {
-   "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tech",
+   "u": "sci-forensic-police-lab-accreditation-2026.html",
+   "au": "368",
+   "img": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "اعتماد دولي جديد لمختبر الشرطة العلمية"
+  },
   {
    "cls": "c-sports",
    "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/sea-sunset-illustrative-2026t.jpg",
    "k": "مجتمع",
    "title": "3985 قاصرا في سبتة مقابل 29 مكانا و3713 في الكناري مقابل 782"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-khenifra-hospital-2028-appointment-2026.html",
-   "au": "343",
-   "img": "https://mawja7.com/waiting-room-chairs-illustrative-2026t.jpg",
-   "k": "صحة",
-   "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة"
   }
  ],
  "hero": {
-  "cls": "hero c-sports",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28.jpg",
+    "u": "sci-forensic-police-lab-accreditation-2026.html",
+    "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/footballs-training-illustrative-2026-12-28.jpg",
     "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
     "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/hospital-ward-illustrative-2026-12-28.jpg",
-    "u": "health-drug-supplies-8000-posts-house-2026.html",
-    "title": "بجيجو: 78 مليون درهم أدوية ومستلزمات في أسبوعين وثمانية آلاف منصب صحي برسم 2027",
-    "whole": false,
-    "ar": "",
-    "k": "صحة",
     "d": "28 دجنبر 2026"
    }
   ]

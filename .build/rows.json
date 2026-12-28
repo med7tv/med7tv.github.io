@@ -512,9 +512,10 @@
   },
   "tech.html": {
    "groups": [
-    26
+    27
    ],
    "order": [
+    "sci-forensic-police-lab-accreditation-2026.html",
     "sci-moroccan-ai-retinal-disease-model-2026.html",
     "sci-adhd-visuospatial-perception-study-2026.html",
     "sci-morocco-china-disaster-early-warning-2026.html",
@@ -4317,6 +4318,14 @@
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "tech.html|sci-forensic-police-lab-accreditation-2026.html": {
+   "u": "sci-forensic-police-lab-accreditation-2026.html",
+   "dek": "هيئة اعتماد أمريكية افتحت مختبر المديرية العامة للأمن الوطني بالدار البيضاء وأقرت مطابقة جميع تخصصاته الشرعية، من البيولوجيا إلى الآثار الرقمية",
+   "img": "<img src=\"https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28t.jpg\" alt=\"قوارير وأنابيب اختبار زجاجية في مختبر، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }
