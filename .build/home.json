@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/stone-institution-building-illustrative-2026t.jpg\" alt=\"واجهة مبنى مؤسسي حجري كبير، صورة توضيحية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "الداخلية: 31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية ولوائح الغرف المهنية برسم 2027",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-electoral-laws-committee-amendments-2026.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -104,18 +116,6 @@
      "k": "سياسة",
      "title": "وزير العدل يضع «الساروت» والتلاعب بالعقود على طاولة تقييم قانوني الكراء",
      "date": "26 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/party-leadership-meeting-room-illustrative-2026t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة بيضاء وكراسي جلدية وجدران زجاجية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "الأحرار.. شوكي يحل اللجنة التحضيرية للمؤتمر الوطني الثامن ويوقف أشغالها",
-     "date": "25 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "الداخلية: 31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية ولوائح الغرف المهنية برسم 2027"
+  },
+  {
    "u": "soc-fayed-trial-benslimane-25-january-2026.html",
    "date": "28 دجنبر 2026",
    "title": "محكمة بنسليمان تعتبر ملف محاكمة محمد الفايد جاهزا وتحدد 25 يناير لمناقشته"
@@ -543,11 +548,6 @@
    "u": "world-cuba-havana-strike-drone-programme-2026.html",
    "date": "28 دجنبر 2026",
    "title": "ترامب يعلن ضربة أميركية على برنامج المسيّرات في كوبا استهدفت منشأة عسكرية وورشة سفن في ميناء هافانا"
-  },
-  {
-   "u": "eco-housing-stock-vacancy-deficit-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء"
   }
  ],
  "ticker": [
@@ -575,6 +575,11 @@
    "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
    "date": "28 دجنبر 2026",
    "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة"
+  },
+  {
+   "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "الداخلية: 31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية ولوائح الغرف المهنية برسم 2027"
   },
   {
    "u": "eco-housing-stock-vacancy-deficit-2026.html",
@@ -665,14 +670,17 @@
    "u": "culture-toutou-concert-ministry-denial-2026.html",
    "date": "27 دجنبر 2026",
    "title": "الوزارة تنفي علاقتها بحفل منسوب إلى «طوطو» وتقول إن المقاطع المتداولة من سهرة خارج المغرب"
-  },
-  {
-   "u": "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
-   "date": "27 دجنبر 2026",
-   "title": "نبيل عيوش يبدأ في الرابع من يناير تصوير فيلمه الجديد عن زوجين من امرأتين يتبنيان طفلا"
   }
  ],
  "stories": [
+  {
+   "cls": "c-politics",
+   "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
+   "au": "358",
+   "img": "https://mawja7.com/stone-institution-building-illustrative-2026t.jpg",
+   "k": "سياسة",
+   "title": "31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية"
+  },
   {
    "cls": "c-society",
    "u": "soc-fayed-trial-benslimane-25-january-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/lab-filtration-illustrative-2026t.jpg",
    "k": "صحة",
    "title": "الليشمانيا الجلدية تتركز في خمس جماعات بالصويرة والحنشان في المقدمة"
-  },
-  {
-   "cls": "c-culture",
-   "u": "culture-jannat-egypt-singing-ban-artists-club-2026.html",
-   "au": "333",
-   "img": "https://mawja7.com/microphone-stage-blue-light-illustrative-2026t.jpg",
-   "k": "ثقافة وفن",
-   "title": "تضامن نادي الفنانين المغاربة مع جنات بعد وقفها عن الغناء في مصر"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-politics",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/stone-institution-building-illustrative-2026.jpg",
+    "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
+    "title": "الداخلية: 31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية ولوائح الغرف المهنية برسم 2027",
+    "whole": false,
+    "ar": "",
+    "k": "سياسة",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/courtroom-chamber-empty-illustrative-2026.jpg",
     "u": "soc-fayed-trial-benslimane-25-january-2026.html",
     "title": "محكمة بنسليمان تعتبر ملف محاكمة محمد الفايد جاهزا وتحدد 25 يناير لمناقشته",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "حول العالم",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/apartment-building-balconies-illustrative-2026.jpg",
-    "u": "eco-housing-stock-vacancy-deficit-2026.html",
-    "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "28 دجنبر 2026"
    }
   ]

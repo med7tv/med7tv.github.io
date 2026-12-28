@@ -54,9 +54,10 @@
   },
   "politics.html": {
    "groups": [
-    25
+    26
    ],
    "order": [
+    "pol-voter-lists-registration-deadline-31-december-2026.html",
     "pol-electoral-laws-committee-amendments-2026.html",
     "pol-dutch-bill-international-family-benefits-morocco-2026.html",
     "pol-justice-rental-contracts-written-answer-2026.html",
@@ -4227,6 +4228,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "politics.html|pol-voter-lists-registration-deadline-31-december-2026.html": {
+   "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
+   "dek": "بلاغان تذكاريان لوزير الداخلية يحددان الخميس 31 دجنبر 2026 آخر موعد لطلبات التسجيل في اللوائح الانتخابية العامة ولوائح الغرف المهنية، مع إمكانية التسجيل عبر الموقع الإلكتروني المخصص أو مكاتب السلطة الإدارية المحلية، ووجوب نقل التسجيل أو تحيين العنوان لمن غيّر محل إقامته",
+   "img": "<img src=\"https://mawja7.com/stone-institution-building-illustrative-2026t.jpg\" alt=\"واجهة مبنى مؤسسي حجري كبير، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }
