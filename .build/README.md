@@ -506,3 +506,22 @@ lives in the tools box at `~/med7-push/push.sh`, with the same value in `~/med7-
 and it refuses to run when its own hash does not match (and refuses with no pin at all unless
 `RUNNER_UNPINNED=1`). After an environment rebuild the tools box and the clone can both vanish: this
 file and this hash are the durable record, so restore from here and compare before the first push.
+
+## A refused batch poisons the upload draft for that browser session (28 Dec 2026)
+
+The GitHub upload page keeps the files you added in a draft that belongs to the browser session,
+not to the tab. When a batch is refused — the staged check finds files that are not on the page, or
+the runner stops on a name that came back renamed — retrying the same batch in the same session does
+not start over. The page treats the files already added as taken and renames the new uploads:
+`audio (2).html`, then `audio (3).html`, then `audio (4).html`. Removing the staged entry does not
+clear it, and neither does opening another tab in the same browser; the count keeps climbing.
+
+What happened on 28 Dec: a 28-file batch staged only 13, the runner printed the 15 it could not see
+and refused. Three retries in that session came back renamed every time, and nothing was committed,
+because the runner refuses a changed name before it commits. A new browser session (release the
+lease, acquire again on the same config) took the same 28 files first try, and the tree at origin
+carried no file with a space or an `(N)` suffix afterwards.
+
+So: a refused batch means a new session, never a retry in the one that refused it. The NAME CHANGED
+refusal is the thing that keeps a renamed file out of the repository — a rebuilt runner must keep it
+exactly as it is, and must not "fix" a refusal by accepting the name the page offers.
