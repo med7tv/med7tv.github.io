@@ -246,27 +246,39 @@
    "items": [
     {
      "type": "big",
-     "u": "culture-toutou-concert-ministry-denial-2026.html",
+     "u": "culture-kasbah-heritage-protection-house-2026.html",
      "wrap": false,
      "cls": "c-culture ",
+     "img": "<img src=\"https://mawja7.com/kasbah-towers-heritage-illustrative-2026-12-28t.jpg\" alt=\"أبراج قصبة من الطين بلون ترابي تحت سماء باهتة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "بنسعيد: تسع مدن ومواقع أثرية في التراث العالمي وستة عشر عنصرا لاماديا وترميم القصور والقصبات بشراكة مع الإسكان",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "culture-toutou-concert-ministry-denial-2026.html",
+     "wrap": true,
+     "cls": "c-culture th",
      "img": "<img src=\"https://mawja7.com/concert-stage-lighting-illustrative-2026t.jpg\" alt=\"هيكل إضاءة فوق منصة حفل موسيقي، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "الوزارة تنفي علاقتها بحفل منسوب إلى «طوطو» وتقول إن المقاطع المتداولة من سهرة خارج المغرب",
      "date": "27 دجنبر 2026",
-     "dek": ""
+     "dek": "مصدر في وزارة الشباب والثقافة والرياضة قال إن الوزارة لم تنظم ولم تدعم أي سهرة للفنان، وإن تنظيم الحفلات لا يتطلب ترخيصا خاصا منها"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
-     "wrap": true,
-     "cls": "c-culture th",
+     "wrap": false,
+     "cls": "c-culture ",
      "img": "<img src=\"https://mawja7.com/cinema-auditorium-illustrative-2026t.jpg\" alt=\"قاعة سينما صغيرة فارغة بمقاعد كريمية، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "نبيل عيوش يبدأ في الرابع من يناير تصوير فيلمه الجديد عن زوجين من امرأتين يتبنيان طفلا",
      "date": "27 دجنبر 2026",
-     "dek": "التصوير يتواصل بجهة الدار البيضاء إلى غاية السادس عشر من فبراير 2027، والفيلم التاسع لعيوش وأوله بالفرنسية، بدعم قدره 3.7 مليون درهم من لجنة دعم الإنتاج السينمائي"
+     "dek": ""
     },
     {
      "type": "card",
@@ -290,18 +302,6 @@
      "k": "ثقافة وفن",
      "title": "أطروحة دكتوراه بطنجة حول تسيير منظمات الفنون الحية بحضور الوزير المنتدب المكلف بالشباب",
      "date": "26 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "culture-customs-museum-rabat-2026.html",
-     "wrap": false,
-     "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/customs-museum-scale-illustrative-2026t.jpg\" alt=\"ميزان نحاسي قديم بذراعين وكفتين معلقتين داخل خزانة خشبية داكنة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "ثقافة وفن",
-     "k": "ثقافة وفن",
-     "title": "الرباط.. تدشين المتحف الجديد للجمارك بمسار يمتد لأكثر من اثني عشر قرنا",
-     "date": "25 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "culture-kasbah-heritage-protection-house-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "بنسعيد: تسع مدن ومواقع أثرية في التراث العالمي وستة عشر عنصرا لاماديا وترميم القصور والقصبات بشراكة مع الإسكان"
+  },
+  {
    "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
    "date": "28 دجنبر 2026",
    "title": "وهبي يعرض بمجلس النواب تشديد ضوابط زواج القاصرين: منع التعدد وإلزامية الخبرة الطبية وإنهاء الأذون المفتوحة"
@@ -543,11 +548,6 @@
    "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
    "date": "28 دجنبر 2026",
    "title": "الداخلية: 31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية ولوائح الغرف المهنية برسم 2027"
-  },
-  {
-   "u": "soc-fayed-trial-benslimane-25-january-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "محكمة بنسليمان تعتبر ملف محاكمة محمد الفايد جاهزا وتحدد 25 يناير لمناقشته"
   }
  ],
  "ticker": [
@@ -605,6 +605,11 @@
    "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
    "date": "28 دجنبر 2026",
    "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات بغلاف إجمالي يفوق 5,4 مليارات درهم"
+  },
+  {
+   "u": "culture-kasbah-heritage-protection-house-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "بنسعيد: تسع مدن ومواقع أثرية في التراث العالمي وستة عشر عنصرا لاماديا وترميم القصور والقصبات بشراكة مع الإسكان"
   },
   {
    "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
@@ -665,14 +670,17 @@
    "u": "health-khenifra-hospital-2028-appointment-2026.html",
    "date": "27 دجنبر 2026",
    "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة.. والمستشفى يعد بإعادة برمجته"
-  },
-  {
-   "u": "eco-tichka-tunnel-studies-cost-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "بركة: نفق تيشكا بكلفة نحو اثني عشر مليار درهم ودراساته لم تتجاوز مرحلة ما قبل المشروع التفصيلي"
   }
  ],
  "stories": [
+  {
+   "cls": "c-culture",
+   "u": "culture-kasbah-heritage-protection-house-2026.html",
+   "au": "362",
+   "img": "https://mawja7.com/kasbah-towers-heritage-illustrative-2026-12-28t.jpg",
+   "k": "ثقافة وفن",
+   "title": "حماية القصور والقصبات"
+  },
   {
    "cls": "c-society",
    "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/aerial-construction-site-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-   "au": "337",
-   "img": "https://mawja7.com/adult-child-hands-illustrative-2026t.jpg",
-   "k": "سياسة",
-   "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-culture",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/kasbah-towers-heritage-illustrative-2026-12-28.jpg",
+    "u": "culture-kasbah-heritage-protection-house-2026.html",
+    "title": "بنسعيد: تسع مدن ومواقع أثرية في التراث العالمي وستة عشر عنصرا لاماديا وترميم القصور والقصبات بشراكة مع الإسكان",
+    "whole": false,
+    "ar": "",
+    "k": "ثقافة وفن",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28.jpg",
     "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
     "title": "وهبي يعرض بمجلس النواب تشديد ضوابط زواج القاصرين: منع التعدد وإلزامية الخبرة الطبية وإنهاء الأذون المفتوحة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "سياسة",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/courtroom-chamber-empty-illustrative-2026.jpg",
-    "u": "soc-fayed-trial-benslimane-25-january-2026.html",
-    "title": "محكمة بنسليمان تعتبر ملف محاكمة محمد الفايد جاهزا وتحدد 25 يناير لمناقشته",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "28 دجنبر 2026"
    }
   ]

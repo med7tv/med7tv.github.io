@@ -258,10 +258,11 @@
   },
   "culture.html": {
    "groups": [
-    18,
+    19,
     20
    ],
    "order": [
+    "culture-kasbah-heritage-protection-house-2026.html",
     "culture-toutou-concert-ministry-denial-2026.html",
     "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
     "culture-jannat-egypt-singing-ban-artists-club-2026.html",
@@ -4263,6 +4264,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "culture.html|culture-kasbah-heritage-protection-house-2026.html": {
+   "u": "culture-kasbah-heritage-protection-house-2026.html",
+   "dek": "وزير الشباب والثقافة والتواصل يعرض بمجلس النواب مقاربة تقوم على الحماية القانونية والمادية والترميم، ويشير إلى إدراج قصر الفيضة قرب الريصاني في سجل التراث المعماري والعمراني العربي",
+   "img": "<img src=\"https://mawja7.com/kasbah-towers-heritage-illustrative-2026-12-28t.jpg\" alt=\"أبراج قصبة من الطين بلون ترابي تحت سماء باهتة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }
