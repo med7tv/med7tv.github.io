@@ -356,10 +356,11 @@
   },
   "society.html": {
    "groups": [
-    39,
+    40,
     32
    ],
    "order": [
+    "soc-philosophy-training-seats-territorial-equity-2026.html",
     "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
     "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
     "soc-al-haouz-road-rn7-landslide-risk-2026.html",
@@ -4169,10 +4170,18 @@
   "tech.html|sci-moroccan-ai-retinal-disease-model-2026.html": {
    "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
    "dek": "النموذج يجمع بين شبكة التفافية ومحوّل بصري عبر انتباه متقاطع، ويصنف صور قاع العين ودرجات شدة الإصابة، وأصحاب الدراسة يشددون على ضرورة اختباره على بيانات مستقلة قبل أي استخدام طبي",
-   "img": "<img src=\"https://mawja7.com/ai-retinal-eye-illustrative-2026.jpg\" alt=\"صورة مقربة لعين إنسان، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/ai-retinal-eye-illustrative-2026t.jpg\" alt=\"صورة مقربة لعين إنسان، صورة توضيحية\" loading=\"lazy\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "society.html|soc-philosophy-training-seats-territorial-equity-2026.html": {
+   "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
+   "dek": "رئيس شعبة علوم التربية والفلسفة بالمركز الجهوي بطنجة-تطوان-الحسيمة يقول إن 500 مقعد خصصت للفلسفة موزعة على خمسة مقرات ولم تحصل سبع جهات على أي مقعد، وإن التأهيلي بالجهة لم يستفد سوى من ثلاثين مقعدا كلها للعربية",
+   "img": "<img src=\"https://mawja7.com/lecture-hall-empty-illustrative-2026.jpg\" alt=\"مدرج جامعي فارغ بمقاعد خشبية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

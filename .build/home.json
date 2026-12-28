@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
+     "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/lecture-hall-empty-illustrative-2026.jpg\" alt=\"مدرج جامعي فارغ بمقاعد خشبية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/sea-sunset-illustrative-2026t.jpg\" alt=\"أفق بحري عند الغروب مع ظل سفينة بعيدة، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "سبتة تتكفل بـ3985 قاصرا في 29 مكانا وجزر الكناري بـ3713 في 782.. آلاف القاصرين ينتظرون التوزيع",
      "date": "27 دجنبر 2026",
-     "dek": ""
+     "dek": "سبتة تتكفل بـ3985 قاصرا في مقابل 29 مكانا، وجزر الكناري بـ3713 في مقابل 782، وأكثر من 600 طعن قضائي يعرقل عمليات النقل، ومفاوضات اليمين قد تُسقط نظام التوزيع الإلزامي"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "رئيسا جامعتين مغربيتين يدعوان إلى التحقق من هوية البائع ومن السعر الحقيقي، ويسجلان فراغا قانونيا في التخفيضات المعروضة رقميا"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/mountain-road-slope-illustrative-2026t.jpg\" alt=\"طريق جبلي متعرج في منطقة جبلية، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز",
      "date": "26 دجنبر 2026",
-     "dek": "جواب كتابي لوزير التجهيز والماء والغابات يكشف جرد المقاطع المعرضة للانهيارات بعد الأمطار والفيضانات، ويتحدث عن إزالة 9318 مترا مكعبا من الانهيارات على الطريق الوطنية رقم 9 وتحرير 13 كيلومترا منها."
+     "dek": ""
     },
     {
      "type": "card",
@@ -422,18 +434,6 @@
      "k": "مجتمع",
      "title": "حجز 320 كيلوغراما من جلود الأبقار ودجاج فاسد بالدار البيضاء",
      "date": "26 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg\" alt=\"لقطة قريبة لسطح لحم أحمر طازج بملمس ليفي، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "أكادير.. إيداع صاحب شركة لتوزيع اللحوم وابنه وأربعة مستخدمين سجن أيت ملول",
-     "date": "25 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -501,7 +501,7 @@
      "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
      "wrap": false,
      "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/ai-retinal-eye-illustrative-2026.jpg\" alt=\"صورة مقربة لعين إنسان، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/ai-retinal-eye-illustrative-2026t.jpg\" alt=\"صورة مقربة لعين إنسان، صورة توضيحية\" loading=\"lazy\">",
      "label": "علوم وتكنولوجيا",
      "k": "علوم وتكنولوجيا",
      "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة",
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد"
+  },
+  {
    "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
    "date": "28 دجنبر 2026",
    "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة"
@@ -543,14 +548,14 @@
    "u": "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
    "date": "27 دجنبر 2026",
    "title": "توقيف ثلاثة شبان بطنجة بعد تداول مشاهد لأسلحة بيضاء تبيّن أنها من تصوير كليب غنائي"
-  },
-  {
-   "u": "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
-   "date": "27 دجنبر 2026",
-   "title": "نبيل عيوش يبدأ في الرابع من يناير تصوير فيلمه الجديد عن زوجين من امرأتين يتبنيان طفلا"
   }
  ],
  "ticker": [
+  {
+   "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد"
+  },
   {
    "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
    "date": "28 دجنبر 2026",
@@ -665,19 +670,22 @@
    "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
    "date": "26 دجنبر 2026",
    "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز"
-  },
-  {
-   "u": "sci-morocco-china-disaster-early-warning-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "المغرب والصين يتجهان إلى شراكة في رصد المخاطر الطبيعية والإنذار المبكر"
   }
  ],
  "stories": [
   {
+   "cls": "c-society",
+   "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
+   "au": "352",
+   "img": "https://mawja7.com/lecture-hall-empty-illustrative-2026.jpg",
+   "k": "مجتمع",
+   "title": "نقاش العدالة المجالية في مقاعد تكوين الفلسفة"
+  },
+  {
    "cls": "c-tech",
    "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
    "au": "351",
-   "img": "https://mawja7.com/ai-retinal-eye-illustrative-2026.jpg",
+   "img": "https://mawja7.com/ai-retinal-eye-illustrative-2026t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "نموذج ذكاء اصطناعي مغربي يرصد أمراض العيون"
   },
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/piggy-bank-coins-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "رفع حد الإعفاء من الضريبة على الدخل إلى 60 ألف درهم في 2027"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
-   "au": "327",
-   "img": "https://mawja7.com/precision-machined-parts-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "المغرب أول مصدر عربي لأجزاء الطائرات وحادي عشر عالميا"
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/lecture-hall-empty-illustrative-2026.jpg",
+    "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
+    "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/ai-retinal-eye-illustrative-2026.jpg",
     "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
     "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "طنجة",
-    "d": "27 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/cinema-auditorium-illustrative-2026.jpg",
-    "u": "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
-    "title": "نبيل عيوش يبدأ في الرابع من يناير تصوير فيلمه الجديد عن زوجين من امرأتين يتبنيان طفلا",
-    "whole": false,
-    "ar": "",
-    "k": "ثقافة وفن",
     "d": "27 دجنبر 2026"
    }
   ]
