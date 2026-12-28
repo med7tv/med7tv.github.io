@@ -312,6 +312,18 @@
    "items": [
     {
      "type": "big",
+     "u": "world-cuba-havana-response-sovereignty-2026.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://mawja7.com/havana-plaza-vieja-illustrative-2026t.jpg\" alt=\"صورة جوية لساحة قديمة في هافانا بأروقتها الاستعمارية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "هافانا تطالب باحترام سيادتها وترفض حجة الأمن القومي وترامب يقول إن النظام «مستعد للتفاوض»",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-cuba-havana-strike-drone-programme-2026.html",
      "wrap": false,
      "cls": "c-world ",
@@ -356,18 +368,6 @@
      "k": "حول العالم",
      "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة",
      "date": "25 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-un-caretaker-secretary-general-pollard-2026.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/gov-facade-2-illustrative-2026t.jpg\" alt=\"واجهة مبنى إداري من الزجاج والفولاذ مقابل سماء زرقاء، صورة توضيحية\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "الجمعية العامة تعيّن كاثرين بولارد أمينة عامة بالنيابة لشهرين.. وأول امرأة تقود الأمم المتحدة",
-     "date": "24 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "world-cuba-havana-response-sovereignty-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "هافانا تطالب باحترام سيادتها وترفض حجة الأمن القومي وترامب يقول إن النظام «مستعد للتفاوض»"
+  },
+  {
    "u": "eco-dirham-import-bill-reserves-2026.html",
    "date": "28 دجنبر 2026",
    "title": "لقجع: الدولار يرتفع 11,2 في المائة أمام الدرهم في 2026 والاحتياطيات تبلغ 525,5 مليار درهم"
@@ -543,11 +548,6 @@
    "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
    "date": "28 دجنبر 2026",
    "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد"
-  },
-  {
-   "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة"
   }
  ],
  "ticker": [
@@ -555,6 +555,11 @@
    "u": "world-cuba-havana-strike-drone-programme-2026.html",
    "date": "28 دجنبر 2026",
    "title": "ترامب يعلن ضربة أميركية على برنامج المسيّرات في كوبا استهدفت منشأة عسكرية وورشة سفن في ميناء هافانا"
+  },
+  {
+   "u": "world-cuba-havana-response-sovereignty-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "هافانا تطالب باحترام سيادتها وترفض حجة الأمن القومي وترامب يقول إن النظام «مستعد للتفاوض»"
   },
   {
    "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
@@ -665,14 +670,17 @@
    "u": "world-port-congestion-report-december-2026.html",
    "date": "26 دجنبر 2026",
    "title": "اضطرابات في موانئ إفريقية وأوروبية وآسيوية بسبب الحاويات والهجمات السيبرانية"
-  },
-  {
-   "u": "tanja-tangier-bar-association-baghil-election-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات"
   }
  ],
  "stories": [
+  {
+   "cls": "c-world",
+   "u": "world-cuba-havana-response-sovereignty-2026.html",
+   "au": "356",
+   "img": "https://mawja7.com/havana-plaza-vieja-illustrative-2026t.jpg",
+   "k": "حول العالم",
+   "title": "هافانا تطالب باحترام سيادتها وترامب يقول إن النظام مستعد للتفاوض"
+  },
   {
    "cls": "c-economy",
    "u": "eco-dirham-import-bill-reserves-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/football-pitch-ball-illustrative-2026t.jpg",
    "k": "رياضة",
    "title": "تصنيف أندية البطولة إلى ثلاث فئات وتقييد انتقالات 22 ناديا"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
-   "au": "331",
-   "img": "https://mawja7.com/mountain-road-slope-illustrative-2026t.jpg",
-   "k": "مجتمع",
-   "title": "134 مقطعا غير مستقر على الطريق الوطنية رقم 7 بالحوز"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-world",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/havana-plaza-vieja-illustrative-2026.jpg",
+    "u": "world-cuba-havana-response-sovereignty-2026.html",
+    "title": "هافانا تطالب باحترام سيادتها وترفض حجة الأمن القومي وترامب يقول إن النظام «مستعد للتفاوض»",
+    "whole": false,
+    "ar": "",
+    "k": "حول العالم",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026.jpg",
     "u": "eco-dirham-import-bill-reserves-2026.html",
     "title": "لقجع: الدولار يرتفع 11,2 في المائة أمام الدرهم في 2026 والاحتياطيات تبلغ 525,5 مليار درهم",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/ai-retinal-eye-illustrative-2026.jpg",
-    "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
-    "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة",
-    "whole": false,
-    "ar": "",
-    "k": "علوم وتكنولوجيا",
     "d": "28 دجنبر 2026"
    }
   ]
