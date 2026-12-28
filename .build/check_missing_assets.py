@@ -57,6 +57,32 @@ def head(url):
     return 0
 
 
+def host_file(name):
+    """Ask the host for a file the checkout does not have: (status, bytes).
+
+    Main, 28 Dec 2026 21:21: a credits row is a claim about a file, and the checkout is only
+    one of the two records that answer it. A clone taken before the publisher's push has the
+    row and not the file, which looks exactly like a dead row and is not one. So a row that
+    does not resolve in the checkout is put to the host before anything is written up: 200
+    means the checkout was behind origin (and the size says so), 404 means the row is dead.
+    """
+    url = HOST + name
+    for attempt in (1, 2):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'mawja7-check'})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                body = r.read()
+                return r.status, len(body)
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or attempt == 2:
+                return e.code, 0
+        except Exception:                                        # noqa: BLE001
+            if attempt == 2:
+                return 0, 0
+        time.sleep(2)
+    return 0, 0
+
+
 def credits_rule(referenced):
     """One rule, two halves: a credits row must point at a file, and must name its licence.
 
@@ -83,12 +109,16 @@ def credits_rule(referenced):
         return -1
     rows = {k: v for k, v in json.load(open(path, encoding='utf8')).items()
             if isinstance(v, dict)}
-    dead_seen, dead_unseen, debt = [], [], []
+    dead_seen, dead_unseen, behind, debt = [], [], [], []
     for k, row in rows.items():
         f = row.get('file') or k
         base = os.path.basename(f)
         if not (os.path.exists(SITE + f) or os.path.exists(SITE + 'images/' + base)
                 or os.path.exists(SITE + base)):
+            code, size = host_file(base)
+            if code == 200:
+                behind.append((k, size))
+                continue
             (dead_seen if base in referenced else dead_unseen).append((k, row.get('pages')))
             continue
         if (row.get('photographer') or '').strip() and not (row.get('licence') or '').strip():
@@ -98,6 +128,9 @@ def credits_rule(referenced):
     if os.path.exists(gpath):
         g = json.load(open(gpath, encoding='utf8'))
         grand = set(g if isinstance(g, list) else g.keys())
+    for k, size in behind:
+        print('note: credit row %s is not in this checkout but serves %s bytes on the host, '
+              'so the checkout is behind origin rather than the row being dead' % (k, size))
     for k, pages in dead_seen:
         where = ', '.join(pages[:2]) if pages else 'no page field'
         print('MISSING credit row %s: a page names this file and it is not at the root or '
@@ -106,10 +139,10 @@ def credits_rule(referenced):
         print('note: credit row %s points at a file that is not there, and no page names it '
               '(%s)' % (k, ', '.join(pages[:2]) if pages else 'no page field'))
     print('credits rule: %d row(s) checked, %d pointing at a file that does not exist '
-          '(%d named by a page, %d not), %d naming a photographer and no licence '
-          '(%d of those grandfathered)'
+          '(%d named by a page, %d not), %d only absent from this checkout (served by the '
+          'host), %d naming a photographer and no licence (%d of those grandfathered)'
           % (len(rows), len(dead_seen) + len(dead_unseen), len(dead_seen), len(dead_unseen),
-             len(debt), len([d for d in debt if d in grand])))
+             len(behind), len(debt), len([d for d in debt if d in grand])))
     fresh = [d for d in debt if d not in grand]
     if fresh:
         print('note: %d credits row(s) name a photographer and no licence and are not '

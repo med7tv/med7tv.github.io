@@ -167,6 +167,10 @@ comparison downstream is noise. The build fix is the same shape: a missing stamp
   fails the run, because that reader meets a picture that is not there; a dead row nothing
   names is printed every run and does not fail it, because a check that blocks publishing over
   an invisible row gets switched off within a week. Both are printed until they are cleared.
+  Before a row is called dead at all it is put to the host (main, 28 Dec 2026 21:21): a checkout
+  taken before the publisher's push holds the row and not the file, which looks exactly like a
+  dead row. A 200 means the checkout was behind origin and the line says the size served; a 404
+  means the row is dead.
 - `check_deploy.py` — compares every page on mawja7.com with the checkout, byte for byte, and
   prints both build stamps (`style.css?v=`, `app.js?v=`) so a page the host is still serving
   from the previous build is named as older rather than just "different". A clean repository
