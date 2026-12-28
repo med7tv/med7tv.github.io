@@ -88,9 +88,10 @@
   },
   "economy.html": {
    "groups": [
-    111
+    112
    ],
    "order": [
+    "eco-dirham-import-bill-reserves-2026.html",
     "eco-housing-stock-vacancy-deficit-2026.html",
     "eco-tichka-tunnel-studies-cost-2026.html",
     "eco-onee-jerada-coal-tender-2027.html",
@@ -4196,10 +4197,18 @@
   "world.html|world-cuba-havana-strike-drone-programme-2026.html": {
    "u": "world-cuba-havana-strike-drone-programme-2026.html",
    "dek": "الرئيس الأميركي يقول إن العملية دمّرت المنشأة العسكرية وورشة بناء السفن البحرية في ميناء هافانا حيث تُصنع المسيّرات وتُختبر، ووزير الدفاع يذكر أن مقاتلات قادت الهجوم على مسيّرات جوية وبحرية، ومسؤولون يقولون إن أربعة مستودعات استُهدفت وإن العملية محدودة",
-   "img": "<img src=\"https://mawja7.com/havana-bay-old-havana-illustrative-2026.jpg\" alt=\"منظر علوي لأسطح هافانا القديمة وخليجها وميناءها، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/havana-bay-old-havana-illustrative-2026t.jpg\" alt=\"منظر علوي لأسطح هافانا القديمة وخليجها وميناءها، صورة توضيحية\" loading=\"lazy\">",
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "economy.html|eco-dirham-import-bill-reserves-2026.html": {
+   "u": "eco-dirham-import-bill-reserves-2026.html",
+   "dek": "جواب كتابي لوزير الاقتصاد والمالية عن سؤال برلماني يقول إن الدرهم تراجع بنسبة 11,2 في المائة أمام الدولار و2,8 في المائة أمام الأورو بين فاتح يناير و7 دجنبر، وإن الاحتياطيات بلغت 525,5 مليار درهم في 27 نونبر، مع استمرار الدعم ومراقبة الأسواق",
+   "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مفتوح بأوراق بيضاء وقلم على سطح فاتح، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

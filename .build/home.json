@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-housing-stock-vacancy-deficit-2026.html",
+     "u": "eco-dirham-import-bill-reserves-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مفتوح بأوراق بيضاء وقلم على سطح فاتح، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "لقجع: الدولار يرتفع 11,2 في المائة أمام الدرهم في 2026 والاحتياطيات تبلغ 525,5 مليار درهم",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-housing-stock-vacancy-deficit-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/apartment-building-balconies-illustrative-2026t.jpg\" alt=\"واجهة عمارة سكنية حديثة بشرفات زجاجية، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء",
      "date": "28 دجنبر 2026",
-     "dek": ""
+     "dek": "مذكرة للمندوبية السامية للتخطيط تقول إن المساكن الشاغرة تمثل 13,4 في المائة من الرصيد الحضري والمساكن الثانوية والموسمية 15,5 في المائة، فيما يقدر المهنيون العجز السكني بنحو 334 ألف وحدة ويعدون ميثاقا جديدا لقطاعهم"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "وزير التجهيز والماء والغابات قال في جواب كتابي إن أربعة وثلاثين مليون درهم خصصت للدراسات الجيوتقنية دون أن تتمكن آليات الحفر من الوصول إلى الموقع، وإن الوزارة تراهن على خبرات دولية لاستكمال الدراسات في 2027"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-onee-jerada-coal-tender-2027.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/thermal-power-station-illustrative-2026t.jpg\" alt=\"محطة حرارية ببرج تبريد ومدخنة وسط تلال وأشجار، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم",
      "date": "27 دجنبر 2026",
-     "dek": "الشحنات الإحدى عشرة تسلم بميناء الناظور بني أنصار من مارس إلى دجنبر 2027، وآخر أجل لإيداع العروض هو سابع يناير 2027، مع خيار بديل بكمية أقل وسعر ثابت"
+     "dek": ""
     },
     {
      "type": "card",
@@ -170,18 +182,6 @@
      "k": "اقتصاد",
      "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم",
      "date": "27 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-morocco-2027-income-tax-reform-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/piggy-bank-coins-illustrative-2026t.jpg\" alt=\"يد تضع قطعة نقدية في حصالة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "المغرب يرفع حد الإعفاء من الضريبة على الدخل إلى 60 ألف درهم في 2027",
-     "date": "26 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -315,7 +315,7 @@
      "u": "world-cuba-havana-strike-drone-programme-2026.html",
      "wrap": false,
      "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/havana-bay-old-havana-illustrative-2026.jpg\" alt=\"منظر علوي لأسطح هافانا القديمة وخليجها وميناءها، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/havana-bay-old-havana-illustrative-2026t.jpg\" alt=\"منظر علوي لأسطح هافانا القديمة وخليجها وميناءها، صورة توضيحية\" loading=\"lazy\">",
      "label": "حول العالم",
      "k": "حول العالم",
      "title": "ترامب يعلن ضربة أميركية على برنامج المسيّرات في كوبا استهدفت منشأة عسكرية وورشة سفن في ميناء هافانا",
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-dirham-import-bill-reserves-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "لقجع: الدولار يرتفع 11,2 في المائة أمام الدرهم في 2026 والاحتياطيات تبلغ 525,5 مليار درهم"
+  },
+  {
    "u": "world-cuba-havana-strike-drone-programme-2026.html",
    "date": "28 دجنبر 2026",
    "title": "ترامب يعلن ضربة أميركية على برنامج المسيّرات في كوبا استهدفت منشأة عسكرية وورشة سفن في ميناء هافانا"
@@ -543,11 +548,6 @@
    "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
    "date": "28 دجنبر 2026",
    "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة"
-  },
-  {
-   "u": "culture-toutou-concert-ministry-denial-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "الوزارة تنفي علاقتها بحفل منسوب إلى «طوطو» وتقول إن المقاطع المتداولة من سهرة خارج المغرب"
   }
  ],
  "ticker": [
@@ -570,6 +570,11 @@
    "u": "eco-housing-stock-vacancy-deficit-2026.html",
    "date": "28 دجنبر 2026",
    "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء"
+  },
+  {
+   "u": "eco-dirham-import-bill-reserves-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "لقجع: الدولار يرتفع 11,2 في المائة أمام الدرهم في 2026 والاحتياطيات تبلغ 525,5 مليار درهم"
   },
   {
    "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
@@ -665,19 +670,22 @@
    "u": "tanja-tangier-bar-association-baghil-election-2026.html",
    "date": "26 دجنبر 2026",
    "title": "عزيز البغيل نقيبا جديدا لهيئة المحامين بطنجة بـ605 أصوات"
-  },
-  {
-   "u": "sport-botola-transfer-restrictions-2026.html",
-   "date": "26 دجنبر 2026",
-   "title": "العصبة الاحترافية تصنف الأندية إلى ثلاث فئات وتقيد انتقالات 22 ناديا"
   }
  ],
  "stories": [
   {
+   "cls": "c-economy",
+   "u": "eco-dirham-import-bill-reserves-2026.html",
+   "au": "355",
+   "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg",
+   "k": "اقتصاد",
+   "title": "لقجع: الدولار يرتفع 11,2 في المائة والاحتياطيات 525,5 مليار درهم"
+  },
+  {
    "cls": "c-world",
    "u": "world-cuba-havana-strike-drone-programme-2026.html",
    "au": "354",
-   "img": "https://mawja7.com/havana-bay-old-havana-illustrative-2026.jpg",
+   "img": "https://mawja7.com/havana-bay-old-havana-illustrative-2026t.jpg",
    "k": "حول العالم",
    "title": "ترامب يعلن ضربة على برنامج مسيّرات كوبا"
   },
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/mountain-road-slope-illustrative-2026t.jpg",
    "k": "مجتمع",
    "title": "134 مقطعا غير مستقر على الطريق الوطنية رقم 7 بالحوز"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-casablanca-rotten-hides-seizure-2026.html",
-   "au": "330",
-   "img": "https://mawja7.com/raw-chicken-illustrative-2026t.jpg",
-   "k": "مجتمع",
-   "title": "حجز جلود أبقار ودجاج فاسد بمحل في الحي الحسني بالدار البيضاء"
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026.jpg",
+    "u": "eco-dirham-import-bill-reserves-2026.html",
+    "title": "لقجع: الدولار يرتفع 11,2 في المائة أمام الدرهم في 2026 والاحتياطيات تبلغ 525,5 مليار درهم",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/havana-bay-old-havana-illustrative-2026.jpg",
     "u": "world-cuba-havana-strike-drone-programme-2026.html",
     "title": "ترامب يعلن ضربة أميركية على برنامج المسيّرات في كوبا استهدفت منشأة عسكرية وورشة سفن في ميناء هافانا",
@@ -916,16 +926,6 @@
     "ar": "",
     "k": "علوم وتكنولوجيا",
     "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/concert-stage-lighting-illustrative-2026.jpg",
-    "u": "culture-toutou-concert-ministry-denial-2026.html",
-    "title": "الوزارة تنفي علاقتها بحفل منسوب إلى «طوطو» وتقول إن المقاطع المتداولة من سهرة خارج المغرب",
-    "whole": false,
-    "ar": "",
-    "k": "ثقافة وفن",
-    "d": "27 دجنبر 2026"
    }
   ]
  }
