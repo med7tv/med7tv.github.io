@@ -214,10 +214,11 @@
   },
   "sports.html": {
    "groups": [
-    20,
+    21,
     16
    ],
    "order": [
+    "sport-hakimi-globe-soccer-best-defender-2026.html",
     "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
     "sport-mohamed-zaman-sports-commentator-death-2026.html",
     "sport-botola-transfer-restrictions-2026.html",
@@ -4308,6 +4309,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "sports.html|sport-hakimi-globe-soccer-best-defender-2026.html": {
+   "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
+   "dek": "قائد المنتخب المغربي ومدافع باريس سان جيرمان يتفوق على خمسة منافسين، في تتويج يأتي بعد أسابيع من فوزه بالكرة الذهبية الإفريقية",
+   "img": "<img src=\"https://mawja7.com/footballs-training-illustrative-2026-12-28t.jpg\" alt=\"ثلاث كرات قدم على عشب الملعب، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }
