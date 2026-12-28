@@ -525,3 +525,30 @@ carried no file with a space or an `(N)` suffix afterwards.
 So: a refused batch means a new session, never a retry in the one that refused it. The NAME CHANGED
 refusal is the thing that keeps a renamed file out of the repository — a rebuilt runner must keep it
 exactly as it is, and must not "fix" a refusal by accepting the name the page offers.
+
+## The runner refuses an unread page (28 Dec 2026, 21:15 UTC)
+
+On 28 Dec at 21:10 the runner printed `PUSH SENT — this is not a proof` and nothing had landed: the
+browser had navigated to a chrome-error page (HTTP ERROR 400 from github.com) and the commit step
+clicked on that error page. The blob proof caught it at once ("origin has no commit newer than the
+batch — FAILED") and a retry on a fresh session landed the file, but a success line that is trusted
+downstream must never be printed on a page nobody read.
+
+Two checks now sit in the runner, both with their own line and their own exit code:
+
+- after the navigate, `page_problem "$landing" landing` — an error page (chrome-error, "HTTP ERROR",
+  "This page isn't working") or a page that is not `.../upload` exits 5;
+- after the commit, `page_problem "$after" committed` — still on the upload page (the commit did not
+  happen) or not on the repository page exits 6. `PUSH SENT` is printed only past both.
+
+Proved against the failure, not only against a success: a copy pointed at an unreachable host and a
+copy pointed at a repository path that is not the upload page both printed
+`NOT THE UPLOAD PAGE (landing): — refusing to go on` and exited 5, and the helper refuses the exact
+chrome-error text from the incident with `PAGE ERROR (committed): the browser is on an error page —
+refusing to go on`. A good landing page passes.
+
+The pinned value changes with this patch. It was `baa0185a97d16a6a30b78a048930d81f518666f8c4a2e119d4eab56a113a04ba`
+(the version that printed the false line); it is now
+`a6f72ca8dd281b335932965796c377bef8bd7ce1f08d17cb53a704ad65c6ed36`. Restore from this file after a
+rebuild, put the value in `~/med7-push/push.sha256`, and the runner will refuse to run if its own
+hash does not match.
