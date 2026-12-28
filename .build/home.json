@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-fayed-trial-benslimane-25-january-2026.html",
+     "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة طويلة وكراسي جلدية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "وهبي يعرض بمجلس النواب تشديد ضوابط زواج القاصرين: منع التعدد وإلزامية الخبرة الطبية وإنهاء الأذون المفتوحة",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-fayed-trial-benslimane-25-january-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمقاعد القضاة ومكبرات صوت، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "محكمة بنسليمان تعتبر ملف محاكمة محمد الفايد جاهزا وتحدد 25 يناير لمناقشته",
      "date": "28 دجنبر 2026",
-     "dek": ""
+     "dek": "المحكمة الابتدائية ببنسليمان ترفض منح مهلة جديدة وتعتبر المهلة الممنوحة للدفاع الأخيرة، وتحدد الخامس والعشرين من يناير لمناقشة ملف يتضمن تهما تتعلق بإهانة موظف عمومي والسب والقذف والتحريض على الكراهية والإساءة إلى الدين الإسلامي، بناء على شكايات أحد عشر شخصا"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "رئيس شعبة علوم التربية والفلسفة بالمركز الجهوي بطنجة-تطوان-الحسيمة يقول إن 500 مقعد خصصت للفلسفة موزعة على خمسة مقرات ولم تحصل سبع جهات على أي مقعد، وإن التأهيلي بالجهة لم يستفد سوى من ثلاثين مقعدا كلها للعربية"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/sea-sunset-illustrative-2026t.jpg\" alt=\"أفق بحري عند الغروب مع ظل سفينة بعيدة، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "سبتة تتكفل بـ3985 قاصرا في 29 مكانا وجزر الكناري بـ3713 في 782.. آلاف القاصرين ينتظرون التوزيع",
      "date": "27 دجنبر 2026",
-     "dek": "سبتة تتكفل بـ3985 قاصرا في مقابل 29 مكانا، وجزر الكناري بـ3713 في مقابل 782، وأكثر من 600 طعن قضائي يعرقل عمليات النقل، ومفاوضات اليمين قد تُسقط نظام التوزيع الإلزامي"
+     "dek": ""
     },
     {
      "type": "card",
@@ -422,18 +434,6 @@
      "k": "مجتمع",
      "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة",
      "date": "27 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/mountain-road-slope-illustrative-2026t.jpg\" alt=\"طريق جبلي متعرج في منطقة جبلية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "134 مقطعا غير مستقر على 71 كيلومترا من الطريق الوطنية رقم 7 بالحوز",
-     "date": "26 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "وهبي يعرض بمجلس النواب تشديد ضوابط زواج القاصرين: منع التعدد وإلزامية الخبرة الطبية وإنهاء الأذون المفتوحة"
+  },
+  {
    "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
    "date": "28 دجنبر 2026",
    "title": "استئنافية الرباط تدين ثلاثة قضاة في ملف التلاعب في أحكام قضائية بعقوبات يبلغ مجموعها خمس سنوات ونصف السنة"
@@ -543,11 +548,6 @@
    "u": "soc-fayed-trial-benslimane-25-january-2026.html",
    "date": "28 دجنبر 2026",
    "title": "محكمة بنسليمان تعتبر ملف محاكمة محمد الفايد جاهزا وتحدد 25 يناير لمناقشته"
-  },
-  {
-   "u": "world-cuba-havana-response-sovereignty-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "هافانا تطالب باحترام سيادتها وترفض حجة الأمن القومي وترامب يقول إن النظام «مستعد للتفاوض»"
   }
  ],
  "ticker": [
@@ -565,6 +565,11 @@
    "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
    "date": "28 دجنبر 2026",
    "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد"
+  },
+  {
+   "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "وهبي يعرض بمجلس النواب تشديد ضوابط زواج القاصرين: منع التعدد وإلزامية الخبرة الطبية وإنهاء الأذون المفتوحة"
   },
   {
    "u": "soc-fayed-trial-benslimane-25-january-2026.html",
@@ -665,14 +670,17 @@
    "u": "eco-tichka-tunnel-studies-cost-2026.html",
    "date": "27 دجنبر 2026",
    "title": "بركة: نفق تيشكا بكلفة نحو اثني عشر مليار درهم ودراساته لم تتجاوز مرحلة ما قبل المشروع التفصيلي"
-  },
-  {
-   "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
+   "au": "361",
+   "img": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28t.jpg",
+   "k": "مجتمع",
+   "title": "تشديد ضوابط زواج القاصرين"
+  },
   {
    "cls": "c-politics",
    "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/adult-child-hands-illustrative-2026t.jpg",
    "k": "سياسة",
    "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
-   "au": "336",
-   "img": "https://mawja7.com/shopping-bags-wallet-illustrative-2026t.jpg",
-   "k": "مجتمع",
-   "title": "جمعيتان تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
   }
  ],
  "hero": {
-  "cls": "hero c-politics",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28.jpg",
+    "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
+    "title": "وهبي يعرض بمجلس النواب تشديد ضوابط زواج القاصرين: منع التعدد وإلزامية الخبرة الطبية وإنهاء الأذون المفتوحة",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/gavel-desk-documents-illustrative-2026-12-28.jpg",
     "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
     "title": "استئنافية الرباط تدين ثلاثة قضاة في ملف التلاعب في أحكام قضائية بعقوبات يبلغ مجموعها خمس سنوات ونصف السنة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/havana-plaza-vieja-illustrative-2026.jpg",
-    "u": "world-cuba-havana-response-sovereignty-2026.html",
-    "title": "هافانا تطالب باحترام سيادتها وترفض حجة الأمن القومي وترامب يقول إن النظام «مستعد للتفاوض»",
-    "whole": false,
-    "ar": "",
-    "k": "حول العالم",
     "d": "28 دجنبر 2026"
    }
   ]

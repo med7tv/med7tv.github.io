@@ -363,10 +363,11 @@
   },
   "society.html": {
    "groups": [
-    41,
+    42,
     32
    ],
    "order": [
+    "soc-minor-marriage-controls-ouhbi-house-2026.html",
     "soc-fayed-trial-benslimane-25-january-2026.html",
     "soc-philosophy-training-seats-territorial-equity-2026.html",
     "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
@@ -4254,6 +4255,14 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "society.html|soc-minor-marriage-controls-ouhbi-house-2026.html": {
+   "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
+   "dek": "وزير العدل يعرض في جلسة الأسئلة الشفوية توجهات لمنع زواج القاصر في حالة التعدد، وإلزام الخبرة الطبية، وتحديد اختصاص قاضي الأسرة، ومنع الأذون التي لا تحمل اسم الفتاة",
+   "img": "<img src=\"https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة طويلة وكراسي جلدية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
