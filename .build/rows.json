@@ -54,9 +54,10 @@
   },
   "politics.html": {
    "groups": [
-    26
+    27
    ],
    "order": [
+    "pol-rabat-appeal-court-three-judges-conviction-2026.html",
     "pol-voter-lists-registration-deadline-31-december-2026.html",
     "pol-electoral-laws-committee-amendments-2026.html",
     "pol-dutch-bill-international-family-benefits-morocco-2026.html",
@@ -4245,6 +4246,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "politics.html|pol-rabat-appeal-court-three-judges-conviction-2026.html": {
+   "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
+   "dek": "غرفة جرائم الأموال بمحكمة الاستئناف بالرباط تحكم بثلاث سنوات نافذة على مستشار كان في حالة اعتقال، وبسنة ونصف السنة وسنة واحدة على قاضيين توبعا في حالة سراح، مع غرامات نافذة وتحميل الصائر تضامنا",
+   "img": "<img src=\"https://mawja7.com/gavel-desk-documents-illustrative-2026-12-28t.jpg\" alt=\"مطرقة قاض على قاعدة خشبية وأوراق على طاولة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }

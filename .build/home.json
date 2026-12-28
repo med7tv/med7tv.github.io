@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/gavel-desk-documents-illustrative-2026-12-28t.jpg\" alt=\"مطرقة قاض على قاعدة خشبية وأوراق على طاولة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "استئنافية الرباط تدين ثلاثة قضاة في ملف التلاعب في أحكام قضائية بعقوبات يبلغ مجموعها خمس سنوات ونصف السنة",
+     "date": "28 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -104,18 +116,6 @@
      "k": "سياسة",
      "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية",
      "date": "27 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-justice-rental-contracts-written-answer-2026.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/apartment-building-facade-rental-illustrative-2026t.jpg\" alt=\"واجهة بناية سكنية بشرفات زجاجية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "وزير العدل يضع «الساروت» والتلاعب بالعقود على طاولة تقييم قانوني الكراء",
-     "date": "26 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "استئنافية الرباط تدين ثلاثة قضاة في ملف التلاعب في أحكام قضائية بعقوبات يبلغ مجموعها خمس سنوات ونصف السنة"
+  },
+  {
    "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
    "date": "28 دجنبر 2026",
    "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات بغلاف إجمالي يفوق 5,4 مليارات درهم"
@@ -543,11 +548,6 @@
    "u": "world-cuba-havana-response-sovereignty-2026.html",
    "date": "28 دجنبر 2026",
    "title": "هافانا تطالب باحترام سيادتها وترفض حجة الأمن القومي وترامب يقول إن النظام «مستعد للتفاوض»"
-  },
-  {
-   "u": "eco-dirham-import-bill-reserves-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "لقجع: الدولار يرتفع 11,2 في المائة أمام الدرهم في 2026 والاحتياطيات تبلغ 525,5 مليار درهم"
   }
  ],
  "ticker": [
@@ -580,6 +580,11 @@
    "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
    "date": "28 دجنبر 2026",
    "title": "الداخلية: 31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية ولوائح الغرف المهنية برسم 2027"
+  },
+  {
+   "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
+   "date": "28 دجنبر 2026",
+   "title": "استئنافية الرباط تدين ثلاثة قضاة في ملف التلاعب في أحكام قضائية بعقوبات يبلغ مجموعها خمس سنوات ونصف السنة"
   },
   {
    "u": "eco-housing-stock-vacancy-deficit-2026.html",
@@ -665,14 +670,17 @@
    "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
    "date": "27 دجنبر 2026",
    "title": "الشركة الجهوية متعددة الخدمات بالشرق تخطط لمبنى إداري جديد بوجدة بميزانية أشغال قصوى تناهز 82,5 مليون درهم"
-  },
-  {
-   "u": "eco-onee-jerada-coal-tender-2027.html",
-   "date": "27 دجنبر 2026",
-   "title": "المكتب الوطني للكهرباء يطلق طلب عروض لاقتناء 440 ألف طن من الفحم لمحطة جرادة بمليار و25 مليون درهم"
   }
  ],
  "stories": [
+  {
+   "cls": "c-politics",
+   "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
+   "au": "360",
+   "img": "https://mawja7.com/gavel-desk-documents-illustrative-2026-12-28t.jpg",
+   "k": "سياسة",
+   "title": "ثلاثة قضاة مدانون بالرباط"
+  },
   {
    "cls": "c-economy",
    "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/shopping-bags-wallet-illustrative-2026t.jpg",
    "k": "مجتمع",
    "title": "جمعيتان تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة"
-  },
-  {
-   "cls": "c-tech",
-   "u": "sci-adhd-visuospatial-perception-study-2026.html",
-   "au": "335",
-   "img": "https://mawja7.com/eye-macro-illustrative-2026t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "دراسة: ضعف الإدراك البصري المكاني يظهر في النمط الانتباهي من اضطراب فرط الحركة"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-politics",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/gavel-desk-documents-illustrative-2026-12-28.jpg",
+    "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
+    "title": "استئنافية الرباط تدين ثلاثة قضاة في ملف التلاعب في أحكام قضائية بعقوبات يبلغ مجموعها خمس سنوات ونصف السنة",
+    "whole": false,
+    "ar": "",
+    "k": "سياسة",
+    "d": "28 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/concrete-frame-construction-illustrative-2026.jpg",
     "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
     "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات بغلاف إجمالي يفوق 5,4 مليارات درهم",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "حول العالم",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026.jpg",
-    "u": "eco-dirham-import-bill-reserves-2026.html",
-    "title": "لقجع: الدولار يرتفع 11,2 في المائة أمام الدرهم في 2026 والاحتياطيات تبلغ 525,5 مليار درهم",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "28 دجنبر 2026"
    }
   ]
