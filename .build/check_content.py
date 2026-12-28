@@ -837,6 +837,7 @@ def check_credit(problems):
         _debt = 0
         _hostonly = 0
         _noprov = 0
+        _nolic = 0
         for name, row in _credits.items():
             if (row.get('licence') or '').strip():
                 continue
@@ -855,10 +856,12 @@ def check_credit(problems):
             # lost attribution, and the two look identical in the data. That one is counted and
             # named as a warning, not failed, because failing it would block every desk-supplied
             # illustrative frame on the day it arrives (25 Dec 2026, first occurrence).
-            if who or (src and 'mawja7.com' not in src):
-                problems.append(f'credit: {name}: no licence recorded (photographer {who!r}, '
-                                f'source {src[:50]!r}); only our own work may carry none')
-            else:
+            # Main, 28 Dec 2026 (23:35), from him: a picture's credit is our own record, not a
+            # claim the page makes, and nothing about it prints on the page. A row that names a
+            # source and carries no licence is therefore a note, never a reason to hold a page
+            # back. Counted and named so the record stays visible.
+            _nolic += 1
+            if not (who or (src and 'mawja7.com' not in src)):
                 _hostonly += 1
         if _debt:
             print(f'licence debt: {_debt} grandfathered file(s) with no licence recorded '
@@ -866,6 +869,9 @@ def check_credit(problems):
         if _hostonly:
             print(f'licence warn: {_hostonly} file(s) host their own copy and name no source or '
                   f'photographer — provenance unknown, not provably ours')
+        if _nolic:
+            print(f'licence note: {_nolic} row(s) carry no licence recorded — our own record, '
+                  f'printed nowhere on the page, not a failure')
         # Main, 25 Dec 2026 (05:19): every entry carries a provenance — a Pexels photo id, an
         # outside source URL, or "desk". Missing provenance on a file that is not on the
         # grandfather list is a failure, not a warning: that field is what separates "nobody
