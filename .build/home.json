@@ -9,7 +9,7 @@
      "u": "tan-tangier-shabakia-inspections-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/tangier-shabakia-market-2026-12-29b.jpg\" alt=\"شباكية معروضة للبيع في محل حلويات\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/tangier-shabakia-market-2026-12-29t.jpg\" alt=\"شباكية معروضة للبيع في محل حلويات\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "طنجة تكثف مراقبة محلات الشباكية والمقروط قبل رمضان",
@@ -674,6 +674,14 @@
  ],
  "stories": [
   {
+   "cls": "c-tangier",
+   "u": "tan-tangier-shabakia-inspections-2026.html",
+   "au": "373",
+   "k": "طنجة",
+   "img": "https://mawja7.com/tangier-shabakia-market-2026-12-29t.jpg",
+   "title": "تكثيف مراقبة الشباكية بطنجة قبل رمضان"
+  },
+  {
    "cls": "c-society",
    "u": "soc-exam-fraud-sentences-taza-2026.html",
    "au": "372",
@@ -864,14 +872,6 @@
    "img": "https://mawja7.com/mountain-road-tichka-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "نفق تيشكا: كلفة نحو اثني عشر مليار درهم ودراسات متأخرة"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
-   "au": "348",
-   "img": "https://mawja7.com/apartment-block-dusk-illustrative-2026t.jpg",
-   "k": "طنجة",
-   "title": "توقيف ثلاثة شبان بطنجة بعد مشاهد أسلحة بيضاء في كليب غنائي"
   }
  ],
  "hero": {
