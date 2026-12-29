@@ -30,10 +30,15 @@ for page, spec in reg['sections'].items():
     inorder |= set(spec['order'])
 
 published = set()
+bulletins = set()
 for f in sorted(glob.glob(SITE + '*.html')):
     s = open(f, encoding='utf8').read()
     if '<b>نُشر:</b>' in s:
-        published.add(os.path.basename(f))
+        name = os.path.basename(f)
+        # 29 Dec 2026: a «دقيقة مع موجة 7» bulletin is a page with a date line but it is not a
+        # section story - it renews from bulletin.html, not from a section order. It still has
+        # to be reachable: in the sitemap and linked from the homepage or bulletin.html.
+        (bulletins if name.startswith('bulletin-') else published).add(name)
 
 norow = []
 for page, spec in reg['sections'].items():
@@ -55,8 +60,19 @@ adrift = sorted(published - inorder - archived)
 ghosts = sorted(u for u in inorder if u not in published)
 archive_only = sorted(archived - inorder)
 
-# An archive has to be reachable: linked from its own section page and listed in the sitemap.
+# A bulletin has to be reachable too: in the sitemap, and linked from the homepage or the
+# bulletin page. One that is in neither is a page only the address bar knows about.
 unreachable = []
+sitemap_text = open(SITE + 'sitemap.xml', encoding='utf8').read() if os.path.exists(SITE + 'sitemap.xml') else ''
+index_text = open(SITE + 'index.html', encoding='utf8').read() if os.path.exists(SITE + 'index.html') else ''
+bullet_text = open(SITE + 'bulletin.html', encoding='utf8').read() if os.path.exists(SITE + 'bulletin.html') else ''
+for b in sorted(bulletins):
+    if sitemap_text and b not in sitemap_text:
+        unreachable.append('%s is not in sitemap.xml' % b)
+    if b not in index_text and b not in bullet_text:
+        unreachable.append('%s is linked from neither index.html nor bulletin.html' % b)
+
+# An archive has to be reachable: linked from its own section page and listed in the sitemap.
 sitemap = open(SITE + 'sitemap.xml', encoding='utf8').read() if os.path.exists(SITE + 'sitemap.xml') else ''
 for name in archive_pages:
     section = name.replace('-archive.html', '.html')
@@ -67,11 +83,14 @@ for name in archive_pages:
     if sitemap and name not in sitemap:
         unreachable.append('%s is not in sitemap.xml' % name)
 
+if bulletins:
+    print('note: %d bulletin page(s) sit outside the section lists and are reachable from the '
+          'homepage and the sitemap' % len(bulletins))
 if archive_only:
     print('note: %d published story(ies) are on an archive page rather than the section front'
           % len(archive_only))
 if unreachable:
-    print('FAIL %d archive page(s) a reader cannot walk to:' % len(unreachable))
+    print('FAIL %d archive or bulletin page(s) a reader cannot walk to:' % len(unreachable))
     for u in unreachable[:20]:
         print('   ', u)
 if adrift:
@@ -93,5 +112,6 @@ if adrift or ghosts or norow or unreachable:
     sys.exit(1)
 
 print('registry ok: all %d published stories sit in a section list or on an archive page '
-      '(%d on an archive), and every archive is linked from its section and in the sitemap'
-      % (len(published), len(archive_only)))
+      '(%d on an archive), %d bulletin(s) are reachable, and every archive is linked from its '
+      'section and in the sitemap'
+      % (len(published), len(archive_only), len(bulletins)))
