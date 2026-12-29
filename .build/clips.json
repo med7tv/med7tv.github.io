@@ -2752,15 +2752,6 @@
   "hidden": false
  },
  {
-  "n": 315,
-  "u": "society-cndh-ceuta-evidence-denials-2026.html",
-  "t": "أدلة جديدة في تقرير العبور الجماعي إلى سبتة",
-  "d": "25 دجنبر 2026",
-  "img": "https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg",
-  "imgstyle": "",
-  "hidden": false
- },
- {
   "n": 313,
   "u": "culture-customs-museum-rabat-2026.html",
   "t": "متحف جديد للجمارك بالرباط يوثق أكثر من اثني عشر قرنا",
@@ -2775,6 +2766,15 @@
   "t": "ستة أشخاص في السجن بأيت ملول في قضية اللحوم الفاسدة بأكادير",
   "d": "25 دجنبر 2026",
   "img": "https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg",
+  "imgstyle": "",
+  "hidden": false
+ },
+ {
+  "n": 315,
+  "u": "society-cndh-ceuta-evidence-denials-2026.html",
+  "t": "أدلة جديدة في تقرير العبور الجماعي إلى سبتة",
+  "d": "25 دجنبر 2026",
+  "img": "https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg",
   "imgstyle": "",
   "hidden": false
  },
@@ -3360,6 +3360,15 @@
   "t": "مراجعة جذرية للتكوين المهني في 2027",
   "d": "29 دجنبر 2026",
   "img": "https://mawja7.com/vocational-training-workshop-2026-12-29t.jpg",
+  "imgstyle": "",
+  "hidden": false
+ },
+ {
+  "n": 382,
+  "u": "bulletin-2026-12-29-19.html",
+  "t": "دقيقة مع موجة 7",
+  "d": "29 دجنبر 2026",
+  "img": "",
   "imgstyle": "",
   "hidden": false
  }
