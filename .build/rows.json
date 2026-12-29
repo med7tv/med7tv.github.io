@@ -95,9 +95,10 @@
   },
   "economy.html": {
    "groups": [
-    49
+    50
    ],
    "order": [
+    "eco-potato-seed-unlicensed-shops-federation-2026.html",
     "eco-domestic-tourism-prices-house-2026.html",
     "eco-cmc-audit-cities-trades-skills-tender-2026.html",
     "eco-dirham-import-bill-reserves-2026.html",
@@ -4356,6 +4357,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "economy.html|eco-potato-seed-unlicensed-shops-federation-2026.html": {
+   "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
+   "dek": "فيدرالية بائعي المدخلات الفلاحية تقول إن محلات غير مرخصة تحتكر البذور وتبيعها بأرباح تصل إلى عشرة دراهم في الكيلوغرام، وتطالب بحصر البيع في المحلات المعتمدة",
+   "img": "<img src=\"https://mawja7.com/potato-field-illustrative-2026-12-29t.jpg\" alt=\"حقل بطاطس بأحواض خضراء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

@@ -2,66 +2,66 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "pol-councillors-bill-committee-75-26-2026.html",
+    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
+   },
+   {
+    "u": "pol-councillors-bill-committee-75-26-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
    },
    {
     "u": "sci-forensic-police-lab-accreditation-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "علوم وتكنولوجيا",
     "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه"
    },
    {
     "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "رياضة",
     "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي"
    },
    {
     "u": "health-nurses-union-escalation-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "صحة",
     "title": "الممرضون وتقنيو الصحة يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق يوليوز 2024"
-   },
-   {
-    "u": "eco-domestic-tourism-prices-house-2026.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "نواب ينتقدون أسعار السياحة الداخلية وتعثر تراخيص المشاريع الصغيرة.. ووزير السياحة يعلن برنامجاً وطنياً بمنصة رقمية بلا عمولات"
    }
   ],
   "politics.html": [
    {
-    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
+   },
+   {
+    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
    },
    {
     "u": "sci-forensic-police-lab-accreditation-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "علوم وتكنولوجيا",
     "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه"
    },
    {
     "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "رياضة",
     "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي"
    },
    {
     "u": "tan-mghogha-eviction-ruling-2027.html",
-    "n": "4",
+    "n": "5",
     "k": "طنجة",
     "title": "محكمة طنجة تؤجل النطق بالحكم في شكاية طرد سكان مغوغة الصغيرة إلى 4 يناير"
-   },
-   {
-    "u": "health-nurses-union-escalation-2026.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "الممرضون وتقنيو الصحة يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق يوليوز 2024"
    }
   ],
   "economy.html": [
@@ -86,182 +86,182 @@
   ],
   "sports.html": [
    {
-    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
+   },
+   {
+    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
    },
    {
     "u": "pol-councillors-bill-committee-75-26-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
    },
    {
     "u": "sci-forensic-police-lab-accreditation-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "علوم وتكنولوجيا",
     "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه"
    },
    {
     "u": "tan-mghogha-eviction-ruling-2027.html",
-    "n": "4",
+    "n": "5",
     "k": "طنجة",
     "title": "محكمة طنجة تؤجل النطق بالحكم في شكاية طرد سكان مغوغة الصغيرة إلى 4 يناير"
-   },
-   {
-    "u": "health-nurses-union-escalation-2026.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "الممرضون وتقنيو الصحة يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق يوليوز 2024"
    }
   ],
   "culture.html": [
    {
-    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
+   },
+   {
+    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
    },
    {
     "u": "pol-councillors-bill-committee-75-26-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
    },
    {
     "u": "sci-forensic-police-lab-accreditation-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "علوم وتكنولوجيا",
     "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه"
-   },
-   {
-    "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
-    "n": "4",
-    "k": "رياضة",
-    "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي"
    }
   ],
   "world.html": [
    {
-    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
+   },
+   {
+    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
    },
    {
     "u": "pol-councillors-bill-committee-75-26-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
    },
    {
     "u": "sci-forensic-police-lab-accreditation-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "علوم وتكنولوجيا",
     "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه"
    },
    {
     "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "رياضة",
     "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي"
-   },
-   {
-    "u": "tan-mghogha-eviction-ruling-2027.html",
-    "n": "5",
-    "k": "طنجة",
-    "title": "محكمة طنجة تؤجل النطق بالحكم في شكاية طرد سكان مغوغة الصغيرة إلى 4 يناير"
    }
   ],
   "society.html": [
    {
-    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
+   },
+   {
+    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
    },
    {
     "u": "pol-councillors-bill-committee-75-26-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
    },
    {
     "u": "sci-forensic-police-lab-accreditation-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "علوم وتكنولوجيا",
     "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه"
-   },
-   {
-    "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
-    "n": "4",
-    "k": "رياضة",
-    "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي"
    }
   ],
   "health.html": [
    {
-    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
+   },
+   {
+    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
    },
    {
     "u": "pol-councillors-bill-committee-75-26-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
    },
    {
     "u": "sci-forensic-police-lab-accreditation-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "علوم وتكنولوجيا",
     "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه"
    },
    {
     "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "رياضة",
     "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي"
-   },
-   {
-    "u": "tan-mghogha-eviction-ruling-2027.html",
-    "n": "5",
-    "k": "طنجة",
-    "title": "محكمة طنجة تؤجل النطق بالحكم في شكاية طرد سكان مغوغة الصغيرة إلى 4 يناير"
    }
   ],
   "tech.html": [
    {
-    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
+   },
+   {
+    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
    },
    {
     "u": "pol-councillors-bill-committee-75-26-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
    },
    {
     "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "رياضة",
     "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي"
    },
    {
     "u": "tan-mghogha-eviction-ruling-2027.html",
-    "n": "4",
+    "n": "5",
     "k": "طنجة",
     "title": "محكمة طنجة تؤجل النطق بالحكم في شكاية طرد سكان مغوغة الصغيرة إلى 4 يناير"
-   },
-   {
-    "u": "health-nurses-union-escalation-2026.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "الممرضون وتقنيو الصحة يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق يوليوز 2024"
    }
   ]
  }

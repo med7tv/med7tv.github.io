@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-domestic-tourism-prices-house-2026.html",
+     "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/potato-field-illustrative-2026-12-29t.jpg\" alt=\"حقل بطاطس بأحواض خضراء، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة",
+     "date": "29 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-domestic-tourism-prices-house-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/hotel-room-illustrative-2026-12-28t.jpg\" alt=\"غرفة فندقية بسرير وأباجورتين ونافذة، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "نواب ينتقدون أسعار السياحة الداخلية وتعثر تراخيص المشاريع الصغيرة.. ووزير السياحة يعلن برنامجاً وطنياً بمنصة رقمية بلا عمولات",
      "date": "28 دجنبر 2026",
-     "dek": ""
+     "dek": "جلسة الأسئلة الشفهية بمجلس النواب: شكاوى من تضاعف ثمن المبيت على المغربي وتشتت معايير التراخيص، والوزير جلال شرف يعرض مكوني برنامج وطني للسياحة الداخلية"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "الشركة العقارية المشتركة بين مكتب التكوين المهني وصندوق الحسن الثاني تفتح منافسة دولية لتدقيق مالي وتقني وتدبيري لبرنامج إحداث اثنتي عشرة مدينة للمهن والكفاءات، بغلاف تقديري لمهمة الافتحاص يبلغ مليونا و700 ألف درهم وفتح الأظرفة في 30 دجنبر"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-dirham-import-bill-reserves-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مفتوح بأوراق بيضاء وقلم على سطح فاتح، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "لقجع: الدولار يرتفع 11,2 في المائة أمام الدرهم في 2026 والاحتياطيات تبلغ 525,5 مليار درهم",
      "date": "28 دجنبر 2026",
-     "dek": "جواب كتابي لوزير الاقتصاد والمالية عن سؤال برلماني يقول إن الدرهم تراجع بنسبة 11,2 في المائة أمام الدولار و2,8 في المائة أمام الأورو بين فاتح يناير و7 دجنبر، وإن الاحتياطيات بلغت 525,5 مليار درهم في 27 نونبر، مع استمرار الدعم ومراقبة الأسواق"
+     "dek": ""
     },
     {
      "type": "card",
@@ -170,18 +182,6 @@
      "k": "اقتصاد",
      "title": "رصيد سكني حضري يتجاوز ثمانية ملايين وحدة ومليون مسكن شاغر.. مفارقة السوق العقارية في أرقام الإحصاء",
      "date": "28 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-tichka-tunnel-studies-cost-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/mountain-road-tichka-illustrative-2026t.jpg\" alt=\"طريق جبلي منعطف بمنحدرات مدرجة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "بركة: نفق تيشكا بكلفة نحو اثني عشر مليار درهم ودراساته لم تتجاوز مرحلة ما قبل المشروع التفصيلي",
-     "date": "27 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
+  },
+  {
    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
    "date": "29 دجنبر 2026",
    "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
@@ -543,11 +548,6 @@
    "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
    "date": "28 دجنبر 2026",
    "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي"
-  },
-  {
-   "u": "tan-mghogha-eviction-ruling-2027.html",
-   "date": "28 دجنبر 2026",
-   "title": "محكمة طنجة تؤجل النطق بالحكم في شكاية طرد سكان مغوغة الصغيرة إلى 4 يناير"
   }
  ],
  "ticker": [
@@ -560,6 +560,11 @@
    "u": "pol-councillors-bill-committee-75-26-2026.html",
    "date": "29 دجنبر 2026",
    "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
+  },
+  {
+   "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
   },
   {
    "u": "world-cuba-havana-strike-drone-programme-2026.html",
@@ -665,14 +670,17 @@
    "u": "tan-illegal-transport-buses-impounded-2026.html",
    "date": "27 دجنبر 2026",
    "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
-  },
-  {
-   "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
+   "au": "371",
+   "img": "https://mawja7.com/potato-field-illustrative-2026-12-29t.jpg",
+   "k": "اقتصاد",
+   "title": "مطالب بضبط بيع بذور البطاطس"
+  },
   {
    "cls": "c-tangier",
    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/cinema-auditorium-illustrative-2026t.jpg",
    "k": "ثقافة وفن",
    "title": "نبيل عيوش يصور فيلما عن زوجين من امرأتين يتبنيان طفلا"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
-   "au": "346",
-   "img": "https://mawja7.com/futsal-court-illustrative-2026t.jpg",
-   "k": "رياضة",
-   "title": "هشام الدكيك مرشح لجائزة أفضل مدرب للمنتخبات في العالم"
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/potato-field-illustrative-2026-12-29.jpg",
+    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
+    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/tangier-alley-illustrative-2026-12-29.jpg",
     "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
     "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "رياضة",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/tangier-hillside-houses-illustrative-2026-12-28.jpg",
-    "u": "tan-mghogha-eviction-ruling-2027.html",
-    "title": "محكمة طنجة تؤجل النطق بالحكم في شكاية طرد سكان مغوغة الصغيرة إلى 4 يناير",
-    "whole": false,
-    "ar": "",
-    "k": "طنجة",
     "d": "28 دجنبر 2026"
    }
   ]
