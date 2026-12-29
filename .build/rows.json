@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    44
+    45
    ],
    "order": [
+    "tan-senegalese-domestic-worker-death-tangier-2026.html",
     "tan-mghogha-eviction-ruling-2027.html",
     "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
     "tan-illegal-transport-buses-impounded-2026.html",
@@ -4347,6 +4348,14 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "tangier.html|tan-senegalese-domestic-worker-death-tangier-2026.html": {
+   "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
+   "dek": "شابة في التاسعة عشرة توفيت بعد سقوطها من الطابق الثالث لمبنى كانت تعمل فيه، ومنظمة حقوقية تطالب بتشريح وبالاستماع إلى الوسطاء وبحفظ الرسائل الصوتية",
+   "img": "<img src=\"https://mawja7.com/tangier-alley-illustrative-2026-12-29t.jpg\" alt=\"زقاق بمدينة طنجة، صورة للمدينة\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
