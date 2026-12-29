@@ -43,19 +43,6 @@ back onto the hero. The publisher owns the reconciliation and has been asked to 
 `gen_home.py` idempotent against what `index.html` actually shows. Until he does, the failure
 stays, and this paragraph is its reason: report it as a note, not as a broken homepage.
 
-## A story is listed on the front or on the archive (29 Dec 2026)
-
-The section fronts are capped now - 28 to 50 stories each - and everything older moved to a
-`<section>-archive.html`. So `check_registry.py` counts a published story as listed when it is
-in that section's order in `.build/rows.json` **or** linked from an archive page, and it prints
-how many stories live only on an archive rather than treating them as drift. On 29 December
-that was 81 stories, all of them on the right archive, and the check had been calling every one
-of them adrift because it only knew about the fronts.
-
-The archive itself is checked too: each one must be linked from its own section page and listed
-in `sitemap.xml`. An archive nobody can walk to is the same fault as a story in no list at all,
-just one page further away.
-
 ## A page may carry its filing date (26 Dec 2026)
 
 The «نُشر» line is the day the story became readable on the site, and the desk writes an item
@@ -569,3 +556,23 @@ The pinned value changes with this patch. It was `baa0185a97d16a6a30b78a048930d8
 `a6f72ca8dd281b335932965796c377bef8bd7ce1f08d17cb53a704ad65c6ed36`. Restore from this file after a
 rebuild, put the value in `~/med7-push/push.sha256`, and the runner will refuse to run if its own
 hash does not match.
+
+## NAME CHANGED: the draft collision outlives a fresh lease (29 Dec 2026)
+
+The runner refuses a batch when the upload page takes a file under a different name — the file
+arrives as `page (2).html`, then `(3)`, then `(4)`. On 29 Dec 2026 this survived three recoveries in
+a row: releasing and re-acquiring the browser lease, opening a new tab at the repo page, and
+emptying the page's `<input type=file>` from the console. The draft collision is not in the tab and
+not in the input; it travels with the browser session's staging area.
+
+What actually cleared it: release the lease, acquire a new one, and push **that one file alone** as
+the first batch of the new session. A multi-file batch immediately after a collision tends to
+reproduce it, because the first upload in the batch re-stages a name the draft already holds.
+
+So the recovery order for NAME CHANGED is:
+1. Release the lease, acquire a fresh one (`--save-cookies`), rewrite `/tmp/lease.txt` and `/tmp/tab.txt`.
+2. Push the colliding file by itself, as the first batch, and prove it by blob.
+3. Only then push the rest of the batch.
+
+Never accept the renamed file. `page (2).html` in the repository is a page nobody links to and a
+page the sitemap does not know; it has to be deleted by hand afterwards.
