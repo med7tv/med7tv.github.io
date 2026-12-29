@@ -471,9 +471,10 @@
   },
   "health.html": {
    "groups": [
-    49
+    50
    ],
    "order": [
+    "health-food-chemical-residues-monitoring-2026.html",
     "health-nurses-union-escalation-2026.html",
     "health-drug-supplies-8000-posts-house-2026.html",
     "health-khenifra-hospital-2028-appointment-2026.html",
@@ -4446,6 +4447,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "health.html|health-food-chemical-residues-monitoring-2026.html": {
+   "u": "health-food-chemical-residues-monitoring-2026.html",
+   "dek": "جواب كتابي لوزير الفلاحة يوضح منظومة رصد المبيدات والأدوية البيطرية والملوثات، ويكشف حجز وإتلاف 2276 طنا وتحرير 532 محضر مخالفة إلى شتنبر الماضي",
+   "img": "<img src=\"https://mawja7.com/packed-peppers-market-2026-12-29t.jpg\" alt=\"فلفل معبأ في صناديق بمحل تجاري\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
