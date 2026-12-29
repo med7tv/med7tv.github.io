@@ -474,9 +474,10 @@
   },
   "health.html": {
    "groups": [
-    50
+    51
    ],
    "order": [
+    "health-bouchawen-rural-health-centre-closure-2026.html",
     "health-food-chemical-residues-monitoring-2026.html",
     "health-nurses-union-escalation-2026.html",
     "health-drug-supplies-8000-posts-house-2026.html",
@@ -4482,6 +4483,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "health.html|health-bouchawen-rural-health-centre-closure-2026.html": {
+   "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+   "dek": "مركز أنوال بجماعة بوشاون مغلق منذ نحو شهر، وساكنة المنطقة تقصد تاسنت للعلاجات والتلقيحات، وقائد المنطقة يتحدث عن مهلة شهر وممرض قد يلتحق في 2027",
+   "img": "<img src=\"https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg\" alt=\"مدخل المركز الصحي القروي ببوشاون\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }
