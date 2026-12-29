@@ -9,7 +9,7 @@
      "u": "tan-larache-asilah-light-earthquakes-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/larache-coast-2026-12-29b.jpg\" alt=\"ساحل العرائش والبحر مفتوحا إلى الأفق\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/larache-coast-2026-12-29t.jpg\" alt=\"ساحل العرائش والبحر مفتوحا إلى الأفق\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار",
@@ -156,7 +156,7 @@
      "img": "<img src=\"https://mawja7.com/concrete-frame-construction-illustrative-2026t.jpg\" alt=\"إطار خرساني عارٍ بأعمدة وعوارض في ورش بناء، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
-     "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات بغلاف إجمالي يفوق 5,4 مليارات درهم",
+     "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات",
      "date": "28 دجنبر 2026",
      "dek": "الشركة العقارية المشتركة بين مكتب التكوين المهني وصندوق الحسن الثاني تفتح منافسة دولية لتدقيق مالي وتقني وتدبيري لبرنامج إحداث اثنتي عشرة مدينة للمهن والكفاءات، بغلاف تقديري لمهمة الافتحاص يبلغ مليونا و700 ألف درهم وفتح الأظرفة في 30 دجنبر"
     },
@@ -252,7 +252,7 @@
      "img": "<img src=\"https://mawja7.com/kasbah-towers-heritage-illustrative-2026-12-28t.jpg\" alt=\"أبراج قصبة من الطين بلون ترابي تحت سماء باهتة، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
-     "title": "بنسعيد: تسع مدن ومواقع أثرية في التراث العالمي وستة عشر عنصرا لاماديا وترميم القصور والقصبات بشراكة مع الإسكان",
+     "title": "بنسعيد يعرض حماية القصور والقصبات وترميمها بشراكة مع الإسكان",
      "date": "28 دجنبر 2026",
      "dek": ""
     },
@@ -300,7 +300,7 @@
      "img": "<img src=\"https://mawja7.com/culture-encgt-defence-2026t.jpg\" alt=\"مناقشة أطروحة دكتوراه بالمدرسة الوطنية للتجارة والتسيير بطنجة\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
-     "title": "أطروحة دكتوراه بطنجة حول تسيير منظمات الفنون الحية بحضور الوزير المنتدب المكلف بالشباب",
+     "title": "أطروحة دكتوراه بطنجة عن تسيير منظمات الفنون الحية",
      "date": "26 دجنبر 2026",
      "dek": ""
     }
@@ -312,6 +312,18 @@
    "items": [
     {
      "type": "big",
+     "u": "world-spain-king-tasks-feijoo-government-2026.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://mawja7.com/spain-king-feijoo-zarzuela-2026-12-29b.jpg\" alt=\"الملك الإسباني فيليبي السادس يصافح ألبرتو نونيز فييخو\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي",
+     "date": "29 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-cuba-havana-response-sovereignty-2026.html",
      "wrap": false,
      "cls": "c-world ",
@@ -342,7 +354,7 @@
      "img": "<img src=\"https://mawja7.com/stadium-stands-illustrative-2026t.jpg\" alt=\"مدرجات ملعب فارغة، صورة توضيحية\" loading=\"lazy\">",
      "label": "حول العالم",
      "k": "حول العالم",
-     "title": "واحد وعشرون قتيلا على الأقل في تدافع عند مدخل ملعب بياوندي قبيل حفل لمغني الراب تياكولا",
+     "title": "واحد وعشرون قتيلا على الأقل في تدافع بملعب بياوندي قبيل حفل",
      "date": "27 دجنبر 2026",
      "dek": ""
     },
@@ -354,20 +366,8 @@
      "img": "<img src=\"https://mawja7.com/port-crane-illustrative-2026t.jpg\" alt=\"رافعة حاويات في ميناء، صورة توضيحية\" loading=\"lazy\">",
      "label": "حول العالم",
      "k": "حول العالم",
-     "title": "اضطرابات في موانئ إفريقية وأوروبية وآسيوية بسبب الحاويات والهجمات السيبرانية",
+     "title": "اضطرابات في موانئ إفريقية وأوروبية وآسيوية بسبب الحاويات",
      "date": "26 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-spain-king-christmas-ceuta-migration-2026.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/microphone-address-illustrative-2026t.jpg\" alt=\"ميكروفون في إضاءة داكنة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "ملك إسبانيا يضع اقتحام سبتة بين مآسي السنة ويدعو إلى نقاش هادئ حول الهجرة",
-     "date": "25 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -474,7 +474,7 @@
      "img": "<img src=\"https://mawja7.com/waiting-room-chairs-illustrative-2026t.jpg\" alt=\"صف من كراسي انتظار برتقالية في قاعة، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "موعد لفحص طب العيون في فبراير 2028 لسيدة سبعينية بخنيفرة.. والمستشفى يعد بإعادة برمجته",
+     "title": "خنيفرة: موعد لفحص العيون في 2028 والمستشفى يعد بإعادة برمجته",
      "date": "27 دجنبر 2026",
      "dek": ""
     },
@@ -486,7 +486,7 @@
      "img": "<img src=\"https://mawja7.com/lab-filtration-illustrative-2026t.jpg\" alt=\"قمع زجاجي في مختبر تحته قارورة، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "دراسة: إصابات الليشمانيا الجلدية بالصويرة تتركز في خمس جماعات وتتصدرها الحنشان",
+     "title": "دراسة: ليشمانيا الصويرة تتركز في خمس جماعات تتصدرها الحنشان",
      "date": "27 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "world-spain-king-tasks-feijoo-government-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
+  },
+  {
    "u": "tan-larache-asilah-light-earthquakes-2026.html",
    "date": "29 دجنبر 2026",
    "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار"
@@ -543,14 +548,14 @@
    "u": "soc-preschool-coverage-82-percent-2026.html",
    "date": "29 دجنبر 2026",
    "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد"
-  },
-  {
-   "u": "tan-tangier-shabakia-inspections-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "طنجة تكثف مراقبة محلات الشباكية والمقروط قبل رمضان"
   }
  ],
  "ticker": [
+  {
+   "u": "world-spain-king-tasks-feijoo-government-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
+  },
   {
    "u": "tan-tangier-shabakia-inspections-2026.html",
    "date": "29 دجنبر 2026",
@@ -665,20 +670,23 @@
    "u": "eco-housing-stock-vacancy-deficit-2026.html",
    "date": "28 دجنبر 2026",
    "title": "رصيد سكني حضري 8,34 ملايين وحدة و1,1 مليون وحدة شاغرة"
-  },
-  {
-   "u": "eco-domestic-tourism-prices-house-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "نواب ينتقدون أسعار السياحة الداخلية ووزير يعلن برنامجا وطنيا"
   }
  ],
  "stories": [
   {
+   "cls": "c-world",
+   "u": "world-spain-king-tasks-feijoo-government-2026.html",
+   "au": "378",
+   "k": "حول العالم",
+   "img": "https://mawja7.com/spain-king-feijoo-zarzuela-2026-12-29.jpg",
+   "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة"
+  },
+  {
    "cls": "c-tangier",
    "u": "tan-larache-asilah-light-earthquakes-2026.html",
    "au": "377",
+   "img": "https://mawja7.com/larache-coast-2026-12-29t.jpg",
    "k": "طنجة",
-   "img": "https://mawja7.com/larache-coast-2026-12-29.jpg",
    "title": "هزات خفيفة قبالة العرائش وأصيلة"
   },
   {
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/havana-bay-old-havana-illustrative-2026t.jpg",
    "k": "حول العالم",
    "title": "ترامب يعلن ضربة على برنامج مسيّرات كوبا"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-housing-stock-vacancy-deficit-2026.html",
-   "au": "353",
-   "img": "https://mawja7.com/apartment-building-balconies-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "مليون مسكن شاغر في المدن المغربية"
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-world",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/spain-king-feijoo-zarzuela-2026-12-29.jpg",
+    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي",
+    "whole": false,
+    "ar": "",
+    "k": "حول العالم",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/larache-coast-2026-12-29.jpg",
     "u": "tan-larache-asilah-light-earthquakes-2026.html",
     "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/tangier-shabakia-market-2026-12-29.jpg",
-    "u": "tan-tangier-shabakia-inspections-2026.html",
-    "title": "طنجة تكثف مراقبة محلات الشباكية والمقروط قبل رمضان",
-    "whole": false,
-    "ar": "",
-    "k": "طنجة",
     "d": "29 دجنبر 2026"
    }
   ]
