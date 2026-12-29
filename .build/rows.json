@@ -91,7 +91,7 @@
   },
   "economy.html": {
    "groups": [
-    114
+    49
    ],
    "order": [
     "eco-domestic-tourism-prices-house-2026.html",
@@ -368,7 +368,7 @@
   "society.html": {
    "groups": [
     42,
-    32
+    7
    ],
    "order": [
     "soc-minor-marriage-controls-ouhbi-house-2026.html",
@@ -451,7 +451,7 @@
   },
   "health.html": {
    "groups": [
-    52
+    49
    ],
    "order": [
     "health-nurses-union-escalation-2026.html",
