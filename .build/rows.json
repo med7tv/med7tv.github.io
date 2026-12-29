@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    45
+    46
    ],
    "order": [
+    "tan-tangier-shabakia-inspections-2026.html",
     "tan-senegalese-domestic-worker-death-tangier-2026.html",
     "tan-mghogha-eviction-ruling-2027.html",
     "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
@@ -4374,6 +4375,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "tangier.html|tan-tangier-shabakia-inspections-2026.html": {
+   "u": "tan-tangier-shabakia-inspections-2026.html",
+   "dek": "لجان مشتركة تضم السلطات المحلية والجماعة والمكتب الوطني للسلامة الصحية تتجه إلى تكثيف الدوريات على أماكن إعداد الحلويات، بعد واقعة محل بالمدينة العتيقة كشفت عنها الصفحة الأسبوع الماضي",
+   "img": "<img src=\"https://mawja7.com/tangier-shabakia-market-2026-12-29t.jpg\" alt=\"شباكية معروضة للبيع في محل حلويات\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
