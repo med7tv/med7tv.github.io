@@ -56,9 +56,10 @@
   },
   "politics.html": {
    "groups": [
-    27
+    28
    ],
    "order": [
+    "pol-councillors-bill-committee-75-26-2026.html",
     "pol-rabat-appeal-court-three-judges-conviction-2026.html",
     "pol-voter-lists-registration-deadline-31-december-2026.html",
     "pol-electoral-laws-committee-amendments-2026.html",
@@ -4338,6 +4339,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "politics.html|pol-councillors-bill-committee-75-26-2026.html": {
+   "u": "pol-councillors-bill-committee-75-26-2026.html",
+   "dek": "لفتيت يتمسك بالأحكام القضائية النهائية أساسا لمانع الأهلية ويرفض تعديلات المعارضة، واللجنة تصادق بالإجماع على أجل ثمانية أيام لإحالة الشغور على المحكمة الدستورية",
+   "img": "<img src=\"https://mawja7.com/laftit-committee-session-2026-12-28t.jpg\" alt=\"وزير الداخلية عبد الوافي لفتيت خلال اجتماع لجنة الداخلية بمجلس النواب\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }

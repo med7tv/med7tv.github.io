@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-councillors-bill-committee-75-26-2026.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/laftit-committee-session-2026-12-28t.jpg\" alt=\"وزير الداخلية عبد الوافي لفتيت خلال اجتماع لجنة الداخلية بمجلس النواب\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا",
+     "date": "29 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -103,18 +115,6 @@
      "label": "سياسة",
      "k": "سياسة",
      "title": "لجنة الداخلية تناقش وتصوت يوم الاثنين على تعديلات انتخابية تشدد شروط الترشح لمجلس المستشارين",
-     "date": "27 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/adult-child-hands-illustrative-2026t.jpg\" alt=\"يد شخص بالغ تمسك بذراع طفل، صورة توضيحية\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "مشروع قانون هولندي يقنن تدبير التعويضات العائلية الدولية ويخص أسرا مغربية",
      "date": "27 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "pol-councillors-bill-committee-75-26-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
+  },
+  {
    "u": "sci-forensic-police-lab-accreditation-2026.html",
    "date": "28 دجنبر 2026",
    "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه"
@@ -543,14 +548,14 @@
    "u": "health-nurses-union-escalation-2026.html",
    "date": "28 دجنبر 2026",
    "title": "الممرضون وتقنيو الصحة يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق يوليوز 2024"
-  },
-  {
-   "u": "eco-domestic-tourism-prices-house-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "نواب ينتقدون أسعار السياحة الداخلية وتعثر تراخيص المشاريع الصغيرة.. ووزير السياحة يعلن برنامجاً وطنياً بمنصة رقمية بلا عمولات"
   }
  ],
  "ticker": [
+  {
+   "u": "pol-councillors-bill-committee-75-26-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
+  },
   {
    "u": "world-cuba-havana-strike-drone-programme-2026.html",
    "date": "28 دجنبر 2026",
@@ -665,14 +670,17 @@
    "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
    "date": "27 دجنبر 2026",
    "title": "هشام الدكيك مرشح لجائزة أفضل مدرب للمنتخبات في العالم لسنة 2026"
-  },
-  {
-   "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "سبتة تتكفل بـ3985 قاصرا في 29 مكانا وجزر الكناري بـ3713 في 782.. آلاف القاصرين ينتظرون التوزيع"
   }
  ],
  "stories": [
+  {
+   "cls": "c-politics",
+   "u": "pol-councillors-bill-committee-75-26-2026.html",
+   "au": "369",
+   "img": "https://mawja7.com/laftit-committee-session-2026-12-28t.jpg",
+   "k": "سياسة",
+   "title": "قانون المستشارين يمر من لجنة الداخلية"
+  },
   {
    "cls": "c-tech",
    "u": "sci-forensic-police-lab-accreditation-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/stadium-stands-illustrative-2026t.jpg",
    "k": "حول العالم",
    "title": "واحد وعشرون قتيلا على الأقل في تدافع عند مدخل ملعب بياوندي"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
-   "au": "344",
-   "img": "https://mawja7.com/sea-sunset-illustrative-2026t.jpg",
-   "k": "مجتمع",
-   "title": "3985 قاصرا في سبتة مقابل 29 مكانا و3713 في الكناري مقابل 782"
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero c-politics",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/laftit-committee-session-2026-12-28.jpg",
+    "u": "pol-councillors-bill-committee-75-26-2026.html",
+    "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا",
+    "whole": false,
+    "ar": "",
+    "k": "سياسة",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28.jpg",
     "u": "sci-forensic-police-lab-accreditation-2026.html",
     "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "صحة",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/hotel-room-illustrative-2026-12-28.jpg",
-    "u": "eco-domestic-tourism-prices-house-2026.html",
-    "title": "نواب ينتقدون أسعار السياحة الداخلية وتعثر تراخيص المشاريع الصغيرة.. ووزير السياحة يعلن برنامجاً وطنياً بمنصة رقمية بلا عمولات",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "28 دجنبر 2026"
    }
   ]
