@@ -323,9 +323,10 @@
   },
   "world.html": {
    "groups": [
-    49
+    50
    ],
    "order": [
+    "world-hague-court-moroccan-asylum-spain-2026.html",
     "world-spain-king-tasks-feijoo-government-2026.html",
     "world-cuba-havana-response-sovereignty-2026.html",
     "world-cuba-havana-strike-drone-programme-2026.html",
@@ -4455,6 +4456,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "world.html|world-hague-court-moroccan-asylum-spain-2026.html": {
+   "u": "world-hague-court-moroccan-asylum-spain-2026.html",
+   "dek": "المحكمة أمهلت السلطات ستة أسابيع لقرار جديد مراعاة لحالته الصحية، وألزمتها بتحريات إضافية حول ظروف استقباله في إسبانيا",
+   "img": "<img src=\"https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg\" alt=\"مطرقة قاض على قاعدة خشبية\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
   }
  }
 }

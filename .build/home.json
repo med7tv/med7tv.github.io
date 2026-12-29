@@ -312,6 +312,18 @@
    "items": [
     {
      "type": "big",
+     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
+     "wrap": false,
+     "cls": "c-world ",
+     "img": "<img src=\"https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg\" alt=\"مطرقة قاض على قاعدة خشبية\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا",
+     "date": "29 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-spain-king-tasks-feijoo-government-2026.html",
      "wrap": false,
      "cls": "c-world ",
@@ -356,18 +368,6 @@
      "k": "حول العالم",
      "title": "واحد وعشرون قتيلا على الأقل في تدافع بملعب بياوندي قبيل حفل",
      "date": "27 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-port-congestion-report-december-2026.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/port-crane-illustrative-2026t.jpg\" alt=\"رافعة حاويات في ميناء، صورة توضيحية\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "اضطرابات في موانئ إفريقية وأوروبية وآسيوية بسبب الحاويات",
-     "date": "26 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "world-hague-court-moroccan-asylum-spain-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
+  },
+  {
    "u": "health-food-chemical-residues-monitoring-2026.html",
    "date": "29 دجنبر 2026",
    "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
@@ -543,11 +548,6 @@
    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
    "date": "29 دجنبر 2026",
    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
-  },
-  {
-   "u": "world-spain-king-tasks-feijoo-government-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
   }
  ],
  "ticker": [
@@ -555,6 +555,11 @@
    "u": "world-spain-king-tasks-feijoo-government-2026.html",
    "date": "29 دجنبر 2026",
    "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
+  },
+  {
+   "u": "world-hague-court-moroccan-asylum-spain-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
   },
   {
    "u": "tan-tangier-shabakia-inspections-2026.html",
@@ -665,14 +670,17 @@
    "u": "sci-forensic-police-lab-accreditation-2026.html",
    "date": "28 دجنبر 2026",
    "title": "مختبر الشرطة العلمية يحافظ على اعتماد أيزو/إيك ويوسع نطاقه"
-  },
-  {
-   "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "الداخلية: 31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية"
   }
  ],
  "stories": [
+  {
+   "cls": "c-world",
+   "u": "world-hague-court-moroccan-asylum-spain-2026.html",
+   "au": "383",
+   "k": "حول العالم",
+   "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg",
+   "title": "لاهاي تلغي قرارا بنقل طالب لجوء مغربي"
+  },
   {
    "cls": "c-health",
    "u": "health-food-chemical-residues-monitoring-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/concrete-frame-construction-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "افتحاص شامل لبرنامج مدن المهن والكفاءات"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
-   "au": "358",
-   "img": "https://mawja7.com/stone-institution-building-illustrative-2026t.jpg",
-   "k": "سياسة",
-   "title": "31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-world",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026p.jpg",
+    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
+    "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا",
+    "whole": false,
+    "ar": "",
+    "k": "حول العالم",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/packed-peppers-market-2026-12-29.jpg",
     "u": "health-food-chemical-residues-monitoring-2026.html",
     "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/spain-king-feijoo-zarzuela-2026-12-29.jpg",
-    "u": "world-spain-king-tasks-feijoo-government-2026.html",
-    "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي",
-    "whole": false,
-    "ar": "",
-    "k": "حول العالم",
     "d": "29 دجنبر 2026"
    }
   ]
