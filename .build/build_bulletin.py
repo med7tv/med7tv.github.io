@@ -33,6 +33,7 @@ STYLE = (
  '.bplay{font:inherit;font-size:16px;padding:10px 18px;border-radius:999px;border:1px solid var(--line);'
  'background:var(--acc);color:#fff;cursor:pointer}'
  '.bdur{color:var(--mut);font-size:14px}'
+ '.bdate{color:var(--mut);font-size:15px;margin:0 0 6px}'
  '.bh{font-size:22px;margin:26px 0 10px}'
  '.blinks{margin:0 0 8px;padding-inline-start:22px;line-height:2}'
  '.blinks a{color:var(--link);text-decoration:none;font-size:18px}'
@@ -55,6 +56,19 @@ AR_MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', '
 def ar_date(iso):
     y, m, d = (int(x) for x in iso.split('-'))
     return '%d %s %d' % (d, AR_MONTHS[m - 1], y)
+
+
+DAYS_ORD = ['الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع',
+            'العاشر', 'الحادي عشر', 'الثاني عشر', 'الثالث عشر', 'الرابع عشر', 'الخامس عشر', 'السادس عشر',
+            'السابع عشر', 'الثامن عشر', 'التاسع عشر', 'العشرون', 'الحادي والعشرون', 'الثاني والعشرون',
+            'الثالث والعشرون', 'الرابع والعشرون', 'الخامس والعشرون', 'السادس والعشرون', 'السابع والعشرون',
+            'الثامن والعشرون', 'التاسع والعشرون', 'الثلاثون', 'الحادي والثلاثون']
+
+
+def ar_date_words(iso):
+    """The day written out: main's rule for the bulletin text is no digits and no Latin script."""
+    y, m, d = (int(x) for x in iso.split('-'))
+    return '%s من %s' % (DAYS_ORD[d - 1], AR_MONTHS[m - 1])
 
 
 def page_name(e):
@@ -138,13 +152,13 @@ def bulletin_main(e):
     return (
         '<main class="wrap artw"><div class="artm">'
         '<nav class="bc"><a href="index.html">الرئيسية</a> &#8250; <a href="bulletin.html">دقيقة مع موجة 7</a></nav>'
-        '<h1>%s</h1><p class="dek">%s</p>%s'
+        '<p class="bdate">%s</p><h1>%s</h1><p class="dek">%s</p>%s'
         '<h2 class="bh">العناوين في هذه النشرة</h2><ol class="blinks">%s</ol>'
         '<h2 class="bh">النص</h2><div class="bscript">%s</div>'
         '<p class="bnote">هذه النشرة ملخّص مسموع لعناوين نشرناها على الموقع، وكل عنوان منها يحيل إلى خبره كاملا؛ '
         'وهي ليست مصدرا مستقلا للخبر ولا تضيف معلومات على ما في تلك الأخبار.</p>'
         '</div></main>'
-        % (html.escape(e['title']), html.escape(e['summary']), player_html(n, parts, e.get('duration') or ''), links, paras))
+        % (html.escape(ar_date_words(e['date'])), html.escape(e['title']), html.escape(e['summary']), player_html(n, parts, e.get('duration') or ''), links, paras))
 
 
 def write_edition(path):
