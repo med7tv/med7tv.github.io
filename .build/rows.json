@@ -222,10 +222,11 @@
   },
   "sports.html": {
    "groups": [
-    21,
+    22,
     16
    ],
    "order": [
+    "sport-botola-league-2026-governance-record.html",
     "sport-hakimi-globe-soccer-best-defender-2026.html",
     "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
     "sport-mohamed-zaman-sports-commentator-death-2026.html",
@@ -4401,6 +4402,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "sports.html|sport-botola-league-2026-governance-record.html": {
+   "u": "sport-botola-league-2026-governance-record.html",
+   "dek": "محلل رياضي يرى أن البرمجة المعلنة جولة بجولة والبطء في الملفات التأديبية وتصنيف الأندية ماليّا وتدبيريّا تطرح أسئلة عن الحكامة، ويتساءل عن خضوع العصبة نفسها لمعايير التقييم ذاتها",
+   "img": "<img src=\"https://mawja7.com/botola-match-players-2026-12-29t.jpg\" alt=\"لاعبان خلال مباراة في البطولة الاحترافية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }
