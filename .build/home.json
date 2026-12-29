@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
+     "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/lekjaa-portrait-2026-12-29b.jpg\" alt=\"فوزي لقجع في سياق حكومي\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح",
+     "date": "29 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/potato-field-illustrative-2026-12-29t.jpg\" alt=\"حقل بطاطس بأحواض خضراء، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة",
      "date": "29 دجنبر 2026",
-     "dek": ""
+     "dek": "فيدرالية بائعي المدخلات الفلاحية تقول إن محلات غير مرخصة تحتكر البذور وتبيعها بأرباح تصل إلى عشرة دراهم في الكيلوغرام، وتطالب بحصر البيع في المحلات المعتمدة"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "جلسة الأسئلة الشفهية بمجلس النواب: شكاوى من تضاعف ثمن المبيت على المغربي وتشتت معايير التراخيص، والوزير جلال شرف يعرض مكوني برنامج وطني للسياحة الداخلية"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/concrete-frame-construction-illustrative-2026t.jpg\" alt=\"إطار خرساني عارٍ بأعمدة وعوارض في ورش بناء، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات",
      "date": "28 دجنبر 2026",
-     "dek": "الشركة العقارية المشتركة بين مكتب التكوين المهني وصندوق الحسن الثاني تفتح منافسة دولية لتدقيق مالي وتقني وتدبيري لبرنامج إحداث اثنتي عشرة مدينة للمهن والكفاءات، بغلاف تقديري لمهمة الافتحاص يبلغ مليونا و700 ألف درهم وفتح الأظرفة في 30 دجنبر"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "لقجع: الدولار يرتفع 11,2 في المائة والاحتياطيات 525,5 مليار درهم",
-     "date": "28 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-housing-stock-vacancy-deficit-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/apartment-building-balconies-illustrative-2026t.jpg\" alt=\"واجهة عمارة سكنية حديثة بشرفات زجاجية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "رصيد سكني حضري 8,34 ملايين وحدة و1,1 مليون وحدة شاغرة",
      "date": "28 دجنبر 2026",
      "dek": ""
     }
@@ -315,7 +315,7 @@
      "u": "world-spain-king-tasks-feijoo-government-2026.html",
      "wrap": false,
      "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/spain-king-feijoo-zarzuela-2026-12-29b.jpg\" alt=\"الملك الإسباني فيليبي السادس يصافح ألبرتو نونيز فييخو\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/spain-king-feijoo-zarzuela-2026-12-29t.jpg\" alt=\"الملك الإسباني فيليبي السادس يصافح ألبرتو نونيز فييخو\" loading=\"lazy\">",
      "label": "حول العالم",
      "k": "حول العالم",
      "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي",
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
+  },
+  {
    "u": "world-spain-king-tasks-feijoo-government-2026.html",
    "date": "29 دجنبر 2026",
    "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
@@ -543,11 +548,6 @@
    "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
    "date": "29 دجنبر 2026",
    "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
-  },
-  {
-   "u": "soc-preschool-coverage-82-percent-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد"
   }
  ],
  "ticker": [
@@ -600,6 +600,11 @@
    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
    "date": "29 دجنبر 2026",
    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
+  },
+  {
+   "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
   },
   {
    "u": "world-cuba-havana-strike-drone-programme-2026.html",
@@ -665,20 +670,23 @@
    "u": "health-drug-supplies-8000-posts-house-2026.html",
    "date": "28 دجنبر 2026",
    "title": "بجيجو: 78 مليون درهم أدوية وثمانية آلاف منصب صحي في 2027"
-  },
-  {
-   "u": "eco-housing-stock-vacancy-deficit-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "رصيد سكني حضري 8,34 ملايين وحدة و1,1 مليون وحدة شاغرة"
   }
  ],
  "stories": [
   {
+   "cls": "c-economy",
+   "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
+   "au": "379",
+   "img": "https://mawja7.com/lekjaa-portrait-2026-12-29.jpg",
+   "k": "اقتصاد",
+   "title": "لقجع يرأس مجلس إدارة اتصالات المغرب"
+  },
+  {
    "cls": "c-world",
    "u": "world-spain-king-tasks-feijoo-government-2026.html",
    "au": "378",
+   "img": "https://mawja7.com/spain-king-feijoo-zarzuela-2026-12-29t.jpg",
    "k": "حول العالم",
-   "img": "https://mawja7.com/spain-king-feijoo-zarzuela-2026-12-29.jpg",
    "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة"
   },
   {
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "لقجع: الدولار يرتفع 11,2 في المائة والاحتياطيات 525,5 مليار درهم"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-cuba-havana-strike-drone-programme-2026.html",
-   "au": "354",
-   "img": "https://mawja7.com/havana-bay-old-havana-illustrative-2026t.jpg",
-   "k": "حول العالم",
-   "title": "ترامب يعلن ضربة على برنامج مسيّرات كوبا"
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/lekjaa-portrait-2026-12-29.jpg",
+    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
+    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/spain-king-feijoo-zarzuela-2026-12-29.jpg",
     "u": "world-spain-king-tasks-feijoo-government-2026.html",
     "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "علوم وتكنولوجيا",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/education-minister-parliament-2026-12-29.jpg",
-    "u": "soc-preschool-coverage-82-percent-2026.html",
-    "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "29 دجنبر 2026"
    }
   ]

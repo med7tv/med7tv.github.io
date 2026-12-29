@@ -2,66 +2,66 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
+   },
+   {
+    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "n": "2",
     "k": "حول العالم",
     "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
    },
    {
     "u": "sport-botola-league-2026-governance-record.html",
-    "n": "2",
+    "n": "3",
     "k": "رياضة",
     "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية"
    },
    {
     "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "علوم وتكنولوجيا",
     "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
    },
    {
     "u": "soc-preschool-coverage-82-percent-2026.html",
-    "n": "4",
-    "k": "مجتمع",
-    "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد"
-   },
-   {
-    "u": "soc-exam-fraud-sentences-taza-2026.html",
     "n": "5",
     "k": "مجتمع",
-    "title": "ثلاث سنوات حبسا في ملف الغش بمباريات التعليم بتازة"
+    "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد"
    }
   ],
   "politics.html": [
    {
-    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
+   },
+   {
+    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "n": "2",
     "k": "حول العالم",
     "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
    },
    {
     "u": "tan-larache-asilah-light-earthquakes-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار"
    },
    {
     "u": "sport-botola-league-2026-governance-record.html",
-    "n": "3",
+    "n": "4",
     "k": "رياضة",
     "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية"
    },
    {
     "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "علوم وتكنولوجيا",
     "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
-   },
-   {
-    "u": "soc-preschool-coverage-82-percent-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد"
    }
   ],
   "economy.html": [
@@ -86,182 +86,182 @@
   ],
   "sports.html": [
    {
-    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
+   },
+   {
+    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "n": "2",
     "k": "حول العالم",
     "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
    },
    {
     "u": "tan-larache-asilah-light-earthquakes-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار"
    },
    {
     "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "علوم وتكنولوجيا",
     "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
    },
    {
     "u": "soc-preschool-coverage-82-percent-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد"
-   },
-   {
-    "u": "tan-tangier-shabakia-inspections-2026.html",
-    "n": "5",
-    "k": "طنجة",
-    "title": "طنجة تكثف مراقبة محلات الشباكية والمقروط قبل رمضان"
    }
   ],
   "culture.html": [
    {
-    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
+   },
+   {
+    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "n": "2",
     "k": "حول العالم",
     "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
    },
    {
     "u": "tan-larache-asilah-light-earthquakes-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار"
    },
    {
     "u": "sport-botola-league-2026-governance-record.html",
-    "n": "3",
+    "n": "4",
     "k": "رياضة",
     "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية"
-   },
-   {
-    "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
-    "n": "4",
-    "k": "علوم وتكنولوجيا",
-    "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
    }
   ],
   "world.html": [
    {
-    "u": "tan-larache-asilah-light-earthquakes-2026.html",
+    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
+   },
+   {
+    "u": "tan-larache-asilah-light-earthquakes-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار"
    },
    {
     "u": "sport-botola-league-2026-governance-record.html",
-    "n": "2",
+    "n": "3",
     "k": "رياضة",
     "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية"
    },
    {
     "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "علوم وتكنولوجيا",
     "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
    },
    {
     "u": "soc-preschool-coverage-82-percent-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد"
-   },
-   {
-    "u": "tan-tangier-shabakia-inspections-2026.html",
-    "n": "5",
-    "k": "طنجة",
-    "title": "طنجة تكثف مراقبة محلات الشباكية والمقروط قبل رمضان"
    }
   ],
   "society.html": [
    {
-    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
+   },
+   {
+    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "n": "2",
     "k": "حول العالم",
     "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
    },
    {
     "u": "tan-larache-asilah-light-earthquakes-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار"
    },
    {
     "u": "sport-botola-league-2026-governance-record.html",
-    "n": "3",
+    "n": "4",
     "k": "رياضة",
     "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية"
-   },
-   {
-    "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
-    "n": "4",
-    "k": "علوم وتكنولوجيا",
-    "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
    }
   ],
   "health.html": [
    {
-    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
+   },
+   {
+    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "n": "2",
     "k": "حول العالم",
     "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
    },
    {
     "u": "tan-larache-asilah-light-earthquakes-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار"
    },
    {
     "u": "sport-botola-league-2026-governance-record.html",
-    "n": "3",
+    "n": "4",
     "k": "رياضة",
     "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية"
    },
    {
     "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "علوم وتكنولوجيا",
     "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
-   },
-   {
-    "u": "soc-preschool-coverage-82-percent-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد"
    }
   ],
   "tech.html": [
    {
-    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
+   },
+   {
+    "u": "world-spain-king-tasks-feijoo-government-2026.html",
+    "n": "2",
     "k": "حول العالم",
     "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
    },
    {
     "u": "tan-larache-asilah-light-earthquakes-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار"
    },
    {
     "u": "sport-botola-league-2026-governance-record.html",
-    "n": "3",
+    "n": "4",
     "k": "رياضة",
     "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية"
    },
    {
     "u": "soc-preschool-coverage-82-percent-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد"
-   },
-   {
-    "u": "tan-tangier-shabakia-inspections-2026.html",
-    "n": "5",
-    "k": "طنجة",
-    "title": "طنجة تكثف مراقبة محلات الشباكية والمقروط قبل رمضان"
    }
   ]
  }

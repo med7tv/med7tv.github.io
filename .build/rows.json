@@ -97,9 +97,10 @@
   },
   "economy.html": {
    "groups": [
-    50
+    51
    ],
    "order": [
+    "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "eco-potato-seed-unlicensed-shops-federation-2026.html",
     "eco-domestic-tourism-prices-house-2026.html",
     "eco-cmc-audit-cities-trades-skills-tender-2026.html",
@@ -4428,6 +4429,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "economy.html|eco-lekjaa-maroc-telecom-board-chair-2026.html": {
+   "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
+   "dek": "وزير الاقتصاد والمالية يتولى رئاسة مجلس الإدارة بعد انتقال الشركة إلى نظام حكامة موحد، والزعابي نائبا للرئيس ممثلا للجانب الإماراتي",
+   "img": "<img src=\"https://mawja7.com/lekjaa-portrait-2026-12-29t.jpg\" alt=\"فوزي لقجع في سياق حكومي\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
