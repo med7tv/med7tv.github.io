@@ -130,6 +130,23 @@ def player_html(n, parts, dur=''):
             % (n, parts, dur, n, parts, n, n))
 
 
+def page_title(e):
+    """The edition's own name with its date, in the site's numeric form.
+
+    main (29 Dec 2026, 22:12): every edition carried the same title and a dateless h1, so a
+    reader could not tell two of them apart in a tab or in search."""
+    return '%s — %s' % (e['title'], ar_date(e['date']))
+
+
+def page_desc(e):
+    """The description names the first two headlines of the edition.
+
+    main (29 Dec 2026, 22:12): the five headlines are on the page, so the description should say
+    what the minute actually contains, and differ from edition to edition."""
+    heads = [i['t'].strip() for i in e['items'] if (i.get('t') or '').strip()]
+    return '%s: خمسة عناوين في نحو دقيقة، منها %s.' % (ar_date(e['date']), '؛ '.join(heads[:2]))
+
+
 def bulletin_main(e):
     n, parts = e['clip'], e['parts']
     links = ''.join('<li><a href="%s">%s</a></li>' % (html.escape(i['u'], quote=True), html.escape(i['t']))
@@ -144,7 +161,7 @@ def bulletin_main(e):
         '<p class="bnote">هذه النشرة ملخّص مسموع لعناوين نشرناها على الموقع، وكل عنوان منها يحيل إلى خبره كاملا؛ '
         'وهي ليست مصدرا مستقلا للخبر ولا تضيف معلومات على ما في تلك الأخبار.</p>'
         '</div></main>'
-        % (html.escape(ar_date(e['date'])), html.escape(e['title']), html.escape(e['summary']), player_html(n, parts, e.get('duration') or ''), links, paras))
+        % (html.escape(ar_date(e['date'])), html.escape(page_title(e)), html.escape(e['summary']), player_html(n, parts, e.get('duration') or ''), links, paras))
 
 
 def write_edition(path):
@@ -160,7 +177,7 @@ def write_edition(path):
     e['parts'] = parts
     skel_page = newest_page()
     skel = rd(skel_page)
-    head = head_for(skel[:skel.index('</head>') + 7], e['title'], e['summary'], name)
+    head = head_for(skel[:skel.index('</head>') + 7], page_title(e), page_desc(e), name)
     head = head.replace('</head>', STYLE + '</head>', 1)
     tail = skel[skel.index('</head>') + 7:]
     tail = re.sub(r'<main class="wrap[^"]*">.*?</main>', bulletin_main(e), tail, count=1, flags=re.S)
