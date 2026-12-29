@@ -24,7 +24,7 @@ import build_article as b  # noqa: E402
 FIG = re.compile(r'(<figure class="fig">)(.*?)(</figure>)', re.S)
 CAP = re.compile(r'\s*<figcaption>(.*?)</figcaption>', re.S)
 IMG = re.compile(r'(<img [^>]*>)')
-FIGNOTE = ('<p class="fignote" style="font-size:13px;color:#666;padding:6px 0 0">%s</p>')
+FIGNOTE = ('<p class="fignote" style="font-size:15px;color:#666;padding:6px 0 0">%s</p>')
 
 
 def split_caption(t):

@@ -39,7 +39,7 @@ MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'ي�
           'غشت', 'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
 SRC_TAG = '<span style="word-break:break-all;overflow-wrap:anywhere">%s</span>'
 SITE_ICON = 'https://mawja7.com/icon-512.png'
-FIGNOTE = '<p class="fignote" style="font-size:13px;color:#666;padding:6px 0 0">%s</p>'
+FIGNOTE = '<p class="fignote" style="font-size:15px;color:#666;padding:6px 0 0">%s</p>'
 
 
 def ar_date(d):
