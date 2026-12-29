@@ -98,9 +98,10 @@
   },
   "economy.html": {
    "groups": [
-    51
+    52
    ],
    "order": [
+    "eco-electricity-demand-imports-2026.html",
     "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "eco-potato-seed-unlicensed-shops-federation-2026.html",
     "eco-domestic-tourism-prices-house-2026.html",
@@ -4473,6 +4474,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "economy.html|eco-electricity-demand-imports-2026.html": {
+   "u": "eco-electricity-demand-imports-2026.html",
+   "dek": "مذكرة الظرفية الاقتصادية لشهر دجنبر: الاستهلاك ارتفع 8,5 في المائة إلى متم أكتوبر والإنتاج الوطني 2,4 في المائة، وكلفة واردات الطاقة تجاوزت 130 مليار درهم",
+   "img": "<img src=\"https://mawja7.com/power-pylons-dusk-2026-12-29t.jpg\" alt=\"أبراج نقل الكهرباء عند الغروب\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

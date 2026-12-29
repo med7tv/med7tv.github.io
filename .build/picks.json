@@ -2,66 +2,66 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
+    "u": "eco-electricity-demand-imports-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
+   },
+   {
+    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
+    "n": "2",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    },
    {
     "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
    },
    {
     "u": "bulletin-2026-12-29-19.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "دقيقة مع موجة 7 — النشرة المسائية"
    },
    {
     "u": "soc-vocational-training-overhaul-2027-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا"
-   },
-   {
-    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
    }
   ],
   "politics.html": [
    {
-    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "u": "eco-electricity-demand-imports-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
+   },
+   {
+    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    },
    {
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    },
    {
     "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "صحة",
     "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
    },
    {
     "u": "bulletin-2026-12-29-19.html",
-    "n": "4",
+    "n": "5",
     "k": "سياسة",
     "title": "دقيقة مع موجة 7 — النشرة المسائية"
-   },
-   {
-    "u": "soc-vocational-training-overhaul-2027-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا"
    }
   ],
   "economy.html": [
@@ -86,182 +86,182 @@
   ],
   "sports.html": [
    {
-    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "u": "eco-electricity-demand-imports-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
+   },
+   {
+    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    },
    {
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    },
    {
     "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "صحة",
     "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
    },
    {
     "u": "bulletin-2026-12-29-19.html",
-    "n": "4",
+    "n": "5",
     "k": "رياضة",
     "title": "دقيقة مع موجة 7 — النشرة المسائية"
-   },
-   {
-    "u": "soc-vocational-training-overhaul-2027-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا"
    }
   ],
   "culture.html": [
    {
-    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "u": "eco-electricity-demand-imports-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
+   },
+   {
+    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    },
    {
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    },
    {
     "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "صحة",
     "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
-   },
-   {
-    "u": "bulletin-2026-12-29-19.html",
-    "n": "4",
-    "k": "ثقافة وفن",
-    "title": "دقيقة مع موجة 7 — النشرة المسائية"
    }
   ],
   "world.html": [
    {
-    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "u": "eco-electricity-demand-imports-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
+   },
+   {
+    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    },
    {
     "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
    },
    {
     "u": "bulletin-2026-12-29-19.html",
-    "n": "3",
+    "n": "4",
     "k": "حول العالم",
     "title": "دقيقة مع موجة 7 — النشرة المسائية"
    },
    {
     "u": "soc-vocational-training-overhaul-2027-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا"
-   },
-   {
-    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
    }
   ],
   "society.html": [
    {
-    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "u": "eco-electricity-demand-imports-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
+   },
+   {
+    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    },
    {
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    },
    {
     "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "صحة",
     "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
-   },
-   {
-    "u": "bulletin-2026-12-29-19.html",
-    "n": "4",
-    "k": "مجتمع",
-    "title": "دقيقة مع موجة 7 — النشرة المسائية"
    }
   ],
   "health.html": [
    {
-    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "u": "eco-electricity-demand-imports-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
+   },
+   {
+    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    },
    {
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    },
    {
     "u": "bulletin-2026-12-29-19.html",
-    "n": "3",
+    "n": "4",
     "k": "صحة",
     "title": "دقيقة مع موجة 7 — النشرة المسائية"
    },
    {
     "u": "soc-vocational-training-overhaul-2027-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "مجتمع",
     "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا"
-   },
-   {
-    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
    }
   ],
   "tech.html": [
    {
-    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "u": "eco-electricity-demand-imports-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
+   },
+   {
+    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    },
    {
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    },
    {
     "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "صحة",
     "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
    },
    {
     "u": "bulletin-2026-12-29-19.html",
-    "n": "4",
+    "n": "5",
     "k": "علوم وتكنولوجيا",
     "title": "دقيقة مع موجة 7 — النشرة المسائية"
-   },
-   {
-    "u": "soc-vocational-training-overhaul-2027-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا"
    }
   ]
  }

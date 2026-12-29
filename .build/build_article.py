@@ -327,8 +327,11 @@ def build_page(d, date_ar, next_row, rel_rows):
         for x in _also)
     # Drissi 23 Dec 01:09: no page prints a source line any more, so the template may not
     # carry one. Replace it where it exists; otherwise drop «اقرأ أيضا» in after the body.
-    if re.search(r'<p class="srcs" dir="auto">', s):
-        rep(r'(?:<p class="srcs" dir="auto">.*?</p>\s*)+',
+    # A source line written by this build carries a style attribute, so the pattern has to take
+    # any attributes: matching only the bare tag left the template's lines in place and a new
+    # page inherited the previous story's sources (caught by check_content on 29 Dec 2026).
+    if re.search(r'<p class="srcs"[^>]*>', s):
+        rep(r'(?:<p class="srcs"[^>]*>.*?</p>\s*)+',
             lambda m: srcs + also, 'sources line')
     elif srcs or also:
         rep(r'(</div>\s*(?:<div class="also")?)', lambda m: srcs + also + m.group(1), 'also line')

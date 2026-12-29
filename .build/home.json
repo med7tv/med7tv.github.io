@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
+     "u": "eco-electricity-demand-imports-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/power-pylons-dusk-2026-12-29t.jpg\" alt=\"أبراج نقل الكهرباء عند الغروب\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج",
+     "date": "29 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/lekjaa-portrait-2026-12-29t.jpg\" alt=\"فوزي لقجع في سياق حكومي\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح",
      "date": "29 دجنبر 2026",
-     "dek": ""
+     "dek": "وزير الاقتصاد والمالية يتولى رئاسة مجلس الإدارة بعد انتقال الشركة إلى نظام حكامة موحد، والزعابي نائبا للرئيس ممثلا للجانب الإماراتي"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "فيدرالية بائعي المدخلات الفلاحية تقول إن محلات غير مرخصة تحتكر البذور وتبيعها بأرباح تصل إلى عشرة دراهم في الكيلوغرام، وتطالب بحصر البيع في المحلات المعتمدة"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-domestic-tourism-prices-house-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/hotel-room-illustrative-2026-12-28t.jpg\" alt=\"غرفة فندقية بسرير وأباجورتين ونافذة، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "نواب ينتقدون أسعار السياحة الداخلية ووزير يعلن برنامجا وطنيا",
      "date": "28 دجنبر 2026",
-     "dek": "جلسة الأسئلة الشفهية بمجلس النواب: شكاوى من تضاعف ثمن المبيت على المغربي وتشتت معايير التراخيص، والوزير جلال شرف يعرض مكوني برنامج وطني للسياحة الداخلية"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات",
-     "date": "28 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-dirham-import-bill-reserves-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مفتوح بأوراق بيضاء وقلم على سطح فاتح، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "لقجع: الدولار يرتفع 11,2 في المائة والاحتياطيات 525,5 مليار درهم",
      "date": "28 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-electricity-demand-imports-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
+  },
+  {
    "u": "tan-larache-old-courthouse-demolition-2026.html",
    "date": "29 دجنبر 2026",
    "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
@@ -543,11 +548,6 @@
    "u": "bulletin-2026-12-29-19.html",
    "date": "29 دجنبر 2026",
    "title": "دقيقة مع موجة 7 — النشرة المسائية"
-  },
-  {
-   "u": "soc-vocational-training-overhaul-2027-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا"
   }
  ],
  "ticker": [
@@ -627,6 +627,11 @@
    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
   },
   {
+   "u": "eco-electricity-demand-imports-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
+  },
+  {
    "u": "bulletin-2026-12-29-19.html",
    "date": "29 دجنبر 2026",
    "title": "دقيقة مع موجة 7 — النشرة المسائية"
@@ -665,14 +670,17 @@
    "u": "soc-fayed-trial-benslimane-25-january-2026.html",
    "date": "28 دجنبر 2026",
    "title": "بنسليمان: ملف محاكمة محمد الفايد جاهز ومناقشته 25 يناير"
-  },
-  {
-   "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "نموذج ذكاء اصطناعي يرصد أمراض العيون بدقة تصل إلى 98,5 في المائة"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-electricity-demand-imports-2026.html",
+   "au": "385",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/power-pylons-dusk-2026-12-29t.jpg",
+   "title": "واردات الكهرباء ترتفع بأكثر من 31 في المائة"
+  },
   {
    "cls": "c-tangier",
    "u": "tan-larache-old-courthouse-demolition-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28t.jpg",
    "k": "مجتمع",
    "title": "تشديد ضوابط زواج القاصرين"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
-   "au": "360",
-   "img": "https://mawja7.com/gavel-desk-documents-illustrative-2026-12-28t.jpg",
-   "k": "سياسة",
-   "title": "ثلاثة قضاة مدانون بالرباط"
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/power-pylons-dusk-2026-12-29.jpg",
+    "u": "eco-electricity-demand-imports-2026.html",
+    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29.jpg",
     "u": "tan-larache-old-courthouse-demolition-2026.html",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg",
-    "u": "soc-vocational-training-overhaul-2027-2026.html",
-    "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "29 دجنبر 2026"
    }
   ]
