@@ -129,7 +129,7 @@
      "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/lekjaa-portrait-2026-12-29b.jpg\" alt=\"فوزي لقجع في سياق حكومي\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/lekjaa-portrait-2026-12-29t.jpg\" alt=\"فوزي لقجع في سياق حكومي\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح",
@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-preschool-coverage-82-percent-2026.html",
+     "u": "soc-vocational-training-overhaul-2027-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/vocational-training-workshop-2026-12-29b.jpg\" alt=\"متدربون في ورشة تكوين مهني\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا",
+     "date": "29 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-preschool-coverage-82-percent-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/education-minister-parliament-2026-12-29t.jpg\" alt=\"الوزير كمال الهشومي يتحدث في جلسة بمجلس النواب\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد",
      "date": "29 دجنبر 2026",
-     "dek": ""
+     "dek": "الوزير المنتدب كمال الهشومي يقول إن 17.7 في المائة المتبقية هي التحدي الأكبر لتمركزها في المناطق القروية والجبلية، ويؤكد أن ملف أوضاع المربيات والمربين مطروح وقيد الدراسة"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "المحكمة الابتدائية بتازة تدين 12 متهما بعقوبات تتراوح بين ثلاث سنوات حبسا نافذا وشهر موقوف التنفيذ، وغرامات بين خمسة وعشرة آلاف درهم، في ملف التلاعب بنتائج مباريات ولوج مراكز تكوين الأطر التربوية"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة طويلة وكراسي جلدية، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "وهبي يعرض منع زواج القاصر في حالة التعدد وإلزام الخبرة الطبية",
      "date": "28 دجنبر 2026",
-     "dek": "وزير العدل يعرض في جلسة الأسئلة الشفوية توجهات لمنع زواج القاصر في حالة التعدد، وإلزام الخبرة الطبية، وتحديد اختصاص قاضي الأسرة، ومنع الأذون التي لا تحمل اسم الفتاة"
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "بنسليمان: ملف محاكمة محمد الفايد جاهز ومناقشته 25 يناير",
-     "date": "28 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/lecture-hall-empty-illustrative-2026t.jpg\" alt=\"مدرج جامعي فارغ بمقاعد خشبية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "غياب الفلسفة من تكوين الشمال يفتح نقاش توزيع المقاعد",
      "date": "28 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-vocational-training-overhaul-2027-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا"
+  },
+  {
    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
    "date": "29 دجنبر 2026",
    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
@@ -543,11 +548,6 @@
    "u": "sport-botola-league-2026-governance-record.html",
    "date": "29 دجنبر 2026",
    "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية"
-  },
-  {
-   "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
   }
  ],
  "ticker": [
@@ -575,6 +575,11 @@
    "u": "sport-botola-league-2026-governance-record.html",
    "date": "29 دجنبر 2026",
    "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية"
+  },
+  {
+   "u": "soc-vocational-training-overhaul-2027-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا"
   },
   {
    "u": "soc-preschool-coverage-82-percent-2026.html",
@@ -665,19 +670,22 @@
    "u": "health-nurses-union-escalation-2026.html",
    "date": "28 دجنبر 2026",
    "title": "الممرضون يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق 2024"
-  },
-  {
-   "u": "health-drug-supplies-8000-posts-house-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "بجيجو: 78 مليون درهم أدوية وثمانية آلاف منصب صحي في 2027"
   }
  ],
  "stories": [
   {
+   "cls": "c-society",
+   "u": "soc-vocational-training-overhaul-2027-2026.html",
+   "au": "380",
+   "img": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg",
+   "k": "مجتمع",
+   "title": "مراجعة جذرية للتكوين المهني في 2027"
+  },
+  {
    "cls": "c-economy",
    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
    "au": "379",
-   "img": "https://mawja7.com/lekjaa-portrait-2026-12-29.jpg",
+   "img": "https://mawja7.com/lekjaa-portrait-2026-12-29t.jpg",
    "k": "اقتصاد",
    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب"
   },
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/havana-plaza-vieja-illustrative-2026t.jpg",
    "k": "حول العالم",
    "title": "هافانا تطالب باحترام سيادتها وترامب يقول إن النظام مستعد للتفاوض"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-dirham-import-bill-reserves-2026.html",
-   "au": "355",
-   "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "لقجع: الدولار يرتفع 11,2 في المائة والاحتياطيات 525,5 مليار درهم"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg",
+    "u": "soc-vocational-training-overhaul-2027-2026.html",
+    "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/lekjaa-portrait-2026-12-29.jpg",
     "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "رياضة",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/cobra-venom-illustrative-2026-12-29.jpg",
-    "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
-    "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية",
-    "whole": false,
-    "ar": "",
-    "k": "علوم وتكنولوجيا",
     "d": "29 دجنبر 2026"
    }
   ]

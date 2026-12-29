@@ -382,10 +382,11 @@
   },
   "society.html": {
    "groups": [
-    44,
+    45,
     7
    ],
    "order": [
+    "soc-vocational-training-overhaul-2027-2026.html",
     "soc-preschool-coverage-82-percent-2026.html",
     "soc-exam-fraud-sentences-taza-2026.html",
     "soc-minor-marriage-controls-ouhbi-house-2026.html",
@@ -4437,6 +4438,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|soc-vocational-training-overhaul-2027-2026.html": {
+   "u": "soc-vocational-training-overhaul-2027-2026.html",
+   "dek": "بنعبد الله يقول إن الورش ينطلق في الأسابيع الأولى من 2027 مع إحداث 14 معهدا بتدبير مفوض للمهنيين وتحيين 322 برنامجا و27 ألف مكون",
+   "img": "<img src=\"https://mawja7.com/vocational-training-workshop-2026-12-29t.jpg\" alt=\"متدربون في ورشة تكوين مهني\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
