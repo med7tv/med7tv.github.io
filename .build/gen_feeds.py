@@ -36,7 +36,9 @@ def page_info(p):
     c = re.search(r'rel="canonical" href="(.*?)"', s)
     if not (t and c):
         return None
-    return {'file': os.path.basename(p), 'title': html.unescape(t.group(1)).strip(),
+    title = html.unescape(t.group(1)).strip()
+    title = re.sub(r'\s*\|\s*موجة\s*7\s*$', '', title)   # the site suffix belongs on the channel, not the item
+    return {'file': os.path.basename(p), 'title': title,
             'desc': html.unescape(d.group(1)).strip() if d else '',
             'url': c.group(1).strip(), 'date': m.group(1)}
 
