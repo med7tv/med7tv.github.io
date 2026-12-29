@@ -98,10 +98,12 @@ def page_shell(front, title, crumb_html, body_html, canon):
 def build_section(reg, page, write, problems):
     sec = section_name(page)
     spec = reg['sections'][page]
-    order = spec['order']
+    front_list = spec['order']            # what the front page carries (capped)
+    front = front_list
+    order = front_list + spec.get('older', [])  # everything the section has, newest first
     lead = spec.get('lead', 0)
-    front_rows = order[lead:PER]          # the lead is the front's own picture story
-    rest = order[PER:]
+    front_rows = front[lead:]
+    rest = order[len(front_list):]
     made = []
     # continuation pages
     chunks = [rest[i:i + PER] for i in range(0, len(rest), PER)]
@@ -156,7 +158,7 @@ def build_section(reg, page, write, problems):
     if write:
         wr(page, front)
     print('%-16s order %3d | front %2d | pages %s | archive %s'
-          % (page, len(order), len(front_rows) + (1 if lead else 0),
+          % (page, len(order), len(front_list),
              ', '.join(made[:-1]) or '-', made[-1]))
     return made + [page]
 
