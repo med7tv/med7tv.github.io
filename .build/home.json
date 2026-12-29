@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
+     "u": "soc-exam-fraud-sentences-taza-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/courtroom-session-illustrative-2026-12-29b.jpg\" alt=\"قاعة محكمة أثناء جلسة، حاسوب محمول وميكروفونات وملفات على طاولة\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "ثلاث سنوات حبسا في ملف الغش بمباريات التعليم بتازة",
+     "date": "29 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة طويلة وكراسي جلدية، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "وهبي يعرض بمجلس النواب تشديد ضوابط زواج القاصرين: منع التعدد وإلزامية الخبرة الطبية وإنهاء الأذون المفتوحة",
      "date": "28 دجنبر 2026",
-     "dek": ""
+     "dek": "وزير العدل يعرض في جلسة الأسئلة الشفوية توجهات لمنع زواج القاصر في حالة التعدد، وإلزام الخبرة الطبية، وتحديد اختصاص قاضي الأسرة، ومنع الأذون التي لا تحمل اسم الفتاة"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "المحكمة الابتدائية ببنسليمان ترفض منح مهلة جديدة وتعتبر المهلة الممنوحة للدفاع الأخيرة، وتحدد الخامس والعشرين من يناير لمناقشة ملف يتضمن تهما تتعلق بإهانة موظف عمومي والسب والقذف والتحريض على الكراهية والإساءة إلى الدين الإسلامي، بناء على شكايات أحد عشر شخصا"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/lecture-hall-empty-illustrative-2026t.jpg\" alt=\"مدرج جامعي فارغ بمقاعد خشبية، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد",
      "date": "28 دجنبر 2026",
-     "dek": "رئيس شعبة علوم التربية والفلسفة بالمركز الجهوي بطنجة-تطوان-الحسيمة يقول إن 500 مقعد خصصت للفلسفة موزعة على خمسة مقرات ولم تحصل سبع جهات على أي مقعد، وإن التأهيلي بالجهة لم يستفد سوى من ثلاثين مقعدا كلها للعربية"
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "سبتة تتكفل بـ3985 قاصرا في 29 مكانا وجزر الكناري بـ3713 في 782.. آلاف القاصرين ينتظرون التوزيع",
-     "date": "27 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/shopping-bags-wallet-illustrative-2026t.jpg\" alt=\"أكياس تسوق ومحفظة على طاولة خشبية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "جمعيتان للمستهلك تحذران من التخفيضات الوهمية على مواقع التواصل قبل رأس السنة",
      "date": "27 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-exam-fraud-sentences-taza-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "ثلاث سنوات حبسا في ملف الغش بمباريات التعليم بتازة"
+  },
+  {
    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
    "date": "29 دجنبر 2026",
    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
@@ -543,11 +548,6 @@
    "u": "sci-forensic-police-lab-accreditation-2026.html",
    "date": "28 دجنبر 2026",
    "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه"
-  },
-  {
-   "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي"
   }
  ],
  "ticker": [
@@ -555,6 +555,11 @@
    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
    "date": "29 دجنبر 2026",
    "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
+  },
+  {
+   "u": "soc-exam-fraud-sentences-taza-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "ثلاث سنوات حبسا في ملف الغش بمباريات التعليم بتازة"
   },
   {
    "u": "pol-councillors-bill-committee-75-26-2026.html",
@@ -665,14 +670,17 @@
    "u": "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
    "date": "27 دجنبر 2026",
    "title": "توقيف ثلاثة شبان بطنجة بعد تداول مشاهد لأسلحة بيضاء تبيّن أنها من تصوير كليب غنائي"
-  },
-  {
-   "u": "tan-illegal-transport-buses-impounded-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "أمن طنجة يحجز ثلاث حافلات للنقل غير المرخص تحمل شعارات نقل مزدوج مرخص"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-exam-fraud-sentences-taza-2026.html",
+   "au": "372",
+   "k": "مجتمع",
+   "img": "https://mawja7.com/courtroom-session-illustrative-2026-12-29.jpg",
+   "title": "المحكمة الابتدائية بتازة تدين 12 متهما في ملف الغش بمباريات التعليم"
+  },
   {
    "cls": "c-economy",
    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/apartment-block-dusk-illustrative-2026t.jpg",
    "k": "طنجة",
    "title": "توقيف ثلاثة شبان بطنجة بعد مشاهد أسلحة بيضاء في كليب غنائي"
-  },
-  {
-   "cls": "c-culture",
-   "u": "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
-   "au": "347",
-   "img": "https://mawja7.com/cinema-auditorium-illustrative-2026t.jpg",
-   "k": "ثقافة وفن",
-   "title": "نبيل عيوش يصور فيلما عن زوجين من امرأتين يتبنيان طفلا"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/courtroom-session-illustrative-2026-12-29.jpg",
+    "u": "soc-exam-fraud-sentences-taza-2026.html",
+    "title": "ثلاث سنوات حبسا في ملف الغش بمباريات التعليم بتازة",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/potato-field-illustrative-2026-12-29.jpg",
     "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
     "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "علوم وتكنولوجيا",
-    "d": "28 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/footballs-training-illustrative-2026-12-28.jpg",
-    "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
-    "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي",
-    "whole": false,
-    "ar": "",
-    "k": "رياضة",
     "d": "28 دجنبر 2026"
    }
   ]

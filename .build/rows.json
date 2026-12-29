@@ -377,10 +377,11 @@
   },
   "society.html": {
    "groups": [
-    42,
+    43,
     7
    ],
    "order": [
+    "soc-exam-fraud-sentences-taza-2026.html",
     "soc-minor-marriage-controls-ouhbi-house-2026.html",
     "soc-fayed-trial-benslimane-25-january-2026.html",
     "soc-philosophy-training-seats-territorial-equity-2026.html",
@@ -4365,6 +4366,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|soc-exam-fraud-sentences-taza-2026.html": {
+   "u": "soc-exam-fraud-sentences-taza-2026.html",
+   "dek": "المحكمة الابتدائية بتازة تدين 12 متهما بعقوبات تتراوح بين ثلاث سنوات حبسا نافذا وشهر موقوف التنفيذ، وغرامات بين خمسة وعشرة آلاف درهم، في ملف التلاعب بنتائج مباريات ولوج مراكز تكوين الأطر التربوية",
+   "img": "<img src=\"https://mawja7.com/courtroom-session-illustrative-2026-12-29t.jpg\" alt=\"قاعة محكمة أثناء جلسة، حاسوب محمول وميكروفونات وملفات على طاولة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
