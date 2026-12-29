@@ -381,7 +381,7 @@
      "u": "soc-vocational-training-overhaul-2027-2026.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/vocational-training-workshop-2026-12-29b.jpg\" alt=\"متدربون في ورشة تكوين مهني\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/vocational-training-workshop-2026-12-29t.jpg\" alt=\"متدربون في ورشة تكوين مهني\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا",
@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-nurses-union-escalation-2026.html",
+     "u": "health-food-chemical-residues-monitoring-2026.html",
      "wrap": false,
      "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/packed-peppers-market-2026-12-29t.jpg\" alt=\"فلفل معبأ في صناديق بمحل تجاري\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة",
+     "date": "29 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-nurses-union-escalation-2026.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28t.jpg\" alt=\"كراسي انتظار برتقالية فارغة في مؤسسة صحية، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "الممرضون يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق 2024",
      "date": "28 دجنبر 2026",
-     "dek": ""
+     "dek": "النقابة المستقلة للممرضين وتقنيي الصحة تعقد ندوة صحفية بالرباط وتصدر بلاغا تطالب فيه بتفعيل الاتفاق وإخراج الهيئة الوطنية ومصنف الأعمال، محذرة من تدهور المستشفى العمومي"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-drug-supplies-8000-posts-house-2026.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/hospital-ward-illustrative-2026-12-28t.jpg\" alt=\"جناح بمستشفى بأسرّة فارغة وستائر عزل، صورة توضيحية\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "بجيجو: 78 مليون درهم أدوية وثمانية آلاف منصب صحي في 2027",
      "date": "28 دجنبر 2026",
-     "dek": "وزير الصحة والحماية الاجتماعية يعرض بمجلس النواب تدابير استعجالية لتوفير الأدوية والمستلزمات داخل المستشفيات، ويربط بين توسيع التغطية الصحية والولوج الفعلي إلى العلاج"
+     "dek": ""
     },
     {
      "type": "card",
@@ -475,18 +487,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "خنيفرة: موعد لفحص العيون في 2028 والمستشفى يعد بإعادة برمجته",
-     "date": "27 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-leishmaniasis-essaouira-study-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/lab-filtration-illustrative-2026t.jpg\" alt=\"قمع زجاجي في مختبر تحته قارورة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "دراسة: ليشمانيا الصويرة تتركز في خمس جماعات تتصدرها الحنشان",
      "date": "27 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,16 @@
  ],
  "tline": [
   {
+   "u": "health-food-chemical-residues-monitoring-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
+  },
+  {
+   "u": "bulletin-2026-12-29-19.html",
+   "date": "29 دجنبر 2026",
+   "title": "دقيقة مع موجة 7 — النشرة المسائية"
+  },
+  {
    "u": "soc-vocational-training-overhaul-2027-2026.html",
    "date": "29 دجنبر 2026",
    "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا"
@@ -538,16 +548,6 @@
    "u": "world-spain-king-tasks-feijoo-government-2026.html",
    "date": "29 دجنبر 2026",
    "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
-  },
-  {
-   "u": "tan-larache-asilah-light-earthquakes-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار"
-  },
-  {
-   "u": "sport-botola-league-2026-governance-record.html",
-   "date": "29 دجنبر 2026",
-   "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية"
   }
  ],
  "ticker": [
@@ -602,6 +602,11 @@
    "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
   },
   {
+   "u": "health-food-chemical-residues-monitoring-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
+  },
+  {
    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
    "date": "29 دجنبر 2026",
    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
@@ -610,6 +615,11 @@
    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
    "date": "29 دجنبر 2026",
    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
+  },
+  {
+   "u": "bulletin-2026-12-29-19.html",
+   "date": "29 دجنبر 2026",
+   "title": "دقيقة مع موجة 7 — النشرة المسائية"
   },
   {
    "u": "world-cuba-havana-strike-drone-programme-2026.html",
@@ -660,24 +670,30 @@
    "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
    "date": "28 دجنبر 2026",
    "title": "الداخلية: 31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية"
-  },
-  {
-   "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "الرباط: إدانة ثلاثة قضاة في ملف التلاعب بأحكام قضائية"
-  },
-  {
-   "u": "health-nurses-union-escalation-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "الممرضون يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق 2024"
   }
  ],
  "stories": [
   {
+   "cls": "c-health",
+   "u": "health-food-chemical-residues-monitoring-2026.html",
+   "au": "381",
+   "img": "https://mawja7.com/packed-peppers-market-2026-12-29t.jpg",
+   "k": "صحة",
+   "title": "مراقبة 8,2 ملايين طن من الأغذية"
+  },
+  {
+   "cls": "c-society",
+   "u": "bulletin-2026-12-29-19.html",
+   "au": "382",
+   "img": "",
+   "k": "",
+   "title": "دقيقة مع موجة 7"
+  },
+  {
    "cls": "c-society",
    "u": "soc-vocational-training-overhaul-2027-2026.html",
    "au": "380",
-   "img": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg",
+   "img": "https://mawja7.com/vocational-training-workshop-2026-12-29t.jpg",
    "k": "مجتمع",
    "title": "مراجعة جذرية للتكوين المهني في 2027"
   },
@@ -856,29 +872,33 @@
    "img": "https://mawja7.com/stone-institution-building-illustrative-2026t.jpg",
    "k": "سياسة",
    "title": "31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-fayed-trial-benslimane-25-january-2026.html",
-   "au": "357",
-   "img": "https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg",
-   "k": "مجتمع",
-   "title": "محكمة بنسليمان تحدد 25 يناير لمحاكمة محمد الفايد"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-cuba-havana-response-sovereignty-2026.html",
-   "au": "356",
-   "img": "https://mawja7.com/havana-plaza-vieja-illustrative-2026t.jpg",
-   "k": "حول العالم",
-   "title": "هافانا تطالب باحترام سيادتها وترامب يقول إن النظام مستعد للتفاوض"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/packed-peppers-market-2026-12-29.jpg",
+    "u": "health-food-chemical-residues-monitoring-2026.html",
+    "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة",
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg",
+    "u": "bulletin-2026-12-29-19.html",
+    "title": "دقيقة مع موجة 7 — النشرة المسائية",
+    "whole": false,
+    "ar": "",
+    "k": "",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg",
     "u": "soc-vocational-training-overhaul-2027-2026.html",
     "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا",
@@ -905,26 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "حول العالم",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/larache-coast-2026-12-29.jpg",
-    "u": "tan-larache-asilah-light-earthquakes-2026.html",
-    "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار",
-    "whole": false,
-    "ar": "",
-    "k": "طنجة",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/botola-match-players-2026-12-29.jpg",
-    "u": "sport-botola-league-2026-governance-record.html",
-    "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية",
-    "whole": false,
-    "ar": "",
-    "k": "رياضة",
     "d": "29 دجنبر 2026"
    }
   ]

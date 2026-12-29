@@ -569,6 +569,9 @@ def check_picture_slots(problems):
                 problems.append(f'picture: {f}: a picture slot holds no picture')
 
 
+BULLETIN_EDITION = re.compile(r'^bulletin-\d{4}-\d{2}-\d{2}-\d+\.html$')
+
+
 def check_body_figure(problems, warnings):
     """Every article page carries a picture in its body, not only in its card.
 
@@ -588,6 +591,12 @@ def check_body_figure(problems, warnings):
     for f in sorted(glob.glob('*.html')):
         s = open(f, encoding='utf8').read()
         if 'class="dates"' not in s:
+            continue
+        if BULLETIN_EDITION.match(f):
+            # a bulletin edition has no photograph of its own: what a reader must get is the
+            # player, and an edition that cannot be listened to is the same failure
+            if 'class="bplayer"' not in s:
+                problems.append(f'bodyfig: {f}: a bulletin edition with no player - nothing to listen to')
             continue
         i = s.find('</h1>')
         body = s[i:] if i > 0 else s

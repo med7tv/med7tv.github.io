@@ -22,6 +22,8 @@ START, END = '<!--ld-->', '<!--/ld-->'
 MONTHS = {'يناير': 1, 'فبراير': 2, 'مارس': 3, 'أبريل': 4, 'ماي': 5, 'يونيو': 6,
           'يوليوز': 7, 'غشت': 8, 'شتنبر': 9, 'أكتوبر': 10, 'نونبر': 11, 'دجنبر': 12}
 
+BULLETIN_NAME = 'دقيقة مع موجة 7'
+
 ORG = {'@type': 'Organization', 'name': NAME,
        'logo': {'@type': 'ImageObject', 'url': LOGO, 'width': LOGO_W, 'height': LOGO_H}}
 
@@ -146,6 +148,65 @@ def section_blocks(page, f):
         'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'الرئيسية', 'item': SITE + 'index.html'},
             {'@type': 'ListItem', 'position': 2, 'name': name, 'item': f['url']},
+        ],
+    }
+    return [coll, trail]
+
+
+def bulletin_edition_blocks(f):
+    """A bulletin edition is an Article, not a news story: it is a daily round-up of stories we
+    already published, dated with its own edition date (main, 29 Dec 2026)."""
+    art = {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        'headline': f['title'],
+        'description': f['dek'],
+        'datePublished': f['date'],
+        'dateModified': f['modified'] or f['date'],
+        'author': {'@type': 'Organization', 'name': EDITOR},
+        'publisher': ORG,
+        'image': [f['image']],
+        'mainEntityOfPage': {'@type': 'WebPage', '@id': f['url']},
+        'url': f['url'],
+        'articleSection': f['section'] or f['section_name'],
+        'inLanguage': 'ar',
+        'isAccessibleForFree': True,
+    }
+    trail = {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'الرئيسية', 'item': SITE + 'index.html'},
+            {'@type': 'ListItem', 'position': 2, 'name': f['section_name'] or BULLETIN_NAME,
+             'item': SITE + 'bulletin.html'},
+            {'@type': 'ListItem', 'position': 3, 'name': f['title'], 'item': f['url']},
+        ],
+    }
+    return [art, trail]
+
+
+def bulletin_index_blocks(page, f):
+    """The bulletin's front page: a collection of editions, not a story."""
+    items = []
+    for n, m in enumerate(re.finditer(r'<a class="bcard" href="([^"]+)"', page), 1):
+        items.append({'@type': 'ListItem', 'position': n, 'url': SITE + m.group(1)})
+    coll = {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        'name': BULLETIN_NAME,
+        'description': f['dek'] or '',
+        'url': f['url'],
+        'inLanguage': 'ar',
+        'isPartOf': {'@type': 'WebSite', 'name': NAME, 'url': SITE},
+    }
+    if items:
+        coll['mainEntity'] = {'@type': 'ItemList', 'itemListElement': items}
+    trail = {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'الرئيسية', 'item': SITE + 'index.html'},
+            {'@type': 'ListItem', 'position': 2, 'name': BULLETIN_NAME, 'item': f['url']},
         ],
     }
     return [coll, trail]

@@ -7,6 +7,7 @@ Usage:
 """
 import glob
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -20,8 +21,15 @@ SECTION_PAGES = {p for p, _ in __import__('article_schema').SECTIONS.values()} \
                    'world.html', 'society.html', 'health.html', 'tech.html', 'video.html'}
 
 
+BULLETIN_EDITION = re.compile(r'^bulletin-\d{4}-\d{2}-\d{2}-\d+\.html$')
+
+
 def wanted(name, page):
     f = st.page_facts(page)
+    if name == 'bulletin.html':
+        return st.bulletin_index_blocks(page, f)
+    if BULLETIN_EDITION.match(name):
+        return st.bulletin_edition_blocks(f)
     if name == 'index.html':
         return st.home_blocks(f)
     if name in SECTION_PAGES:

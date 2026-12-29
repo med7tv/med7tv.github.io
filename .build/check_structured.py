@@ -92,6 +92,87 @@ def check_article(name, page, problems):
             problems.append('%s: BreadcrumbList does not end on the page itself' % name)
 
 
+BULLETIN_EDITION = re.compile(r'^bulletin-\d{4}-\d{2}-\d{2}-\d+\.html$')
+BULLETIN_INDEX = 'bulletin.html'
+BULLETIN_NAME = 'دقيقة مع موجة 7'
+
+
+def check_bulletin_edition(name, page, problems):
+    """A bulletin edition: an Article with the edition's own date, and a trail back to the index.
+
+    It is not a news story, so a NewsArticle block here is a failure, not a pass.
+    """
+    blocks = blocks_of(page)
+    if any(isinstance(b, dict) and b.get('@type') == 'NewsArticle' for b in blocks):
+        problems.append('%s: a bulletin edition is an Article, not a NewsArticle' % name)
+    arts = [b for b in blocks if isinstance(b, dict) and b.get('@type') == 'Article']
+    trails = [b for b in blocks if isinstance(b, dict) and b.get('@type') == 'BreadcrumbList']
+    if any('__error__' in b for b in blocks):
+        problems.append('%s: a JSON-LD block does not parse' % name)
+        return
+    if not arts:
+        problems.append('%s: no Article block' % name)
+        return
+    if len(arts) > 1:
+        problems.append('%s: %d Article blocks' % (name, len(arts)))
+    a = arts[0]
+    for k in ('headline', 'description', 'datePublished', 'dateModified', 'author', 'publisher',
+              'image', 'url'):
+        if not a.get(k):
+            problems.append('%s: Article has no %s' % (name, k))
+    f = st.page_facts(page)
+    for k in ('datePublished', 'dateModified'):
+        if a.get(k) and not re.match(r'^\d{4}-\d{2}-\d{2}$', str(a[k])):
+            problems.append('%s: %s is not YYYY-MM-DD (%r)' % (name, k, a[k]))
+    if a.get('datePublished') and f['date'] and a['datePublished'] != f['date']:
+        problems.append('%s: datePublished %s but the page prints %s'
+                        % (name, a['datePublished'], f['date']))
+    if a.get('headline') and f['title'] and a['headline'] != f['title']:
+        problems.append('%s: headline does not match the h1' % name)
+    for field in ('url', 'image'):
+        v = a.get(field)
+        v = v[0] if isinstance(v, list) and v else v
+        if isinstance(v, str) and not v.startswith('https://mawja7.com/'):
+            problems.append('%s: %s is not an absolute URL on our host (%r)' % (name, field, v))
+    pub = a.get('publisher') or {}
+    logo = (pub.get('logo') or {}).get('url') if isinstance(pub, dict) else ''
+    if not logo or not str(logo).startswith('https://mawja7.com/'):
+        problems.append('%s: publisher has no logo on our host' % name)
+    if not trails:
+        problems.append('%s: no BreadcrumbList' % name)
+    else:
+        items = trails[0].get('itemListElement') or []
+        if len(items) < 3:
+            problems.append('%s: BreadcrumbList has %d item(s)' % (name, len(items)))
+        elif items[-1].get('item') != a.get('url'):
+            problems.append('%s: BreadcrumbList does not end on the page itself' % name)
+        elif (items[1].get('item') or '') != st.SITE + BULLETIN_INDEX:
+            problems.append('%s: BreadcrumbList does not go back to %s' % (name, BULLETIN_INDEX))
+
+
+def check_bulletin_index(name, page, problems):
+    """The bulletin front page: a collection of editions, with the editions listed in it."""
+    blocks = blocks_of(page)
+    colls = [b for b in blocks if isinstance(b, dict) and b.get('@type') == 'CollectionPage']
+    if not colls:
+        problems.append('%s: no CollectionPage block' % name)
+        return
+    coll = colls[0]
+    if coll.get('name') != BULLETIN_NAME:
+        problems.append('%s: CollectionPage name is %r' % (name, coll.get('name')))
+    if not str(coll.get('url') or '').startswith('https://mawja7.com/'):
+        problems.append('%s: CollectionPage url is %r' % (name, coll.get('url')))
+    editions = re.findall(r'<a class="bcard" href="([^"]+)"', page)
+    items = ((coll.get('mainEntity') or {}).get('itemListElement') or [])
+    if editions and len(items) != len(editions):
+        problems.append('%s: %d edition card(s) on the page but %d in the ItemList'
+                        % (name, len(editions), len(items)))
+    if not editions:
+        problems.append('%s: the index lists no edition card at all' % name)
+    if not any(isinstance(b, dict) and b.get('@type') == 'BreadcrumbList' for b in blocks):
+        problems.append('%s: no BreadcrumbList' % name)
+
+
 def check_home(name, page, problems):
     blocks = blocks_of(page)
     if not any(isinstance(b, dict) and b.get('@type') == 'WebSite' for b in blocks):
@@ -165,6 +246,10 @@ def main():
             continue
         if name == 'index.html':
             check_home(name, page, problems)
+        elif name == BULLETIN_INDEX:
+            check_bulletin_index(name, page, problems)
+        elif BULLETIN_EDITION.match(name):
+            check_bulletin_edition(name, page, problems)
         elif name in SECTION_PAGES:
             check_section(name, page, problems)
         else:
