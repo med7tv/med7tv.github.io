@@ -506,7 +506,7 @@ def check_hygiene(problems, warnings, page=None):
 
 
 
-def check_sources(problems):
+def check_sources(problems, pending=None):
     """A page must carry exactly the source lines its own data file names: one story,
     one set of sources. The builder used to replace only the first line of the newest
     page, so a new story inherited the sources of the one before it."""
@@ -521,17 +521,36 @@ def check_sources(problems):
         page = d['slug'] + '.html'
         if not os.path.exists(page):
             continue
-        # The outlet's name in plain text, no link (main, 17 Dec 2026): the reader can
-        # read where a fact came from and is never sent off the page.
-        # Drissi, 22 Dec 2026 (01:09): a page may not show another outlet as its source.
-        # The data file keeps its sources for the record; the page must print none. This
-        # check is inverted on purpose, so a rebuild from an older template cannot bring
-        # a «المصدر: ...» line back.
+        # Drissi (22 Dec 2026, 01:09): a page may not show another outlet as its source, so a
+        # source that is a link is never printed and the page never sends a reader off it.
+        # Main (29 Dec 2026, 19:43): a source with a name and no URL is a document — a judgment
+        # with its case reference, a communiqué — and it prints as plain text under the story,
+        # so a reader can check it. What the guard holds now: the page prints exactly the
+        # document sources its data file names, prints no linked source, and prints no name
+        # that carries another outlet's name.
         html = open(page, encoding='utf8').read()
         got = [txt(m.group(1)) for m in SRC_BLOCK.finditer(html)]
-        if got:
-            problems.append(f'sources: {page}: {len(got)} source line(s) still printed on '
-                            f'the page, first {got[0][:40]!r}')
+        want = []
+        for _s in (d.get('sources') or []):
+            _nm = (_s.get('name') or '').strip()
+            if (_s.get('url') or '').strip() or not _nm:
+                continue
+            if outlet_in_text(_nm):
+                continue
+            want.append(_nm)
+        for g in got:
+            if not any(w and (w[:40] in g or g.replace('المصدر: ', '')[:40] in w) for w in want):
+                problems.append(f'sources: {page}: printed a source line the data file does not '
+                                f'call for: {g[:40]!r}')
+                continue
+            hit = outlet_in_text(g)
+            if hit:
+                problems.append(f'sources: {page}: the source line names {hit}')
+        if len(got) > len(want):
+            problems.append(f'sources: {page}: {len(got)} source line(s) printed, '
+                            f'the data file calls for {len(want)}')
+        if len(got) < len(want):
+            pending.append(page)
         out = OUTBOUND.findall(html)
         if out:
             problems.append(f'sources: {page}: {len(out)} outbound link(s) to another site, '
@@ -987,8 +1006,13 @@ def main():
     check_whole_cards(problems)
     check_local_assets(problems)
     check_outlet_names(warnings)
+    pending_sources = []
+    check_sources(problems, pending_sources)
+    if pending_sources:
+        warnings.append('sources: %d page(s) print no source line yet although their data file '
+                        'names a document source (rebuilt pages pick it up): %s'
+                        % (len(pending_sources), ', '.join(pending_sources[:5])))
     check_pubdate(problems, warnings)
-    check_sources(problems)
     check_alts(problems)
     if warnings:
         print(f'{len(warnings)} older page(s) short of the shape rules, not blocking:')

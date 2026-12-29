@@ -167,10 +167,40 @@ def build_page(d, date_ar, next_row, rel_rows):
     alt = (d.get('alt') or '').strip()
     credit = credit_line(pic) if pic else ''
     minutes = max(1, round(len(' '.join(d['body']).split()) / 100))
-    # No source line is printed (Drissi, 22 Dec 2026, 01:09): a page may not show another
-    # outlet as its source. The data file keeps its sources for the record; the page does
-    # not print them, and the build strips any that an older template still carries.
-    srcs = ''
+    # Drissi (22 Dec 2026, 01:09): a page may not show another outlet as its source, so a
+    # source that is a link is still never printed.
+    # Main (29 Dec 2026, 19:43): a source that has a name and no URL is not another outlet's
+    # article, it is a document — a judgment with its case reference, a ministry communiqué —
+    # and a reader cannot check a court story whose reference is invisible. Those print as
+    # plain text under the story. The outlet rule still bites first: a name that carries an
+    # outlet's name is not printed, and the build says so rather than dropping it quietly.
+    def _names_an_outlet(t):
+        import outlet_names as ON
+        low = t.lower()
+        for x in ON.NAMES:
+            if x.lower() in low:
+                return x
+        for x in ON.WORDS:
+            for m in re.finditer(re.escape(x), t):
+                if any(v in t[max(0, m.start() - 70):m.end() + 40] for v in ON.ATTRIB_VERB):
+                    return x
+        return ''
+
+    _srcs, _held = [], []
+    for _s in (d.get('sources') or []):
+        _nm = (_s.get('name') or '').strip()
+        if (_s.get('url') or '').strip() or not _nm:
+            continue
+        _hit = _names_an_outlet(_nm)
+        if _hit:
+            _held.append((_nm, _hit))
+            continue
+        _srcs.append(_nm)
+    for _nm, _hit in _held:
+        print('source held back    ', 'names %s: %s' % (_hit, _nm[:60]))
+    srcs = ''.join(
+        '<p class="srcs" dir="auto" style="font-size:15px;color:#666;padding:8px 0 0">'
+        'المصدر: %s</p>' % html.escape(_nm) for _nm in _srcs)
 
     tpl = newest_article()
     s = rd(tpl)
@@ -300,8 +330,8 @@ def build_page(d, date_ar, next_row, rel_rows):
     if re.search(r'<p class="srcs" dir="auto">', s):
         rep(r'(?:<p class="srcs" dir="auto">.*?</p>\s*)+',
             lambda m: srcs + also, 'sources line')
-    elif also:
-        rep(r'(</div>\s*(?:<div class="also")?)', lambda m: also + m.group(1), 'also line')
+    elif srcs or also:
+        rep(r'(</div>\s*(?:<div class="also")?)', lambda m: srcs + also + m.group(1), 'also line')
     # An obituary keeps no «اقرأ أيضا» run at all, including one inherited from the template.
     if d.get('obituary'):
         rep(r'(?:<p class="also"[^>]*>.*?</p>\s*)+', lambda m: '', 'also run (obituary)')
@@ -883,7 +913,8 @@ def main(argv):
     else:
         print('picture             ', 'none: the page carries no figure and no panel')
     print('last body para kept ', d['body'][-1][:40] in p)
-    print('sources             ', sum(p.count(s.get('url') or '\0') for s in d['sources']), 'of', len(d['sources']))
+    print('sources             ', len(_srcs), 'printed of', len(d['sources']),
+          ('| %d held back' % len(_held)) if _held else '')
     print('reading minutes     ', re.search(r'دقائق القراءة: (\d+)', p).group(1))
     print('stories             ', rd('index.html').count('<a class="story '), '| card au=%d' % n,
           ('data-au="%d"' % n) in rd('index.html'))
