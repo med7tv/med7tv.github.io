@@ -498,6 +498,18 @@
    "items": [
     {
      "type": "big",
+     "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/cobra-venom-illustrative-2026-12-29b.jpg\" alt=\"كوبرا برأس مرفوع في بيئة صحراوية\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية",
+     "date": "29 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "sci-forensic-police-lab-accreditation-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -507,23 +519,16 @@
      "title": "المختبر الوطني للشرطة العلمية يحافظ على اعتماد «أيزو/إيك» للمرة التاسعة ويوسع نطاقه",
      "date": "28 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/ai-retinal-eye-illustrative-2026t.jpg\" alt=\"صورة مقربة لعين إنسان، صورة توضيحية\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "باحثون بجامعة الحسن الثاني يطورون نموذجا للذكاء الاصطناعي يرصد أمراض العيون بدقة تصل إلى 98 في المائة",
-     "date": "28 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
+  },
   {
    "u": "soc-preschool-coverage-82-percent-2026.html",
    "date": "29 دجنبر 2026",
@@ -543,11 +548,6 @@
    "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
    "date": "29 دجنبر 2026",
    "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
-  },
-  {
-   "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
   }
  ],
  "ticker": [
@@ -570,6 +570,11 @@
    "u": "soc-exam-fraud-sentences-taza-2026.html",
    "date": "29 دجنبر 2026",
    "title": "ثلاث سنوات حبسا في ملف الغش بمباريات التعليم بتازة"
+  },
+  {
+   "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
   },
   {
    "u": "pol-councillors-bill-committee-75-26-2026.html",
@@ -665,14 +670,17 @@
    "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
    "date": "28 دجنبر 2026",
    "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات بغلاف إجمالي يفوق 5,4 مليارات درهم"
-  },
-  {
-   "u": "culture-kasbah-heritage-protection-house-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "بنسعيد: تسع مدن ومواقع أثرية في التراث العالمي وستة عشر عنصرا لاماديا وترميم القصور والقصبات بشراكة مع الإسكان"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tech",
+   "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
+   "au": "375",
+   "k": "علوم وتكنولوجيا",
+   "img": "https://mawja7.com/cobra-venom-illustrative-2026-12-29.jpg",
+   "title": "سم الكوبرا المغربية في دراسة ضد سرطان الأطفال"
+  },
   {
    "cls": "c-society",
    "u": "soc-preschool-coverage-82-percent-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/ai-retinal-eye-illustrative-2026t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "نموذج ذكاء اصطناعي مغربي يرصد أمراض العيون"
-  },
-  {
-   "cls": "c-culture",
-   "u": "culture-toutou-concert-ministry-denial-2026.html",
-   "au": "350",
-   "img": "https://mawja7.com/concert-stage-lighting-illustrative-2026t.jpg",
-   "k": "ثقافة وفن",
-   "title": "الوزارة تنفي علاقتها بحفل منسوب إلى طوطو"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-tech",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/cobra-venom-illustrative-2026-12-29.jpg",
+    "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
+    "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/education-minister-parliament-2026-12-29.jpg",
     "u": "soc-preschool-coverage-82-percent-2026.html",
     "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/tangier-alley-illustrative-2026-12-29.jpg",
-    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
-    "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل",
-    "whole": false,
-    "ar": "",
-    "k": "طنجة",
     "d": "29 دجنبر 2026"
    }
   ]

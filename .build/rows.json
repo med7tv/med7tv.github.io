@@ -529,9 +529,10 @@
   },
   "tech.html": {
    "groups": [
-    27
+    28
    ],
    "order": [
+    "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
     "sci-forensic-police-lab-accreditation-2026.html",
     "sci-moroccan-ai-retinal-disease-model-2026.html",
     "sci-adhd-visuospatial-perception-study-2026.html",
@@ -4392,6 +4393,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "tech.html|sci-moroccan-cobra-venom-medulloblastoma-2026.html": {
+   "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
+   "dek": "دراسة قادها باحثون من معهد باستور المغرب ونشرت في مجلة علمية دولية وجدت أن مكونات من السم قلصت خلايا ورم أرومي نخاعي في المختبر، دون أن يعني ذلك علاجا",
+   "img": "<img src=\"https://mawja7.com/cobra-venom-illustrative-2026-12-29t.jpg\" alt=\"كوبرا برأس مرفوع في بيئة صحراوية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }
