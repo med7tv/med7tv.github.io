@@ -51,7 +51,8 @@
     "tan-transport-2030.html",
     "sport-botola-r8.html"
    ],
-   "lead": 1
+   "lead": 1,
+   "older": []
   },
   "politics.html": {
    "groups": [
@@ -87,7 +88,8 @@
     "pol-pensions-bill.html",
     "pol-budget-2027.html"
    ],
-   "lead": 1
+   "lead": 1,
+   "older": []
   },
   "economy.html": {
    "groups": [
@@ -143,7 +145,10 @@
     "eco-waste-nonferrous-list-exclusion-2026.html",
     "eco-dates-import-spec-2027-2026.html",
     "eco-bam-jawahri-financial-resilience-2026.html",
-    "eco-diesel-price-cut-52-centimes-2026.html",
+    "eco-diesel-price-cut-52-centimes-2026.html"
+   ],
+   "lead": 1,
+   "older": [
     "eco-afdb-morocco-2026-financing-940-million.html",
     "eco-cour-des-comptes-public-revenues-84.html",
     "eco-government-council-customs-2030-film-support-2026.html",
@@ -209,8 +214,7 @@
     "eco-growth-2027.html",
     "eco-ocp.html",
     "eco-tourism.html"
-   ],
-   "lead": 1
+   ]
   },
   "sports.html": {
    "groups": [
@@ -257,7 +261,8 @@
     "sport-botola-r8.html",
     "sport-dwarf-final.html"
    ],
-   "lead": 1
+   "lead": 1,
+   "older": []
   },
   "culture.html": {
    "groups": [
@@ -306,7 +311,8 @@
     "culture-marrakech-2026.html",
     "cul-zagora.html"
    ],
-   "lead": 1
+   "lead": 1,
+   "older": []
   },
   "world.html": {
    "groups": [
@@ -363,7 +369,8 @@
     "world-mauritania-migrants.html",
     "world-gaza-storm.html"
    ],
-   "lead": 1
+   "lead": 1,
+   "older": []
   },
   "society.html": {
    "groups": [
@@ -420,7 +427,10 @@
     "soc-education-social-dialogue-500-dh.html",
     "soc-narsa-plates-deadline-2026.html",
     "soc-preschool-fmps-bilan-2026.html",
-    "soc-housing-new-family-patterns-benmoussa.html",
+    "soc-housing-new-family-patterns-benmoussa.html"
+   ],
+   "lead": 1,
+   "older": [
     "soc-rural-self-build-housing-aid-2027.html",
     "soc-crmef-oral-exams-lists-november-2026.html",
     "soc-4g-coverage-disparities-cour-des-comptes.html",
@@ -446,8 +456,7 @@
     "soc-weather.html",
     "soc-riyada.html",
     "tan-transport-2030.html"
-   ],
-   "lead": 1
+   ]
   },
   "health.html": {
    "groups": [
@@ -503,12 +512,14 @@
     "health-pj21-hmidi.html",
     "health-chu-ibn-sina-rabat.html",
     "health-caravan-fahs-anjra.html",
-    "health-diphtheria.html",
+    "health-diphtheria.html"
+   ],
+   "lead": 1,
+   "older": [
     "health-adhd-meds.html",
     "health-has-session.html",
     "health-budget-2027.html"
-   ],
-   "lead": 1
+   ]
   },
   "tech.html": {
    "groups": [
@@ -544,7 +555,8 @@
     "tech-adopt-ai.html",
     "tech-ai-courts.html"
    ],
-   "lead": 1
+   "lead": 1,
+   "older": []
   }
  },
  "rows": {
