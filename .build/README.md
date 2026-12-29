@@ -43,6 +43,19 @@ back onto the hero. The publisher owns the reconciliation and has been asked to 
 `gen_home.py` idempotent against what `index.html` actually shows. Until he does, the failure
 stays, and this paragraph is its reason: report it as a note, not as a broken homepage.
 
+## A story is listed on the front or on the archive (29 Dec 2026)
+
+The section fronts are capped now - 28 to 50 stories each - and everything older moved to a
+`<section>-archive.html`. So `check_registry.py` counts a published story as listed when it is
+in that section's order in `.build/rows.json` **or** linked from an archive page, and it prints
+how many stories live only on an archive rather than treating them as drift. On 29 December
+that was 81 stories, all of them on the right archive, and the check had been calling every one
+of them adrift because it only knew about the fronts.
+
+The archive itself is checked too: each one must be linked from its own section page and listed
+in `sitemap.xml`. An archive nobody can walk to is the same fault as a story in no list at all,
+just one page further away.
+
 ## A page may carry its filing date (26 Dec 2026)
 
 The «نُشر» line is the day the story became readable on the site, and the desk writes an item

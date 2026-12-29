@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
-"""Every published story must be in a section's rows, or nothing will ever renew it.
+"""Every published story must be in a section's rows or on that section's archive.
 
 The publisher adds a story to sitemap.xml, idx.js and published.html at publish time, and
 to rows.json, which is the only list the renewal engine reads. Eleven stories had landed in
 the first three and not in rows.json: each one was a page a reader could reach only through
 search or the sitemap, never through its section, and no homepage block could ever pick it.
+
+29 Dec 2026: the section fronts are capped (28-50 stories each) and everything older moved
+to a <section>-archive.html, so a story is listed when it is in a section order OR linked
+from an archive page. The archive is checked too: it must be reachable from its own section
+page and present in the sitemap, because an archive nobody can walk to is the same fault as
+a story in no list.
 
 Usage:
     python3 .build/check_registry.py     # exit 1 and name the stories that are adrift
@@ -35,11 +41,42 @@ for page, spec in reg['sections'].items():
         if not reg['rows'].get('%s|%s' % (page, u)):
             norow.append((page, u))
 
-adrift = sorted(published - inorder)
-ghosts = sorted(u for u in inorder if u not in published)
+archived = set()
+archive_pages = {}
+for f in sorted(glob.glob(SITE + '*-archive*.html')):
+    name = os.path.basename(f)
+    t = open(f, encoding='utf8').read()
+    links = set(re.findall(r'href="([a-z][a-z0-9-]*-[^"/]+?\.html)"', t))
+    links = {u for u in links if u in published}
+    archive_pages[name] = links
+    archived |= links
 
+adrift = sorted(published - inorder - archived)
+ghosts = sorted(u for u in inorder if u not in published)
+archive_only = sorted(archived - inorder)
+
+# An archive has to be reachable: linked from its own section page and listed in the sitemap.
+unreachable = []
+sitemap = open(SITE + 'sitemap.xml', encoding='utf8').read() if os.path.exists(SITE + 'sitemap.xml') else ''
+for name in archive_pages:
+    section = name.replace('-archive.html', '.html')
+    if os.path.exists(SITE + section):
+        st = open(SITE + section, encoding='utf8').read()
+        if name not in st:
+            unreachable.append('%s is not linked from %s' % (name, section))
+    if sitemap and name not in sitemap:
+        unreachable.append('%s is not in sitemap.xml' % name)
+
+if archive_only:
+    print('note: %d published story(ies) are on an archive page rather than the section front'
+          % len(archive_only))
+if unreachable:
+    print('FAIL %d archive page(s) a reader cannot walk to:' % len(unreachable))
+    for u in unreachable[:20]:
+        print('   ', u)
 if adrift:
-    print('FAIL %d published story(ies) are in no section list, so no list can renew them:' % len(adrift))
+    print('FAIL %d published story(ies) are in no section list and on no archive page, so no '
+          'list can renew them:' % len(adrift))
     for u in adrift[:20]:
         print('   ', u)
 if ghosts:
@@ -51,8 +88,10 @@ if norow:
           ' cannot be drawn:' % len(norow))
     for page, u in norow[:20]:
         print('   %s %s' % (page, u))
-if adrift or ghosts or norow:
+if adrift or ghosts or norow or unreachable:
     print('the article pages are the truth; .build/rows.json has drifted from them')
     sys.exit(1)
 
-print('registry ok: all %d published stories sit in a section list' % len(published))
+print('registry ok: all %d published stories sit in a section list or on an archive page '
+      '(%d on an archive), and every archive is linked from its section and in the sitemap'
+      % (len(published), len(archive_only)))
