@@ -378,10 +378,11 @@
   },
   "society.html": {
    "groups": [
-    43,
+    44,
     7
    ],
    "order": [
+    "soc-preschool-coverage-82-percent-2026.html",
     "soc-exam-fraud-sentences-taza-2026.html",
     "soc-minor-marriage-controls-ouhbi-house-2026.html",
     "soc-fayed-trial-benslimane-25-january-2026.html",
@@ -4383,6 +4384,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "society.html|soc-preschool-coverage-82-percent-2026.html": {
+   "u": "soc-preschool-coverage-82-percent-2026.html",
+   "dek": "الوزير المنتدب كمال الهشومي يقول إن 17.7 في المائة المتبقية هي التحدي الأكبر لتمركزها في المناطق القروية والجبلية، ويؤكد أن ملف أوضاع المربيات والمربين مطروح وقيد الدراسة",
+   "img": "<img src=\"https://mawja7.com/education-minister-parliament-2026-12-29t.jpg\" alt=\"الوزير كمال الهشومي يتحدث في جلسة بمجلس النواب\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

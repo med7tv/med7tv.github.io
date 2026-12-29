@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-exam-fraud-sentences-taza-2026.html",
+     "u": "soc-preschool-coverage-82-percent-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/education-minister-parliament-2026-12-29b.jpg\" alt=\"الوزير كمال الهشومي يتحدث في جلسة بمجلس النواب\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد",
+     "date": "29 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-exam-fraud-sentences-taza-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/courtroom-session-illustrative-2026-12-29t.jpg\" alt=\"قاعة محكمة أثناء جلسة، حاسوب محمول وميكروفونات وملفات على طاولة\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "ثلاث سنوات حبسا في ملف الغش بمباريات التعليم بتازة",
      "date": "29 دجنبر 2026",
-     "dek": ""
+     "dek": "المحكمة الابتدائية بتازة تدين 12 متهما بعقوبات تتراوح بين ثلاث سنوات حبسا نافذا وشهر موقوف التنفيذ، وغرامات بين خمسة وعشرة آلاف درهم، في ملف التلاعب بنتائج مباريات ولوج مراكز تكوين الأطر التربوية"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "وزير العدل يعرض في جلسة الأسئلة الشفوية توجهات لمنع زواج القاصر في حالة التعدد، وإلزام الخبرة الطبية، وتحديد اختصاص قاضي الأسرة، ومنع الأذون التي لا تحمل اسم الفتاة"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-fayed-trial-benslimane-25-january-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمقاعد القضاة ومكبرات صوت، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "محكمة بنسليمان تعتبر ملف محاكمة محمد الفايد جاهزا وتحدد 25 يناير لمناقشته",
      "date": "28 دجنبر 2026",
-     "dek": "المحكمة الابتدائية ببنسليمان ترفض منح مهلة جديدة وتعتبر المهلة الممنوحة للدفاع الأخيرة، وتحدد الخامس والعشرين من يناير لمناقشة ملف يتضمن تهما تتعلق بإهانة موظف عمومي والسب والقذف والتحريض على الكراهية والإساءة إلى الدين الإسلامي، بناء على شكايات أحد عشر شخصا"
+     "dek": ""
     },
     {
      "type": "card",
@@ -422,18 +434,6 @@
      "k": "مجتمع",
      "title": "غياب تخصص الفلسفة عن خريطة التكوين بجهة الشمال يفتح نقاش العدالة المجالية في توزيع المقاعد",
      "date": "28 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/sea-sunset-illustrative-2026t.jpg\" alt=\"أفق بحري عند الغروب مع ظل سفينة بعيدة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "سبتة تتكفل بـ3985 قاصرا في 29 مكانا وجزر الكناري بـ3713 في 782.. آلاف القاصرين ينتظرون التوزيع",
-     "date": "27 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-preschool-coverage-82-percent-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد"
+  },
+  {
    "u": "tan-tangier-shabakia-inspections-2026.html",
    "date": "29 دجنبر 2026",
    "title": "طنجة تكثف مراقبة محلات الشباكية والمقروط قبل رمضان"
@@ -543,11 +548,6 @@
    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
    "date": "29 دجنبر 2026",
    "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
-  },
-  {
-   "u": "pol-councillors-bill-committee-75-26-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
   }
  ],
  "ticker": [
@@ -560,6 +560,11 @@
    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
    "date": "29 دجنبر 2026",
    "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
+  },
+  {
+   "u": "soc-preschool-coverage-82-percent-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد"
   },
   {
    "u": "soc-exam-fraud-sentences-taza-2026.html",
@@ -665,14 +670,17 @@
    "u": "culture-kasbah-heritage-protection-house-2026.html",
    "date": "28 دجنبر 2026",
    "title": "بنسعيد: تسع مدن ومواقع أثرية في التراث العالمي وستة عشر عنصرا لاماديا وترميم القصور والقصبات بشراكة مع الإسكان"
-  },
-  {
-   "u": "world-yaounde-stadium-crush-tiakola-concert-2026.html",
-   "date": "27 دجنبر 2026",
-   "title": "واحد وعشرون قتيلا على الأقل في تدافع عند مدخل ملعب بياوندي قبيل حفل لمغني الراب تياكولا"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-preschool-coverage-82-percent-2026.html",
+   "au": "374",
+   "k": "مجتمع",
+   "img": "https://mawja7.com/education-minister-parliament-2026-12-29.jpg",
+   "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة"
+  },
   {
    "cls": "c-tangier",
    "u": "tan-tangier-shabakia-inspections-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/concert-stage-lighting-illustrative-2026t.jpg",
    "k": "ثقافة وفن",
    "title": "الوزارة تنفي علاقتها بحفل منسوب إلى طوطو"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-tichka-tunnel-studies-cost-2026.html",
-   "au": "349",
-   "img": "https://mawja7.com/mountain-road-tichka-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "نفق تيشكا: كلفة نحو اثني عشر مليار درهم ودراسات متأخرة"
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/education-minister-parliament-2026-12-29.jpg",
+    "u": "soc-preschool-coverage-82-percent-2026.html",
+    "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/tangier-shabakia-market-2026-12-29.jpg",
     "u": "tan-tangier-shabakia-inspections-2026.html",
     "title": "طنجة تكثف مراقبة محلات الشباكية والمقروط قبل رمضان",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "طنجة",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/laftit-committee-session-2026-12-28.jpg",
-    "u": "pol-councillors-bill-committee-75-26-2026.html",
-    "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا",
-    "whole": false,
-    "ar": "",
-    "k": "سياسة",
     "d": "29 دجنبر 2026"
    }
   ]
