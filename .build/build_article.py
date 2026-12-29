@@ -913,8 +913,7 @@ def main(argv):
     else:
         print('picture             ', 'none: the page carries no figure and no panel')
     print('last body para kept ', d['body'][-1][:40] in p)
-    print('sources             ', len(_srcs), 'printed of', len(d['sources']),
-          ('| %d held back' % len(_held)) if _held else '')
+    print('sources             ', p.count('<p class="srcs"'), 'printed of', len(d['sources']))
     print('reading minutes     ', re.search(r'دقائق القراءة: (\d+)', p).group(1))
     print('stories             ', rd('index.html').count('<a class="story '), '| card au=%d' % n,
           ('data-au="%d"' % n) in rd('index.html'))

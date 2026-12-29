@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tan-larache-asilah-light-earthquakes-2026.html",
+     "u": "tan-larache-old-courthouse-demolition-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/larache-old-courthouse-demolition-2026-12-29t.jpg\" alt=\"بناية المحكمة القديمة بالعرائش أثناء هدمها\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق",
+     "date": "29 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-larache-asilah-light-earthquakes-2026.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/larache-coast-2026-12-29t.jpg\" alt=\"ساحل العرائش والبحر مفتوحا إلى الأفق\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار",
      "date": "29 دجنبر 2026",
-     "dek": ""
+     "dek": "شبكات الرصد سجلت هزة بقوة 2,3 درجات جنوب أصيلة يوم الثلاثاء 29 دجنبر وثلاث هزات يوم 28 دجنبر تراوحت بين 2,2 و2,6 درجات، وكلها أقل من ثلاث درجات ولم ترد تقارير عن إحساس بها أو أضرار"
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "لجان مشتركة تضم السلطات المحلية والجماعة والمكتب الوطني للسلامة الصحية تتجه إلى تكثيف الدوريات على أماكن إعداد الحلويات، بعد واقعة محل بالمدينة العتيقة كشفت عنها الصفحة الأسبوع الماضي"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"https://mawja7.com/tangier-alley-illustrative-2026-12-29t.jpg\" alt=\"زقاق بمدينة طنجة، صورة للمدينة\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل",
      "date": "29 دجنبر 2026",
-     "dek": "شابة في التاسعة عشرة توفيت بعد سقوطها من الطابق الثالث لمبنى كانت تعمل فيه، ومنظمة حقوقية تطالب بتشريح وبالاستماع إلى الوسطاء وبحفظ الرسائل الصوتية"
+     "dek": ""
     },
     {
      "type": "card",
@@ -50,18 +62,6 @@
      "k": "طنجة",
      "title": "محكمة طنجة تؤجل النطق بالحكم في طرد سكان مغوغة إلى 4 يناير",
      "date": "28 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-tangier-music-video-bladed-weapons-arrests-2026.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/apartment-block-dusk-illustrative-2026t.jpg\" alt=\"عمارات سكنية عند الغروب بنوافذ مضاءة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "توقيف ثلاثة شبان بطنجة بعد مشاهد أسلحة تبيّن أنها من كليب غنائي",
-     "date": "27 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "tan-larache-old-courthouse-demolition-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
+  },
+  {
    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
    "date": "29 دجنبر 2026",
    "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
@@ -543,11 +548,6 @@
    "u": "soc-vocational-training-overhaul-2027-2026.html",
    "date": "29 دجنبر 2026",
    "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا"
-  },
-  {
-   "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
   }
  ],
  "ticker": [
@@ -570,6 +570,11 @@
    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
    "date": "29 دجنبر 2026",
    "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
+  },
+  {
+   "u": "tan-larache-old-courthouse-demolition-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
   },
   {
    "u": "tan-larache-asilah-light-earthquakes-2026.html",
@@ -665,14 +670,17 @@
    "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
    "date": "28 دجنبر 2026",
    "title": "نموذج ذكاء اصطناعي يرصد أمراض العيون بدقة تصل إلى 98,5 في المائة"
-  },
-  {
-   "u": "sci-forensic-police-lab-accreditation-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "مختبر الشرطة العلمية يحافظ على اعتماد أيزو/إيك ويوسع نطاقه"
   }
  ],
  "stories": [
+  {
+   "cls": "c-tangier",
+   "u": "tan-larache-old-courthouse-demolition-2026.html",
+   "au": "384",
+   "k": "طنجة",
+   "img": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29t.jpg",
+   "title": "جدل بعد هدم المحكمة القديمة بالعرائش"
+  },
   {
    "cls": "c-world",
    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/gavel-desk-documents-illustrative-2026-12-28t.jpg",
    "k": "سياسة",
    "title": "ثلاثة قضاة مدانون بالرباط"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
-   "au": "359",
-   "img": "https://mawja7.com/concrete-frame-construction-illustrative-2026t.jpg",
-   "k": "اقتصاد",
-   "title": "افتحاص شامل لبرنامج مدن المهن والكفاءات"
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-tangier",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29.jpg",
+    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق",
+    "whole": false,
+    "ar": "",
+    "k": "طنجة",
+    "d": "29 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026p.jpg",
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/lekjaa-portrait-2026-12-29.jpg",
-    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
-    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "29 دجنبر 2026"
    }
   ]

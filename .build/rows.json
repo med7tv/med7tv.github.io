@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    47
+    48
    ],
    "order": [
+    "tan-larache-old-courthouse-demolition-2026.html",
     "tan-larache-asilah-light-earthquakes-2026.html",
     "tan-tangier-shabakia-inspections-2026.html",
     "tan-senegalese-domestic-worker-death-tangier-2026.html",
@@ -4464,6 +4465,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "tangier.html|tan-larache-old-courthouse-demolition-2026.html": {
+   "u": "tan-larache-old-courthouse-demolition-2026.html",
+   "dek": "بناية تعود إلى أربعينيات القرن الماضي كانت مرشحة للترميم والتحويل إلى متحف جهوي، وحزب وهيئة مدنية يطالبان بفتح تحقيق في ملابسات الهدم",
+   "img": "<img src=\"https://mawja7.com/larache-old-courthouse-demolition-2026-12-29t.jpg\" alt=\"بناية المحكمة القديمة بالعرائش أثناء هدمها\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
