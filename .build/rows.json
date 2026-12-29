@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    46
+    47
    ],
    "order": [
+    "tan-larache-asilah-light-earthquakes-2026.html",
     "tan-tangier-shabakia-inspections-2026.html",
     "tan-senegalese-domestic-worker-death-tangier-2026.html",
     "tan-mghogha-eviction-ruling-2027.html",
@@ -4410,6 +4411,14 @@
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
+  },
+  "tangier.html|tan-larache-asilah-light-earthquakes-2026.html": {
+   "u": "tan-larache-asilah-light-earthquakes-2026.html",
+   "dek": "شبكات الرصد سجلت هزة بقوة 2,3 درجات جنوب أصيلة يوم الثلاثاء 29 دجنبر وثلاث هزات يوم 28 دجنبر تراوحت بين 2,2 و2,6 درجات، وكلها أقل من ثلاث درجات ولم ترد تقارير عن إحساس بها أو أضرار",
+   "img": "<img src=\"https://mawja7.com/larache-coast-2026-12-29t.jpg\" alt=\"ساحل العرائش والبحر مفتوحا إلى الأفق\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
