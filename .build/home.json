@@ -525,11 +525,6 @@
  ],
  "tline": [
   {
-   "u": "bulletin-2026-12-30-19.html",
-   "date": "30 دجنبر 2026",
-   "title": "دقيقة مع موجة 7 — النشرة المسائية — 30 دجنبر 2026"
-  },
-  {
    "u": "sport-uefa-caf-coach-training-rabat-2027.html",
    "date": "30 دجنبر 2026",
    "title": "الرباط تحتضن ورشة أوروبية إفريقية لتكوين المدربين في يناير"
@@ -548,6 +543,11 @@
    "u": "world-nile-reservoirs-satellite-decline-2026.html",
    "date": "30 دجنبر 2026",
    "title": "الأقمار الصناعية ترصد تراجع مخزون بحيرتي سد النهضة وناصر"
+  },
+  {
+   "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026"
   }
  ],
  "ticker": [
@@ -612,11 +612,6 @@
    "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
   },
   {
-   "u": "bulletin-2026-12-30-19.html",
-   "date": "30 دجنبر 2026",
-   "title": "دقيقة مع موجة 7 — النشرة المسائية — 30 دجنبر 2026"
-  },
-  {
    "u": "world-spain-king-tasks-feijoo-government-2026.html",
    "date": "29 دجنبر 2026",
    "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
@@ -670,17 +665,14 @@
    "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
    "date": "29 دجنبر 2026",
    "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
+  },
+  {
+   "u": "pol-councillors-bill-committee-75-26-2026.html",
+   "date": "29 دجنبر 2026",
+   "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
   }
  ],
  "stories": [
-  {
-   "cls": "c-society",
-   "u": "bulletin-2026-12-30-19.html",
-   "au": "393",
-   "img": "",
-   "k": "",
-   "title": "دقيقة مع موجة 7"
-  },
   {
    "cls": "c-economy",
    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
@@ -768,14 +760,6 @@
    "img": "https://mawja7.com/packed-peppers-market-2026-12-29t.jpg",
    "k": "صحة",
    "title": "مراقبة 8,2 ملايين طن من الأغذية"
-  },
-  {
-   "cls": "c-society",
-   "u": "bulletin-2026-12-29-19.html",
-   "au": "382",
-   "img": "",
-   "k": "",
-   "title": "دقيقة مع موجة 7"
   },
   {
    "cls": "c-society",
@@ -872,6 +856,22 @@
    "img": "https://mawja7.com/laftit-committee-session-2026-12-28t.jpg",
    "k": "سياسة",
    "title": "قانون المستشارين يمر من لجنة الداخلية"
+  },
+  {
+   "cls": "c-tech",
+   "u": "sci-forensic-police-lab-accreditation-2026.html",
+   "au": "368",
+   "img": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28t.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "اعتماد دولي جديد لمختبر الشرطة العلمية"
+  },
+  {
+   "cls": "c-sports",
+   "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
+   "au": "367",
+   "img": "https://mawja7.com/footballs-training-illustrative-2026-12-28t.jpg",
+   "k": "رياضة",
+   "title": "حكيمي أفضل مدافع في العالم"
   }
  ],
  "hero": {
@@ -879,16 +879,6 @@
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/massira-reservoir-2026-12-30.jpg",
-    "u": "bulletin-2026-12-30-19.html",
-    "title": "دقيقة مع موجة 7 — النشرة المسائية — 30 دجنبر 2026",
-    "whole": false,
-    "ar": "",
-    "k": "",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
     "img": "https://mawja7.com/football-pitch-ball-illustrative-2026p.jpg",
     "u": "sport-uefa-caf-coach-training-rabat-2027.html",
     "title": "الرباط تحتضن ورشة أوروبية إفريقية لتكوين المدربين في يناير",
@@ -925,6 +915,16 @@
     "whole": false,
     "ar": "",
     "k": "حول العالم",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/border-wire-ceuta-report-2026-12-30.jpg",
+    "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
+    "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
     "d": "30 دجنبر 2026"
    }
   ]
