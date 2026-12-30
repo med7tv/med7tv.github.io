@@ -20,5 +20,13 @@
   "short": "القطار الحضري بالشمال: 104 كيلومترات و18 محطة",
   "alt": "أرصفة محطة قطار حديثة، صورة توضيحية",
   "slug": "tan-tanger-tetouan-rer-project-details",
-  "date": ""
+  "date": "",
+  "sources": [
+    {
+      "name": "تقديم المكتب الوطني للسكك الحديدية لتفاصيل مشروع القطار الحضري السريع الجهوي بجهة الشمال",
+      "date": "2026-12-22"
+    }
+  ],
+  "record_quality": "one account of an official presentation",
+  "source_note": "No URL. The presentation reached me through reporting of it."
 }
