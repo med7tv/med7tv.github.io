@@ -427,6 +427,14 @@ delete route works or someone deletes them by hand:
 - **The served page lags the commit by a minute or two.** A check made straight after a commit
   shows the old file, which looks exactly like a failed upload. Wait, then check again, and
   treat the second answer as the real one.
+- **After every push: `python3 .build/verify_push.py` - it proves the served bytes, not the
+  commit.** It reads the list of files the last push committed and compares each one, fetched
+  from the served site with a cache-buster, against the built file - and against the repo copy
+  for anything under `.build`, since Pages never serves a dot-directory. It exists because on
+  30 Dec a push reported success while the site still served the previous bytes: the upload page
+  held a staged file from an earlier session, the new file arrived as `name (2).html`, the
+  rename was refused, and the commit landed the old bytes. Nothing in the build was wrong. The
+  proof is the served file, never the commit line.
 - A fresh tab per batch stops working after about thirty tabs in one lease; when `create-tab`
   fails, reuse the current tab with a navigate instead.
 - `--script-file` refuses anything over 262,145 bytes, so a batch has to be chunked.
