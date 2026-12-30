@@ -31,8 +31,8 @@
   ],
   "image": {
     "url": "https://mawja7.com/rain-on-window-pexels-2026.jpg",
-    "credit": "le360.ma",
-    "licence": "le360.ma، صورة صحافية، الإشارة إلى المصدر",
+    "credit": "",
+    "licence": "Pexels",
     "kind": "event",
     "source": "https://fr.le360.ma/societe/voici-ou-il-a-plu-le-plus-ces-dernieres-24-heures_SX7LD5UVUJGODA4EA7DY4HQTUY/"
   },
@@ -42,7 +42,7 @@
   "date": "2026-12-20",
   "fit": "full",
   "maxw": 675,
-  "aspect": "1600/900",
+  "aspect": "1200/800",
   "fignote": "شارع مبتل بعد التساقطات المطرية بالراشيدية (صورة: le360.ma)",
   "imagereview": "clean · med7 image audit · 2026-12-20",
   "seealso": [

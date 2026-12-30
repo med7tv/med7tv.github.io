@@ -31,8 +31,8 @@
   ],
   "image": {
     "url": "https://mawja7.com/hotel-lounge-pexels-2026.jpg",
-    "credit": "هسبريس",
-    "licence": "Hespress، صورة صحافية، الإشارة إلى المصدر",
+    "credit": "",
+    "licence": "Pexels",
     "kind": "illustrative",
     "source": "https://i1.hespress.com/wp-content/uploads/2026/12/hotel.jpg"
   },
@@ -42,7 +42,7 @@
   "date": "2026-12-20",
   "fit": "full",
   "maxw": 675,
-  "aspect": "800/533",
+  "aspect": "1200/1600",
   "fignote": "فناء داخلي لفندق بمسبح ومساحات استجمام (صورة: هسبريس)",
   "imagereview": "clean · med7 image audit · 2026-12-20"
 }
