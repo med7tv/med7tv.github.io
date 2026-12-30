@@ -35,15 +35,22 @@
     }
   ],
   "image": {
-    "url": "https://mawja7.com/de-wever-palais-2026.jpg",
+    "url": "https://mawja7.com/de-wever-portrait-2026-12-30.jpg",
     "credit": "",
-    "licence": "",
+    "licence": "CC BY-SA 2.0",
     "crop": "center",
-    "provenance": "ملف باسم de-wever-palais-2026.jpg؛ لا صفحة مصدر مسجلة",
-    "kind": "illustrative"
+    "provenance": "ويكيميديا كومنز، الملف File:BartDeWever.jpg، رخصة CC BY-SA 2.0، المصور Miel Pieters، الصورة بتاريخ 28 مايو 2015، 1866x2286 بلا اقتطاع وبلا تصغير وبلا تكبير",
+    "kind": "event",
+    "note": "صورة شخصية مقربة لبارت دي ويفر ببدلة زرقاء وقميص أزرق فاتح وربطة عنق حمراء، وخلفية داكنة، وليست لحظة تقديم الاستقالة ولا قصر الملك ولا سيارة القصر ولا الملك فيليب ولا مشهدا من مشاورات الميزانية",
+    "local_copy": "/downloads/lib/de-wever-portrait-2026-12-30.jpg",
+    "orientation": "عمودية",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BartDeWever.jpg",
+    "figure_style": "aspect-ratio:1866/2286;min-height:0;max-width:643px;margin:0 auto",
+    "img_style": "object-fit:contain"
   },
   "slug": "world-belgium-de-wever-government-resignation",
-  "alt": "بارت دي ويفر يدخل سيارة أمام القصر الملكي في بروكسل",
-  "fignote": "بارت دي ويفر أمام القصر الملكي ببروكسل، 12 دجنبر 2026.",
-  "date": ""
+  "alt": "صورة شخصية لبارت دي ويفر",
+  "fignote": "صورة شخصية مقربة لبارت دي ويفر ببدلة زرقاء وقميص أزرق فاتح وربطة عنق حمراء، وخلفية داكنة، وليست لحظة تقديم الاستقالة ولا قصر الملك ولا سيارة القصر ولا الملك فيليب ولا مشهدا من مشاورات الميزانية",
+  "date": "",
+  "aspect": "1866/2286"
 }
