@@ -235,10 +235,11 @@
   },
   "sports.html": {
    "groups": [
-    22,
+    23,
     16
    ],
    "order": [
+    "sport-uefa-caf-coach-training-rabat-2027.html",
     "sport-botola-league-2026-governance-record.html",
     "sport-hakimi-globe-soccer-best-defender-2026.html",
     "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
@@ -554,9 +555,10 @@
   },
   "tech.html": {
    "groups": [
-    28
+    29
    ],
    "order": [
+    "sci-narsa-w18-cards-digital-2027.html",
     "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
     "sci-forensic-police-lab-accreditation-2026.html",
     "sci-moroccan-ai-retinal-disease-model-2026.html",
@@ -4594,6 +4596,22 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "tech.html|sci-narsa-w18-cards-digital-2027.html": {
+   "u": "sci-narsa-w18-cards-digital-2027.html",
+   "dek": "الوكالة الوطنية للسلامة الطرقية تنقل دراسة الملفات من مصالحها المركزية إلى مديرياتها الجهوية، وتقصر الإيداع على منصتها للخدمات عن بعد، مع بقاء سحب البطاقة في المديرية",
+   "img": "<img src=\"https://mawja7.com/road-crossing-illustrative-2026t.jpg\" alt=\"طريق معبد خال بخطوط بيضاء في فضاء مفتوح\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "sports.html|sport-uefa-caf-coach-training-rabat-2027.html": {
+   "u": "sport-uefa-caf-coach-training-rabat-2027.html",
+   "dek": "الجامعة الملكية المغربية لكرة القدم تجمع الاتحادين الأوروبي والإفريقي في الرباط من 4 إلى 7 يناير 2027 لملاءمة برامج تكوين المدربين، والمغرب يحتضن الدورة التجريبية المرجع",
+   "img": "<img src=\"https://mawja7.com/football-pitch-ball-illustrative-2026t.jpg\" alt=\"كرة قدم على عشب ملعب أخضر داخل خطوط الملعب\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
   }
  }
 }

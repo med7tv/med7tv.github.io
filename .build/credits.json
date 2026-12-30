@@ -1104,10 +1104,10 @@
  },
  "cinema-screen-empty-illustrative-2026.jpg": {
   "file": "cinema-screen-empty-illustrative-2026.jpg",
-  "photographer": "İNZİLE DAL",
   "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/14746411/",
-  "provenance": "pexels:14746411"
+  "photographer": "İNZİLE DAL",
+  "provenance": "pexels:14746411",
+  "source": "https://www.pexels.com/photo/14746411/"
  },
  "cinema-screen-empty-illustrative-2026b.jpg": {
   "file": "cinema-screen-empty-illustrative-2026b.jpg",
@@ -2792,11 +2792,10 @@
  },
  "empty-classroom-desks-pexels-2026.jpg": {
   "file": "empty-classroom-desks-pexels-2026.jpg",
-  "licence": "Pexels License",
   "photographer": "PresetsPix",
-  "provenance": "pexels:37882789",
-  "served": "/empty-classroom-desks-pexels-2026.jpg",
-  "source": "https://www.pexels.com/photo/37882789/"
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/37882789/",
+  "provenance": "pexels:37882789"
  },
  "empty-classroom-desks-pexels-2026t.jpg": {
   "file": "empty-classroom-desks-pexels-2026t.jpg",
@@ -3174,11 +3173,10 @@
  },
  "football-pitch-ball-illustrative-2026.jpg": {
   "file": "football-pitch-ball-illustrative-2026.jpg",
-  "licence": "Pexels License",
   "photographer": "BOOM 💥 Photography",
-  "provenance": "pexels:12585890",
-  "served": "/football-pitch-ball-illustrative-2026.jpg",
-  "source": "https://www.pexels.com/photo/12585890/"
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/12585890/",
+  "provenance": "pexels:12585890"
  },
  "football-pitch-ball-illustrative-2026b.jpg": {
   "file": "football-pitch-ball-illustrative-2026b.jpg",
@@ -3899,10 +3897,10 @@
  },
  "hospital-building-dusk-pexels-2026.jpg": {
   "file": "hospital-building-dusk-pexels-2026.jpg",
-  "photographer": "Pexels",
   "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/9741531/",
-  "provenance": "desk"
+  "photographer": "Pexels",
+  "provenance": "desk",
+  "source": "https://www.pexels.com/photo/9741531/"
  },
  "hospital-building-dusk-pexels-2026t.jpg": {
   "file": "hospital-building-dusk-pexels-2026t.jpg",
@@ -4974,12 +4972,33 @@
   "served": "/morocco-flag-pexels-2026t.jpg",
   "source": "https://www.pexels.com/photo/34527090/"
  },
+ "morocco-rural-school-2026-12-30-c.jpg": {
+  "file": "morocco-rural-school-2026-12-30-c.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Mounir Neddi",
+  "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير",
+  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg"
+ },
  "morocco-rural-school-2026-12-30.jpg": {
   "file": "morocco-rural-school-2026-12-30.jpg",
-  "photographer": "Mounir Neddi",
   "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير"
+  "photographer": "Mounir Neddi",
+  "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير",
+  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg"
+ },
+ "morocco-rural-school-2026-12-30b.jpg": {
+  "file": "morocco-rural-school-2026-12-30b.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Mounir Neddi",
+  "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير",
+  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg"
+ },
+ "morocco-rural-school-2026-12-30t.jpg": {
+  "file": "morocco-rural-school-2026-12-30t.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Mounir Neddi",
+  "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير",
+  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg"
  },
  "mountain-road-slope-illustrative-2026.jpg": {
   "file": "mountain-road-slope-illustrative-2026.jpg",
@@ -5971,6 +5990,13 @@
   "served": "/road-closure-barriers-illustrative-2026t.jpg",
   "source": "https://mawja7.com/road-closure-barriers-illustrative-2026.jpg"
  },
+ "road-crossing-illustrative-2026.jpg": {
+  "file": "road-crossing-illustrative-2026.jpg",
+  "photographer": "princess",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/38508023/",
+  "provenance": "pexels:38508023 — إطار طريق، للمصور princess، رخصة Pexels License، 2400x1350 كما هو محفوظ، بلا اقتطاع وبلا تكبير"
+ },
  "road-maintenance-works-2026-12-30-c.jpg": {
   "file": "road-maintenance-works-2026-12-30-c.jpg",
   "licence": "",
@@ -6553,11 +6579,10 @@
  },
  "soccer-pitch-lines-pexels-2026.jpg": {
   "file": "soccer-pitch-lines-pexels-2026.jpg",
-  "licence": "Pexels License",
   "photographer": "Pexels",
-  "provenance": "pexels:33267122",
-  "served": "/soccer-pitch-lines-pexels-2026.jpg",
-  "source": "https://www.pexels.com/photo/33267122/"
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/33267122/",
+  "provenance": "pexels:33267122"
  },
  "soccer-pitch-lines-pexels-2026t.jpg": {
   "file": "soccer-pitch-lines-pexels-2026t.jpg",
@@ -7269,11 +7294,10 @@
  },
  "stadium-seats-pexels-2026.jpg": {
   "file": "stadium-seats-pexels-2026.jpg",
-  "licence": "Pexels License",
   "photographer": "Pexels",
-  "provenance": "pexels:34197454",
-  "served": "/stadium-seats-pexels-2026.jpg",
-  "source": "https://www.pexels.com/photo/34197454/"
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/34197454/",
+  "provenance": "pexels:34197454"
  },
  "stadium-seats-pexels-2026t.jpg": {
   "file": "stadium-seats-pexels-2026t.jpg",
@@ -8461,25 +8485,39 @@
   "served": "/zakoura-watermelon-clearance-2026-12-30t.jpg",
   "source": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg"
  },
- "morocco-rural-school-2026-12-30-c.jpg": {
-  "file": "morocco-rural-school-2026-12-30-c.jpg",
-  "photographer": "Mounir Neddi",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير"
+ "road-crossing-illustrative-2026t.jpg": {
+  "file": "road-crossing-illustrative-2026t.jpg",
+  "photographer": "princess",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/38508023/",
+  "provenance": "pexels:38508023 — إطار طريق، للمصور princess، رخصة Pexels License، 2400x1350 كما هو محفوظ، بلا اقتطاع وبلا تكبير"
  },
- "morocco-rural-school-2026-12-30t.jpg": {
-  "file": "morocco-rural-school-2026-12-30t.jpg",
-  "photographer": "Mounir Neddi",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير"
+ "road-crossing-illustrative-2026b.jpg": {
+  "file": "road-crossing-illustrative-2026b.jpg",
+  "photographer": "princess",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/38508023/",
+  "provenance": "pexels:38508023 — إطار طريق، للمصور princess، رخصة Pexels License، 2400x1350 كما هو محفوظ، بلا اقتطاع وبلا تكبير"
  },
- "morocco-rural-school-2026-12-30b.jpg": {
-  "file": "morocco-rural-school-2026-12-30b.jpg",
-  "photographer": "Mounir Neddi",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير"
+ "soccer-pitch-lines-pexels-2026-c.jpg": {
+  "file": "soccer-pitch-lines-pexels-2026-c.jpg",
+  "photographer": "Pexels",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/33267122/",
+  "provenance": "pexels:33267122"
+ },
+ "stadium-seats-pexels-2026-c.jpg": {
+  "file": "stadium-seats-pexels-2026-c.jpg",
+  "photographer": "Pexels",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/34197454/",
+  "provenance": "pexels:34197454"
+ },
+ "empty-classroom-desks-pexels-2026-c.jpg": {
+  "file": "empty-classroom-desks-pexels-2026-c.jpg",
+  "photographer": "PresetsPix",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/37882789/",
+  "provenance": "pexels:37882789"
  }
 }

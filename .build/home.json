@@ -192,15 +192,27 @@
    "items": [
     {
      "type": "big",
-     "u": "sport-botola-league-2026-governance-record.html",
+     "u": "sport-uefa-caf-coach-training-rabat-2027.html",
      "wrap": false,
      "cls": "c-sports ",
+     "img": "<img src=\"https://mawja7.com/football-pitch-ball-illustrative-2026t.jpg\" alt=\"كرة قدم على عشب ملعب أخضر داخل خطوط الملعب\" loading=\"lazy\">",
+     "label": "رياضة",
+     "k": "رياضة",
+     "title": "الرباط تحتضن ورشة أوروبية إفريقية لتكوين المدربين في يناير",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "sport-botola-league-2026-governance-record.html",
+     "wrap": true,
+     "cls": "c-sports th",
      "img": "<img src=\"https://mawja7.com/botola-match-players-2026-12-29t.jpg\" alt=\"لاعبان خلال مباراة في البطولة الاحترافية\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية",
      "date": "29 دجنبر 2026",
-     "dek": ""
+     "dek": "محلل رياضي يرى أن البرمجة المعلنة جولة بجولة والبطء في الملفات التأديبية وتصنيف الأندية ماليّا وتدبيريّا تطرح أسئلة عن الحكامة، ويتساءل عن خضوع العصبة نفسها لمعايير التقييم ذاتها"
     },
     {
      "type": "row",
@@ -215,26 +227,14 @@
      "dek": "قائد المنتخب المغربي ومدافع باريس سان جيرمان يتفوق على خمسة منافسين، في تتويج يأتي بعد أسابيع من فوزه بالكرة الذهبية الإفريقية"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
-     "wrap": true,
-     "cls": "c-sports th",
+     "wrap": false,
+     "cls": "c-sports ",
      "img": "<img src=\"https://mawja7.com/futsal-court-illustrative-2026t.jpg\" alt=\"مرمى أبيض على جدار أزرق في ملعب صغير فارغ، صورة توضيحية\" loading=\"lazy\">",
      "label": "رياضة",
      "k": "رياضة",
      "title": "هشام الدكيك مرشح لجائزة أفضل مدرب للمنتخبات في العالم لسنة 2026",
-     "date": "27 دجنبر 2026",
-     "dek": "الجهة المانحة تعلن النتائج يوم 7 يناير 2027، والمدرب المغربي نال الجائزة سنة 2023، وترشيحه هذه السنة هو الرابع على التوالي حسب أحد التقارير"
-    },
-    {
-     "type": "card",
-     "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
-     "wrap": false,
-     "cls": "c-sports ",
-     "img": "<img src=\"https://mawja7.com/microphone-studio-illustrative-2026t.jpg\" alt=\"لقطة قريبة لميكروفون استوديو فضي على خلفية داكنة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "رياضة",
-     "k": "رياضة",
-     "title": "رحيل الإعلامي الرياضي محمد زمان بعد صراع طويل مع المرض",
      "date": "27 دجنبر 2026",
      "dek": ""
     }
@@ -498,6 +498,18 @@
    "items": [
     {
      "type": "big",
+     "u": "sci-narsa-w18-cards-digital-2027.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/road-crossing-illustrative-2026t.jpg\" alt=\"طريق معبد خال بخطوط بيضاء في فضاء مفتوح\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "نارسا ترقمن طلب وتجديد بطاقات W18 ابتداء من يناير 2027",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -507,23 +519,26 @@
      "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية",
      "date": "29 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "sci-forensic-police-lab-accreditation-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28t.jpg\" alt=\"قوارير وأنابيب اختبار زجاجية في مختبر، صورة توضيحية\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "مختبر الشرطة العلمية يحافظ على اعتماد أيزو/إيك ويوسع نطاقه",
-     "date": "28 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
+  {
+   "u": "bulletin-2026-12-30-19.html",
+   "date": "30 دجنبر 2026",
+   "title": "دقيقة مع موجة 7 — النشرة المسائية — 30 دجنبر 2026"
+  },
+  {
+   "u": "sport-uefa-caf-coach-training-rabat-2027.html",
+   "date": "30 دجنبر 2026",
+   "title": "الرباط تحتضن ورشة أوروبية إفريقية لتكوين المدربين في يناير"
+  },
+  {
+   "u": "sci-narsa-w18-cards-digital-2027.html",
+   "date": "30 دجنبر 2026",
+   "title": "نارسا ترقمن طلب وتجديد بطاقات W18 ابتداء من يناير 2027"
+  },
   {
    "u": "soc-violent-discipline-children-survey-2026.html",
    "date": "30 دجنبر 2026",
@@ -533,21 +548,6 @@
    "u": "world-nile-reservoirs-satellite-decline-2026.html",
    "date": "30 دجنبر 2026",
    "title": "الأقمار الصناعية ترصد تراجع مخزون بحيرتي سد النهضة وناصر"
-  },
-  {
-   "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026"
-  },
-  {
-   "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان"
-  },
-  {
-   "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
   }
  ],
  "ticker": [
@@ -562,6 +562,11 @@
    "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان"
   },
   {
+   "u": "sport-uefa-caf-coach-training-rabat-2027.html",
+   "date": "30 دجنبر 2026",
+   "title": "الرباط تحتضن ورشة أوروبية إفريقية لتكوين المدربين في يناير"
+  },
+  {
    "u": "soc-violent-discipline-children-survey-2026.html",
    "date": "30 دجنبر 2026",
    "title": "84 في المائة من أطفال المغرب تعرضوا للتأديب العنيف خلال شهر"
@@ -570,6 +575,11 @@
    "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
    "date": "30 دجنبر 2026",
    "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026"
+  },
+  {
+   "u": "sci-narsa-w18-cards-digital-2027.html",
+   "date": "30 دجنبر 2026",
+   "title": "نارسا ترقمن طلب وتجديد بطاقات W18 ابتداء من يناير 2027"
   },
   {
    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
@@ -600,6 +610,11 @@
    "u": "culture-rabat-university-film-festival-2026.html",
    "date": "30 دجنبر 2026",
    "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
+  },
+  {
+   "u": "bulletin-2026-12-30-19.html",
+   "date": "30 دجنبر 2026",
+   "title": "دقيقة مع موجة 7 — النشرة المسائية — 30 دجنبر 2026"
   },
   {
    "u": "world-spain-king-tasks-feijoo-government-2026.html",
@@ -655,24 +670,17 @@
    "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
    "date": "29 دجنبر 2026",
    "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
-  },
-  {
-   "u": "pol-councillors-bill-committee-75-26-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
-  },
-  {
-   "u": "health-food-chemical-residues-monitoring-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
-  },
-  {
-   "u": "health-bouchawen-rural-health-centre-closure-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "bulletin-2026-12-30-19.html",
+   "au": "393",
+   "img": "",
+   "k": "",
+   "title": "دقيقة مع موجة 7"
+  },
   {
    "cls": "c-economy",
    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
@@ -864,21 +872,43 @@
    "img": "https://mawja7.com/laftit-committee-session-2026-12-28t.jpg",
    "k": "سياسة",
    "title": "قانون المستشارين يمر من لجنة الداخلية"
-  },
-  {
-   "cls": "c-tech",
-   "u": "sci-forensic-police-lab-accreditation-2026.html",
-   "au": "368",
-   "img": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "اعتماد دولي جديد لمختبر الشرطة العلمية"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-sports",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/massira-reservoir-2026-12-30.jpg",
+    "u": "bulletin-2026-12-30-19.html",
+    "title": "دقيقة مع موجة 7 — النشرة المسائية — 30 دجنبر 2026",
+    "whole": false,
+    "ar": "",
+    "k": "",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/football-pitch-ball-illustrative-2026p.jpg",
+    "u": "sport-uefa-caf-coach-training-rabat-2027.html",
+    "title": "الرباط تحتضن ورشة أوروبية إفريقية لتكوين المدربين في يناير",
+    "whole": false,
+    "ar": "",
+    "k": "رياضة",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/road-crossing-illustrative-2026.jpg",
+    "u": "sci-narsa-w18-cards-digital-2027.html",
+    "title": "نارسا ترقمن طلب وتجديد بطاقات W18 ابتداء من يناير 2027",
+    "whole": false,
+    "ar": "",
+    "k": "علوم وتكنولوجيا",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/morocco-rural-school-2026-12-30.jpg",
     "u": "soc-violent-discipline-children-survey-2026.html",
     "title": "84 في المائة من أطفال المغرب تعرضوا للتأديب العنيف خلال شهر",
@@ -895,36 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "حول العالم",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/border-wire-ceuta-report-2026-12-30.jpg",
-    "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
-    "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/amendis-tangier-cables-2026-12-30.jpg",
-    "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
-    "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان",
-    "whole": false,
-    "ar": "",
-    "k": "طنجة",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/massira-reservoir-2026-12-30.jpg",
-    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
-    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "30 دجنبر 2026"
    }
   ]
