@@ -108,7 +108,11 @@ def rows_html(rows):
     out = []
     for r in rows:
         who = html.escape(r['photographer'] or 'غير معروف')
-        lic = html.escape(r['licence'] or 'رخصة لا تتطلب توقيعا')
+        lic_raw = r['licence'] or ''
+        if re.search(r'public domain|ملكية عامة|PD-', lic_raw, re.I):
+            lic = 'ملكية عامة'
+        else:
+            lic = html.escape(lic_raw or 'رخصة لا تتطلب توقيعا')
         if r['source'].startswith('http'):
             src = '<a href="%s" rel="nofollow noopener" target="_blank">المصدر</a>' % html.escape(r['source'])
         else:
@@ -135,9 +139,17 @@ def outlet_row(r):
 
 
 def attribution_rows(rows):
+    """Every picture we can name, not only the ones whose licence demands a credit.
+
+    Main, 30 Dec 2026: this page is the only place a reader, an advertiser or a complainant
+    can see where our pictures come from, so a frame that is absent from it looks like a
+    frame with no source. A public-domain frame is listed as «ملكية عامة» with its source
+    instead of being left out. The outlet rule still outranks this one: a row that would put
+    an outlet's name on the page is dropped, because that is Drissi's decision of 28 Dec.
+    """
     keep, drop = [], []
     for r in rows:
-        if not ATTRIB.search(r['licence'] or ''):
+        if not (r['photographer'] or r['licence'] or r['source']):
             continue
         (drop if outlet_row(r) else keep).append(r)
     keep.sort(key=lambda r: (r['file'].lower()))
