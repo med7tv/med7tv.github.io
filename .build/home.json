@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
+     "u": "tan-cervantes-theatre-equipment-tender-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026t.jpg\" alt=\"ورش بناء من الجو لبناية بيضاء واسعة قيد الإنجاز\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "طلب عروض بـ18 مليون درهم لتجهيز خشبة مسرح سيرفانتيس بطنجة",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/amendis-tangier-cables-2026-12-30t.jpg\" alt=\"كابلات كهربائية على جدران زقاق أبيض ضيق في طنجة\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان",
      "date": "30 دجنبر 2026",
-     "dek": ""
+     "dek": "بعد ربع قرن تنتهي فترة تدبير شركة أمانديس للماء والكهرباء والتطهير السائل في المدينتين، والاستهلاك الكهربائي بطنجة يرتفع 249 في المائة، والشبكات تبلغ 9,087 كيلومترا، والتدبير ينتقل إلى شركة جهوية في فاتح يناير"
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "بناية تعود إلى أربعينيات القرن الماضي كانت مرشحة للترميم والتحويل إلى متحف جهوي، وحزب وهيئة مدنية يطالبان بفتح تحقيق في ملابسات الهدم"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tan-larache-asilah-light-earthquakes-2026.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"https://mawja7.com/larache-coast-2026-12-29t.jpg\" alt=\"ساحل العرائش والبحر مفتوحا إلى الأفق\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار",
      "date": "29 دجنبر 2026",
-     "dek": "شبكات الرصد سجلت هزة بقوة 2,3 درجات جنوب أصيلة يوم الثلاثاء 29 دجنبر وثلاث هزات يوم 28 دجنبر تراوحت بين 2,2 و2,6 درجات، وكلها أقل من ثلاث درجات ولم ترد تقارير عن إحساس بها أو أضرار"
+     "dek": ""
     },
     {
      "type": "card",
@@ -49,18 +61,6 @@
      "label": "طنجة",
      "k": "طنجة",
      "title": "طنجة تكثف مراقبة محلات الشباكية والمقروط قبل رمضان",
-     "date": "29 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/tangier-alley-illustrative-2026-12-29t.jpg\" alt=\"زقاق بمدينة طنجة، صورة للمدينة\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل",
      "date": "29 دجنبر 2026",
      "dek": ""
     }
@@ -447,7 +447,7 @@
      "u": "health-blood-agency-stock-centres-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/blood-bag-transfusion-2026-12-30.jpg\" alt=\"كيس دم معلق على حاملة محاليل أمام جدار فاتح\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/blood-bag-transfusion-2026-12-30t.jpg\" alt=\"كيس دم معلق على حاملة محاليل أمام جدار فاتح\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "مخزون كريات الدم يرتفع 92 في المائة ومراكز جهوية جديدة في 2027",
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "tan-cervantes-theatre-equipment-tender-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "طلب عروض بـ18 مليون درهم لتجهيز خشبة مسرح سيرفانتيس بطنجة"
+  },
+  {
    "u": "health-blood-agency-stock-centres-2026.html",
    "date": "30 دجنبر 2026",
    "title": "مخزون كريات الدم يرتفع 92 في المائة ومراكز جهوية جديدة في 2027"
@@ -543,11 +548,6 @@
    "u": "sci-narsa-w18-cards-digital-2027.html",
    "date": "30 دجنبر 2026",
    "title": "نارسا ترقمن طلب وتجديد بطاقات W18 ابتداء من يناير 2027"
-  },
-  {
-   "u": "soc-violent-discipline-children-survey-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "84 في المائة من أطفال المغرب تعرضوا للتأديب العنيف خلال شهر"
   }
  ],
  "ticker": [
@@ -555,6 +555,11 @@
    "u": "world-nile-reservoirs-satellite-decline-2026.html",
    "date": "30 دجنبر 2026",
    "title": "الأقمار الصناعية ترصد تراجع مخزون بحيرتي سد النهضة وناصر"
+  },
+  {
+   "u": "tan-cervantes-theatre-equipment-tender-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "طلب عروض بـ18 مليون درهم لتجهيز خشبة مسرح سيرفانتيس بطنجة"
   },
   {
    "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
@@ -665,11 +670,6 @@
    "u": "soc-preschool-coverage-82-percent-2026.html",
    "date": "29 دجنبر 2026",
    "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد"
-  },
-  {
-   "u": "soc-exam-fraud-sentences-taza-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "ثلاث سنوات حبسا في ملف الغش بمباريات التعليم بتازة"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-tangier",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/aerial-construction-site-illustrative-2026.jpg",
+    "u": "tan-cervantes-theatre-equipment-tender-2026.html",
+    "title": "طلب عروض بـ18 مليون درهم لتجهيز خشبة مسرح سيرفانتيس بطنجة",
+    "whole": false,
+    "ar": "",
+    "k": "طنجة",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/blood-bag-transfusion-2026-12-30.jpg",
     "u": "health-blood-agency-stock-centres-2026.html",
     "title": "مخزون كريات الدم يرتفع 92 في المائة ومراكز جهوية جديدة في 2027",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "علوم وتكنولوجيا",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/morocco-rural-school-2026-12-30.jpg",
-    "u": "soc-violent-discipline-children-survey-2026.html",
-    "title": "84 في المائة من أطفال المغرب تعرضوا للتأديب العنيف خلال شهر",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "30 دجنبر 2026"
    }
   ]

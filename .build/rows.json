@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    49
+    50
    ],
    "order": [
+    "tan-cervantes-theatre-equipment-tender-2026.html",
     "tan-amendis-tangier-tetouan-25-years-2026.html",
     "tan-larache-old-courthouse-demolition-2026.html",
     "tan-larache-asilah-light-earthquakes-2026.html",
@@ -4626,10 +4627,18 @@
   "health.html|health-blood-agency-stock-centres-2026.html": {
    "u": "health-blood-agency-stock-centres-2026.html",
    "dek": "الوكالة المغربية للدم ومشتقاته تعرض حصيلة 2026: المخزون من 6.445 إلى 12.372 كيسا، ونسبة التبرع من 0,76 إلى 1,06 في المائة، وبرنامج بنيات تحتية في 2027 يشمل مراكز جهوية جديدة",
-   "img": "<img src=\"https://mawja7.com/blood-bag-transfusion-2026-12-30.jpg\" alt=\"كيس دم معلق على حاملة محاليل أمام جدار فاتح\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/blood-bag-transfusion-2026-12-30t.jpg\" alt=\"كيس دم معلق على حاملة محاليل أمام جدار فاتح\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "tangier.html|tan-cervantes-theatre-equipment-tender-2026.html": {
+   "u": "tan-cervantes-theatre-equipment-tender-2026.html",
+   "dek": "الشطر الثالث من تأهيل المسرح الكبير يرصد الصوت والإضاءة والمعدات التقنية، وفتح الأظرفة في 18 يناير 2027، دون الإعلان عن موعد افتتاحه أمام الجمهور",
+   "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026t.jpg\" alt=\"ورش بناء من الجو لبناية بيضاء واسعة قيد الإنجاز\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }

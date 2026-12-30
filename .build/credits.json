@@ -428,11 +428,10 @@
  },
  "aerial-construction-site-illustrative-2026.jpg": {
   "file": "aerial-construction-site-illustrative-2026.jpg",
-  "licence": "",
   "photographer": "",
-  "provenance": "pexels:25461690",
-  "served": "/aerial-construction-site-illustrative-2026.jpg",
-  "source": "https://mawja7.com/aerial-construction-site-illustrative-2026.jpg"
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/aerial-construction-site-illustrative-2026.jpg",
+  "provenance": "pexels:25461690 — Aerial View on a Construction Site، رخصة Pexels، 2400x1350 أصلية بلا قص ولا تكبير"
  },
  "aerial-construction-site-illustrative-2026b.jpg": {
   "file": "aerial-construction-site-illustrative-2026b.jpg",
@@ -8547,5 +8546,19 @@
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:University_Hospital_Center_in_Tangier_(general_view).jpg",
   "provenance": "ويكيميديا كومنز، الملف File:University Hospital Center in Tangier (general view).jpg، رخصة CC BY-SA 4.0، المصور Flaspec، 7 يوليو 2021، 2583x1732 مقتصة إلى 2204x1240 (x0-2204، y0-1240)، بلا تصغير وبلا تكبير"
+ },
+ "blood-bag-transfusion-2026-12-30t.jpg": {
+  "file": "blood-bag-transfusion-2026-12-30t.jpg",
+  "photographer": "",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Blood_bag_2020.jpg",
+  "provenance": "ويكيميديا كومنز، الملف File:Blood bag 2020.jpg، رخصة CC0، عمل صاحبه، 2020، 5664x4248 مقتصة من x2960 إلى x5664 ومن y560 إلى y2082 ثم مصغرة إلى 2400x1350، بلا تكبير"
+ },
+ "blood-bag-transfusion-2026-12-30b.jpg": {
+  "file": "blood-bag-transfusion-2026-12-30b.jpg",
+  "photographer": "",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Blood_bag_2020.jpg",
+  "provenance": "ويكيميديا كومنز، الملف File:Blood bag 2020.jpg، رخصة CC0، عمل صاحبه، 2020، 5664x4248 مقتصة من x2960 إلى x5664 ومن y560 إلى y2082 ثم مصغرة إلى 2400x1350، بلا تكبير"
  }
 }
