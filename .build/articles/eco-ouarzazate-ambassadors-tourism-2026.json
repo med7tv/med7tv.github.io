@@ -30,16 +30,17 @@
     }
   ],
   "image": {
-    "url": "https://mawja7.com/ouarzazate-taourirt-kasbah-2026-12-30.jpg",
+    "url": "https://mawja7.com/taourirt-kasbah-2026-12-30-v2.jpg",
     "credit": "",
-    "licence": "CC BY 2.0",
+    "licence": "CC BY-SA 4.0",
     "kind": "illustrative",
-    "source": "https://commons.wikimedia.org/wiki/File:Kasbah_Taourirt,_Ouarzazate.jpg",
-    "provenance": "ويكيميديا كومنز، الملف File:Kasbah Taourirt, Ouarzazate.jpg (CC BY 2.0)، الإسناد في السجل",
-    "local_copy": "/workspace/med7-ouarzazate-frame.jpg",
-    "orientation": "أفقية"
+    "note": "واجهة قصبة تاوريرت الطينية بأبراجها ونقوشها الجدارية وسقالات قائمة على جزء من واجهتها، وحوانيت صغيرة عند سفحها، وليست الوفود ولا الاجتماع ولا قاعة الاستعراض ولا مشهدا من زيارة السفراء",
+    "local_copy": "/downloads/lib/taourirt-kasbah-2026-12-30-v2.jpg",
+    "orientation": "أفقية",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kasba_Taur%C3%ADrt,_Warzaz%C3%A1t,_2025_(01).jpg",
+    "provenance": "ويكيميديا كومنز، الملف File:Kasba Taurírt, Warzazát, 2025 (01).jpg، رخصة CC BY-SA 4.0، المصور Draceane، 12 مارس 2025، 6960x4640 مقتصة إلى 2400x1350 (x853-6106، y0-2955)"
   },
-  "alt": "جدار قصبة تاوريرت الطيني بأبراج مزخرفة ونوافذ ضيقة",
+  "alt": "واجهة قصبة تاوريرت الطينية بأبراجها عند ورزازات",
   "imagereview": "clean · med7 image audit · 2026-12-20",
   "short": "ورزازات تستقبل سفراء إحدى وعشرين دولة",
   "slug": "eco-ouarzazate-ambassadors-tourism-2026",
@@ -47,6 +48,6 @@
   "clip": 244,
   "fit": "2400/1350",
   "maxw": 675,
-  "aspect": "1600/1066",
-  "fignote": "جدار قصبة تاوريرت الطيني بأبراجه المزخرفة ونوافذه الضيقة، وليست صورة لموقع المشروع ولا لاجتماع مع السفراء"
+  "aspect": "2400/1350",
+  "fignote": "واجهة قصبة تاوريرت الطينية بأبراجها ونقوشها الجدارية وسقالات قائمة على جزء من واجهتها، وحوانيت صغيرة عند سفحها، وليست الوفود ولا الاجتماع ولا قاعة الاستعراض ولا مشهدا من زيارة السفراء"
 }
