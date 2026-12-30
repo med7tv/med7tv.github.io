@@ -216,6 +216,14 @@ def build_page(d, date_ar, next_row, rel_rows):
         s = s2
 
     rep(r'<title>.*?</title>', lambda m: '<title>%s | موجة 7</title>' % title, 'title')
+    # Main, 30 Dec 2026: a rebuilt page inherited the TEMPLATE's JSON-LD, because the page is
+    # cut from the newest article and the structured block is not one of the blocks the build
+    # replaces. A Belgian politics page came out of --rebuild claiming to be the dam story:
+    # wrong headline, wrong section, wrong datePublished. The template's structured data is
+    # therefore removed here, and apply_structured.py writes this page's own from the page's
+    # facts — which is the only place those facts live for a page whose record is incomplete.
+    s, _ld_n = re.subn(r'<script type="application/ld\+json">.*?</script>\s*', '', s, flags=re.S)
+    assert _ld_n >= 0, 'structured data: could not clear the template block'
     # the sticky bar: the template is another article, so its bar carried that article's
     # headline on every new page. The bar shows THIS page's headline (audit, 16 Dec).
     rep(r'(<div class="stick" id="stick"><div class="wrap"><span>).*?(</span>)',
@@ -909,7 +917,8 @@ def main(argv):
     # front, and it was NOT in this chain — so a new story left those boxes stale on the
     # other eight fronts and only check_origin could see it. It runs right after
     # publish_list, which is what decides the order the picks are drawn from.
-    for cmd in (['.build/gen_published_at.py'], ['.build/gen_clips.py', 'write'], ['.build/publish_list.py'],
+    for cmd in (['.build/gen_published_at.py'], ['.build/apply_structured.py'],
+                ['.build/gen_clips.py', 'write'], ['.build/publish_list.py'],
                 ['.build/gen_picks.py'],
                 ['.build/gen_fresh.py'], ['.build/gen_brief.py'],
                 ['.build/gen_credits.py'], ['.build/gen_related.py'], ['.build/gen_topics.py'],
