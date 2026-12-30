@@ -5,7 +5,14 @@
 <atom:link href="https://mawja7.com/world.xml" rel="self" type="application/rss+xml"/>
 <description>موجة 7 — أخبار المغرب والعالم</description>
 <language>ar</language>
-<lastBuildDate>Tue, 29 Dec 2026 06:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:00:00 +0000</lastBuildDate>
+<item>
+<title>الأقمار الصناعية ترصد تراجع مخزون بحيرتي سد النهضة وناصر</title>
+<link>https://mawja7.com/world-nile-reservoirs-satellite-decline-2026.html</link>
+<guid isPermaLink="true">https://mawja7.com/world-nile-reservoirs-satellite-decline-2026.html</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+<description>تحليل لصور وبيانات فضائية يرصد أول اختبار جفاف لسد النهضة منذ افتتاحه: أمطار الحوض أقل بـ16 في المائة، وذروة بحيرته تنخفض ثمانية أمتار، وبحيرة ناصر تفقد نحو 13 مليار متر مكعب في سنة</description>
+</item>
 <item>
 <title>ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي</title>
 <link>https://mawja7.com/world-spain-king-tasks-feijoo-government-2026.html</link>
@@ -348,12 +355,5 @@
 <guid isPermaLink="true">https://mawja7.com/world-hejaz-rail.html</guid>
 <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
 <description>الاتفاق يشمل سد الثغرات في الشبكة وترميم أجزاء من سكة الحجاز داخل سوريا.</description>
-</item>
-<item>
-<title>نحو 200 مهاجر سنغالي بين قتيل ومفقود قبالة موريتانيا</title>
-<link>https://mawja7.com/world-mauritania-migrants.html</link>
-<guid isPermaLink="true">https://mawja7.com/world-mauritania-migrants.html</guid>
-<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-<description>الرئيس السنغالي: القوارب انطلقت من بارغني وكايار ومن غامبيا.</description>
 </item>
 </channel></rss>
