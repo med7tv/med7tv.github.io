@@ -19,5 +19,13 @@
   "short": "تحذير من موجة إيبولا جديدة شرق الكونغو",
   "alt": "عاملة صحية بقفازات ونظارات واقية، صورة توضيحية",
   "slug": "health-who-ebola-drc-fighting",
-  "date": ""
+  "date": "",
+  "sources": [
+    {
+      "name": "تحذير منظمة الصحة العالمية حول إيبولا في شرق جمهورية الكونغو الديمقراطية، وتصريحات مسؤولة الاستجابة للوباء",
+      "date": "2026-12-08"
+    }
+  ],
+  "record_quality": "one account of an official warning",
+  "source_note": "No URL. The warning and the official's statements came through reporting, not from the WHO page."
 }
