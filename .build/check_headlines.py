@@ -64,6 +64,33 @@ def main(argv):
             ctx = body[max(0, m.start() - 20):m.end() + 20].replace('\n', ' ')
             print('FAIL %s: stray V in %r' % (os.path.basename(p), ctx)); bad += 1
     print('site scan: %d page(s), %d stray V token(s)' % (scanned, bad))
+    # Main, 30 Dec 2026: the guard measured the record and called the site clean while a page's h1
+    # read 82 characters against a 61-character record title. Two records of one fact, and the guard
+    # looked at the one it could reach. So compare the page's own h1 to the record title, and print
+    # BOTH strings when they differ, so the next reader sees the two sentences, not a count.
+    compared = matched = unrecorded = 0
+    for p in sorted(glob.glob(SITE + '*.html')):
+        rec = SITE + '.build/articles/' + os.path.basename(p)[:-5] + '.json'
+        if not os.path.isfile(rec):
+            unrecorded += 1
+            continue
+        try:
+            want = json.load(open(rec, encoding='utf8')).get('title')
+        except ValueError as e:
+            print('FAIL %s: record is not valid JSON (%s)' % (os.path.basename(p), e)); bad += 1; continue
+        if not want:
+            continue
+        compared += 1
+        got = h1_of(open(p, encoding='utf8').read())
+        if got != want:
+            print('FAIL %s: h1 and record title disagree' % os.path.basename(p))
+            print('     h1     (%d chars): %s' % (len(got or ''), got))
+            print('     record (%d chars): %s' % (len(want), want))
+            bad += 1
+        else:
+            matched += 1
+    print('h1 vs record: %d page(s) compared, %d agree, %d disagree; %d page(s) carry no record and cannot be compared'
+          % (compared, matched, compared - matched, unrecorded))
     print('check_headlines: %s' % ('OK' if not bad else 'FAILED, %d problem(s)' % bad))
     return 0 if not bad else 1
 
