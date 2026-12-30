@@ -451,9 +451,11 @@ def add_section_row(d):
         # Drissi, 21 Dec 2026 (22:23): a card's picture fills its frame edge to edge, cover
         # cropped, whatever the source picture's aspect. The whole-frame treatment belongs to
         # the article's own figure, never to a card, where it leaves side panels.
+        # Main, 30 Dec 2026: a record whose picture was removed gets a text row, not a card
+        # with an empty picture panel — gen_rows reads '' as "no picture" and prints row nopic.
         'img': ('<img src="%s" alt="%s" loading="lazy">' % (
             thumb(d['image']['url'], 400, 207, d['image'].get('crop') or 'top'), d['alt'].strip()))
-            if d.get('image') else '',
+            if (d.get('image') and d['image'].get('url') and not d['image'].get('removed')) else '',
         'chip': d['section'], 'k': d['section'], 'cls': sec_cls + ' th'}
     json.dump(reg, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
