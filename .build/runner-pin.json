@@ -1,10 +1,10 @@
 {
  "file": "~/med7-push/push.sh",
- "sha256": "efec5643ee25cfe5a291749cb233c3814a3fef7911a1654c36dba2dd0b9aab57",
+ "sha256": "cd2dde6c2627373a55552838e8bef889f6d5408f91611826d115d2dc0d09189a",
  "pinned_at": "2026-12-30",
  "approved_by": "main",
- "approval": "main, 30 Dec 2026 04:05: the pin's job is to prove the file has not changed since someone approved it — tonight that someone is me, and I am approving that exact hash.",
- "source": "/workspace/med7-tools/push2.sh, dated 25 Dec 05:40, installed byte for byte",
- "supersedes": "a6f72ca8dd281b335932965796c377bef8bd7ce1f08d17cb53a704ad65c6ed36 (25 Dec 2026, lost when the tools box home was wiped)",
+ "approval": "main, 30 Dec 2026 07:43: \"make it a step that cannot be skipped: after every push, fetch each pushed file from the served URL with a cache-buster and compare it to the built file, and fail the run loudly if any differ\" — and the guard must name the staged-upload cause. That is the change from efec5643ee25 to cd2dde6c2627: push.sh now records every pushed path to /tmp/med7-pushed.txt, hands it to the workspace, and prints PROOF PENDING; .build/verify_push.py does the comparison and fails with the cause named.",
+ "source": "/workspace/med7-tools/push2.sh, updated 30 Dec 2026 07:45 from ~/med7-push/push.sh, byte for byte",
+ "supersedes": "efec5643ee25cfe5a291749cb233c3814a3fef7911a1654c36dba2dd0b9aab57 (30 Dec 2026 04:05, before the proof step was added)",
  "why": "The runner and its pin lived only in the tools box home. The overnight wipe of 30 Dec took both, and the restore had to be asked for rather than proved. This record makes the next restore provable: the hash, the day, who approved it, and where the bytes came from."
 }
