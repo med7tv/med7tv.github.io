@@ -277,10 +277,11 @@
   },
   "culture.html": {
    "groups": [
-    19,
+    20,
     20
    ],
    "order": [
+    "culture-rabat-university-film-festival-2026.html",
     "culture-kasbah-heritage-protection-house-2026.html",
     "culture-toutou-concert-ministry-denial-2026.html",
     "culture-nabil-ayouch-cours-et-sans-tristesse-shoot-2027.html",
@@ -4518,6 +4519,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "culture.html|culture-rabat-university-film-festival-2026.html": {
+   "u": "culture-rabat-university-film-festival-2026.html",
+   "dek": "الدورة الأولى من المهرجان الدولي الجامعي للفيلم والابتكار الرقمي بالرباط تمتد من 28 إلى 30 دجنبر، بمسابقة رسمية في أربع فئات وورشات للمهنيين وتكريم ست شخصيات",
+   "img": "<img src=\"https://mawja7.com/rabat-university-film-festival-2026-12-30t.jpg\" alt=\"متحدث في افتتاح مهرجان الرباط للسينما الجامعية\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }

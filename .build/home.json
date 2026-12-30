@@ -246,27 +246,39 @@
    "items": [
     {
      "type": "big",
-     "u": "culture-kasbah-heritage-protection-house-2026.html",
+     "u": "culture-rabat-university-film-festival-2026.html",
      "wrap": false,
      "cls": "c-culture ",
+     "img": "<img src=\"https://mawja7.com/rabat-university-film-festival-2026-12-30b.jpg\" alt=\"متحدث في افتتاح مهرجان الرباط للسينما الجامعية\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "culture-kasbah-heritage-protection-house-2026.html",
+     "wrap": true,
+     "cls": "c-culture th",
      "img": "<img src=\"https://mawja7.com/kasbah-towers-heritage-illustrative-2026-12-28t.jpg\" alt=\"أبراج قصبة من الطين بلون ترابي تحت سماء باهتة، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "بنسعيد يعرض حماية القصور والقصبات وترميمها بشراكة مع الإسكان",
      "date": "28 دجنبر 2026",
-     "dek": ""
+     "dek": "وزير الشباب والثقافة والتواصل يعرض بمجلس النواب مقاربة تقوم على الحماية القانونية والمادية والترميم، ويشير إلى إدراج قصر الفيضة قرب الريصاني في سجل التراث المعماري والعمراني العربي"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "culture-toutou-concert-ministry-denial-2026.html",
-     "wrap": true,
-     "cls": "c-culture th",
+     "wrap": false,
+     "cls": "c-culture ",
      "img": "<img src=\"https://mawja7.com/concert-stage-lighting-illustrative-2026t.jpg\" alt=\"هيكل إضاءة فوق منصة حفل موسيقي، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "الوزارة تنفي علاقتها بحفل منسوب لطوطو وتقول إنه خارج المغرب",
      "date": "27 دجنبر 2026",
-     "dek": "مصدر في وزارة الشباب والثقافة والرياضة قال إن الوزارة لم تنظم ولم تدعم أي سهرة للفنان، وإن تنظيم الحفلات لا يتطلب ترخيصا خاصا منها"
+     "dek": ""
     },
     {
      "type": "card",
@@ -289,18 +301,6 @@
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "نادي الفنانين المغاربة يتضامن مع جنات بعد وقفها عن الغناء في مصر",
-     "date": "26 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "culture-morocco-live-arts-management-thesis-defence-2026.html",
-     "wrap": false,
-     "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/culture-encgt-defence-2026t.jpg\" alt=\"مناقشة أطروحة دكتوراه بالمدرسة الوطنية للتجارة والتسيير بطنجة\" loading=\"lazy\">",
-     "label": "ثقافة وفن",
-     "k": "ثقافة وفن",
-     "title": "أطروحة دكتوراه بطنجة عن تسيير منظمات الفنون الحية",
      "date": "26 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "culture-rabat-university-film-festival-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
+  },
+  {
    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
    "date": "30 دجنبر 2026",
    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
@@ -543,11 +548,6 @@
    "u": "eco-electricity-demand-imports-2026.html",
    "date": "29 دجنبر 2026",
    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
-  },
-  {
-   "u": "tan-larache-old-courthouse-demolition-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
   }
  ],
  "ticker": [
@@ -560,6 +560,11 @@
    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
    "date": "30 دجنبر 2026",
    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
+  },
+  {
+   "u": "culture-rabat-university-film-festival-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
   },
   {
    "u": "world-spain-king-tasks-feijoo-government-2026.html",
@@ -665,14 +670,17 @@
    "u": "tan-mghogha-eviction-ruling-2027.html",
    "date": "28 دجنبر 2026",
    "title": "محكمة طنجة تؤجل النطق بالحكم في طرد سكان مغوغة إلى 4 يناير"
-  },
-  {
-   "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي"
   }
  ],
  "stories": [
+  {
+   "cls": "c-culture",
+   "u": "culture-rabat-university-film-festival-2026.html",
+   "au": "389",
+   "k": "ثقافة وفن",
+   "img": "https://mawja7.com/rabat-university-film-festival-2026-12-30.jpg",
+   "title": "الرباط: 20 فيلما جامعيا على سبع جوائز"
+  },
   {
    "cls": "c-economy",
    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28t.jpg",
    "k": "صحة",
    "title": "تصعيد الممرضين وتقنيي الصحة"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-domestic-tourism-prices-house-2026.html",
-   "au": "364",
-   "img": "https://mawja7.com/hotel-room-illustrative-2026-12-28t.jpg",
-   "k": "اقتصاد",
-   "title": "نواب ينتقدون أسعار السياحة الداخلية"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-culture",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/rabat-university-film-festival-2026-12-30.jpg",
+    "u": "culture-rabat-university-film-festival-2026.html",
+    "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز",
+    "whole": false,
+    "ar": "",
+    "k": "ثقافة وفن",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg",
     "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
     "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29.jpg",
-    "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق",
-    "whole": false,
-    "ar": "",
-    "k": "طنجة",
     "d": "29 دجنبر 2026"
    }
   ]
