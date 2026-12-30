@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
+     "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/road-maintenance-works-2026-12-30t.jpg\" alt=\"أشغال تعبيد طريق جديدة\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/zakoura-watermelon-clearance-2026-12-30t.jpg\" alt=\"جرافتان في حقل أُتلفت فيه زراعة البطيخ بزاكورة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت",
      "date": "30 دجنبر 2026",
-     "dek": ""
+     "dek": "عمالة الإقليم ترفع حصيلة الإزالة بتافراوت من 12 إلى نحو 17 هكتارا، في إطار تفعيل قرار عاملي صادر في 14 أكتوبر 2026 وتشديد المراقبة على الزراعات المستهلكة للمياه"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "مذكرة الظرفية الاقتصادية لشهر دجنبر: الاستهلاك ارتفع 8,5 في المائة إلى متم أكتوبر والإنتاج الوطني 2,4 في المائة، وكلفة واردات الطاقة تجاوزت 130 مليار درهم"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/lekjaa-portrait-2026-12-29t.jpg\" alt=\"فوزي لقجع في سياق حكومي\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح",
      "date": "29 دجنبر 2026",
-     "dek": "وزير الاقتصاد والمالية يتولى رئاسة مجلس الإدارة بعد انتقال الشركة إلى نظام حكامة موحد، والزعابي نائبا للرئيس ممثلا للجانب الإماراتي"
+     "dek": ""
     },
     {
      "type": "card",
@@ -170,18 +182,6 @@
      "k": "اقتصاد",
      "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة",
      "date": "29 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-domestic-tourism-prices-house-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/hotel-room-illustrative-2026-12-28t.jpg\" alt=\"غرفة فندقية بسرير وأباجورتين ونافذة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "نواب ينتقدون أسعار السياحة الداخلية ووزير يعلن برنامجا وطنيا",
-     "date": "28 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -249,7 +249,7 @@
      "u": "culture-rabat-university-film-festival-2026.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/rabat-university-film-festival-2026-12-30b.jpg\" alt=\"متحدث في افتتاح مهرجان الرباط للسينما الجامعية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/rabat-university-film-festival-2026-12-30t.jpg\" alt=\"متحدث في افتتاح مهرجان الرباط للسينما الجامعية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز",
@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+     "u": "health-rural-health-services-four-levels-2026.html",
      "wrap": false,
      "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/driouch-hospital-2026-12-30t.jpg\" alt=\"مبنى مستشفى الدريوش\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/bouchawen-health-centre-2026-12-29t.jpg\" alt=\"مدخل المركز الصحي القروي ببوشاون\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات",
      "date": "29 دجنبر 2026",
-     "dek": ""
+     "dek": "مركز أنوال بجماعة بوشاون مغلق منذ نحو شهر، وساكنة المنطقة تقصد تاسنت للعلاجات والتلقيحات، وقائد المنطقة يتحدث عن مهلة شهر وممرض قد يلتحق في 2027"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-food-chemical-residues-monitoring-2026.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/packed-peppers-market-2026-12-29t.jpg\" alt=\"فلفل معبأ في صناديق بمحل تجاري\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة",
      "date": "29 دجنبر 2026",
-     "dek": "جواب كتابي لوزير الفلاحة يوضح منظومة رصد المبيدات والأدوية البيطرية والملوثات، ويكشف حجز وإتلاف 2276 طنا وتحرير 532 محضر مخالفة إلى شتنبر الماضي"
+     "dek": ""
     },
     {
      "type": "card",
@@ -475,18 +487,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "الممرضون يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق 2024",
-     "date": "28 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-drug-supplies-8000-posts-house-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/hospital-ward-illustrative-2026-12-28t.jpg\" alt=\"جناح بمستشفى بأسرّة فارغة وستائر عزل، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "بجيجو: 78 مليون درهم أدوية وثمانية آلاف منصب صحي في 2027",
      "date": "28 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,16 @@
  ],
  "tline": [
   {
+   "u": "health-rural-health-services-four-levels-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
+  },
+  {
+   "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
+  },
+  {
    "u": "culture-rabat-university-film-festival-2026.html",
    "date": "30 دجنبر 2026",
    "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
@@ -538,16 +548,6 @@
    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
    "date": "30 دجنبر 2026",
    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
-  },
-  {
-   "u": "health-bouchawen-rural-health-centre-closure-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
-  },
-  {
-   "u": "eco-electricity-demand-imports-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
   }
  ],
  "ticker": [
@@ -557,9 +557,19 @@
    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
   },
   {
+   "u": "health-rural-health-services-four-levels-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
+  },
+  {
    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
    "date": "30 دجنبر 2026",
    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
+  },
+  {
+   "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
   },
   {
    "u": "culture-rabat-university-film-festival-2026.html",
@@ -660,33 +670,39 @@
    "u": "world-cuba-havana-strike-drone-programme-2026.html",
    "date": "28 دجنبر 2026",
    "title": "ترامب يعلن ضربة أميركية على مسيّرات كوبا واستهداف ميناء هافانا"
-  },
-  {
-   "u": "world-cuba-havana-response-sovereignty-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "هافانا تطالب باحترام سيادتها وترفض حجة الأمن القومي الأميركي"
-  },
-  {
-   "u": "tan-mghogha-eviction-ruling-2027.html",
-   "date": "28 دجنبر 2026",
-   "title": "محكمة طنجة تؤجل النطق بالحكم في طرد سكان مغوغة إلى 4 يناير"
   }
  ],
  "stories": [
   {
+   "cls": "c-health",
+   "u": "health-rural-health-services-four-levels-2026.html",
+   "au": "391",
+   "k": "صحة",
+   "img": "https://mawja7.com/driouch-hospital-2026-12-30t.jpg",
+   "title": "2221 مؤسسة صحية أولية بالقرى و100 وحدة متنقلة"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
+   "au": "390",
+   "img": "https://mawja7.com/road-maintenance-works-2026-12-30t.jpg",
+   "k": "اقتصاد",
+   "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق"
+  },
+  {
    "cls": "c-culture",
    "u": "culture-rabat-university-film-festival-2026.html",
    "au": "389",
+   "img": "https://mawja7.com/rabat-university-film-festival-2026-12-30t.jpg",
    "k": "ثقافة وفن",
-   "img": "https://mawja7.com/rabat-university-film-festival-2026-12-30.jpg",
    "title": "الرباط: 20 فيلما جامعيا على سبع جوائز"
   },
   {
    "cls": "c-economy",
    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
    "au": "388",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30t.jpg",
+   "k": "اقتصاد",
    "title": "إتلاف 17 هكتارا من البطيخ المخالف بزاكورة"
   },
   {
@@ -856,29 +872,33 @@
    "img": "https://mawja7.com/footballs-training-illustrative-2026-12-28t.jpg",
    "k": "رياضة",
    "title": "حكيمي أفضل مدافع في العالم"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-mghogha-eviction-ruling-2027.html",
-   "au": "366",
-   "img": "https://mawja7.com/tangier-hillside-houses-illustrative-2026-12-28t.jpg",
-   "k": "طنجة",
-   "title": "تأجيل الحكم في شكاية طرد سكان مغوغة"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-nurses-union-escalation-2026.html",
-   "au": "365",
-   "img": "https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28t.jpg",
-   "k": "صحة",
-   "title": "تصعيد الممرضين وتقنيي الصحة"
   }
  ],
  "hero": {
-  "cls": "hero c-culture",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/driouch-hospital-2026-12-30.jpg",
+    "u": "health-rural-health-services-four-levels-2026.html",
+    "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة",
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/road-maintenance-works-2026-12-30.jpg",
+    "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
+    "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/rabat-university-film-festival-2026-12-30.jpg",
     "u": "culture-rabat-university-film-festival-2026.html",
     "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز",
@@ -906,26 +926,6 @@
     "ar": "",
     "k": "سياسة",
     "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg",
-    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
-    "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات",
-    "whole": false,
-    "ar": "",
-    "k": "صحة",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/power-pylons-dusk-2026-12-29.jpg",
-    "u": "eco-electricity-demand-imports-2026.html",
-    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "29 دجنبر 2026"
    }
   ]
  }

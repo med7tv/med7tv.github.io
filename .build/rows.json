@@ -16,9 +16,9 @@
     "tan-tarifa-port-closure-ferries-tangier-2026.html",
     "tan-btr-tender-us-export-rules-2026.html",
     "tan-fnideq-ceuta-border-security-new-year-2026.html",
+    "tan-grand-stade-tanger-security-tender-2026.html",
     "tan-tangier-airport-traffic-november-2026.html",
     "tan-loukkos-olive-mill-pollution-fines-2026.html",
-    "tan-grand-stade-tanger-security-tender-2026.html",
     "tan-tanger-region-sorep-company-2026.html",
     "tan-wali-private-clinics-meeting-2026.html",
     "tan-health-group-care-pathways-2026.html",
@@ -99,9 +99,10 @@
   },
   "economy.html": {
    "groups": [
-    53
+    58
    ],
    "order": [
+    "eco-roads-maintenance-budget-baraka-parliament-2026.html",
     "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
     "eco-electricity-demand-imports-2026.html",
     "eco-lekjaa-maroc-telecom-board-chair-2026.html",
@@ -136,26 +137,30 @@
     "eco-treasury-debt-external-share-69.html",
     "eco-umt-wage-demand-25-30.html",
     "eco-cereals-december-rain-deficit.html",
-    "eco-pm-questioning-purchasing-power-2026.html",
-    "eco-algeciras-tanger-med-trucks-500k-2026.html",
     "eco-inflation-november-2026-tangier-tetouan.html",
     "eco-agri-inputs-payment-180-days-2026.html",
+    "eco-pm-questioning-purchasing-power-2026.html",
+    "eco-algeciras-tanger-med-trucks-500k-2026.html",
     "eco-ouarzazate-ambassadors-tourism-2026.html",
     "eco-morocco-india-trade-surplus-2026.html",
     "eco-newyear-hotels-north-2026.html",
     "eco-holdings-tax-groups-lekjaa-2026.html",
     "eco-cndp-ai-procurement-data-2026.html",
     "eco-made-in-europe-cars-morocco-2026.html",
+    "eco-waste-nonferrous-list-exclusion-2026.html",
+    "eco-scrap-iron-steel-export-list-2026.html",
+    "eco-dates-import-spec-2027-2026.html",
     "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
     "eco-amf-loan-agreement-563-million-2026.html",
     "eco-tanger-med-marsa-maroc-stake-2026.html",
     "eco-tourism-21-8-million-visitors-2027.html",
-    "eco-scrap-iron-steel-export-list-2026.html",
     "eco-mandarins-russia-imports-23k-tonnes-2026.html",
-    "eco-waste-nonferrous-list-exclusion-2026.html",
-    "eco-dates-import-spec-2027-2026.html",
     "eco-bam-jawahri-financial-resilience-2026.html",
-    "eco-diesel-price-cut-52-centimes-2026.html"
+    "eco-diesel-price-cut-52-centimes-2026.html",
+    "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
+    "eco-parliament-car-rental-tender-december.html",
+    "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "eco-crypto-half-value-slide.html"
    ],
    "lead": 1,
    "older": [
@@ -341,8 +346,8 @@
     "world-un-caretaker-secretary-general-pollard-2026.html",
     "world-beirut-roads-closure-hezbollah-2026-12-23.html",
     "world-philippines-sotto-vice-president-2026.html",
-    "world-storm-diane-spain-2026.html",
     "world-renfe-gls-data-breach-2026.html",
+    "world-storm-diane-spain-2026.html",
     "world-hormuz-tankers-mines-2026.html",
     "world-bitcoin-2026-halves-crypto-losses.html",
     "world-gansu-earthquake-39-dead.html",
@@ -419,25 +424,25 @@
     "soc-rainfall-readings-24h-2026.html",
     "soc-dgsn-medals-294-2026.html",
     "soc-drought-third-driest-season-start-2026.html",
-    "soc-eid-livestock-herd-belfkih-2026.html",
+    "soc-snow-alert-four-provinces-2026.html",
     "soc-professional-competency-exams-phones-2026.html",
+    "soc-eid-livestock-herd-belfkih-2026.html",
     "society-internet-age-ban-under-12-2026.html",
     "soc-social-support-agency-500k-2026.html",
     "soc-marine-warning-waves-seven-metres-2026.html",
     "soc-rabat-declaration-disability-2026.html",
-    "soc-snow-alert-four-provinces-2026.html",
     "soc-youth-support-programmes-review-nador-2026.html",
-    "society-autism-children-school-registration-question-2026.html",
     "society-taounate-teacher-pupils-photos-warning-2026.html",
+    "society-autism-children-school-registration-question-2026.html",
     "society-ouahbi-family-code-children-internet-2026.html",
     "soc-tinghir-taxi-insult-prosecution.html",
     "soc-weather-rain-returns-north-thursday.html",
     "soc-higher-education-strike-december-15-16.html",
+    "soc-lemris-fire-berkane.html",
     "tangier-school-land-shortage-academy.html",
     "soc-moroccan-phd-honoured-denmark.html",
     "soc-ighil-al-haouz-earthquake-explained.html",
     "tech-ride-hailing-regulation-2030.html",
-    "soc-lemris-fire-berkane.html",
     "society-tinhir-cooperatives-ile-saint-denis.html",
     "soc-ifrane-snow-clearance-plan.html",
     "soc-education-council-decade-report.html",
@@ -478,9 +483,10 @@
   },
   "health.html": {
    "groups": [
-    51
+    52
    ],
    "order": [
+    "health-rural-health-services-four-levels-2026.html",
     "health-bouchawen-rural-health-centre-closure-2026.html",
     "health-food-chemical-residues-monitoring-2026.html",
     "health-nurses-union-escalation-2026.html",
@@ -497,8 +503,8 @@
     "health-minister-emergency-measures-2026.html",
     "health-moroccan-surgeon-florence-retina.html",
     "soc-health-reference-tariff-2006.html",
-    "health-private-sector-cheques-bijou-2026.html",
     "health-mers-china-who-2026.html",
+    "health-private-sector-cheques-bijou-2026.html",
     "health-cannabis-medical-casablanca-2026.html",
     "health-uhc-tokyo-forum-2026.html",
     "health-east-hospitals-visit-2026.html",
@@ -556,18 +562,18 @@
     "sci-china-us-chip-export-controls-2026.html",
     "tech-dgsn-remote-id-renewal-2026.html",
     "tech-maroc-telecom-dataprotect-acquisition-2026.html",
-    "tech-fez-flood-ai-models-comparison-2026.html",
     "tech-moulouya-flood-susceptibility-2026.html",
+    "tech-fez-flood-ai-models-comparison-2026.html",
     "tech-webb-hebe-first-stars-2026.html",
     "tech-morocco-india-digital-payments-2026.html",
     "tech-sumsub-identity-fraud-2026.html",
     "tech-khadamat-judicial-documents-platform-2026.html",
     "tech-ump-dla-1-pristine-galaxy-2026.html",
     "tech-dgssi-ai-secure-use-guide.html",
+    "tech-oncf-cybersecurity-tender-17m.html",
     "tech-meta-apps-outage-december-14.html",
     "tech-court-of-accounts-5g-report.html",
     "tech-microsoft-outage-indigo-flight-cancellations.html",
-    "tech-oncf-cybersecurity-tender-17m.html",
     "tech-meta-whatsapp-ai-assistants-ban.html",
     "tech-ride-hailing-regulation-2030.html",
     "tech-euro-digital-bam-2026.html",
@@ -2531,7 +2537,7 @@
   "tech.html|tech-oncf-cybersecurity-tender-17m.html": {
    "u": "tech-oncf-cybersecurity-tender-17m.html",
    "dek": "طلب عروض دولي لإعادة هيكلة منظومة الأمن المعلوماتي، مع فتح الأظرفة في 27 يناير 2027 بالرباط، وثلاثة أشطر تشمل الحسابات ذات الامتيازات وحماية البريد وبوابة التصفح الآمنة.",
-   "img": "<img src=\"https://mawja7.com/images/1308f787c2t.jpg\" alt=\"قطار البراق السريع متوقف في محطة طنجة المدينة، وإلى جانبه رصيف ولوحات إرشادية للمكتب الوطني للسكك الحديدية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/images/1308f787c2t.jpg\" alt=\"قطار البراق متوقف في محطة طنجة المدينة\" loading=\"lazy\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
@@ -2547,7 +2553,7 @@
   "economy.html|eco-wheat-harvest-forecast-7-5-million-tonnes.html": {
    "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
    "dek": "التقرير الشهري لوزارة الزراعة الأمريكية يتوقع تراجع واردات المغرب من القمح بنحو 44 في المائة خلال الموسم التسويقي 2026-2027.",
-   "img": "<img src=\"https://mawja7.com/images/db813da2cb.jpg\" alt=\"سنابل قمح ذهبية ناضجة في حقل، تحت سماء زرقاء صافية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/images/db813da2cbt.jpg\" alt=\"سنابل قمح ناضجة في حقل تحت سماء صافية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2803,7 +2809,7 @@
   "society.html|society-taounate-teacher-pupils-photos-warning-2026.html": {
    "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
    "dek": "المديرية الإقليمية للتربية أصدرت بلاغا توضيحيا قالت فيه إن المعني نشر صورا ومقاطع لمتعلمين واستعمل صورا أخرى في طلب مساعدات دون موافقات مسبقة، وإنها وجهت إليه إنذارا.",
-   "img": "<img src=\"https://mawja7.com/school-taounate-2026t.jpg\" alt=\"بناية مدرسة قروية وسورها الملون في المغرب، بصورة لا تظهر فيها وجوه التلاميذ\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/school-taounate-2026t.jpg\" alt=\"بناية مدرسة قروية، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2883,15 +2889,15 @@
   "society.html|soc-professional-competency-exams-phones-2026.html": {
    "u": "soc-professional-competency-exams-phones-2026.html",
    "dek": "مذكرة إلى الأكاديميات تشمل مراقبة المترشحين بآلات كشف عند المداخل وأنظمة رصد أوتوماتيكي وفرقا قارة لمكافحة الغش.",
-   "img": "<img src=\"https://mawja7.com/soc-exams-classroom-2026t.jpg\" alt=\"متدربون داخل قاعة درس بالمغرب\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/soc-exams-classroom-2026t.jpg\" alt=\"متدربون داخل قاعة درس، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
   },
   "society.html|soc-eid-livestock-herd-belfkih-2026.html": {
    "u": "soc-eid-livestock-herd-belfkih-2026.html",
-   "dek": "بلفقيه قال إن معطيات القطيع رُفعت رسميا إلى الملك بصفته أمير المؤمنين، وإن القرار في شعيرة عيد الأضحى يعود إليه، وإن الحكومة التزمت بإعادة تكوين القطيع والرفع من الاستيراد.",
-   "img": "<img src=\"https://mawja7.com/sheep-flock-grazing-pexels-2026t.jpg\" alt=\"قطيع أغنام يرعى في مرج أخضر قرب أيتزر\" loading=\"lazy\">",
+   "dek": "سمير بلفقيه قال في الندوة الأسبوعية إن معطيات القطيع رُفعت رسميا إلى الملك بمقتضى الفصل 41 من الدستور، وإن القرار في شعيرة عيد الأضحى يعود إليه، وإن أي تقدير آخر لا يُلزم الحكومة",
+   "img": "<img src=\"https://mawja7.com/soc-eid-herd-sheep-aitzer-2026t.jpg\" alt=\"قطيع أغنام يرعى في مرج أخضر، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2930,8 +2936,8 @@
   },
   "economy.html|eco-dates-import-spec-2027-2026.html": {
    "u": "eco-dates-import-spec-2027-2026.html",
-   "dek": "الفيدرالية البيمهنية للتمور أعدت مشروع دفتر تحملات يشترط مهنيا نشيطا في القطاع ومستودعا مرخصا، ووزارة الفلاحة لم تصادق عليه بعد في صيغة ملزمة.",
-   "img": "<img src=\"https://mawja7.com/dates-import-spec-2027-2026t.jpg\" alt=\"تمور معروضة للبيع في أكياس شفافة داخل قفة\" loading=\"lazy\">",
+   "dek": "الفيدرالية البيمهنية للتمور أعدت مشروع دفتر تحملات يشترط مهنيا نشيطا في القطاع ومستودعا مرخصا، ووزارة الفلاحة لم تصادق عليه بعد في صيغة ملزمة",
+   "img": "<img src=\"https://mawja7.com/dates-import-spec-2027-2026t.jpg\" alt=\"حبات تمر بنية اللون متقاربة\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2946,8 +2952,8 @@
   },
   "economy.html|eco-waste-nonferrous-list-exclusion-2026.html": {
    "u": "eco-waste-nonferrous-list-exclusion-2026.html",
-   "dek": "وثيقة مؤرخة في 15 دجنبر وتحت مرجع SWD(2026) 367 final تشير إلى نقائص في قدرات المعالجة ومراقبة التلوث، مع موافقة مبدئية على ثلاثة أصناف أخرى من النفايات.",
-   "img": "<img src=\"https://mawja7.com/eco-waste-mooring-tanger-med-2026t.jpg\" alt=\"عمال يربطون سفينة في ميناء طنجة المتوسط\" loading=\"lazy\">",
+   "dek": "وثيقة مؤرخة في 15 دجنبر وتحت مرجع SWD(2026) 367 final تشير إلى نقائص في قدرات المعالجة ومراقبة التلوث، مع موافقة مبدئية على ثلاثة أصناف أخرى من النفايات",
+   "img": "<img src=\"https://mawja7.com/eco-waste-mooring-tanger-med-2026t.jpg\" alt=\"حاويات شحن في ميناء\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2962,8 +2968,8 @@
   },
   "economy.html|eco-scrap-iron-steel-export-list-2026.html": {
    "u": "eco-scrap-iron-steel-export-list-2026.html",
-   "dek": "النص التنظيمي C(2026) 9161 المعتمد في 15 دجنبر يراجع التوجه الأولي، ويشترط إجراءات إخطار وموافقة مسبقة على الشحنات الموجهة إلى المغرب.",
-   "img": "<img src=\"https://mawja7.com/eco-scrap-exports-morocco-2026t.jpg\" alt=\"خردة حديد مضغوطة في ساحة ميناء\" loading=\"lazy\">",
+   "dek": "النص التنظيمي C(2026) 9161 المعتمد في 15 دجنبر يراجع التوجه الأولي، ويشترط إجراءات إخطار وموافقة مسبقة على الشحنات الموجهة إلى المغرب",
+   "img": "<img src=\"https://mawja7.com/eco-scrap-exports-morocco-2026t.jpg\" alt=\"كومة كبيرة من الخردة المعدنية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -2986,8 +2992,8 @@
   },
   "health.html|health-government-committee-health-sector-2026.html": {
    "u": "health-government-committee-health-sector-2026.html",
-   "dek": "الاجتماع انعقد الأربعاء بالرباط بعد بلاغ الديوان الملكي، وخلص إلى لجنة تقنية وطنية تبدأ أشغالها الخميس تليها لجان محلية.",
-   "img": "<img src=\"https://mawja7.com/health-gov-committee-2026t.jpg\" alt=\"رئيسة الحكومة تترأس اجتماعا حول قطاع الصحة بالرباط\" loading=\"lazy\">",
+   "dek": "الاجتماع انعقد بالرباط بعد بلاغ الديوان الملكي، وخلص إلى لجنة تقنية وطنية تبدأ أشغالها الخميس تليها لجان محلية",
+   "img": "<img src=\"https://mawja7.com/health-gov-committee-2026t.jpg\" alt=\"اجتماع حكومي حول قطاع الصحة بالرباط\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
@@ -3002,8 +3008,8 @@
   },
   "tech.html|tech-khadamat-judicial-documents-platform-2026.html": {
    "u": "tech-khadamat-judicial-documents-platform-2026.html",
-   "dek": "منصة «خدمات – KHADAMAT» تتيح للمواطنين داخل المغرب وخارجه وللمحامين طلب الوثائق وتتبعها دون التنقل، وتشمل الشكاية الإلكترونية وطلب المواعيد.",
-   "img": "<img src=\"https://mawja7.com/tech-khadamat-portal-2026t.jpg\" alt=\"الصفحة الرئيسية لبوابة الخدمات الرقمية لرئاسة النيابة العامة\" loading=\"lazy\">",
+   "dek": "منصة «خدمات – KHADAMAT» تتيح للمواطنين داخل المغرب وخارجه وللمحامين طلب الوثائق وتتبعها دون التنقل، وتشمل الشكاية الإلكترونية وطلب المواعيد",
+   "img": "<img src=\"https://mawja7.com/tech-khadamat-portal-2026t.jpg\" alt=\"لقطة من بوابة خدمات الإلكترونية للنيابة العامة\" loading=\"lazy\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
@@ -3074,8 +3080,8 @@
   },
   "society.html|soc-snow-alert-four-provinces-2026.html": {
    "u": "soc-snow-alert-four-provinces-2026.html",
-   "dek": "المديرية العامة للأرصاد الجوية تتوقع الثلوج فوق مرتفعات 2000 متر في ميدلت وبني ملال وأزيلال والحوز، من السادسة مساء الخميس إلى السادسة صباح الجمعة.",
-   "img": "<img src=\"https://mawja7.com/soc-snow-azilal-2026t.jpg\" alt=\"قرية بإقليم أزيلال ومنحدرات مغطاة بالثلوج والأشجار\" loading=\"lazy\">",
+   "dek": "المديرية العامة للأرصاد الجوية تتوقع الثلوج فوق مرتفعات 2000 متر في ميدلت وبني ملال وأزيلال والحوز، من السادسة مساء الخميس إلى السادسة صباح الجمعة",
+   "img": "<img src=\"https://mawja7.com/soc-snow-azilal-2026t.jpg\" alt=\"قرية جبلية مغطاة بالثلوج\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -3106,16 +3112,16 @@
   },
   "tech.html|tech-sumsub-identity-fraud-2026.html": {
    "u": "tech-sumsub-identity-fraud-2026.html",
-   "dek": "تقرير «الاحتيال في الهوية 2026-2027» لشركة Sumsub بني على 5.8 ملايين عينة احتيال واستطلاع أزيد من 1400 مختص، ويسجل تراجع المعدل العالمي إلى 1.6 في المائة.",
-   "img": "<img src=\"https://mawja7.com/tech-sumsub-identity-fraud-2026t.jpg\" alt=\"غلاف تقرير الاحتيال في الهوية لسنة 2026: لقطة جوية لرصيف مشاة وسط حشد\" loading=\"lazy\">",
+   "dek": "تقرير «الاحتيال في الهوية 2026-2027» لشركة Sumsub بني على 5.8 ملايين عينة احتيال واستطلاع أزيد من 1400 مختص، ويسجل تراجع المعدل العالمي إلى 1.6 في المائة",
+   "img": "<img src=\"https://mawja7.com/tech-sumsub-identity-fraud-2026t.jpg\" alt=\"غلاف تقرير الاحتيال في الهوية 2026-2027\" loading=\"lazy\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
   },
   "world.html|world-hormuz-tankers-mines-2026.html": {
    "u": "world-hormuz-tankers-mines-2026.html",
-   "dek": "البيان نقلته هيئة الإذاعة الإيرانية، وقال إن الناقلتين كانتا تبحران في مسارات غير مرخص لها، وإنهما ما زالتا تحترقان قرب جزيرة غنام شرقي المضيق. لا تأكيد مستقل للواقعة حتى الآن.",
-   "img": "<img src=\"https://mawja7.com/world-hormuz-tankers-mines-2026t.jpg\" alt=\"مضيق هرمز وخليج عمان ليلا من مدار الأرض، وأضواء المدن على الساحلين\" loading=\"lazy\">",
+   "dek": "البيان نقلته هيئة الإذاعة الإيرانية، وقال إن الناقلتين كانتا تبحران في مسارات غير مرخص لها، وإنهما ما زالتا تحترقان قرب جزيرة غنام شرقي المضيق. لا تأكيد مستقل للواقعة حتى الآن",
+   "img": "<img src=\"https://mawja7.com/world-hormuz-tankers-mines-2026t.jpg\" alt=\"مضيق هرمز وخليج عمان ليلا من مدار الأرض\" loading=\"lazy\">",
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
@@ -3226,8 +3232,8 @@
   },
   "world.html|world-renfe-gls-data-breach-2026.html": {
    "u": "world-renfe-gls-data-breach-2026.html",
-   "dek": "شركة السكك الحديدية الحكومية تقول إن متسللين وصلوا إلى عناوين البريد وأرقام الهواتف وكلمات مرور برنامج الولاء، وشركة تابعة لمجموعة «جي إل إس» تعلن تسريب أسماء وعناوين مرسلي الطرود ومتسلميها",
-   "img": "<img src=\"https://mawja7.com/world-renfe-gls-data-breach-2026t.jpg\" alt=\"قطار أبيض وأحمر تابع لشركة رينفي يسير على سكة حديد بين إشارات وأعمدة كهرباء\" loading=\"lazy\">",
+   "dek": "شركة السكك الحديدية الحكومية تقول إن متسللين وصلوا إلى عناوين البريد وأرقام الهواتف وكلمات مرور برنامج الولاء، وشركة تابعة لمجموعة «جي إل إس» تعلن تسريب أسماء وعناوين مرسلي الطرود",
+   "img": "<img src=\"https://mawja7.com/renfe-ave-s103-atocha-2026-12-30t.jpg\" alt=\"قطار رنفي من طراز S-103 عند رصيف محطة\" loading=\"lazy\">",
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
@@ -3274,8 +3280,8 @@
   },
   "tech.html|tech-moulouya-flood-susceptibility-2026.html": {
    "u": "tech-moulouya-flood-susceptibility-2026.html",
-   "dek": "بحث نشرته مجلة «أبلايد ساينسز» يضع 37.8 في المائة من حوض ملوية الأعلى والأوسط في فئتي القابلية المرتفعة والمرتفعة جدا، بينها 210 دواوير و32 ألف هكتار مسقي في الفئة المرتفعة وحدها",
-   "img": "<img src=\"https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg\" alt=\"خريطة ملونة لحوض ملوية تظهر باللون الأحمر الفاتح مناطق عالية القابلية للفيضان على طول الأودية والسفوح، وباللون الأزرق مناطق منخفضة القابلية، مع أسماء مدن مثل إيتزر وبومية وتونفيت\" loading=\"lazy\">",
+   "dek": "بحث منشور في مجلة علمية متخصصة يضع 37.8 في المائة من حوض ملوية الأعلى والأوسط في فئتي القابلية المرتفعة والمرتفعة جدا، بينها 210 دواوير و32 ألف هكتار مسقي في الفئة المرتفعة وحدها",
+   "img": "<img src=\"https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg\" alt=\"جسر فوق نهر بمياه موحلة بعد فيضان، من الجو\" loading=\"lazy\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
@@ -3323,7 +3329,7 @@
   "health.html|health-mers-china-who-2026.html": {
    "u": "health-mers-china-who-2026.html",
    "dek": "إشعار منظمة الصحة العالمية يقول إن السلطات الصينية أبلغتها في 18 دجنبر بثلاث حالات مؤكدة في أورومتشي، جميعها فوق الخمسين ولها أمراض مزمنة، مع متابعة 367 مخالطا دون تسجيل إصابات ثانوية حتى الآن",
-   "img": "<img src=\"https://mawja7.com/mers-china-quarantine-drill-2015t.jpg\" alt=\"عنصران من الحجر الصحي ببذلتين واقيتين بيضاء وقناعين، يقفان في ميناء قرب حاويات، وأمامهما لوحة زرقاء بالصينية وأكياس صفراء للنفايات\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/mers-cov-particle-micrograph-2026-12-30t.jpg\" alt=\"صورة مجهرية إلكترونية ملوّنة لجسيمات فيروس كورونا المسبب لمتلازمة الشرق الأوسط التنفسية\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
@@ -3331,7 +3337,7 @@
   "economy.html|eco-inflation-november-2026-tangier-tetouan.html": {
    "u": "eco-inflation-november-2026-tangier-tetouan.html",
    "dek": "مذكرة المندوبية السامية للتخطيط تسجل ارتفاعا شهريا بنسبة 0.4 في المائة مدفوعا بالخضر، ومتوسط سنة كاملة يبلغ 1.5 في المائة بتطوان و1 في المائة بطنجة مقابل 0.7 في المائة وطنيا",
-   "img": "<img src=\"https://mawja7.com/eco-inflation-november-2026-tangier-tetouant.jpg\" alt=\"سوق مفتوحة تحت خيام قماشية، وأكوام من الخضر والفواكه على الأرض وفي أقفاص بلاستيكية، وناس يتجولون بينها تحت سماء صافية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/eco-inflation-november-2026-tangier-tetouant.jpg\" alt=\"خضر متنوعة معروضة في سوق شعبي\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -3346,16 +3352,16 @@
   },
   "tech.html|tech-fez-flood-ai-models-comparison-2026.html": {
    "u": "tech-fez-flood-ai-models-comparison-2026.html",
-   "dek": "دراسة في مجلة GeoHazards تقارن وفق بروتوكول مضبوط أربع بنى حسابية وخمسة إعدادات تدريب وخمس وحدات انتباه داخل نموذج واحد، وتخلص إلى أن أكبر الخسائر تأتي من إعدادات التدريب غير الملائمة وليس من حجم النموذج",
-   "img": "<img src=\"https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg\" alt=\"خمسة أعمدة متجاورة في صفين: صورة رادارية رمادية، ثم خريطة زرقاء على خلفية داكنة للفيضان، ثم ثلاث خرائط توقع بأشكال متقاربة\" loading=\"lazy\">",
+   "dek": "دراسة في مجلة علمية تقارن وفق بروتوكول مضبوط أربع بنى حسابية وخمسة إعدادات تدريب وخمس وحدات انتباه داخل نموذج واحد، وتخلص إلى أن أكبر الخسائر تأتي من إعدادات التدريب غير الملائمة وليس من حجم النموذج",
+   "img": "<img src=\"https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg\" alt=\"خريطة رقمية لمساحات مغمورة بالمياه من صور الرادار\" loading=\"lazy\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
   },
   "culture.html|cul-saqqara-19th-dynasty-discovery-2026.html": {
    "u": "cul-saqqara-19th-dynasty-discovery-2026.html",
-   "dek": "وزارة السياحة والآثار المصرية تعلن العثور على بئر دفن وحجرات من الأسرة التاسعة عشرة، بينها تابوت من الجرانيت الوردي للملكة إيزيس نفرت وتابوت للأمير خع إم واست، وحجرة مغلقة بحالتها الأصلية تضم أواني ألباستر وتمائم",
-   "img": "<img src=\"https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026t.jpg\" alt=\"أوانٍ أسطوانية وأغطية من الألباستر بلون عاجي، بينها غطاء على هيئة رأس آدمي بشعر مستعار، ورأس منحوت صغير على قاعدة، وقطعة حجرية مستطيلة منقوشة، معروضة على طاولة بيضاء\" loading=\"lazy\">",
+   "dek": "وزارة السياحة والآثار المصرية تعلن العثور على بئر دفن وحجرات من الأسرة التاسعة عشرة، بينها تابوت من الجرانيت الوردي للملكة إيزيس نفرت وتابوت للأمير خع إم واست، وحجرة مغلقة بحالتها الأصلية",
+   "img": "<img src=\"https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026t.jpg\" alt=\"تابوت حجري داخل حجرة دفن أثرية\" loading=\"lazy\">",
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
@@ -3635,7 +3641,7 @@
   "tangier.html|tan-grand-stade-tanger-security-tender-2026.html": {
    "u": "tan-grand-stade-tanger-security-tender-2026.html",
    "dek": "طلب عروض مفتوح لخدمات الحراسة والمراقبة بالملعب الكبير لطنجة ومرافقه وثلاثة ملاعب تدريب ملحقة، بكلفة سنوية تقديرية 5.203.560 درهما وضمان مؤقت 70 ألف درهم.",
-   "img": "<img src=\"sport-stand-empty-pexels-2026t.jpg\" alt=\"مدرجات ملعب كبير بمقاعد زرقاء فارغة\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/stadium-night-illustrative-2026t.jpg\" alt=\"ملعب رياضي ليلا تحت أضواء الكشافات ومدرجاته فارغة\" loading=\"lazy\">",
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
@@ -4527,6 +4533,22 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "economy.html|eco-roads-maintenance-budget-baraka-parliament-2026.html": {
+   "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
+   "dek": "وزير التجهيز والماء والغابات يدافع أمام مجلس المستشارين عن تخصيص أكثر من 45 في المائة من ميزانية الطرق للصيانة، ومستشارون يطالبون ببرنامج استعجالي لفك العزلة",
+   "img": "<img src=\"https://mawja7.com/road-maintenance-works-2026-12-30t.jpg\" alt=\"أشغال تعبيد طريق جديدة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "health.html|health-rural-health-services-four-levels-2026.html": {
+   "u": "health-rural-health-services-four-levels-2026.html",
+   "dek": "وزير الصحة يعرض في البرلمان أربعة مستويات لتحويل التغطية الصحية القروية إلى استفادة فعلية: تأهيل 1400 مؤسسة ثم 1600، وتعبئة 497 طبيبا و363 ممرضا، و100 وحدة متنقلة",
+   "img": "<img src=\"https://mawja7.com/driouch-hospital-2026-12-30t.jpg\" alt=\"مبنى مستشفى الدريوش\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   }
  }
 }

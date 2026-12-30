@@ -1218,7 +1218,8 @@
  "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg": {
   "bytes": 185395,
   "file": "soc-fire-flames-2026",
-  "source": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg",
+  "thumb_bytes": 20885
  },
  "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg": {
   "bytes": 85618,
@@ -1233,7 +1234,8 @@
  "https://commons.wikimedia.org/wiki/File:ISS-46_Gulf_of_Oman_with_Strait_of_Hormuz_at_night.jpg": {
   "bytes": 177931,
   "file": "world-hormuz-tankers-mines-2026",
-  "source": "https://commons.wikimedia.org/wiki/File:ISS-46_Gulf_of_Oman_with_Strait_of_Hormuz_at_night.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:ISS-46_Gulf_of_Oman_with_Strait_of_Hormuz_at_night.jpg",
+  "thumb_bytes": 9435
  },
  "https://cdn.who.int/media/images/default-source/topics/health-systems-and-interventions/universal-health-coverage/uhc-high-level-forum-20266209cc5f-54f5-46ed-8794-55fb9c196bff.tmb-1200v.jpg": {
   "bytes": 178282,
@@ -1329,7 +1331,8 @@
  "https://www.mdpi.com/2076-3417/16/24/12582": {
   "bytes": 190037,
   "file": "tech-moulouya-flood-susceptibility-2026",
-  "source": "https://www.mdpi.com/2076-3417/16/24/12582"
+  "source": "https://www.mdpi.com/2076-3417/16/24/12582",
+  "thumb_bytes": 27132
  },
  "https://lematin.ma/lematin_sports/uploads/images/2026/12/20/587286.webp": {
   "bytes": 73512,
@@ -1364,7 +1367,8 @@
  "https://mawja7.com/eco-inflation-november-2026-tangier-tetouan.jpg": {
   "bytes": 192253,
   "file": "eco-inflation-november-2026-tangier-tetouan",
-  "source": "https://mawja7.com/eco-inflation-november-2026-tangier-tetouan.jpg"
+  "source": "https://mawja7.com/eco-inflation-november-2026-tangier-tetouan.jpg",
+  "thumb_bytes": 22768
  },
  "https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026.jpg": {
   "bytes": 275611,
@@ -1372,14 +1376,16 @@
   "source": "https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026.jpg"
  },
  "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg": {
-  "bytes": 335352,
+  "bytes": 195663,
   "file": "tech-fez-flood-ai-models-comparison-2026",
-  "source": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg"
+  "source": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg",
+  "thumb_bytes": 21805
  },
  "https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026.jpg": {
   "bytes": 151616,
   "file": "cul-saqqara-19th-dynasty-discovery-2026",
-  "source": "https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026.jpg"
+  "source": "https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026.jpg",
+  "thumb_bytes": 10593
  },
  "https://mawja7.com/eco-pm-questioning-purchasing-power-2026.jpg": {
   "bytes": 200025,
@@ -1407,9 +1413,10 @@
   "source": "https://mawja7.com/min-bijou-official-2026-c.jpg"
  },
  "https://mawja7.com/mers-china-quarantine-drill-2015.jpg": {
-  "bytes": 374437,
+  "bytes": 196179,
   "file": "mers-china-quarantine-drill-2015",
-  "source": "https://mawja7.com/mers-china-quarantine-drill-2015.jpg"
+  "source": "https://mawja7.com/mers-china-quarantine-drill-2015.jpg",
+  "thumb_bytes": 21013
  },
  "https://mawja7.com/mers-china-quarantine-drill-2015-c.jpg": {
   "bytes": 11554,
@@ -2718,5 +2725,119 @@
   "bytes": 187025,
   "file": "rabat-university-film-festival-2026-12-30",
   "source": "https://mawja7.com/rabat-university-film-festival-2026-12-30.jpg"
+ },
+ "https://mawja7.com/eco-agri-inputs-payment-180-days-2026.jpg": {
+  "bytes": 106126,
+  "file": "eco-agri-inputs-payment-180-days-2026",
+  "source": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026.jpg",
+  "thumb_bytes": 24411
+ },
+ "https://mawja7.com/images/df8c077036.jpg": {
+  "bytes": 0,
+  "file": "df8c077036",
+  "source": "https://mawja7.com/images/df8c077036.jpg"
+ },
+ "https://www.cg.gov.ma/ar/انشطة-رئيس-الحكومة/رئيسة-الحكومة-تترأس-اجتماعا-خصص-لتدارس-وضعية-قطاع-الصحة": {
+  "bytes": 176607,
+  "file": "health-gov-committee-2026",
+  "source": "https://www.cg.gov.ma/ar/انشطة-رئيس-الحكومة/رئيسة-الحكومة-تترأس-اجتماعا-خصص-لتدارس-وضعية-قطاع-الصحة",
+  "thumb_bytes": 15492
+ },
+ "https://khadamat.pmp.ma": {
+  "bytes": 162871,
+  "file": "tech-khadamat-portal-2026",
+  "source": "https://khadamat.pmp.ma",
+  "thumb_bytes": 18105
+ },
+ "https://commons.wikimedia.org/wiki/File:ARRANGED_DATE_FOR_SALE.jpg": {
+  "bytes": 204587,
+  "file": "dates-import-spec-2027-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:ARRANGED_DATE_FOR_SALE.jpg",
+  "thumb_bytes": 15274
+ },
+ "https://mawja7.com/images/8759b85527.jpg": {
+  "bytes": 0,
+  "file": "8759b85527",
+  "source": "https://mawja7.com/images/8759b85527.jpg"
+ },
+ "https://mawja7.com/images/53ce225ba8.jpg": {
+  "bytes": 0,
+  "file": "53ce225ba8",
+  "source": "https://mawja7.com/images/53ce225ba8.jpg"
+ },
+ "https://commons.wikimedia.org/wiki/File:CompactedSteelScraps.jpg": {
+  "bytes": 156322,
+  "file": "eco-scrap-exports-morocco-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:CompactedSteelScraps.jpg",
+  "thumb_bytes": 19732
+ },
+ "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_mooring_040917.jpg": {
+  "bytes": 173058,
+  "file": "eco-waste-mooring-tanger-med-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_mooring_040917.jpg",
+  "thumb_bytes": 18903
+ },
+ "https://commons.wikimedia.org/wiki/File:20170407_114514%D8%A7%D9%8A%D8%AA%D8%B2%D8%B1_%D9%81%D9%8A_%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9.jpg": {
+  "bytes": 871929,
+  "file": "soc-eid-herd-sheep-aitzer-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:20170407_114514%D8%A7%D9%8A%D8%AA%D8%B2%D8%B1_%D9%81%D9%8A_%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9.jpg",
+  "thumb_bytes": 27534
+ },
+ "https://commons.wikimedia.org/wiki/File:Un_cours_assur%C3%A9s_avec_des_methodes_professionnels.jpg": {
+  "bytes": 145921,
+  "file": "soc-exams-classroom-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:Un_cours_assur%C3%A9s_avec_des_methodes_professionnels.jpg",
+  "thumb_bytes": 14545
+ },
+ "https://commons.wikimedia.org/wiki/File:La_neige.jpg": {
+  "bytes": 194599,
+  "file": "soc-snow-azilal-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:La_neige.jpg",
+  "thumb_bytes": 25798
+ },
+ "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg": {
+  "bytes": 116017,
+  "file": "school-taounate-2026",
+  "source": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg",
+  "thumb_bytes": 12684
+ },
+ "https://mawja7.com/images/535ff5dff5.jpg": {
+  "bytes": 0,
+  "file": "535ff5dff5",
+  "source": "https://mawja7.com/images/535ff5dff5.jpg"
+ },
+ "https://mawja7.com/images/1308f787c2.jpg": {
+  "bytes": 0,
+  "file": "1308f787c2",
+  "source": "https://mawja7.com/images/1308f787c2.jpg"
+ },
+ "https://mawja7.com/somali-airlines-2026-2.jpg": {
+  "bytes": 34994,
+  "file": "somali-airlines-2026-2",
+  "source": "https://mawja7.com/somali-airlines-2026-2.jpg",
+  "thumb_bytes": 7636
+ },
+ "https://mawja7.com/road-maintenance-works-2026-12-30.jpg": {
+  "bytes": 200815,
+  "file": "road-maintenance-works-2026-12-30",
+  "source": "https://mawja7.com/road-maintenance-works-2026-12-30.jpg",
+  "thumb_bytes": 26528
+ },
+ "https://commons.wikimedia.org/wiki/File:18112_lores.jpg": {
+  "bytes": 243684,
+  "file": "mers-cov-particle-micrograph-2026-12-30",
+  "source": "https://commons.wikimedia.org/wiki/File:18112_lores.jpg",
+  "thumb_bytes": 34499
+ },
+ "https://commons.wikimedia.org/wiki/File:202112_Renfe_S-103-212_as_AVE2173_at_Madrid-Atocha.jpg": {
+  "bytes": 815924,
+  "file": "renfe-ave-s103-atocha-2026-12-30",
+  "source": "https://commons.wikimedia.org/wiki/File:202112_Renfe_S-103-212_as_AVE2173_at_Madrid-Atocha.jpg"
+ },
+ "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg": {
+  "bytes": 577202,
+  "file": "driouch-hospital-2026-12-30",
+  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg",
+  "thumb_bytes": 21797
  }
 }
