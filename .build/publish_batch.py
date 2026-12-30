@@ -33,7 +33,12 @@ WRITE = '--write' in sys.argv
 # nobody claims is not "new output", it is something lying there, and the next person to run it
 # will assume it was deliberate. Every new non-media file must be named with --new, or the batch
 # refuses. Pictures and audio are exempt: they are chosen by what a page references.
-NEW_OK = [a.split('=', 1)[1].strip() for a in sys.argv if a.startswith('--new=')]
+NEW_OK = []
+# Main, 30 Dec 2026 (15:55): the batch is a whitelist. Name every file you mean to stage with
+# --stage=<path>; anything in the clone that you did not name is never published, however new or
+# changed it looks. A tool that publishes everything it finds is not a tool that publishes what
+# you meant — a stray script proved that today by riding along in a batch nobody meant to include it.
+STAGE = [a.split('=', 1)[1].strip() for a in sys.argv if a.startswith('--stage=')]
 MEDIA = ('.jpg', '.jpeg', '.png', '.webp', '.mp3')
 PAGE = ('.html',)
 # Main, 30 Dec 2026: the reference must keep its directory. The old pattern captured only the
@@ -98,6 +103,10 @@ def main():
     if not tree:
         print('FAILED — no origin tree (git fetch failed); nothing assembled')
         return 1
+    if not STAGE:
+        print('FAILED: nothing named to stage. This tool publishes the files you name with '
+              '--stage=<path> and nothing else; it will not go looking for work.')
+        return 1
     refs = references()
 
     changed, new = [], []
@@ -115,39 +124,47 @@ def main():
             if p not in tree:
                 new.append(p)
 
-    picked, skipped_media, orphan, unclaimed = [], [], [], []
-    for p in changed:
-        picked.append(p)
-    for p in new:
-        if p.endswith(MEDIA):
-            # the page must ask for this exact path, and the file must be there to publish
-            if refs.get(p):
-                picked.append(p)
-            else:
-                skipped_media.append(p)
+    picked, orphan, unchanged, missing = [], [], [], []
+    for p in STAGE:
+        full = os.path.join(ROOT, p)
+        if not os.path.exists(full):
+            missing.append(p)
             continue
-        if p in NEW_OK:
+        if p in changed or p in new:
             picked.append(p)
         else:
-            unclaimed.append(p)
-    if unclaimed:
-        print('FAILED: %d new file(s) in this clone that this batch did not write:' % len(unclaimed))
-        for p in sorted(unclaimed):
-            print('   %s' % p)
-        print('Name each one you wrote with --new=<path>, or take it out of the clone.')
+            unchanged.append(p)
+    if missing:
+        print('FAILED: named for staging but not in this clone (%d): %s'
+              % (len(missing), ', '.join(sorted(missing)[:6])))
         return 1
     for p in picked:
         if not os.path.exists(os.path.join(ROOT, p)):
             print('FAILED: the batch would publish %s, which is not in this clone' % p)
             return 1
-
-    for base, pages in refs.items():
-        if not pages:
+    # A named page whose picture or clip is neither in the batch nor at origin is a 404 waiting.
+    for p in picked:
+        if not p.endswith('.html'):
             continue
-        here = os.path.exists(os.path.join(ROOT, base))
-        at_origin = base in tree
-        if not here and not at_origin:
-            orphan.append('%s (asked for by %s)' % (base, ', '.join(sorted(pages)[:3])))
+        text = open(os.path.join(ROOT, p), encoding='utf8', errors='replace').read()
+        for m in ASSET_REF.finditer(text):
+            name = m.group(1) or m.group(2)
+            if not name or name.endswith(('.js', '.css')):
+                continue
+            if name in picked or name in tree or os.path.exists(os.path.join(ROOT, name)):
+                continue
+            orphan.append('%s (asked for by %s)' % (name, p))
+
+    leftovers = [x for x in sorted(set(changed) | set(new)) if x not in picked]
+    if unchanged:
+        print('already at origin, nothing to publish (%d): %s'
+              % (len(unchanged), ', '.join(sorted(unchanged)[:5])))
+    if leftovers:
+        print('changed or new in this clone but NOT named, so not staged (%d):' % len(leftovers))
+        for x in leftovers[:25]:
+            print('   %s' % x)
+        if len(leftovers) > 25:
+            print('   … and %d more' % (len(leftovers) - 25))
 
     groups = {}
     for p in sorted(picked):
@@ -157,9 +174,6 @@ def main():
         print('== %s (%d)' % (folder or '<root>', len(groups[folder])))
         for p in groups[folder]:
             print('   %s' % p)
-    if skipped_media:
-        print('not pushed, no page references them (%d): %s'
-              % (len(skipped_media), ', '.join(sorted(skipped_media)[:8])))
 
     if orphan:
         for o in orphan:
