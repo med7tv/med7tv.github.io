@@ -736,6 +736,15 @@ def main(argv):
 
     d = json.load(open(data_path, encoding='utf8'))
     errors, warnings = schema.validate(d)
+    # Main, 30 Dec 2026 (17:37): a licence written in a known form is normalised in the record
+    # itself, once, rather than repaired by hand at every publish. The table is in
+    # article_schema.py; a form it does not know is refused there and named.
+    if getattr(schema, 'LICENCE_NORMALISED', None):
+        for arrived, canonical in schema.LICENCE_NORMALISED:
+            print('licence normalised  %r -> %r (written back to the record)' % (arrived, canonical))
+            d['image']['licence'] = canonical
+        schema.LICENCE_NORMALISED.clear()
+        json.dump(d, open(data_path, 'w', encoding='utf8'), ensure_ascii=False, indent=2)
     # An intended in-place amend (main's rule of 19:38: data file and page in the same run) says
     # so with --rebuild; every other check still applies to it.
     global REBUILD

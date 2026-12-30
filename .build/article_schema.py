@@ -83,11 +83,17 @@ def imagereview_problems(data):
     if item_date(data) < IMAGE_REVIEW_FROM:
         return []
     raw = data.get('imagereview')
+    # Main, 30 Dec 2026 (17:37): the shape is printed, not discovered by being refused. An item
+    # that arrives with a prose paragraph gets back the exact line to write, ready to paste.
+    example = 'clean · publisher opened the frame at 2400x1350, <what is in it>, <what it is not> · %s' \
+              % datetime.date.today().isoformat()
     if not isinstance(raw, str) or not raw.strip():
-        return ['imagereview: missing. Write "clean · <who looked at the pixels> · <YYYY-MM-DD>"']
+        return ['imagereview: missing. Write exactly: "%s"' % example]
     m = IMAGE_REVIEW.match(raw.strip())
     if not m:
-        return ['imagereview: %r is not "clean · <who looked> · <YYYY-MM-DD>"' % raw.strip()[:60]]
+        return ['imagereview: %r is not the line the schema reads. Write exactly: "%s" — the only '
+                'fixed parts are the word clean, the separators ·, and the date at the end.'
+                % (raw.strip()[:60], example)]
     who, y, mo, d = m.groups()
     try:
         day = datetime.date(int(y), int(mo), int(d))
@@ -142,6 +148,8 @@ def major_outlet(raw):
 
 
 _CREDITS_CACHE = None
+# (arrived, canonical) for every licence this validation normalised; the builder writes them back
+LICENCE_NORMALISED = []
 
 
 def credit_photographer(url):
@@ -172,6 +180,73 @@ def credit_photographer(url):
             if who:
                 return who
     return ''
+
+# Main, 30 Dec 2026 (17:37): one canonical list of licences and a mapping into it from the
+# forms that actually arrive. Repairing «ملكية عامة» into «Public domain» at publish time twice
+# in one evening is a shape nobody wrote down for the person who writes the item, so the shape
+# lives here now: a known form is normalised and carried on, an unknown one is refused by name.
+LICENCES = {
+    # public domain
+    'public domain': 'Public domain', 'public domain (nasa)': 'Public domain (NASA)',
+    'pd': 'Public domain', 'pd-usgov': 'Public domain', 'pd-usgov-nasa': 'Public domain (NASA)',
+    'ملكية عامة': 'Public domain', 'ملكية عامة (nasa)': 'Public domain (NASA)',
+    'creative commons zero': 'CC0', 'cc0': 'CC0', 'cc zero': 'CC0',
+    # creative commons
+    'cc by 2.0': 'CC BY 2.0', 'cc-by 2.0': 'CC BY 2.0', 'cc by 2': 'CC BY 2.0',
+    'cc by 3.0': 'CC BY 3.0', 'cc by 4.0': 'CC BY 4.0', 'cc-by-4.0': 'CC BY 4.0',
+    'cc by-sa 2.0': 'CC BY-SA 2.0', 'cc by-sa 4.0': 'CC BY-SA 4.0',
+    'cc-by-sa-4.0': 'CC BY-SA 4.0', 'cc by sa 4.0': 'CC BY-SA 4.0',
+    'رخصة المشاع الإبداعي نَسب المُصنَّف - المشاركة بالمثل 4.0': 'CC BY-SA 4.0',
+    'رخصة المشاع الإبداعي نَسب المُصنَّف 4.0': 'CC BY 4.0',
+    'رخصة المشاع الإبداعي، نَسب المُصنَّف - المشاركة بالمثل 4.0': 'CC BY-SA 4.0',
+    # stock and site licences
+    'pexels license': 'Pexels License', 'pexels licence': 'Pexels License',
+    'pexels': 'Pexels License', 'رخصة بيكسلز': 'Pexels License',
+    'unsplash license': 'Unsplash License',
+    # reserved and unknown
+    'all rights reserved': 'All rights reserved', 'جميع الحقوق محفوظة': 'All rights reserved',
+    'cc by-sa 3.0': 'CC BY-SA 3.0', 'cc by 3': 'CC BY 3.0',
+    'public domain (pd-pre1978)': 'Public domain',
+    'mawja7': 'Mawja7 (own work)', 'موجة 7': 'Mawja7 (own work)',
+    'official photo, all rights reserved': 'All rights reserved',
+    'official fifa photo': 'All rights reserved',
+    'screenshot of the official portal': 'Screenshot (institutional)',
+    'cc by': 'CC BY',
+    # Drissi's 28 Dec decision: these frames stay, recorded as outlet-sourced. The licence field
+    # names what they are; the outlet itself lives in the credits row and never on a page.
+    'hesPress، صورة منبر واحد'.lower(): 'Outlet-sourced (28 Dec decision)',
+    'the tribune، صورة صحافية، الإشارة إلى المصدر': 'Outlet-sourced (28 Dec decision)',
+    'le matin sports، صورة صحافية من خبر الوفاة، الإشارة إلى المصدر': 'Outlet-sourced (28 Dec decision)',
+    'al jazeera net، صورة من الحساب الرسمي للفنان، تنشر مع الإشارة إلى المصدر': 'Outlet-sourced (28 Dec decision)',
+    'tanger news، صورة صحافية، الإشارة إلى المصدر': 'Outlet-sourced (28 Dec decision)',
+    'reuters، صورة وكالة، الإشارة إلى المصدر': 'Outlet-sourced (28 Dec decision)',
+    'who، صورة منبر واحد': 'Outlet-sourced (28 Dec decision)',
+    'tanjanews': 'Outlet-sourced (28 Dec decision)',
+    'larachenews، صورة الاجتماع، الإشارة إلى المصدر': 'Outlet-sourced (28 Dec decision)',
+    'ملك عام (nasa)': 'Public domain (NASA)',
+    'unknown': 'Unknown', 'undated': 'Unknown', 'غير معروف': 'Unknown',
+    'غير محدد': 'Unknown', 'بدون تاريخ': 'Unknown', '': 'Unknown',
+}
+
+
+def normalise_licence(lic):
+    """The canonical licence for a form that arrives, or None when the form is unknown.
+
+    An exact form wins. A form that opens with a canonical licence and then explains itself
+    («CC BY 4.0، شكل من مقال علمي مفتوح الوصول…») is that licence: the words after it say where
+    the picture came from, not what the terms are. Anything else is refused and named, which is
+    how the debt stays visible instead of being guessed into a licence it is not.
+    """
+    key = re.sub(r'\s+', ' ', (lic or '').strip()).lower()
+    if key in LICENCES:
+        return LICENCES[key]
+    for form, canonical in sorted(LICENCES.items(), key=lambda kv: -len(kv[0])):
+        if len(form) < 4 or form in ('pd', 'cc0'):
+            continue
+        if key.startswith(form) and re.match(r'[\s،,:(—-]', key[len(form):len(form) + 1] or ' '):
+            return canonical
+    return None
+
 
 def needs_attribution(lic):
     """A licence whose terms require naming the author: CC BY, CC BY-SA."""
@@ -391,11 +466,14 @@ def validate(data, site=SITE):
             errors.append('image: url is not http(s)')
         if img.get('crop') is not None and img.get('crop') not in ('top', 'center', 'bottom'):
             errors.append('image: crop is top, center or bottom')
-        for f in ('licence',):
-            v = img.get(f)
-            if isinstance(v, str) and norm(v) and not re.search(r'[A-Za-z]', v):
-                errors.append('image: %s keeps the platform and licence names in Latin, '
-                              'exactly as they are written; %r cannot be looked up' % (f, v))
+        if norm(lic):
+            canonical = normalise_licence(lic)
+            if canonical is None:
+                errors.append('image: licence %r is not one we can record. Write one of: %s '
+                              '(or tell the publisher the form you need and it is added to the '
+                              'table in article_schema.py)' % (lic, ', '.join(sorted(set(LICENCES.values())))))
+            elif canonical != lic.strip():
+                LICENCE_NORMALISED.append((lic, canonical))
 
     if pic is not None:
         for problem in imagereview_problems(data):
