@@ -395,10 +395,11 @@
   },
   "society.html": {
    "groups": [
-    46,
+    47,
     7
    ],
    "order": [
+    "soc-migrant-deaths-strait-ceuta-report-2026.html",
     "soc-vocational-training-overhaul-2027-2026.html",
     "soc-preschool-coverage-82-percent-2026.html",
     "soc-exam-fraud-sentences-taza-2026.html",
@@ -4567,6 +4568,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "society.html|soc-migrant-deaths-strait-ceuta-report-2026.html": {
+   "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
+   "dek": "منظمة إسبانية توثق نحو ثلاثة أضعاف حصيلة السنة الماضية في المضيق، و68 وفاة على سياج سبتة، وأكثر من 5730 على امتداد الحدود الإسبانية، معظمها على المسار الأطلسي نحو جزر الكناري",
+   "img": "<img src=\"https://mawja7.com/border-wire-ceuta-report-2026-12-30t.jpg\" alt=\"سلك شائك أمام خلفية نباتية ضبابية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

@@ -9,7 +9,7 @@
      "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/amendis-tangier-cables-2026-12-30b.jpg\" alt=\"كابلات كهربائية على جدران زقاق أبيض ضيق في طنجة\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/amendis-tangier-cables-2026-12-30t.jpg\" alt=\"كابلات كهربائية على جدران زقاق أبيض ضيق في طنجة\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان",
@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-vocational-training-overhaul-2027-2026.html",
+     "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/border-wire-ceuta-report-2026-12-30b.jpg\" alt=\"سلك شائك أمام خلفية نباتية ضبابية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-vocational-training-overhaul-2027-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/vocational-training-workshop-2026-12-29t.jpg\" alt=\"متدربون في ورشة تكوين مهني\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا",
      "date": "29 دجنبر 2026",
-     "dek": ""
+     "dek": "بنعبد الله يقول إن الورش ينطلق في الأسابيع الأولى من 2027 مع إحداث 14 معهدا بتدبير مفوض للمهنيين وتحيين 322 برنامجا و27 ألف مكون"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "الوزير المنتدب كمال الهشومي يقول إن 17.7 في المائة المتبقية هي التحدي الأكبر لتمركزها في المناطق القروية والجبلية، ويؤكد أن ملف أوضاع المربيات والمربين مطروح وقيد الدراسة"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-exam-fraud-sentences-taza-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/courtroom-session-illustrative-2026-12-29t.jpg\" alt=\"قاعة محكمة أثناء جلسة، حاسوب محمول وميكروفونات وملفات على طاولة\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "ثلاث سنوات حبسا في ملف الغش بمباريات التعليم بتازة",
      "date": "29 دجنبر 2026",
-     "dek": "المحكمة الابتدائية بتازة تدين 12 متهما بعقوبات تتراوح بين ثلاث سنوات حبسا نافذا وشهر موقوف التنفيذ، وغرامات بين خمسة وعشرة آلاف درهم، في ملف التلاعب بنتائج مباريات ولوج مراكز تكوين الأطر التربوية"
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "وهبي يعرض منع زواج القاصر في حالة التعدد وإلزام الخبرة الطبية",
-     "date": "28 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-fayed-trial-benslimane-25-january-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمقاعد القضاة ومكبرات صوت، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "بنسليمان: ملف محاكمة محمد الفايد جاهز ومناقشته 25 يناير",
      "date": "28 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026"
+  },
+  {
    "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
    "date": "30 دجنبر 2026",
    "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان"
@@ -543,11 +548,6 @@
    "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
    "date": "30 دجنبر 2026",
    "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
-  },
-  {
-   "u": "culture-rabat-university-film-festival-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
   }
  ],
  "ticker": [
@@ -555,6 +555,11 @@
    "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
    "date": "30 دجنبر 2026",
    "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان"
+  },
+  {
+   "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026"
   },
   {
    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
@@ -665,11 +670,6 @@
    "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
    "date": "29 دجنبر 2026",
    "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح"
-  },
-  {
-   "u": "eco-electricity-demand-imports-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/border-wire-ceuta-report-2026-12-30.jpg",
+    "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
+    "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/amendis-tangier-cables-2026-12-30.jpg",
     "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
     "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/rabat-university-film-festival-2026-12-30.jpg",
-    "u": "culture-rabat-university-film-festival-2026.html",
-    "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز",
-    "whole": false,
-    "ar": "",
-    "k": "ثقافة وفن",
     "d": "30 دجنبر 2026"
    }
   ]
