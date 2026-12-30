@@ -424,9 +424,13 @@ delete route works or someone deletes them by hand:
 - The uploader writes a bare filename into the folder in the URL, and the commit button says
   clicked whether it wrote anything or not. One batch, one target folder, then read the file
   back from origin and compare bytes.
-- **The served page lags the commit by a minute or two.** A check made straight after a commit
-  shows the old file, which looks exactly like a failed upload. Wait, then check again, and
-  treat the second answer as the real one.
+- **The served page lags the commit by three to five minutes, measured on 30 Dec 2026.** Three
+  pages (ancfcc, cndp and the diesel story) read STALE seconds after the commit and SAME three
+  minutes later, with origin equal to the checkout both times. So a correct origin proves
+  nothing about what the site serves: origin is the repo, and the site is a deploy of it. A
+  check made straight after a commit shows the old file, which looks exactly like a failed
+  upload. Re-fetch and diff the served bytes against the checkout, give the wait at least five
+  minutes before treating a mismatch as a fault, and treat the second answer as the real one.
 - **After every push: `python3 .build/verify_push.py` - it proves the served bytes, not the
   commit.** It reads the list of files the last push committed and compares each one, fetched
   from the served site with a cache-buster, against the built file - and against the repo copy
