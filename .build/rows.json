@@ -489,9 +489,10 @@
   },
   "health.html": {
    "groups": [
-    53
+    54
    ],
    "order": [
+    "health-blood-agency-stock-centres-2026.html",
     "health-hospital-upgrade-tenders-701-million-2026.html",
     "health-rural-health-services-four-levels-2026.html",
     "health-bouchawen-rural-health-centre-closure-2026.html",
@@ -4617,7 +4618,15 @@
   "health.html|health-hospital-upgrade-tenders-701-million-2026.html": {
    "u": "health-hospital-upgrade-tenders-701-million-2026.html",
    "dek": "رصد للبوابة الرسمية للصفقات العمومية بين 15 و30 دجنبر 2026: 216 حصة ضمن 17 طلبا، و477 مليون درهم منها في تأهيل أربعة مستشفيات، ثلاثة من إعلاناتها في ربع ساعة صباح 30 دجنبر",
-   "img": "<img src=\"https://mawja7.com/tangier-chu-hospital-2026-12-30.jpg\" alt=\"مبنى المركز الاستشفائي الجامعي بطنجة خلف سياجه الأبيض وأشجار صغيرة\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/tangier-chu-hospital-2026-12-30t.jpg\" alt=\"مبنى المركز الاستشفائي الجامعي بطنجة خلف سياجه الأبيض وأشجار صغيرة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-blood-agency-stock-centres-2026.html": {
+   "u": "health-blood-agency-stock-centres-2026.html",
+   "dek": "الوكالة المغربية للدم ومشتقاته تعرض حصيلة 2026: المخزون من 6.445 إلى 12.372 كيسا، ونسبة التبرع من 0,76 إلى 1,06 في المائة، وبرنامج بنيات تحتية في 2027 يشمل مراكز جهوية جديدة",
+   "img": "<img src=\"https://mawja7.com/blood-bag-transfusion-2026-12-30.jpg\" alt=\"كيس دم معلق على حاملة محاليل أمام جدار فاتح\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"

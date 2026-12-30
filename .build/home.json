@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-hospital-upgrade-tenders-701-million-2026.html",
+     "u": "health-blood-agency-stock-centres-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/tangier-chu-hospital-2026-12-30.jpg\" alt=\"مبنى المركز الاستشفائي الجامعي بطنجة خلف سياجه الأبيض وأشجار صغيرة\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/blood-bag-transfusion-2026-12-30.jpg\" alt=\"كيس دم معلق على حاملة محاليل أمام جدار فاتح\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "الصحة تطلق 65 طلب عروض بـ701.9 مليون درهم في 16 يوما",
+     "title": "مخزون كريات الدم يرتفع 92 في المائة ومراكز جهوية جديدة في 2027",
      "date": "30 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "health-rural-health-services-four-levels-2026.html",
+     "u": "health-hospital-upgrade-tenders-701-million-2026.html",
      "wrap": true,
      "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/tangier-chu-hospital-2026-12-30t.jpg\" alt=\"مبنى المركز الاستشفائي الجامعي بطنجة خلف سياجه الأبيض وأشجار صغيرة\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "الصحة تطلق 65 طلب عروض بـ701.9 مليون درهم في 16 يوما",
+     "date": "30 دجنبر 2026",
+     "dek": "رصد للبوابة الرسمية للصفقات العمومية بين 15 و30 دجنبر 2026: 216 حصة ضمن 17 طلبا، و477 مليون درهم منها في تأهيل أربعة مستشفيات، ثلاثة من إعلاناتها في ربع ساعة صباح 30 دجنبر"
+    },
+    {
+     "type": "card",
+     "u": "health-rural-health-services-four-levels-2026.html",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/driouch-hospital-2026-12-30t.jpg\" alt=\"مبنى مستشفى الدريوش\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة",
      "date": "30 دجنبر 2026",
-     "dek": "وزير الصحة يعرض في البرلمان أربعة مستويات لتحويل التغطية الصحية القروية إلى استفادة فعلية: تأهيل 1400 مؤسسة ثم 1600، وتعبئة 497 طبيبا و363 ممرضا، و100 وحدة متنقلة"
+     "dek": ""
     },
     {
      "type": "card",
@@ -475,18 +487,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات",
-     "date": "29 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-food-chemical-residues-monitoring-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/packed-peppers-market-2026-12-29t.jpg\" alt=\"فلفل معبأ في صناديق بمحل تجاري\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة",
      "date": "29 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "health-blood-agency-stock-centres-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "مخزون كريات الدم يرتفع 92 في المائة ومراكز جهوية جديدة في 2027"
+  },
+  {
    "u": "health-hospital-upgrade-tenders-701-million-2026.html",
    "date": "30 دجنبر 2026",
    "title": "الصحة تطلق 65 طلب عروض بـ701.9 مليون درهم في 16 يوما"
@@ -543,11 +548,6 @@
    "u": "soc-violent-discipline-children-survey-2026.html",
    "date": "30 دجنبر 2026",
    "title": "84 في المائة من أطفال المغرب تعرضوا للتأديب العنيف خلال شهر"
-  },
-  {
-   "u": "world-nile-reservoirs-satellite-decline-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "الأقمار الصناعية ترصد تراجع مخزون بحيرتي سد النهضة وناصر"
   }
  ],
  "ticker": [
@@ -595,6 +595,11 @@
    "u": "health-hospital-upgrade-tenders-701-million-2026.html",
    "date": "30 دجنبر 2026",
    "title": "الصحة تطلق 65 طلب عروض بـ701.9 مليون درهم في 16 يوما"
+  },
+  {
+   "u": "health-blood-agency-stock-centres-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "مخزون كريات الدم يرتفع 92 في المائة ومراكز جهوية جديدة في 2027"
   },
   {
    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
@@ -665,11 +670,6 @@
    "u": "soc-exam-fraud-sentences-taza-2026.html",
    "date": "29 دجنبر 2026",
    "title": "ثلاث سنوات حبسا في ملف الغش بمباريات التعليم بتازة"
-  },
-  {
-   "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
   }
  ],
  "stories": [
@@ -879,6 +879,16 @@
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/blood-bag-transfusion-2026-12-30.jpg",
+    "u": "health-blood-agency-stock-centres-2026.html",
+    "title": "مخزون كريات الدم يرتفع 92 في المائة ومراكز جهوية جديدة في 2027",
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/tangier-chu-hospital-2026-12-30.jpg",
     "u": "health-hospital-upgrade-tenders-701-million-2026.html",
     "title": "الصحة تطلق 65 طلب عروض بـ701.9 مليون درهم في 16 يوما",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/lake-nasser-iss-2026-12-30.jpg",
-    "u": "world-nile-reservoirs-satellite-decline-2026.html",
-    "title": "الأقمار الصناعية ترصد تراجع مخزون بحيرتي سد النهضة وناصر",
-    "whole": false,
-    "ar": "",
-    "k": "حول العالم",
     "d": "30 دجنبر 2026"
    }
   ]
