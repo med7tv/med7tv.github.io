@@ -2,34 +2,34 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
+   },
+   {
+    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
    },
    {
     "u": "eco-electricity-demand-imports-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
    },
    {
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    },
    {
     "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "صحة",
     "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
-   },
-   {
-    "u": "bulletin-2026-12-29-19.html",
-    "n": "5",
-    "k": "طنجة",
-    "title": "دقيقة مع موجة 7 — النشرة المسائية — 29 دجنبر 2026"
    }
   ],
   "politics.html": [
@@ -66,120 +66,146 @@
   ],
   "economy.html": [
    {
-    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
+   },
+   {
+    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
    },
    {
     "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
-   },
-   {
-    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "3",
-    "k": "حول العالم",
-    "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    }
   ],
   "sports.html": [
    {
-    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
+   },
+   {
+    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
    },
    {
     "u": "eco-electricity-demand-imports-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
    },
    {
     "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    },
    {
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
-   },
-   {
-    "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
    }
   ],
   "culture.html": [
    {
-    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
+   },
+   {
+    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
    },
    {
     "u": "eco-electricity-demand-imports-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
    },
    {
     "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
-   },
-   {
-    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "4",
-    "k": "حول العالم",
-    "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    }
   ],
   "world.html": [
    {
-    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
+   },
+   {
+    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
    },
    {
     "u": "eco-electricity-demand-imports-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
    },
    {
     "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    },
    {
     "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "صحة",
     "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
-   },
-   {
-    "u": "bulletin-2026-12-29-19.html",
-    "n": "5",
-    "k": "حول العالم",
-    "title": "دقيقة مع موجة 7 — النشرة المسائية — 29 دجنبر 2026"
    }
   ],
   "society.html": [
    {
-    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
+   },
+   {
+    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
+   },
+   {
+    "u": "eco-electricity-demand-imports-2026.html",
+    "n": "3",
+    "k": "اقتصاد",
+    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
+   },
+   {
+    "u": "tan-larache-old-courthouse-demolition-2026.html",
+    "n": "4",
+    "k": "طنجة",
+    "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
+   }
+  ],
+  "health.html": [
+   {
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "n": "1",
+    "k": "سياسة",
+    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    },
    {
     "u": "eco-electricity-demand-imports-2026.html",
@@ -196,72 +222,46 @@
    {
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
     "n": "4",
-    "k": "حول العالم",
-    "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
-   }
-  ],
-  "health.html": [
-   {
-    "u": "eco-electricity-demand-imports-2026.html",
-    "n": "1",
-    "k": "اقتصاد",
-    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
-   },
-   {
-    "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "2",
-    "k": "طنجة",
-    "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
-   },
-   {
-    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "3",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    },
    {
     "u": "bulletin-2026-12-29-19.html",
-    "n": "4",
+    "n": "5",
     "k": "صحة",
     "title": "دقيقة مع موجة 7 — النشرة المسائية — 29 دجنبر 2026"
-   },
-   {
-    "u": "soc-vocational-training-overhaul-2027-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا"
    }
   ],
   "tech.html": [
    {
-    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
     "n": "1",
+    "k": "سياسة",
+    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
+   },
+   {
+    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
    },
    {
     "u": "eco-electricity-demand-imports-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
    },
    {
     "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    },
    {
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
-   },
-   {
-    "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
    }
   ]
  }

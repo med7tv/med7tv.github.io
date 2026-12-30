@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/moroccan-parliament-rabat-2026-12-30t.jpg\" alt=\"مبنى البرلمان بالرباط\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-councillors-bill-committee-75-26-2026.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -104,18 +116,6 @@
      "k": "سياسة",
      "title": "الداخلية: 31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية",
      "date": "28 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-electoral-laws-committee-amendments-2026.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/parliament-building-illustrative-2026t.jpg\" alt=\"مبنى برلماني حكومي بالأبيض والأسود ينعكس على الماء، صورة توضيحية\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "لجنة الداخلية تصوت على تعديلات تشدد الترشح لمجلس المستشارين",
-     "date": "27 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -447,7 +447,7 @@
      "u": "health-bouchawen-rural-health-centre-closure-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg\" alt=\"مدخل المركز الصحي القروي ببوشاون\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/bouchawen-health-centre-2026-12-29t.jpg\" alt=\"مدخل المركز الصحي القروي ببوشاون\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات",
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
+  },
+  {
    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
    "date": "29 دجنبر 2026",
    "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
@@ -543,14 +548,14 @@
    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
    "date": "29 دجنبر 2026",
    "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
-  },
-  {
-   "u": "health-food-chemical-residues-monitoring-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
   }
  ],
  "ticker": [
+  {
+   "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
+  },
   {
    "u": "world-spain-king-tasks-feijoo-government-2026.html",
    "date": "29 دجنبر 2026",
@@ -665,44 +670,47 @@
    "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
    "date": "28 دجنبر 2026",
    "title": "غياب الفلسفة من تكوين الشمال يفتح نقاش توزيع المقاعد"
-  },
-  {
-   "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "وهبي يعرض منع زواج القاصر في حالة التعدد وإلزام الخبرة الطبية"
   }
  ],
  "stories": [
   {
+   "cls": "c-politics",
+   "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+   "au": "387",
+   "k": "سياسة",
+   "img": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30t.jpg",
+   "title": "المستشارون يمررون وكالة صناعة الدفاع"
+  },
+  {
    "cls": "c-health",
    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
    "au": "386",
+   "img": "https://mawja7.com/bouchawen-health-centre-2026-12-29t.jpg",
    "k": "صحة",
-   "img": "https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg",
    "title": "إغلاق مركز صحي يحرم 16 ألف نسمة"
   },
   {
    "cls": "c-economy",
    "u": "eco-electricity-demand-imports-2026.html",
    "au": "385",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/power-pylons-dusk-2026-12-29t.jpg",
+   "k": "اقتصاد",
    "title": "واردات الكهرباء ترتفع بأكثر من 31 في المائة"
   },
   {
    "cls": "c-tangier",
    "u": "tan-larache-old-courthouse-demolition-2026.html",
    "au": "384",
-   "k": "طنجة",
    "img": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29t.jpg",
+   "k": "طنجة",
    "title": "جدل بعد هدم المحكمة القديمة بالعرائش"
   },
   {
    "cls": "c-world",
    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
    "au": "383",
-   "k": "حول العالم",
    "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg",
+   "k": "حول العالم",
    "title": "لاهاي تلغي قرارا بنقل طالب لجوء مغربي"
   },
   {
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/hospital-ward-illustrative-2026-12-28t.jpg",
    "k": "صحة",
    "title": "تدابير لضمان الأدوية والموارد البشرية"
-  },
-  {
-   "cls": "c-culture",
-   "u": "culture-kasbah-heritage-protection-house-2026.html",
-   "au": "362",
-   "img": "https://mawja7.com/kasbah-towers-heritage-illustrative-2026-12-28t.jpg",
-   "k": "ثقافة وفن",
-   "title": "حماية القصور والقصبات"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-politics",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30.jpg",
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع",
+    "whole": false,
+    "ar": "",
+    "k": "سياسة",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg",
     "u": "health-bouchawen-rural-health-centre-closure-2026.html",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "حول العالم",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/packed-peppers-market-2026-12-29.jpg",
-    "u": "health-food-chemical-residues-monitoring-2026.html",
-    "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة",
-    "whole": false,
-    "ar": "",
-    "k": "صحة",
     "d": "29 دجنبر 2026"
    }
   ]

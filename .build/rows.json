@@ -60,9 +60,10 @@
   },
   "politics.html": {
    "groups": [
-    28
+    29
    ],
    "order": [
+    "pol-moroccan-defence-industry-agency-difaa-2026.html",
     "pol-councillors-bill-committee-75-26-2026.html",
     "pol-rabat-appeal-court-three-judges-conviction-2026.html",
     "pol-voter-lists-registration-deadline-31-december-2026.html",
@@ -4487,10 +4488,18 @@
   "health.html|health-bouchawen-rural-health-centre-closure-2026.html": {
    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
    "dek": "مركز أنوال بجماعة بوشاون مغلق منذ نحو شهر، وساكنة المنطقة تقصد تاسنت للعلاجات والتلقيحات، وقائد المنطقة يتحدث عن مهلة شهر وممرض قد يلتحق في 2027",
-   "img": "<img src=\"https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg\" alt=\"مدخل المركز الصحي القروي ببوشاون\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/bouchawen-health-centre-2026-12-29t.jpg\" alt=\"مدخل المركز الصحي القروي ببوشاون\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "politics.html|pol-moroccan-defence-industry-agency-difaa-2026.html": {
+   "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+   "dek": "مجلس المستشارين يمرر مشروعي القانون 83.26 و84.26، والوكالة الجديدة تتولى الاستراتيجية والتراخيص والتصدير، مع إمكانية اشتراط أغلبية رأس مال مغربي في المشاريع السيادية",
+   "img": "<img src=\"https://mawja7.com/moroccan-parliament-rabat-2026-12-30t.jpg\" alt=\"مبنى البرلمان بالرباط\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }

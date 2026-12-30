@@ -595,7 +595,19 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
     # The desk's notes carry production asides meant for us, not for a reader: a local file
     # path ('نسخة محلية: /downloads/lib/...') and the reel line ('أفقية ولا تحمل 1080x1920').
     # They must never reach the page, so drop those clauses and keep the reader's words.
-    _note = re.sub(r'\s*[،,]?\s*نسخة محلية:[^،]*', '', _note)
+    # 30 Dec 2026: the old pattern ate everything after the path up to the next comma, and
+    # when the path sat in a sentence with no comma after it, that was the rest of the note —
+    # on the defence-agency story it deleted «وليست صورة قاعة الجلسة ولا صورة الوزير…», the
+    # very denial that keeps the picture honest, and no guard saw it because the denial was
+    # already gone. Remove the path token only, never a whole sentence.
+    # 30 Dec 2026: the old pattern ate everything after the path up to the next comma, and where
+    # the path sat in a sentence with no comma after it that was the rest of the note — on the
+    # defence-agency story it deleted «وليست صورة قاعة الجلسة ولا صورة الوزير…», the denial that
+    # keeps the picture honest, and no guard saw it because the denial was already gone. Take the
+    # path and its trailing «— orientation» aside, and stop there. Checked against all 89 notes
+    # that carry a local-copy line: this changes exactly the one that lost a denial, and leaves
+    # the other 88 printing what they print today.
+    _note = re.sub(r'\s*[،,]?\s*نسخة محلية:\s*\S+(\s*—\s*[^،.]*)?', '', _note)
     _note = re.sub(r'\s*[،,]?\s*[^،]*1080x1920[^،]*', '', _note)
     _note = re.sub(r'^\s*\d{3,4}\s*[x×]\s*\d{3,4}\s*[،,]\s*', '', _note).strip()
     note = FIGNOTE % _note if _note else ''
