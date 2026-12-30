@@ -34,7 +34,14 @@ for path in sorted(glob.glob(HERE + '/articles/*.json')):
         print('FAIL figure: %s page has no figure but the data file has %s' % (slug, img.split('/')[-1])); bad += 1; continue
     pimg, palt = m.group(1), m.group(2).strip()
     if pimg.split('/')[-1] != img.split('/')[-1]:
-        print('FAIL image: %s page shows %s, data file says %s' % (slug, pimg.split('/')[-1], img.split('/')[-1])); bad += 1
+        # main, 26 Dec 2026: the article figure asks for the 1200px variant while the data file
+        # keeps the base frame as the source, so <name>p.jpg on the page for <name>.jpg in the
+        # record is the rule working. main, 30 Dec 2026: teach the guard that class and leave
+        # every other disagreement red — a guard that is red for a reason nobody acts on hides
+        # the next real fault behind a number everybody already expects to see.
+        _p, _d = pimg.split('/')[-1], img.split('/')[-1]
+        if not (_p.endswith('p.jpg') and re.sub(r'p\.jpg$', '.jpg', _p) == _d):
+            print('FAIL image: %s page shows %s, data file says %s' % (slug, _p, _d)); bad += 1
     if palt != alt:
         print('FAIL alt: %s page says %r, data file says %r' % (slug, palt[:40], alt[:40])); bad += 1
 if bad:
