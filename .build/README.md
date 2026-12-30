@@ -620,3 +620,20 @@ own title, description, canonical, og:url, og:image, twitter:image, dates and st
 data. `check_head_own.py` enforces it: it reads every head element that names a page and
 fails when one of them belongs to another. `build_article.py` runs it on the page it is
 about to publish and refuses to upload a page that fails.
+
+## The push rule: batches of ten, each one proved before the next starts
+
+Main, 30 Dec 2026 22:37, after two nights of the same lesson. A batch is ten files or fewer.
+After every batch, fetch the origin tree and diff each pushed file against the one that was
+built:
+
+    git fetch -q --depth 1 origin main
+    for f in <the files you just pushed>; do
+      git show FETCH_HEAD:$f | cmp -s - $f || echo "DID NOT LAND: $f"
+    done
+
+Nothing is "up" because the runner said so. On 30 December thirty batches of eighteen reported
+their files uploaded and left 502 of 526 pages unchanged at origin; the same night, four batches
+of ten, five and seven, each proved before the next, landed 29 of 29. A file that did not land
+is re-pushed before the next batch starts, and a batch that fails twice is reported to main
+rather than pushed harder.
