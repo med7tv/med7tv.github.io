@@ -34,8 +34,8 @@
   ],
   "image": {
     "url": "https://mawja7.com/stadium-seats-pexels-2026.jpg",
-    "credit": "Le360",
-    "licence": "Le360، صورة منبر واحد",
+    "credit": "",
+    "licence": "Pexels",
     "kind": "event",
     "source": "https://ar.sport.le360.ma/"
   },
@@ -47,6 +47,6 @@
   "clip": 243,
   "fit": "full",
   "maxw": 675,
-  "aspect": "1600/840",
+  "aspect": "1200/800",
   "fignote": "جماهير مولودية الجزائر تحتل المدرجات في ملعب حمادي العقربي برادس، السبت 19 دجنبر. الصورة: Le360"
 }

@@ -36,8 +36,8 @@
   ],
   "image": {
     "url": "https://mawja7.com/smartphone-hand-pexels-2026.jpg",
-    "credit": "Le360",
-    "licence": "Le360، صورة منبر واحد",
+    "credit": "",
+    "licence": "Pexels",
     "kind": "event",
     "source": "https://es.le360.ma/"
   },
@@ -49,6 +49,6 @@
   "clip": 241,
   "fit": "full",
   "maxw": 675,
-  "aspect": "1600/840",
+  "aspect": "1200/1800",
   "fignote": "طاولة المباحثات المغربية-الهندية بنيودلهي، بعلمي البلدين، يوم 18 دجنبر. الصورة: Le360"
 }
