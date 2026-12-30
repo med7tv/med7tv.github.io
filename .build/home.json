@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tan-larache-old-courthouse-demolition-2026.html",
+     "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
      "wrap": false,
      "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/amendis-tangier-cables-2026-12-30b.jpg\" alt=\"كابلات كهربائية على جدران زقاق أبيض ضيق في طنجة\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-larache-old-courthouse-demolition-2026.html",
+     "wrap": true,
+     "cls": "c-tangier th",
      "img": "<img src=\"https://mawja7.com/larache-old-courthouse-demolition-2026-12-29t.jpg\" alt=\"بناية المحكمة القديمة بالعرائش أثناء هدمها\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق",
      "date": "29 دجنبر 2026",
-     "dek": ""
+     "dek": "بناية تعود إلى أربعينيات القرن الماضي كانت مرشحة للترميم والتحويل إلى متحف جهوي، وحزب وهيئة مدنية يطالبان بفتح تحقيق في ملابسات الهدم"
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "شبكات الرصد سجلت هزة بقوة 2,3 درجات جنوب أصيلة يوم الثلاثاء 29 دجنبر وثلاث هزات يوم 28 دجنبر تراوحت بين 2,2 و2,6 درجات، وكلها أقل من ثلاث درجات ولم ترد تقارير عن إحساس بها أو أضرار"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tan-tangier-shabakia-inspections-2026.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"https://mawja7.com/tangier-shabakia-market-2026-12-29t.jpg\" alt=\"شباكية معروضة للبيع في محل حلويات\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "طنجة تكثف مراقبة محلات الشباكية والمقروط قبل رمضان",
      "date": "29 دجنبر 2026",
-     "dek": "لجان مشتركة تضم السلطات المحلية والجماعة والمكتب الوطني للسلامة الصحية تتجه إلى تكثيف الدوريات على أماكن إعداد الحلويات، بعد واقعة محل بالمدينة العتيقة كشفت عنها الصفحة الأسبوع الماضي"
+     "dek": ""
     },
     {
      "type": "card",
@@ -50,18 +62,6 @@
      "k": "طنجة",
      "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل",
      "date": "29 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-mghogha-eviction-ruling-2027.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/tangier-hillside-houses-illustrative-2026-12-28t.jpg\" alt=\"منازل بيضاء متقاربة في حي قديم بطنجة، صورة توضيحية\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "محكمة طنجة تؤجل النطق بالحكم في طرد سكان مغوغة إلى 4 يناير",
-     "date": "28 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان"
+  },
+  {
    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
    "date": "30 دجنبر 2026",
    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
@@ -543,14 +548,14 @@
    "u": "culture-rabat-university-film-festival-2026.html",
    "date": "30 دجنبر 2026",
    "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
-  },
-  {
-   "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
   }
  ],
  "ticker": [
+  {
+   "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان"
+  },
   {
    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
    "date": "30 دجنبر 2026",
@@ -665,11 +670,6 @@
    "u": "eco-electricity-demand-imports-2026.html",
    "date": "29 دجنبر 2026",
    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
-  },
-  {
-   "u": "bulletin-2026-12-29-19.html",
-   "date": "29 دجنبر 2026",
-   "title": "دقيقة مع موجة 7 — النشرة المسائية — 29 دجنبر 2026"
   }
  ],
  "stories": [
@@ -677,16 +677,16 @@
    "cls": "c-economy",
    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
    "au": "392",
-   "k": "اقتصاد",
    "img": "https://mawja7.com/massira-reservoir-2026-12-30t.jpg",
+   "k": "اقتصاد",
    "title": "مخزون السدود يكفي سنتين من ماء الشرب"
   },
   {
    "cls": "c-health",
    "u": "health-rural-health-services-four-levels-2026.html",
    "au": "391",
-   "k": "صحة",
    "img": "https://mawja7.com/driouch-hospital-2026-12-30t.jpg",
+   "k": "صحة",
    "title": "2221 مؤسسة صحية أولية بالقرى و100 وحدة متنقلة"
   },
   {
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-tangier",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/amendis-tangier-cables-2026-12-30.jpg",
+    "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
+    "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان",
+    "whole": false,
+    "ar": "",
+    "k": "طنجة",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/massira-reservoir-2026-12-30.jpg",
     "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
     "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "ثقافة وفن",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg",
-    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
-    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "30 دجنبر 2026"
    }
   ]

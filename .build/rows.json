@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    48
+    49
    ],
    "order": [
+    "tan-amendis-tangier-tetouan-25-years-2026.html",
     "tan-larache-old-courthouse-demolition-2026.html",
     "tan-larache-asilah-light-earthquakes-2026.html",
     "tan-tangier-shabakia-inspections-2026.html",
@@ -4558,6 +4559,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "tangier.html|tan-amendis-tangier-tetouan-25-years-2026.html": {
+   "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
+   "dek": "بعد ربع قرن تنتهي فترة تدبير شركة أمانديس للماء والكهرباء والتطهير السائل في المدينتين، والاستهلاك الكهربائي بطنجة يرتفع 249 في المائة، والشبكات تبلغ 9,087 كيلومترا، والتدبير ينتقل إلى شركة جهوية في فاتح يناير",
+   "img": "<img src=\"https://mawja7.com/amendis-tangier-cables-2026-12-30t.jpg\" alt=\"كابلات كهربائية على جدران زقاق أبيض ضيق في طنجة\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
