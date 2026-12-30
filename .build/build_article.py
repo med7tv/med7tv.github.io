@@ -565,9 +565,15 @@ def body_p(text):
 def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
     """The article figure, built in one place so reimage.py cannot drift from it.
 
+    Main, 30 Dec 2026: a page whose picture could not be licensed loses the picture and its
+    record says why (image.removed). That page carries no figure at all — an empty <img src="">
+    is a broken slot, not a decision — so the builder emits nothing for it.
+
     A badge that would land on a watermark moves to the opposite corner of the
     picture: an article sets "badge": "left" in its data file.
     """
+    if (d.get('image') or {}).get('removed'):
+        return ''
     bstyle = ' style="margin-right:auto"' if d.get('badge') == 'left' else ''
     # fit: "full" renders the whole photograph. The panel is as wide as the column
     # and taller than most photographs, so the default cover crop eats their sides;

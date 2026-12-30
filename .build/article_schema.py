@@ -252,7 +252,8 @@ def validate(data, site=SITE):
             errors.append('%s: empty' % k)
         else:
             check_plain(errors, k, v)
-    if data.get('fignote') is not None:
+    _no_pic = isinstance(data.get('image'), dict) and (data['image'] or {}).get('removed')
+    if data.get('fignote') is not None and not (_no_pic and not norm(str(data.get('fignote') or ''))):
         if not isinstance(data['fignote'], str) or not norm(data['fignote']):
             errors.append('fignote: empty')
         else:
@@ -309,17 +310,31 @@ def validate(data, site=SITE):
             # main, 23 Dec 2026 (07:42): the sources block names the institution and the
             # occasion with its date, and carries a link only when that link is the official
             # document itself. So a source without a url is valid; name and date are not.
-            for f in ('name', 'date'):
-                if not isinstance(s.get(f), str) or not norm(s.get(f)):
-                    errors.append('sources %d: %s missing' % (n, f))
+            # Main, 30 Dec 2026: a guard must never force an invention. A primary document
+            # the desk holds without a date is recorded as unknown — None, or a stated
+            # "undated"/"غير محدد"/"unknown" — and the record passes; the desk inventing a
+            # date to satisfy the schema is the fault, not the fix.
+            if not isinstance(s.get('name'), str) or not norm(s.get('name')):
+                errors.append('sources %d: name missing' % n)
+            _d = s.get('date')
+            _undated = _d is None or (isinstance(_d, str) and norm(_d).lower() in
+                                      ('undated', 'unknown', 'غير محدد', 'غير معروف', 'بدون تاريخ'))
+            if not _undated and (not isinstance(_d, str) or not norm(_d)):
+                errors.append('sources %d: date missing (or say "undated")' % n)
             if 'url' in s and (not isinstance(s.get('url'), str) or not norm(s.get('url'))):
                 errors.append('sources %d: url is empty' % n)
             if isinstance(s.get('url'), str) and not re.match(r'^https?://', s['url']):
                 errors.append('sources %d: url is not http(s)' % n)
-            if isinstance(s.get('date'), str) and not re.match(r'^\d{4}-\d{2}-\d{2}$', s['date']):
-                errors.append('sources %d: date is not YYYY-MM-DD' % n)
+            if isinstance(s.get('date'), str) and norm(s['date']) and not _undated \
+                    and not re.match(r'^\d{4}-\d{2}-\d{2}$', s['date']):
+                errors.append('sources %d: date is not YYYY-MM-DD (or say "undated")' % n)
 
     img = data.get('image')
+    # Main, 30 Dec 2026: a page whose picture could not be licensed loses the picture and its
+    # record says why (image.removed). Such a record has no url, no kind and no note by design,
+    # so the picture rules do not apply to it — the reason it carries is the whole record.
+    if isinstance(img, dict) and img.get('removed'):
+        img = None
     if img is None:
         pass
     elif not isinstance(img, dict):
