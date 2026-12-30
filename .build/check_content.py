@@ -623,7 +623,17 @@ def check_body_figure(problems, warnings):
         ok = bool(m and re.search(r'<img[^>]*src="(?!data:)[^"]+"', m.group(1)))
         if ok:
             continue
-        if f in grand:
+        # Main, 30 Dec 2026: a page whose picture could not be licensed loses the picture and its
+        # record says why (image.removed). That is a finished decision, not an unfinished page, so
+        # it is neither a failure nor a "needs its picture" warning; the reason is printed once.
+        rec = os.path.join('.build', 'articles', f[:-5] + '.json')
+        try:
+            removed = (json.load(open(rec, encoding='utf8')).get('image') or {}).get('removed')
+        except (OSError, ValueError):
+            removed = None
+        if removed:
+            warnings.append(f'bodyfig: {f}: no picture by decision - {removed[:80]}')
+        elif f in grand:
             warnings.append(f'bodyfig: {f}: no figure in the body (grandfathered, needs its picture)')
         else:
             problems.append(f'bodyfig: {f}: no figure in the body - a reader sees the story with no picture')
