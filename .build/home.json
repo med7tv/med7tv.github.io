@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-rural-health-services-four-levels-2026.html",
+     "u": "health-hospital-upgrade-tenders-701-million-2026.html",
      "wrap": false,
      "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/driouch-hospital-2026-12-30t.jpg\" alt=\"مبنى مستشفى الدريوش\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/tangier-chu-hospital-2026-12-30.jpg\" alt=\"مبنى المركز الاستشفائي الجامعي بطنجة خلف سياجه الأبيض وأشجار صغيرة\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
-     "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة",
+     "title": "الصحة تطلق 65 طلب عروض بـ701.9 مليون درهم في 16 يوما",
      "date": "30 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+     "u": "health-rural-health-services-four-levels-2026.html",
      "wrap": true,
      "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/driouch-hospital-2026-12-30t.jpg\" alt=\"مبنى مستشفى الدريوش\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة",
+     "date": "30 دجنبر 2026",
+     "dek": "وزير الصحة يعرض في البرلمان أربعة مستويات لتحويل التغطية الصحية القروية إلى استفادة فعلية: تأهيل 1400 مؤسسة ثم 1600، وتعبئة 497 طبيبا و363 ممرضا، و100 وحدة متنقلة"
+    },
+    {
+     "type": "card",
+     "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/bouchawen-health-centre-2026-12-29t.jpg\" alt=\"مدخل المركز الصحي القروي ببوشاون\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات",
      "date": "29 دجنبر 2026",
-     "dek": "مركز أنوال بجماعة بوشاون مغلق منذ نحو شهر، وساكنة المنطقة تقصد تاسنت للعلاجات والتلقيحات، وقائد المنطقة يتحدث عن مهلة شهر وممرض قد يلتحق في 2027"
+     "dek": ""
     },
     {
      "type": "card",
@@ -476,18 +488,6 @@
      "k": "صحة",
      "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة",
      "date": "29 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-nurses-union-escalation-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28t.jpg\" alt=\"كراسي انتظار برتقالية فارغة في مؤسسة صحية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "الممرضون يواصلون التصعيد ويتهمون الوزارة بالتملص من اتفاق 2024",
-     "date": "28 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "health-hospital-upgrade-tenders-701-million-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "الصحة تطلق 65 طلب عروض بـ701.9 مليون درهم في 16 يوما"
+  },
+  {
    "u": "sport-uefa-caf-coach-training-rabat-2027.html",
    "date": "30 دجنبر 2026",
    "title": "الرباط تحتضن ورشة أوروبية إفريقية لتكوين المدربين في يناير"
@@ -543,11 +548,6 @@
    "u": "world-nile-reservoirs-satellite-decline-2026.html",
    "date": "30 دجنبر 2026",
    "title": "الأقمار الصناعية ترصد تراجع مخزون بحيرتي سد النهضة وناصر"
-  },
-  {
-   "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026"
   }
  ],
  "ticker": [
@@ -590,6 +590,11 @@
    "u": "health-rural-health-services-four-levels-2026.html",
    "date": "30 دجنبر 2026",
    "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
+  },
+  {
+   "u": "health-hospital-upgrade-tenders-701-million-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "الصحة تطلق 65 طلب عروض بـ701.9 مليون درهم في 16 يوما"
   },
   {
    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
@@ -665,11 +670,6 @@
    "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
    "date": "29 دجنبر 2026",
    "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية"
-  },
-  {
-   "u": "pol-councillors-bill-committee-75-26-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-sports",
+  "cls": "hero c-health",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/tangier-chu-hospital-2026-12-30.jpg",
+    "u": "health-hospital-upgrade-tenders-701-million-2026.html",
+    "title": "الصحة تطلق 65 طلب عروض بـ701.9 مليون درهم في 16 يوما",
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/football-pitch-ball-illustrative-2026p.jpg",
     "u": "sport-uefa-caf-coach-training-rabat-2027.html",
     "title": "الرباط تحتضن ورشة أوروبية إفريقية لتكوين المدربين في يناير",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "حول العالم",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/border-wire-ceuta-report-2026-12-30.jpg",
-    "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
-    "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "30 دجنبر 2026"
    }
   ]

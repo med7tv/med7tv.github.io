@@ -431,13 +431,6 @@ delete route works or someone deletes them by hand:
   check made straight after a commit shows the old file, which looks exactly like a failed
   upload. Re-fetch and diff the served bytes against the checkout, give the wait at least five
   minutes before treating a mismatch as a fault, and treat the second answer as the real one.
-- **The push itself can lie, and did twice on 30 Dec 2026.** A commit reported success while
-  origin kept the previous bytes: the uploader had staged an older copy of the file and the
-  commit landed that one. A commit line, a success message and a `name (2).html` are symptoms of
-  the same failure, not three different ones, and the only proof that a file reached origin is
-  to fetch it back and diff it against what you meant to send. So the two lies are separate and
-  the lesson is one: the repository and the site each have to be read back, never believed -
-  origin for "did it land", the served file for "is it live".
 - **After every push: `python3 .build/verify_push.py` - it proves the served bytes, not the
   commit.** It reads the list of files the last push committed and compares each one, fetched
   from the served site with a cache-buster, against the built file - and against the repo copy
@@ -613,3 +606,17 @@ So the recovery order for NAME CHANGED is:
 
 Never accept the renamed file. `page (2).html` in the repository is a page nobody links to and a
 page the sitemap does not know; it has to be deleted by hand afterwards.
+
+## A page may inherit what is identical on every page, and must write everything that names the page itself
+
+Main, 30 Dec 2026 19:16, in those words, after three faults in one day with one shape: an
+article that inherited the template's JSON-LD, a bulletin edition that inherited the shell's
+og:image, and four archive pages that inherited the section front's structured-data url.
+
+The test is not how the page was built, it is whether what the page says about itself is true
+of itself. A page may inherit og:type, the site name, the feed links, the PWA tags, the
+styles, the drawer and the footer, because those are the same everywhere. It must write its
+own title, description, canonical, og:url, og:image, twitter:image, dates and structured
+data. `check_head_own.py` enforces it: it reads every head element that names a page and
+fails when one of them belongs to another. `build_article.py` runs it on the page it is
+about to publish and refuses to upload a page that fails.

@@ -88,6 +88,30 @@ def page_shell(front, title, crumb_html, body_html, canon):
     for attr in ('property="og:title"', 'name="twitter:title"'):
         s = re.sub(r'<meta %s content="[^"]*">' % re.escape(attr),
                    '<meta %s content="%s">' % (attr, html.escape(title + ' | موجة 7', quote=True)), s, count=1)
+    # main, 30 Dec 2026 19:16: a page may inherit what is identical on every page, and must
+    # write everything that names the page itself. The front this copies names itself in its
+    # description, its social image and its structured data, so all three are written here.
+    desc = '%s: أخبار القسم على موجة 7.' % title
+    for attr in ('property="og:description"', 'name="twitter:description"'):
+        s = re.sub(r'<meta %s content="[^"]*">' % re.escape(attr),
+                   '<meta %s content="%s">' % (attr, html.escape(desc, quote=True)), s, count=1)
+    s = re.sub(r'<meta name="description" content="[^"]*">',
+               '<meta name="description" content="%s">' % html.escape(desc, quote=True), s, count=1)
+    for attr in ('property="og:image"', 'name="twitter:image"'):
+        s = re.sub(r'<meta %s content="[^"]*">' % re.escape(attr),
+                   '<meta %s content="https://mawja7.com/icon-512.png">' % attr, s, count=1)
+    ld = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', s, re.S)
+    if ld:
+        try:
+            j = json.loads(ld.group(2))
+        except Exception:
+            j = None
+        if isinstance(j, dict):
+            j['url'] = 'https://mawja7.com/' + canon
+            j['name'] = title
+            if isinstance(j.get('mainEntityOfPage'), dict):
+                j['mainEntityOfPage']['@id'] = 'https://mawja7.com/' + canon
+            s = s[:ld.start(2)] + json.dumps(j, ensure_ascii=False) + s[ld.end(2):]
     body = ('<main class="wrap"><h1 class="sh">%s</h1><nav class="bc">%s</nav>%s</main>'
             % (html.escape(title), crumb_html, body_html))
     m = re.search(r'<main class="wrap">.*?</main>', s, re.S)

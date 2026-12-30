@@ -958,6 +958,13 @@ def main(argv):
         print('FAILED: %s has no stamp in .build/published_at.json; a story cannot publish without one' % page)
         return 1
 
+    # the head this page carries must be its own: a page may inherit what is identical on
+    # every page and must write everything that names the page itself (main, 30 Dec 2026).
+    rc = subprocess.run([sys.executable, SITE + '.build/check_head_own.py', page]).returncode
+    if rc != 0:
+        print('HEAD FAILED: this page names another page in its head; nothing is uploaded')
+        return 1
+
     rc = subprocess.run([sys.executable, SITE + '.build/check_content.py', '--page', page]).returncode
     if rc != 0:
         print('PREFLIGHT FAILED: fix what is listed above before uploading anything')
