@@ -31,8 +31,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WRITE = '--write' in sys.argv
 MEDIA = ('.jpg', '.jpeg', '.png', '.webp', '.mp3')
 PAGE = ('.html',)
-ASSET_REF = re.compile(r'(?:src|href)="(?:https://mawja7\.com/)?([A-Za-z0-9._\-]+\.(?:jpg|jpeg|png|webp|mp3|js|css))"'
-                       r'|url\(\s*[\"\']?(?:https://mawja7\.com/)?([A-Za-z0-9._\-]+\.(?:jpg|jpeg|png|webp|mp3|js|css))')
+# Main, 30 Dec 2026: the reference must keep its directory. The old pattern captured only the
+# file name, so a leftover copy under images/ looked referenced by a page that asks for the same
+# name at the site root, and the batch proposed sixteen files that had been deleted at origin.
+# A path, not a basename, is what a page asks for.
+ASSET_REF = re.compile(r'(?:src|href)="(?:https://mawja7\.com/)?((?:[A-Za-z0-9._\-]+/)?[A-Za-z0-9._\-]+\.(?:jpg|jpeg|png|webp|mp3|js|css))"'
+                       r'|url\(\s*[\"\']?(?:https://mawja7\.com/)?((?:[A-Za-z0-9._\-]+/)?[A-Za-z0-9._\-]+\.(?:jpg|jpeg|png|webp|mp3|js|css))')
 
 
 def git(*args):
@@ -110,14 +114,18 @@ def main():
     for p in changed:
         picked.append(p)
     for p in new:
-        base = os.path.basename(p)
         if p.endswith(MEDIA):
-            if refs.get(base):
+            # the page must ask for this exact path, and the file must be there to publish
+            if refs.get(p):
                 picked.append(p)
             else:
                 skipped_media.append(p)
             continue
         picked.append(p)
+    for p in picked:
+        if not os.path.exists(os.path.join(ROOT, p)):
+            print('FAILED: the batch would publish %s, which is not in this clone' % p)
+            return 1
 
     for base, pages in refs.items():
         if not pages:

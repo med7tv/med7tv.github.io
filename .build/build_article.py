@@ -925,12 +925,13 @@ def main(argv):
     # front, and it was NOT in this chain — so a new story left those boxes stale on the
     # other eight fronts and only check_origin could see it. It runs right after
     # publish_list, which is what decides the order the picks are drawn from.
-    for cmd in (['.build/gen_published_at.py'], ['.build/apply_structured.py'],
+    # Main, 30 Dec 2026: apply_structured runs over the pages this build changed, not the site.
+    for cmd in (['.build/gen_published_at.py'], ['.build/apply_structured.py', '--changed'],
                 ['.build/gen_clips.py', 'write'], ['.build/publish_list.py'],
                 ['.build/gen_picks.py'],
                 ['.build/gen_fresh.py'], ['.build/gen_brief.py'],
                 ['.build/gen_credits.py'], ['.build/gen_related.py'], ['.build/gen_topics.py'],
-                ['.build/apply_structured.py'], ['.build/check_structured.py'],
+                ['.build/apply_structured.py', '--changed'], ['.build/check_structured.py'],
                 ['.build/check_audio_map.py'], ['.build/check_clips_agree.py'], ['.build/check_audio_fresh.py', '--warn'],
                 ['.build/check_rules.py'],
                 ['.build/check_topics.py'], ['.build/check_safe.py']):

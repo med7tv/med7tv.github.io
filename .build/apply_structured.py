@@ -2,12 +2,20 @@
 """Write the JSON-LD into every page: stories, the homepage, the nine section pages.
 
 Usage:
-    python3 .build/apply_structured.py          # write
+    python3 .build/apply_structured.py          # write every page
     python3 .build/apply_structured.py --check  # report only, exit 1 when a page is stale
+    python3 .build/apply_structured.py --changed  # write only the pages this build changed
+
+Main, 30 Dec 2026 (15:48): a step that rewrites the structured data of all 487 pages on every
+publish means any bug in it damages pages a story has nothing to do with, and inside one publish
+it cost two restores on an item it did not touch. So the build now calls it with --changed: the
+pages this build wrote, and nothing else. A pass over the whole site is its own batch, with
+--check first to say which pages it would touch.
 """
 import glob
 import os
 import re
+import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -39,10 +47,18 @@ def wanted(name, page):
     return None
 
 
+def changed_pages():
+    """The pages this build wrote: what git says differs from origin, .html only."""
+    out = subprocess.run(['git', '-C', SITE, 'status', '--porcelain'], capture_output=True, text=True).stdout
+    names = [line[3:].strip() for line in out.splitlines() if len(line) > 3]
+    return [SITE + n for n in names if n.endswith('.html') and os.path.exists(SITE + n)]
+
+
 def main():
     check = '--check' in sys.argv
+    targets = changed_pages() if '--changed' in sys.argv else sorted(glob.glob(SITE + '*.html'))
     written, stale, skipped = 0, [], 0
-    for path in sorted(glob.glob(SITE + '*.html')):
+    for path in targets:
         name = os.path.basename(path)
         page = open(path, encoding='utf8').read()
         blocks = wanted(name, page)
