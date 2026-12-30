@@ -2,66 +2,66 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "health-rural-health-services-four-levels-2026.html",
+    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
+   },
+   {
+    "u": "health-rural-health-services-four-levels-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
    },
    {
     "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
    },
    {
     "u": "culture-rabat-university-film-festival-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
    },
    {
     "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
-   },
-   {
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    }
   ],
   "politics.html": [
    {
-    "u": "health-rural-health-services-four-levels-2026.html",
+    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
+   },
+   {
+    "u": "health-rural-health-services-four-levels-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
    },
    {
     "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
    },
    {
     "u": "culture-rabat-university-film-festival-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
    },
    {
     "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
-   },
-   {
-    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
    }
   ],
   "economy.html": [
@@ -86,182 +86,182 @@
   ],
   "sports.html": [
    {
-    "u": "health-rural-health-services-four-levels-2026.html",
+    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
+   },
+   {
+    "u": "health-rural-health-services-four-levels-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
    },
    {
     "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
    },
    {
     "u": "culture-rabat-university-film-festival-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
    },
    {
     "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
-   },
-   {
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    }
   ],
   "culture.html": [
    {
-    "u": "health-rural-health-services-four-levels-2026.html",
+    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
+   },
+   {
+    "u": "health-rural-health-services-four-levels-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
    },
    {
     "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
    },
    {
     "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
-   },
-   {
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
-    "n": "4",
-    "k": "سياسة",
-    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    }
   ],
   "world.html": [
    {
-    "u": "health-rural-health-services-four-levels-2026.html",
+    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
+   },
+   {
+    "u": "health-rural-health-services-four-levels-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
    },
    {
     "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
    },
    {
     "u": "culture-rabat-university-film-festival-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
    },
    {
     "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
-   },
-   {
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    }
   ],
   "society.html": [
    {
-    "u": "health-rural-health-services-four-levels-2026.html",
+    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
+   },
+   {
+    "u": "health-rural-health-services-four-levels-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
    },
    {
     "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
    },
    {
     "u": "culture-rabat-university-film-festival-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
-   },
-   {
-    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
    }
   ],
   "health.html": [
    {
-    "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
+    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
+   },
+   {
+    "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
    },
    {
     "u": "culture-rabat-university-film-festival-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "ثقافة وفن",
     "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
    },
    {
     "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
    },
    {
     "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "سياسة",
     "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
-   },
-   {
-    "u": "eco-electricity-demand-imports-2026.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
    }
   ],
   "tech.html": [
    {
-    "u": "health-rural-health-services-four-levels-2026.html",
+    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
+   },
+   {
+    "u": "health-rural-health-services-four-levels-2026.html",
+    "n": "2",
     "k": "صحة",
     "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
    },
    {
     "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
    },
    {
     "u": "culture-rabat-university-film-festival-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
    },
    {
     "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
-   },
-   {
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    }
   ]
  }

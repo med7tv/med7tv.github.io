@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
+     "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/massira-reservoir-2026-12-30t.jpg\" alt=\"ماء سد المسيرة عند ضفة جرفها الانحسار\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/road-maintenance-works-2026-12-30t.jpg\" alt=\"أشغال تعبيد طريق جديدة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال",
      "date": "30 دجنبر 2026",
-     "dek": ""
+     "dek": "وزير التجهيز والماء والغابات يدافع أمام مجلس المستشارين عن تخصيص أكثر من 45 في المائة من ميزانية الطرق للصيانة، ومستشارون يطالبون ببرنامج استعجالي لفك العزلة"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "عمالة الإقليم ترفع حصيلة الإزالة بتافراوت من 12 إلى نحو 17 هكتارا، في إطار تفعيل قرار عاملي صادر في 14 أكتوبر 2026 وتشديد المراقبة على الزراعات المستهلكة للمياه"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-electricity-demand-imports-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/power-pylons-dusk-2026-12-29t.jpg\" alt=\"أبراج نقل الكهرباء عند الغروب\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج",
      "date": "29 دجنبر 2026",
-     "dek": "مذكرة الظرفية الاقتصادية لشهر دجنبر: الاستهلاك ارتفع 8,5 في المائة إلى متم أكتوبر والإنتاج الوطني 2,4 في المائة، وكلفة واردات الطاقة تجاوزت 130 مليار درهم"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "لقجع يرأس مجلس إدارة اتصالات المغرب خلفا لنادية فتاح",
-     "date": "29 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/potato-field-illustrative-2026-12-29t.jpg\" alt=\"حقل بطاطس بأحواض خضراء، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة",
      "date": "29 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
+  },
+  {
    "u": "health-rural-health-services-four-levels-2026.html",
    "date": "30 دجنبر 2026",
    "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
@@ -543,11 +548,6 @@
    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
    "date": "30 دجنبر 2026",
    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
-  },
-  {
-   "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
   }
  ],
  "ticker": [
@@ -570,6 +570,11 @@
    "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
    "date": "30 دجنبر 2026",
    "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
+  },
+  {
+   "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
   },
   {
    "u": "culture-rabat-university-film-festival-2026.html",
@@ -665,14 +670,17 @@
    "u": "bulletin-2026-12-29-19.html",
    "date": "29 دجنبر 2026",
    "title": "دقيقة مع موجة 7 — النشرة المسائية — 29 دجنبر 2026"
-  },
-  {
-   "u": "world-cuba-havana-strike-drone-programme-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "ترامب يعلن ضربة أميركية على مسيّرات كوبا واستهداف ميناء هافانا"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
+   "au": "392",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/massira-reservoir-2026-12-30t.jpg",
+   "title": "مخزون السدود يكفي سنتين من ماء الشرب"
+  },
   {
    "cls": "c-health",
    "u": "health-rural-health-services-four-levels-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "اعتماد دولي جديد لمختبر الشرطة العلمية"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
-   "au": "367",
-   "img": "https://mawja7.com/footballs-training-illustrative-2026-12-28t.jpg",
-   "k": "رياضة",
-   "title": "حكيمي أفضل مدافع في العالم"
   }
  ],
  "hero": {
-  "cls": "hero c-health",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/massira-reservoir-2026-12-30.jpg",
+    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
+    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/driouch-hospital-2026-12-30.jpg",
     "u": "health-rural-health-services-four-levels-2026.html",
     "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30.jpg",
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
-    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع",
-    "whole": false,
-    "ar": "",
-    "k": "سياسة",
     "d": "30 دجنبر 2026"
    }
   ]

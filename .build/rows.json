@@ -99,9 +99,10 @@
   },
   "economy.html": {
    "groups": [
-    58
+    59
    ],
    "order": [
+    "eco-dam-reserves-two-years-drinking-water-2026.html",
     "eco-roads-maintenance-budget-baraka-parliament-2026.html",
     "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
     "eco-electricity-demand-imports-2026.html",
@@ -4549,6 +4550,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
+  },
+  "economy.html|eco-dam-reserves-two-years-drinking-water-2026.html": {
+   "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
+   "dek": "وزير التجهيز والماء والغابات يقول بمجلس المستشارين إن المخزون الحالي يكفي سنتين من الماء الصالح للشرب في المتوسط، بنسبة ملء 64,5 في المائة تتراوح بين 41 في المائة بدرعة-واد نون و82 في المائة بتانسيفت",
+   "img": "<img src=\"https://mawja7.com/massira-reservoir-2026-12-30t.jpg\" alt=\"ماء سد المسيرة عند ضفة جرفها الانحسار\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
