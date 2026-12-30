@@ -12,8 +12,25 @@ an images.json entry keyed by the Pexels id; or a record whose image block carri
 is how an outlet-sourced or institution-supplied frame is recorded under Drissi's 28 Dec decision
 (those frames stay and are not replaced, and the outlet's name is never printed on the site).
 
-The verdict line prints which of the three answered, so a number that shrinks because a record
-filled a gap is visible as such rather than silently absorbed.
+The verdict line prints how each page was attributed, class by class, so a number that shrinks
+because a row gained an author is visible as such rather than silently absorbed.
+Main, 30 Dec 2026 (15:00), after a hand count of all 473 pages with a figure: the guard was wrong
+in both directions and an instrument that errs both ways is worse than none, because its number
+looks authoritative.
+
+  - It could not see 144 pages whose Pexels id is recorded in images.json. That file is keyed by
+    the id and carries the served file name inside the value, so looking the file name up as a key
+    never matched. It is now indexed by file name as well.
+  - It accepted any row carrying one of photographer/licence/source/provenance, which made a bare
+    licence line, a free-text note («صورة من تغطية ملف صحفي») and a source pointing at our own host
+    all count as attribution. They do not. A row is evidence only when it names an author, carries
+    a Pexels id, names an outlet under Drissi's 28 Dec decision, or pairs a licence with a source
+    that is not our own host.
+
+A record's image credit no longer counts on its own: it records where a frame came from without
+publishing an outlet name, which is right for the page, but a page whose only trail is that note
+cannot answer a rights question, so it is counted as debt like any other.
+
 
 Usage:
     python3 .build/check_provenance.py            # every page in the clone
@@ -27,6 +44,15 @@ SITE = os.environ.get('MED7_SITE', '.') + '/'
 CREDITS = SITE + '.build/credits.json'
 IMAGES = SITE + '.build/images.json'
 FIELDS = ('photographer', 'licence', 'source', 'provenance')
+OWN_HOST = 'mawja7.com'
+PLACEHOLDER = re.compile(r'(contributor|commons|wikimedia|staff|unknown|uncredited|anonymous|مجهول|غير معروف)', re.I)
+PEXELS_ID = re.compile(r'pexels\s*:\s*\d+', re.I)
+PEXELS_URL = re.compile(r'pexels\.com/photo/\d+', re.I)
+# "All rights reserved" and «صورة متداولة» are not licences; only an open one counts as evidence.
+OPEN = re.compile(r'(cc[ -]?by|cc0|creative commons|public domain|ملكية عامة|pexels|ogl|open government|unsplash)', re.I)
+# Drissi, 28 Dec 2026: these frames stay, recorded as outlet-sourced, and the outlet is never
+# printed on the page. A row naming one is evidence; a row naming none of them is not.
+OUTLET = ('le360', 'العمق', 'طنجة نيوز', 'هسبريس', 'اليوم 24', 'nojoum', 'موجة 7', 'nac', 'map ', 'afp', 'reuters')
 
 
 def load(path):
@@ -37,31 +63,44 @@ def load(path):
         return {}
 
 
-def provenance(credits, images, name):
+def provenance(credits, images, images_by_file, name):
+    """How this picture is attributed, and whether that is really evidence. (how, ok)."""
     row = credits.get(name)
-    if isinstance(row, dict) and any(row.get(k) for k in FIELDS):
-        return 'credits.json'
     base = re.sub(r'[tbc]\.jpg$', '.jpg', name)
-    if base != name:
+    if not (isinstance(row, dict) and any(row.get(k) for k in FIELDS)) and base != name:
         row = credits.get(base)
-        if isinstance(row, dict) and any(row.get(k) for k in FIELDS):
-            return 'credits.json (variant of %s)' % base
-    if name in images or base in images:
-        return 'images.json'
-    return None
-
-
-def record_credit(slug):
-    """A record that records where its frame came from, without naming an outlet on the page."""
-    path = SITE + '.build/articles/' + slug + '.json'
-    try:
-        with open(path, encoding='utf8') as fh:
-            image = (json.load(fh) or {}).get('image') or {}
-    except (OSError, ValueError):
-        return None
-    if (image.get('credit') or '').strip() or (image.get('source') or image.get('source_url')):
-        return 'record'
-    return None
+    if isinstance(row, dict) and any(row.get(k) for k in FIELDS):
+        ph = (row.get('photographer') or '').strip()
+        lic = (row.get('licence') or '').strip()
+        note = (row.get('provenance') or '').strip()
+        src = (row.get('source') or '').strip()
+        if any(o in ph.lower() for o in OUTLET) or any(o in src.lower() for o in OUTLET):
+            return 'outlet frame (28 Dec decision)', True
+        if ph and PLACEHOLDER.search(ph):
+            return 'placeholder author «%s»' % ph[:36], False
+        if ph and not re.fullmatch(r'pexels', ph, re.I):
+            return 'named author: %s' % ph[:36], True
+        if PEXELS_ID.search(note) or PEXELS_URL.search(src):
+            return 'Pexels id in the row', True
+        if re.fullmatch(r'pexels', ph, re.I) and re.search(r'\d{4,}', src):
+            return 'Pexels row with the id in its source', True
+        if src and OWN_HOST not in src and OPEN.search(lic):
+            return 'external source under an open licence', True
+        if note and note.lower() not in ('desk', '', 'pexels'):
+            return 'a note and nothing checkable «%s»' % note[:36], False
+        if lic or src:
+            return 'licence or our own host only', False
+        return 'empty row', False
+    key = images_by_file.get(name) or images_by_file.get(base) or (name if name in images else None)
+    if key:
+        row = images.get(key) or {}
+        # An images.json entry records where the file came from. It is evidence when the key is a
+        # Pexels id (the id IS the trail) or the entry carries a licence of its own. A bare source
+        # URL key is a place we downloaded from, not an attribution, and does not pass.
+        if str(key).isdigit() or (isinstance(row, dict) and (row.get('licence') or '').strip()):
+            return 'Pexels id in images.json: %s' % key, True
+        return 'images.json source URL only (%s)' % str(key)[:40], False
+    return 'nothing at all', False
 
 
 def figure_image(page_html):
@@ -72,10 +111,15 @@ def figure_image(page_html):
 def main(argv):
     show = '--list' in argv
     credits, images = load(CREDITS), load(IMAGES)
+    images_by_file = {}
+    for pid, row in images.items():
+        if isinstance(row, dict) and row.get('file'):
+            images_by_file[row['file'] + '.jpg'] = pid
     if not credits and not images:
         print('check_provenance: FAILED, no registry could be read (%s, %s)' % (CREDITS, IMAGES))
         return 1
-    with_figure = with_prov = without = no_figure = 0
+    with_figure = attributed = without = no_figure = 0
+    classes = {}
     missing = []
     for page in sorted(glob.glob(SITE + '*.html')):
         html = open(page, encoding='utf8').read()
@@ -84,20 +128,24 @@ def main(argv):
             no_figure += 1
             continue
         with_figure += 1
-        how = provenance(credits, images, name) or record_credit(os.path.basename(page)[:-5])
-        if how:
-            with_prov += 1
+        how, ok = provenance(credits, images, images_by_file, name)
+        label = how.split(':')[0].split('«')[0].strip()
+        classes[label] = classes.get(label, 0) + 1
+        if ok:
+            attributed += 1
         else:
             without += 1
-            missing.append((os.path.basename(page), name))
-    for page, name in missing:
-        print('FAIL %s: picture %s has no provenance entry' % (page, name))
-    print('check_provenance: %d page(s) carry a figure, %d have provenance, %d have none; '
-          '%d page(s) carry no figure' % (with_figure, with_prov, without, no_figure))
+            missing.append((os.path.basename(page), name, how))
+    for page, name, how in missing:
+        print('FAIL %s: picture %s — %s' % (page, name, how))
+    for how, n in sorted(classes.items(), key=lambda kv: -kv[1]):
+        print('  %-46s %4d' % (how, n))
+    print('check_provenance: %d page(s) carry a figure, %d attributed, %d not; %d page(s) carry no figure'
+          % (with_figure, attributed, without, no_figure))
     if show:
-        for page, name in missing:
-            print('  no provenance: %s %s' % (page, name))
-    print('check_provenance: %s' % ('OK' if not without else 'FAILED, %d picture(s) with no provenance' % without))
+        for page, name, how in missing:
+            print('  not attributed: %s %s (%s)' % (page, name, how))
+    print('check_provenance: %s' % ('OK' if not without else 'FAILED, %d picture(s) with no attribution' % without))
     return 0 if not without else 1
 
 
