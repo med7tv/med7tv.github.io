@@ -26,8 +26,8 @@
     "tan-chinese-firms-construction-tangier-2026.html",
     "tan-tangier-airport-rail-final-lots-2026.html",
     "tan-tanger-med-car-smuggling-verdict.html",
-    "tangier-school-land-shortage-academy.html",
     "tan-cereal-planting-rain-tangier-farmers.html",
+    "tangier-school-land-shortage-academy.html",
     "tan-fst-tanger-water-survey-devices.html",
     "tan-bus-depot-centre-tender.html",
     "tan-bab-taza-spring-closure.html",
@@ -99,9 +99,10 @@
   },
   "economy.html": {
    "groups": [
-    52
+    53
    ],
    "order": [
+    "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
     "eco-electricity-demand-imports-2026.html",
     "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "eco-potato-seed-unlicensed-shops-federation-2026.html",
@@ -139,12 +140,12 @@
     "eco-algeciras-tanger-med-trucks-500k-2026.html",
     "eco-inflation-november-2026-tangier-tetouan.html",
     "eco-agri-inputs-payment-180-days-2026.html",
+    "eco-ouarzazate-ambassadors-tourism-2026.html",
     "eco-morocco-india-trade-surplus-2026.html",
     "eco-newyear-hotels-north-2026.html",
     "eco-holdings-tax-groups-lekjaa-2026.html",
     "eco-cndp-ai-procurement-data-2026.html",
     "eco-made-in-europe-cars-morocco-2026.html",
-    "eco-ouarzazate-ambassadors-tourism-2026.html",
     "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
     "eco-amf-loan-agreement-563-million-2026.html",
     "eco-tanger-med-marsa-maroc-stake-2026.html",
@@ -386,7 +387,7 @@
   },
   "society.html": {
    "groups": [
-    45,
+    46,
     7
    ],
    "order": [
@@ -431,11 +432,12 @@
     "soc-tinghir-taxi-insult-prosecution.html",
     "soc-weather-rain-returns-north-thursday.html",
     "soc-higher-education-strike-december-15-16.html",
+    "tangier-school-land-shortage-academy.html",
+    "soc-moroccan-phd-honoured-denmark.html",
+    "soc-ighil-al-haouz-earthquake-explained.html",
     "tech-ride-hailing-regulation-2030.html",
     "soc-lemris-fire-berkane.html",
     "society-tinhir-cooperatives-ile-saint-denis.html",
-    "soc-ighil-al-haouz-earthquake-explained.html",
-    "soc-moroccan-phd-honoured-denmark.html",
     "soc-ifrane-snow-clearance-plan.html",
     "soc-education-council-decade-report.html",
     "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
@@ -561,10 +563,10 @@
     "tech-khadamat-judicial-documents-platform-2026.html",
     "tech-ump-dla-1-pristine-galaxy-2026.html",
     "tech-dgssi-ai-secure-use-guide.html",
+    "tech-meta-apps-outage-december-14.html",
     "tech-court-of-accounts-5g-report.html",
     "tech-microsoft-outage-indigo-flight-cancellations.html",
     "tech-oncf-cybersecurity-tender-17m.html",
-    "tech-meta-apps-outage-december-14.html",
     "tech-meta-whatsapp-ai-assistants-ban.html",
     "tech-ride-hailing-regulation-2030.html",
     "tech-euro-digital-bam-2026.html",
@@ -2192,7 +2194,7 @@
   "society.html|soc-ifrane-snow-clearance-plan.html": {
    "u": "soc-ifrane-snow-clearance-plan.html",
    "dek": "اللجنة الإقليمية لليقظة تصادق على مخطط مواجهة التساقطات الثلجية والبرد، والأرصاد تضع 17 إقليما في اليقظة الصفراء بسبب موجة برد.",
-   "img": "<img src=\"https://mawja7.com/images/4873cee933t.jpg\" alt=\"مجرى مائي وثلوج خفيفة بين أشجار إفران في فصل الشتاء، صورة توضيحية وليست من الأيام الأخيرة\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/images/4873cee933t.jpg\" alt=\"مجرى مائي وثلوج خفيفة بين أشجار إفران، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -2216,7 +2218,7 @@
   "society.html|soc-moroccan-phd-honoured-denmark.html": {
    "u": "soc-moroccan-phd-honoured-denmark.html",
    "dek": "منير بوحوت ناقش أطروحة عن نوازل الأسرة المسلمة في الغرب بالأنموذج الدنماركي، والنادي المغربي بتوستروب نظم حفل تكريم بحضور أفراد من الجالية.",
-   "img": "<img src=\"https://mawja7.com/images/816dfe8017t.jpg\" alt=\"قاعة مكتبة قديمة برفوف كتب وطاولات دراسة فارغة، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/images/816dfe8017t.jpg\" alt=\"مكتبة قديمة برفوف كتب وطاولات دراسة، صورة توضيحية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
@@ -3151,8 +3153,8 @@
   },
   "tangier.html|tan-tangier-rain-alert-2026.html": {
    "u": "tan-tangier-rain-alert-2026.html",
-   "dek": "السلطات المحلية والمجلس الجماعي عبّأا المصالح المعنية، مع تركيز على النقاط السوداء، ونائب العمدة يقول إن الأوضاع «عادية ولا تدعو إلى القلق».",
-   "img": "<img src=\"https://mawja7.com/flooded-street-pexels-2026t.jpg\" alt=\"شارع غمرته مياه الأمطار، صورة توضيحية ليست من صباح اليوم\" loading=\"lazy\">",
+   "dek": "السلطات المحلية والمجلس الجماعي عبّأا المصالح المعنية، مع تركيز على النقاط السوداء، ونائب العمدة يقول إن الأوضاع «عادية ولا تدعو إلى القلق»",
+   "img": "<img src=\"https://mawja7.com/tan-tangier-rain-alert-2026t.jpg\" alt=\"شارع مبلل بمياه الأمطار\" loading=\"lazy\">",
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
@@ -3192,7 +3194,7 @@
   "economy.html|eco-ouarzazate-ambassadors-tourism-2026.html": {
    "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
    "dek": "وفد دبلوماسي يضم سفراء وقائمين بالأعمال اطلع على مؤهلات الإقليم الطبيعية والثقافية والسينمائية، في لقاء خصص لتنويع الأسواق السياحية وفتح آفاق الشراكات والاستثمار",
-   "img": "<img src=\"https://mawja7.com/ouarzazate-kasbah-pexels-2026t.jpg\" alt=\"جبال جرداء بنية تحت سماء صافية، صورة توضيحية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026t.jpg\" alt=\"قصبة طينية قديمة وسط منظر صحراوي\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
@@ -4500,6 +4502,22 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "society.html|tangier-school-land-shortage-academy.html": {
+   "u": "tangier-school-land-shortage-academy.html",
+   "dek": "المجلس الإداري للأكاديمية الجهوية ناقش الخصاص، مع تدفق نحو عشرين ألف تلميذ جديد على مدارس المدينة كل سنة.",
+   "img": "<img src=\"https://mawja7.com/images/99a3297013t.jpg\" alt=\"مدرسة قروية صغيرة بجدران ملونة وسقف قرميدي وعلم مغربي أمامها\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "economy.html|eco-zakoura-watermelon-cleared-17-hectares-2026.html": {
+   "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
+   "dek": "عمالة الإقليم ترفع حصيلة الإزالة بتافراوت من 12 إلى نحو 17 هكتارا، في إطار تفعيل قرار عاملي صادر في 14 أكتوبر 2026 وتشديد المراقبة على الزراعات المستهلكة للمياه",
+   "img": "<img src=\"https://mawja7.com/zakoura-watermelon-clearance-2026-12-30t.jpg\" alt=\"جرافتان في حقل أُتلفت فيه زراعة البطيخ بزاكورة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

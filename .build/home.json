@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-electricity-demand-imports-2026.html",
+     "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/zakoura-watermelon-clearance-2026-12-30t.jpg\" alt=\"جرافتان في حقل أُتلفت فيه زراعة البطيخ بزاكورة\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-electricity-demand-imports-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/power-pylons-dusk-2026-12-29t.jpg\" alt=\"أبراج نقل الكهرباء عند الغروب\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج",
      "date": "29 دجنبر 2026",
-     "dek": ""
+     "dek": "مذكرة الظرفية الاقتصادية لشهر دجنبر: الاستهلاك ارتفع 8,5 في المائة إلى متم أكتوبر والإنتاج الوطني 2,4 في المائة، وكلفة واردات الطاقة تجاوزت 130 مليار درهم"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "وزير الاقتصاد والمالية يتولى رئاسة مجلس الإدارة بعد انتقال الشركة إلى نظام حكامة موحد، والزعابي نائبا للرئيس ممثلا للجانب الإماراتي"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/potato-field-illustrative-2026-12-29t.jpg\" alt=\"حقل بطاطس بأحواض خضراء، صورة توضيحية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة",
      "date": "29 دجنبر 2026",
-     "dek": "فيدرالية بائعي المدخلات الفلاحية تقول إن محلات غير مرخصة تحتكر البذور وتبيعها بأرباح تصل إلى عشرة دراهم في الكيلوغرام، وتطالب بحصر البيع في المحلات المعتمدة"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "نواب ينتقدون أسعار السياحة الداخلية ووزير يعلن برنامجا وطنيا",
-     "date": "28 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/concrete-frame-construction-illustrative-2026t.jpg\" alt=\"إطار خرساني عارٍ بأعمدة وعوارض في ورش بناء، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "طلب عروض دولي لافتحاص شامل لبرنامج مدن المهن والكفاءات",
      "date": "28 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
+  },
+  {
    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
    "date": "30 دجنبر 2026",
    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
@@ -543,11 +548,6 @@
    "u": "tan-larache-old-courthouse-demolition-2026.html",
    "date": "29 دجنبر 2026",
    "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
-  },
-  {
-   "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
   }
  ],
  "ticker": [
@@ -555,6 +555,11 @@
    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
    "date": "30 دجنبر 2026",
    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
+  },
+  {
+   "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
   },
   {
    "u": "world-spain-king-tasks-feijoo-government-2026.html",
@@ -665,20 +670,23 @@
    "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
    "date": "28 دجنبر 2026",
    "title": "حكيمي يتوج بجائزة أفضل مدافع في العالم بحفل «غلوب سوكر» بدبي"
-  },
-  {
-   "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
-   "date": "28 دجنبر 2026",
-   "title": "غياب الفلسفة من تكوين الشمال يفتح نقاش توزيع المقاعد"
   }
  ],
  "stories": [
   {
+   "cls": "c-economy",
+   "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
+   "au": "388",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30t.jpg",
+   "title": "إتلاف 17 هكتارا من البطيخ المخالف بزاكورة"
+  },
+  {
    "cls": "c-politics",
    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
    "au": "387",
-   "k": "سياسة",
    "img": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30t.jpg",
+   "k": "سياسة",
    "title": "المستشارون يمررون وكالة صناعة الدفاع"
   },
   {
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/hotel-room-illustrative-2026-12-28t.jpg",
    "k": "اقتصاد",
    "title": "نواب ينتقدون أسعار السياحة الداخلية"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-drug-supplies-8000-posts-house-2026.html",
-   "au": "363",
-   "img": "https://mawja7.com/hospital-ward-illustrative-2026-12-28t.jpg",
-   "k": "صحة",
-   "title": "تدابير لضمان الأدوية والموارد البشرية"
   }
  ],
  "hero": {
-  "cls": "hero c-politics",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg",
+    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
+    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30.jpg",
     "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
     "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "طنجة",
-    "d": "29 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026p.jpg",
-    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا",
-    "whole": false,
-    "ar": "",
-    "k": "حول العالم",
     "d": "29 دجنبر 2026"
    }
   ]

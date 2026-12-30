@@ -2,13 +2,45 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
+   },
+   {
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    },
    {
     "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+    "n": "3",
+    "k": "صحة",
+    "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
+   },
+   {
+    "u": "eco-electricity-demand-imports-2026.html",
+    "n": "4",
+    "k": "اقتصاد",
+    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
+   },
+   {
+    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
+    "n": "5",
+    "k": "حول العالم",
+    "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
+   }
+  ],
+  "politics.html": [
+   {
+    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
+    "n": "1",
+    "k": "اقتصاد",
+    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
+   },
+   {
+    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
     "n": "2",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
@@ -16,52 +48,20 @@
    {
     "u": "eco-electricity-demand-imports-2026.html",
     "n": "3",
-    "k": "اقتصاد",
-    "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
-   },
-   {
-    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "4",
-    "k": "حول العالم",
-    "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
-   },
-   {
-    "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
-   }
-  ],
-  "politics.html": [
-   {
-    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
-    "n": "1",
-    "k": "صحة",
-    "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
-   },
-   {
-    "u": "eco-electricity-demand-imports-2026.html",
-    "n": "2",
     "k": "اقتصاد",
     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
    },
    {
     "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    },
    {
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
-   },
-   {
-    "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
    }
   ],
   "economy.html": [
@@ -86,182 +86,182 @@
   ],
   "sports.html": [
    {
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
+   },
+   {
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    },
    {
     "u": "health-bouchawen-rural-health-centre-closure-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
    },
    {
     "u": "eco-electricity-demand-imports-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
    },
    {
     "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
-   },
-   {
-    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "5",
-    "k": "حول العالم",
-    "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    }
   ],
   "culture.html": [
    {
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
+   },
+   {
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    },
    {
     "u": "health-bouchawen-rural-health-centre-closure-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
    },
    {
     "u": "eco-electricity-demand-imports-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
-   },
-   {
-    "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "4",
-    "k": "طنجة",
-    "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    }
   ],
   "world.html": [
    {
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
+   },
+   {
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    },
    {
     "u": "health-bouchawen-rural-health-centre-closure-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
    },
    {
     "u": "eco-electricity-demand-imports-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
    },
    {
     "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
-   },
-   {
-    "u": "health-food-chemical-residues-monitoring-2026.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "حاتمي: مراقبة 8,2 ملايين طن من الأغذية وإتلاف 2276 طنا غير صالحة"
    }
   ],
   "society.html": [
    {
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
+   },
+   {
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    },
    {
     "u": "health-bouchawen-rural-health-centre-closure-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
    },
    {
     "u": "eco-electricity-demand-imports-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
-   },
-   {
-    "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "4",
-    "k": "طنجة",
-    "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    }
   ],
   "health.html": [
    {
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
+   },
+   {
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    },
    {
     "u": "eco-electricity-demand-imports-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
    },
    {
     "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
    },
    {
     "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "حول العالم",
     "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
-   },
-   {
-    "u": "bulletin-2026-12-29-19.html",
-    "n": "5",
-    "k": "صحة",
-    "title": "دقيقة مع موجة 7 — النشرة المسائية — 29 دجنبر 2026"
    }
   ],
   "tech.html": [
    {
-    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
+   },
+   {
+    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "n": "2",
     "k": "سياسة",
     "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
    },
    {
     "u": "health-bouchawen-rural-health-centre-closure-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "صحة",
     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
    },
    {
     "u": "eco-electricity-demand-imports-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج"
    },
    {
     "u": "tan-larache-old-courthouse-demolition-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "طنجة",
     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
-   },
-   {
-    "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-    "n": "5",
-    "k": "حول العالم",
-    "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
    }
   ]
  }

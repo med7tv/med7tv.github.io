@@ -1276,9 +1276,10 @@
   "source": "https://ar.sport.le360.ma/"
  },
  "https://al3omk.com/1220807.html": {
-  "bytes": 379064,
+  "bytes": 192686,
   "file": "eco-ouarzazate-ambassadors-tourism-2026",
-  "source": "https://al3omk.com/1220807.html"
+  "source": "https://al3omk.com/1220807.html",
+  "thumb_bytes": 19796
  },
  "https://www.le360.ma/": {
   "bytes": 363377,
@@ -2659,5 +2660,58 @@
   "file": "moroccan-parliament-rabat-2026-12-30",
   "source": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30.jpg",
   "thumb_bytes": 34404
+ },
+ "https://mawja7.com/images/c4e6eb3da1.jpg": {
+  "bytes": 0,
+  "file": "c4e6eb3da1",
+  "source": "https://mawja7.com/images/c4e6eb3da1.jpg"
+ },
+ "https://mawja7.com/images/4873cee933.jpg": {
+  "bytes": 0,
+  "file": "4873cee933",
+  "source": "https://mawja7.com/images/4873cee933.jpg"
+ },
+ "https://mawja7.com/images/3465524125.jpg": {
+  "bytes": 0,
+  "file": "3465524125",
+  "source": "https://mawja7.com/images/3465524125.jpg"
+ },
+ "https://mawja7.com/images/816dfe8017.jpg": {
+  "bytes": 0,
+  "file": "816dfe8017",
+  "source": "https://mawja7.com/images/816dfe8017.jpg"
+ },
+ "https://mawja7.com/images/228b84da5d.jpg": {
+  "bytes": 0,
+  "file": "228b84da5d",
+  "source": "https://mawja7.com/images/228b84da5d.jpg"
+ },
+ "https://mawja7.com/images/29af159c09.jpg": {
+  "bytes": 0,
+  "file": "29af159c09",
+  "source": "https://mawja7.com/images/29af159c09.jpg"
+ },
+ "https://mawja7.com/tangier-cereal-field-2026.jpg": {
+  "bytes": 107114,
+  "file": "tangier-cereal-field-2026",
+  "source": "https://mawja7.com/tangier-cereal-field-2026.jpg",
+  "thumb_bytes": 15713
+ },
+ "https://i1.hespress.com/wp-content/uploads/2026/02/Inondations64.jpg": {
+  "bytes": 61692,
+  "file": "tan-tangier-rain-alert-2026",
+  "source": "https://i1.hespress.com/wp-content/uploads/2026/02/Inondations64.jpg",
+  "thumb_bytes": 14267
+ },
+ "https://mawja7.com/images/99a3297013.jpg": {
+  "bytes": 0,
+  "file": "99a3297013",
+  "source": "https://mawja7.com/images/99a3297013.jpg"
+ },
+ "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg": {
+  "bytes": 127653,
+  "file": "zakoura-watermelon-clearance-2026-12-30",
+  "source": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg",
+  "thumb_bytes": 44120
  }
 }
