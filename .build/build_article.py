@@ -612,8 +612,24 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
     # denial with it. A sentence separator of any kind ends the aside now. Proved against all 90
     # notes that carry a local-copy line (none of them changes) and against a note whose path sits
     # mid-sentence with no comma after it (the denial survives).
-    _note = re.sub(r'\s*[،,]?\s*نسخة محلية:\s*\S+(\s*—\s*[^،.؛!؟]*)?', '', _note)
-    _note = re.sub(r'\s*[،,]?\s*[^،]*1080x1920[^،]*', '', _note)
+    # Main, 30 Dec 2026 (09:30): stop making the regex smarter. A reader-facing caption has no
+    # business carrying a local path or an orientation word, so the desk now puts them in their
+    # own fields (image.local_copy, image.orientation) and the note arrives clean. A note in that
+    # shape is printed AS IT STANDS: nothing to eat means nothing eaten.
+    _img = d.get('image') or {}
+    if not ((_img.get('local_copy') or '').strip() or (_img.get('orientation') or '').strip()):
+        # LEGACY notes only. The strip is deliberately narrow: the path token, a KNOWN orientation
+        # aside, and the dash that joins them. Anything else stays, even when it is a production
+        # phrase — a note with a stray word is ugly; a note missing its denial is wrong.
+        _before = _note
+        _note = re.sub(r'\s*[،,]?\s*نسخة محلية:\s*\S+'
+                       r'(?:\s*[—–]\s*(?:أفقية|عمودية|رأسية|مربعة|أفقي|عمودي))?'
+                       r'\s*[—–]?\s*', ' ', _note)
+        # ...and never at the price of a denial: if the strip removed one, print the note unchanged.
+        _den = re.compile(r'ليست|ليس|لا\s|غير|دون')
+        if _den.search(_before) and not _den.search(_note):
+            _note = _before
+        _note = re.sub(r'\s*[،,]?\s*[^،]*1080x1920[^،]*', '', _note)
     _note = re.sub(r'^\s*\d{3,4}\s*[x×]\s*\d{3,4}\s*[،,]\s*', '', _note).strip()
     note = FIGNOTE % _note if _note else ''
     return ('<figure class="fig">'
