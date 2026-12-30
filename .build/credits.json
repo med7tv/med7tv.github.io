@@ -1104,11 +1104,10 @@
  },
  "cinema-screen-empty-illustrative-2026.jpg": {
   "file": "cinema-screen-empty-illustrative-2026.jpg",
-  "licence": "Pexels License",
   "photographer": "İNZİLE DAL",
-  "provenance": "pexels:14746411",
-  "served": "/cinema-screen-empty-illustrative-2026.jpg",
-  "source": "https://www.pexels.com/photo/14746411/"
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/14746411/",
+  "provenance": "pexels:14746411"
  },
  "cinema-screen-empty-illustrative-2026b.jpg": {
   "file": "cinema-screen-empty-illustrative-2026b.jpg",
@@ -3900,11 +3899,10 @@
  },
  "hospital-building-dusk-pexels-2026.jpg": {
   "file": "hospital-building-dusk-pexels-2026.jpg",
-  "licence": "Pexels License",
   "photographer": "Pexels",
-  "provenance": "pexels:9741531",
-  "served": "/hospital-building-dusk-pexels-2026.jpg",
-  "source": "https://www.pexels.com/photo/9741531/"
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/9741531/",
+  "provenance": "desk"
  },
  "hospital-building-dusk-pexels-2026t.jpg": {
   "file": "hospital-building-dusk-pexels-2026t.jpg",
@@ -4358,12 +4356,33 @@
   "served": "/laftit-committee-session-2026-12-28t.jpg",
   "source": "https://mawja7.com/laftit-committee-session-2026-12-28.jpg"
  },
+ "lake-nasser-iss-2026-12-30-c.jpg": {
+  "file": "lake-nasser-iss-2026-12-30-c.jpg",
+  "licence": "Public domain (NASA)",
+  "photographer": "NASA",
+  "provenance": "ويكيميديا كومنز، الملف File:ISS-58 Egypt, Lake Nasser.jpg، ملكية عامة (عمل وكالة الفضاء الأمريكية ناسا)، صورة من محطة الفضاء الدولية في 5 فبراير 2019، 4928x2768 مقتصة إلى 4920x2768 ثم مصغرة إلى 2400x1350، بلا تكبير",
+  "source": "https://commons.wikimedia.org/wiki/File:ISS-58_Egypt,_Lake_Nasser.jpg"
+ },
  "lake-nasser-iss-2026-12-30.jpg": {
   "file": "lake-nasser-iss-2026-12-30.jpg",
-  "photographer": "NASA",
   "licence": "Public domain (NASA)",
-  "source": "https://commons.wikimedia.org/wiki/File:ISS-58_Egypt,_Lake_Nasser.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:ISS-58 Egypt, Lake Nasser.jpg، ملكية عامة (عمل وكالة الفضاء الأمريكية ناسا)، صورة من محطة الفضاء الدولية في 5 فبراير 2019، 4928x2768 مقتصة إلى 4920x2768 ثم مصغرة إلى 2400x1350، بلا تكبير"
+  "photographer": "NASA",
+  "provenance": "ويكيميديا كومنز، الملف File:ISS-58 Egypt, Lake Nasser.jpg، ملكية عامة (عمل وكالة الفضاء الأمريكية ناسا)، صورة من محطة الفضاء الدولية في 5 فبراير 2019، 4928x2768 مقتصة إلى 4920x2768 ثم مصغرة إلى 2400x1350، بلا تكبير",
+  "source": "https://commons.wikimedia.org/wiki/File:ISS-58_Egypt,_Lake_Nasser.jpg"
+ },
+ "lake-nasser-iss-2026-12-30b.jpg": {
+  "file": "lake-nasser-iss-2026-12-30b.jpg",
+  "licence": "Public domain (NASA)",
+  "photographer": "NASA",
+  "provenance": "ويكيميديا كومنز، الملف File:ISS-58 Egypt, Lake Nasser.jpg، ملكية عامة (عمل وكالة الفضاء الأمريكية ناسا)، صورة من محطة الفضاء الدولية في 5 فبراير 2019، 4928x2768 مقتصة إلى 4920x2768 ثم مصغرة إلى 2400x1350، بلا تكبير",
+  "source": "https://commons.wikimedia.org/wiki/File:ISS-58_Egypt,_Lake_Nasser.jpg"
+ },
+ "lake-nasser-iss-2026-12-30t.jpg": {
+  "file": "lake-nasser-iss-2026-12-30t.jpg",
+  "licence": "Public domain (NASA)",
+  "photographer": "NASA",
+  "provenance": "ويكيميديا كومنز، الملف File:ISS-58 Egypt, Lake Nasser.jpg، ملكية عامة (عمل وكالة الفضاء الأمريكية ناسا)، صورة من محطة الفضاء الدولية في 5 فبراير 2019، 4928x2768 مقتصة إلى 4920x2768 ثم مصغرة إلى 2400x1350، بلا تكبير",
+  "source": "https://commons.wikimedia.org/wiki/File:ISS-58_Egypt,_Lake_Nasser.jpg"
  },
  "larache-coast-2026-12-29-c.jpg": {
   "file": "larache-coast-2026-12-29-c.jpg",
@@ -4954,6 +4973,13 @@
   "provenance": "desk",
   "served": "/morocco-flag-pexels-2026t.jpg",
   "source": "https://www.pexels.com/photo/34527090/"
+ },
+ "morocco-rural-school-2026-12-30.jpg": {
+  "file": "morocco-rural-school-2026-12-30.jpg",
+  "photographer": "Mounir Neddi",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg",
+  "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير"
  },
  "mountain-road-slope-illustrative-2026.jpg": {
   "file": "mountain-road-slope-illustrative-2026.jpg",
@@ -8435,25 +8461,25 @@
   "served": "/zakoura-watermelon-clearance-2026-12-30t.jpg",
   "source": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg"
  },
- "lake-nasser-iss-2026-12-30-c.jpg": {
-  "file": "lake-nasser-iss-2026-12-30-c.jpg",
-  "photographer": "NASA",
-  "licence": "Public domain (NASA)",
-  "source": "https://commons.wikimedia.org/wiki/File:ISS-58_Egypt,_Lake_Nasser.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:ISS-58 Egypt, Lake Nasser.jpg، ملكية عامة (عمل وكالة الفضاء الأمريكية ناسا)، صورة من محطة الفضاء الدولية في 5 فبراير 2019، 4928x2768 مقتصة إلى 4920x2768 ثم مصغرة إلى 2400x1350، بلا تكبير"
+ "morocco-rural-school-2026-12-30-c.jpg": {
+  "file": "morocco-rural-school-2026-12-30-c.jpg",
+  "photographer": "Mounir Neddi",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg",
+  "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير"
  },
- "lake-nasser-iss-2026-12-30t.jpg": {
-  "file": "lake-nasser-iss-2026-12-30t.jpg",
-  "photographer": "NASA",
-  "licence": "Public domain (NASA)",
-  "source": "https://commons.wikimedia.org/wiki/File:ISS-58_Egypt,_Lake_Nasser.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:ISS-58 Egypt, Lake Nasser.jpg، ملكية عامة (عمل وكالة الفضاء الأمريكية ناسا)، صورة من محطة الفضاء الدولية في 5 فبراير 2019، 4928x2768 مقتصة إلى 4920x2768 ثم مصغرة إلى 2400x1350، بلا تكبير"
+ "morocco-rural-school-2026-12-30t.jpg": {
+  "file": "morocco-rural-school-2026-12-30t.jpg",
+  "photographer": "Mounir Neddi",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg",
+  "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير"
  },
- "lake-nasser-iss-2026-12-30b.jpg": {
-  "file": "lake-nasser-iss-2026-12-30b.jpg",
-  "photographer": "NASA",
-  "licence": "Public domain (NASA)",
-  "source": "https://commons.wikimedia.org/wiki/File:ISS-58_Egypt,_Lake_Nasser.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:ISS-58 Egypt, Lake Nasser.jpg، ملكية عامة (عمل وكالة الفضاء الأمريكية ناسا)، صورة من محطة الفضاء الدولية في 5 فبراير 2019، 4928x2768 مقتصة إلى 4920x2768 ثم مصغرة إلى 2400x1350، بلا تكبير"
+ "morocco-rural-school-2026-12-30b.jpg": {
+  "file": "morocco-rural-school-2026-12-30b.jpg",
+  "photographer": "Mounir Neddi",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg",
+  "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير"
  }
 }

@@ -249,7 +249,7 @@
      "u": "culture-rabat-university-film-festival-2026.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/rabat-university-film-festival-2026-12-30t.jpg\" alt=\"متحدث في افتتاح مهرجان الرباط للسينما الجامعية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/cinema-screen-empty-illustrative-2026t.jpg\" alt=\"شاشة سينما فارغة وستارة حمراء\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز",
@@ -315,7 +315,7 @@
      "u": "world-nile-reservoirs-satellite-decline-2026.html",
      "wrap": false,
      "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/lake-nasser-iss-2026-12-30b.jpg\" alt=\"بحيرة ناصر من الفضاء على يمين إطار صحراوي\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/lake-nasser-iss-2026-12-30t.jpg\" alt=\"بحيرة ناصر من الفضاء على يمين إطار صحراوي\" loading=\"lazy\">",
      "label": "حول العالم",
      "k": "حول العالم",
      "title": "الأقمار الصناعية ترصد تراجع مخزون بحيرتي سد النهضة وناصر",
@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
+     "u": "soc-violent-discipline-children-survey-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/morocco-rural-school-2026-12-30t.jpg\" alt=\"مدرسة قروية بجدران صفراء وسقف قرميدي أمام تلال\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "84 في المائة من أطفال المغرب تعرضوا للتأديب العنيف خلال شهر",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/border-wire-ceuta-report-2026-12-30t.jpg\" alt=\"سلك شائك أمام خلفية نباتية ضبابية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026",
      "date": "30 دجنبر 2026",
-     "dek": ""
+     "dek": "منظمة إسبانية توثق نحو ثلاثة أضعاف حصيلة السنة الماضية في المضيق، و68 وفاة على سياج سبتة، وأكثر من 5730 على امتداد الحدود الإسبانية، معظمها على المسار الأطلسي نحو جزر الكناري"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "بنعبد الله يقول إن الورش ينطلق في الأسابيع الأولى من 2027 مع إحداث 14 معهدا بتدبير مفوض للمهنيين وتحيين 322 برنامجا و27 ألف مكون"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-preschool-coverage-82-percent-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/education-minister-parliament-2026-12-29t.jpg\" alt=\"الوزير كمال الهشومي يتحدث في جلسة بمجلس النواب\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة ومليون طفل مستفيد",
      "date": "29 دجنبر 2026",
-     "dek": "الوزير المنتدب كمال الهشومي يقول إن 17.7 في المائة المتبقية هي التحدي الأكبر لتمركزها في المناطق القروية والجبلية، ويؤكد أن ملف أوضاع المربيات والمربين مطروح وقيد الدراسة"
+     "dek": ""
     },
     {
      "type": "card",
@@ -422,18 +434,6 @@
      "k": "مجتمع",
      "title": "ثلاث سنوات حبسا في ملف الغش بمباريات التعليم بتازة",
      "date": "29 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة طويلة وكراسي جلدية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "وهبي يعرض منع زواج القاصر في حالة التعدد وإلزام الخبرة الطبية",
-     "date": "28 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-violent-discipline-children-survey-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "84 في المائة من أطفال المغرب تعرضوا للتأديب العنيف خلال شهر"
+  },
+  {
    "u": "world-nile-reservoirs-satellite-decline-2026.html",
    "date": "30 دجنبر 2026",
    "title": "الأقمار الصناعية ترصد تراجع مخزون بحيرتي سد النهضة وناصر"
@@ -543,11 +548,6 @@
    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
    "date": "30 دجنبر 2026",
    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
-  },
-  {
-   "u": "health-rural-health-services-four-levels-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
   }
  ],
  "ticker": [
@@ -560,6 +560,11 @@
    "u": "tan-amendis-tangier-tetouan-25-years-2026.html",
    "date": "30 دجنبر 2026",
    "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان"
+  },
+  {
+   "u": "soc-violent-discipline-children-survey-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "84 في المائة من أطفال المغرب تعرضوا للتأديب العنيف خلال شهر"
   },
   {
    "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
@@ -665,11 +670,6 @@
    "u": "health-bouchawen-rural-health-centre-closure-2026.html",
    "date": "29 دجنبر 2026",
    "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات"
-  },
-  {
-   "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "مهنيون يطالبون الداخلية بضبط بيع بذور البطاطس المستوردة"
   }
  ],
  "stories": [
@@ -875,10 +875,20 @@
   }
  ],
  "hero": {
-  "cls": "hero c-world",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/morocco-rural-school-2026-12-30.jpg",
+    "u": "soc-violent-discipline-children-survey-2026.html",
+    "title": "84 في المائة من أطفال المغرب تعرضوا للتأديب العنيف خلال شهر",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/lake-nasser-iss-2026-12-30.jpg",
     "u": "world-nile-reservoirs-satellite-decline-2026.html",
     "title": "الأقمار الصناعية ترصد تراجع مخزون بحيرتي سد النهضة وناصر",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/driouch-hospital-2026-12-30.jpg",
-    "u": "health-rural-health-services-four-levels-2026.html",
-    "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة",
-    "whole": false,
-    "ar": "",
-    "k": "صحة",
     "d": "30 دجنبر 2026"
    }
   ]

@@ -396,10 +396,11 @@
   },
   "society.html": {
    "groups": [
-    47,
+    48,
     7
    ],
    "order": [
+    "soc-violent-discipline-children-survey-2026.html",
     "soc-migrant-deaths-strait-ceuta-report-2026.html",
     "soc-vocational-training-overhaul-2027-2026.html",
     "soc-preschool-coverage-82-percent-2026.html",
@@ -2477,7 +2478,7 @@
   "health.html|health-saudi-cardiac-mission-tangier-december.html": {
    "u": "health-saudi-cardiac-mission-tangier-december.html",
    "dek": "25 متطوعا من مركز الملك سلمان للإغاثة يعملون بالمركز الاستشفائي الجامعي محمد السادس إلى غاية 19 دجنبر، مع تكوين أطر مغربية.",
-   "img": "<img src=\"https://mawja7.com/images/c9649f18b9t.jpg\" alt=\"جراحان بقفازات وقبعات عملية أثناء تدخل جراحي، وخلفهما لافتة تحمل شعار المملكة العربية السعودية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/hospital-building-dusk-pexels-2026t.jpg\" alt=\"واجهة مبنى استشفائي عند الغسق\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
@@ -4533,7 +4534,7 @@
   "culture.html|culture-rabat-university-film-festival-2026.html": {
    "u": "culture-rabat-university-film-festival-2026.html",
    "dek": "الدورة الأولى من المهرجان الدولي الجامعي للفيلم والابتكار الرقمي بالرباط تمتد من 28 إلى 30 دجنبر، بمسابقة رسمية في أربع فئات وورشات للمهنيين وتكريم ست شخصيات",
-   "img": "<img src=\"https://mawja7.com/rabat-university-film-festival-2026-12-30t.jpg\" alt=\"متحدث في افتتاح مهرجان الرباط للسينما الجامعية\" loading=\"lazy\">",
+   "img": "<img src=\"https://mawja7.com/cinema-screen-empty-illustrative-2026t.jpg\" alt=\"شاشة سينما فارغة وستارة حمراء\" loading=\"lazy\">",
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
@@ -4585,6 +4586,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "society.html|soc-violent-discipline-children-survey-2026.html": {
+   "u": "soc-violent-discipline-children-survey-2026.html",
+   "dek": "النتائج الأولية للبحث الوطني السابع حول السكان وصحة الأسرة: 83 في المائة تعرضوا للعنف النفسي، وأكثر من النصف للعقاب البدني، و11 في المائة لعقاب شديد، و12 في المائة فقط تربوا بأساليب غير عنيفة حصرا",
+   "img": "<img src=\"https://mawja7.com/morocco-rural-school-2026-12-30t.jpg\" alt=\"مدرسة قروية بجدران صفراء وسقف قرميدي أمام تلال\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
