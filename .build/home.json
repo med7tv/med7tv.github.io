@@ -381,7 +381,7 @@
      "u": "soc-youth-houses-psychological-support-24-2026.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/casablanca-cultural-foundation-2026-12-30.jpg\" alt=\"بناية مؤسسة ثقافية عمومية بالدار البيضاء\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/casablanca-cultural-foundation-2026-12-30t.jpg\" alt=\"بناية مؤسسة ثقافية عمومية بالدار البيضاء\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "عبقري: مواكبة نفسية في 24 دار شباب وتأهيل 175 دارا بنهاية الولاية",
@@ -587,6 +587,11 @@
    "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026"
   },
   {
+   "u": "soc-marrakech-camera-network-150-million-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
+  },
+  {
    "u": "soc-casablanca-settat-school-reintegration-16165-2026.html",
    "date": "30 دجنبر 2026",
    "title": "الدار البيضاء-سطات: إعادة إدماج 16165 تلميذا والأولى وطنيا"
@@ -665,11 +670,6 @@
    "u": "tan-larache-asilah-light-earthquakes-2026.html",
    "date": "29 دجنبر 2026",
    "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار"
-  },
-  {
-   "u": "sport-botola-league-2026-governance-record.html",
-   "date": "29 دجنبر 2026",
-   "title": "حصيلة 2026 تفتح النقاش حول حكامة العصبة الاحترافية"
   }
  ],
  "stories": [
@@ -720,6 +720,14 @@
    "img": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30t.jpg",
    "k": "سياسة",
    "title": "المستشارون يمررون وكالة صناعة الدفاع"
+  },
+  {
+   "cls": "c-مجتمع",
+   "u": "soc-marrakech-camera-network-150-million-2026.html",
+   "au": "407",
+   "img": "moroccan-street-daylight-illustrative-2026.jpg",
+   "k": "مجتمع",
+   "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
   },
   {
    "cls": "c-health",
@@ -864,14 +872,6 @@
    "img": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "اعتماد دولي جديد لمختبر الشرطة العلمية"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
-   "au": "367",
-   "img": "https://mawja7.com/footballs-training-illustrative-2026-12-28t.jpg",
-   "k": "رياضة",
-   "title": "حكيمي أفضل مدافع في العالم"
   }
  ],
  "hero": {

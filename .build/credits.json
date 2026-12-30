@@ -4909,11 +4909,14 @@
  },
  "moroccan-street-daylight-illustrative-2026.jpg": {
   "file": "moroccan-street-daylight-illustrative-2026.jpg",
+  "photographer": "",
   "licence": "Pexels License",
-  "photographer": "MELIANI Driss",
-  "provenance": "pexels:10206495",
+  "source": "https://www.pexels.com/photo/10206495/",
+  "provenance": "pexels:10206495, 2400x1350 as supplied, no crop and no upscale",
   "served": "/moroccan-street-daylight-illustrative-2026.jpg",
-  "source": "https://www.pexels.com/photo/10206495/"
+  "pages": [
+   "soc-marrakech-camera-network-150-million-2026.html"
+  ]
  },
  "moroccan-street-daylight-illustrative-2026b.jpg": {
   "file": "moroccan-street-daylight-illustrative-2026b.jpg",
@@ -8598,6 +8601,20 @@
  },
  "casablanca-cultural-foundation-2026-12-30-c.jpg": {
   "file": "casablanca-cultural-foundation-2026-12-30-c.jpg",
+  "photographer": "Wisebard",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fondation_Al_Saoud_-_Casablanca.jpg",
+  "provenance": "ويكيميديا كومنز، الملف File:Fondation Al Saoud - Casablanca.jpg، رخصة CC BY-SA 4.0، المصور Wisebard، 3872x2592 مقتصة إلى 2400x1350"
+ },
+ "casablanca-cultural-foundation-2026-12-30t.jpg": {
+  "file": "casablanca-cultural-foundation-2026-12-30t.jpg",
+  "photographer": "Wisebard",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fondation_Al_Saoud_-_Casablanca.jpg",
+  "provenance": "ويكيميديا كومنز، الملف File:Fondation Al Saoud - Casablanca.jpg، رخصة CC BY-SA 4.0، المصور Wisebard، 3872x2592 مقتصة إلى 2400x1350"
+ },
+ "casablanca-cultural-foundation-2026-12-30b.jpg": {
+  "file": "casablanca-cultural-foundation-2026-12-30b.jpg",
   "photographer": "Wisebard",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Fondation_Al_Saoud_-_Casablanca.jpg",
