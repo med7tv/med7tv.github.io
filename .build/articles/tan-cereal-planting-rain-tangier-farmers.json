@@ -25,11 +25,14 @@
  ],
  "image": {
   "url": "https://mawja7.com/tangier-cereal-field-2026.jpg",
-  "credit": "هسبريس",
+  "credit": "",
   "licence": "",
-  "crop": "center"
+  "crop": "center",
+  "provenance": "ملف مستضاف على الموقع باسم images/a05493c02a.jpg، 1200x900؛ لا صفحة مصدر ولا مصور مسجل",
+  "kind": "illustrative"
  },
  "slug": "tan-cereal-planting-rain-tangier-farmers",
  "alt": "حقل حبوب غمرته مياه الأمطار في الجهة الشمالية",
- "fignote": "حقل حبوب غمرته مياه الأمطار."
+ "fignote": "حقل محروث بمدرجات متوازية تتجمع بينها مياه الأمطار، وليست لفلاح بعينه ولا لحقل بالجهة",
+ "published": "2026-12-13"
 }

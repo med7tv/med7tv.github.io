@@ -27,12 +27,14 @@
   "url": "https://mawja7.com/images/c4e6eb3da1.jpg",
   "credit": "",
   "licence": "Pexels License - صورة توضيحية",
-  "crop": "center"
+  "crop": "center",
+  "provenance": "ملف مستضاف على الموقع باسم images/c4e6eb3da1.jpg، 1200x1800؛ لا صفحة مصدر ولا مصور مسجل",
+  "kind": "illustrative"
  },
  "short": "أعطال في تطبيقات ميتا تطال آلاف المستخدمين",
  "alt": "يدان تضعان هاتفا على قماش داكن، صورة توضيحية لا تخص تطبيقا بعينه",
  "slug": "tech-meta-apps-outage-december-14",
  "date": "14 دجنبر 2026",
- "fignote": "صورة توضيحية: يدان تضعان هاتفا على قماش داكن",
+ "fignote": "يدان تمسكان هاتفا فوق قماش داكن، وليست لشاشة عطل ولا لرسالة خطأ",
  "imagereview": "clean · med7 image audit · 2026-12-14"
 }
