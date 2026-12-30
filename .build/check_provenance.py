@@ -6,9 +6,14 @@ trail, and the number could keep growing because nothing refused a new one. This
 stop: a page whose figure image has no entry in credits.json (or, for a Pexels frame, no id in
 images.json) fails, and the count it prints is the debt.
 
-What counts as provenance: a credits.json row for the file, or for the file with its -t/-b/-c
-variant suffix stripped, carrying any of photographer, licence, source or provenance; or an
-images.json entry keyed by the Pexels id.
+What counts as provenance, in this order: a credits.json row for the file (or for the file with
+its -t/-b/-c variant suffix stripped) carrying any of photographer, licence, source or provenance;
+an images.json entry keyed by the Pexels id; or a record whose image block carries a credit, which
+is how an outlet-sourced or institution-supplied frame is recorded under Drissi's 28 Dec decision
+(those frames stay and are not replaced, and the outlet's name is never printed on the site).
+
+The verdict line prints which of the three answered, so a number that shrinks because a record
+filled a gap is visible as such rather than silently absorbed.
 
 Usage:
     python3 .build/check_provenance.py            # every page in the clone
@@ -46,6 +51,19 @@ def provenance(credits, images, name):
     return None
 
 
+def record_credit(slug):
+    """A record that records where its frame came from, without naming an outlet on the page."""
+    path = SITE + '.build/articles/' + slug + '.json'
+    try:
+        with open(path, encoding='utf8') as fh:
+            image = (json.load(fh) or {}).get('image') or {}
+    except (OSError, ValueError):
+        return None
+    if (image.get('credit') or '').strip() or (image.get('source') or image.get('source_url')):
+        return 'record'
+    return None
+
+
 def figure_image(page_html):
     m = re.search(r'<figure class="fig">.*?<img[^>]*src="([^"]+)"', page_html, re.S)
     return m.group(1).split('/')[-1] if m else None
@@ -66,7 +84,7 @@ def main(argv):
             no_figure += 1
             continue
         with_figure += 1
-        how = provenance(credits, images, name)
+        how = provenance(credits, images, name) or record_credit(os.path.basename(page)[:-5])
         if how:
             with_prov += 1
         else:

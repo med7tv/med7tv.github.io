@@ -12,6 +12,13 @@ the batch the h1 text and the JSON-LD headline must equal the intended headline 
 page anywhere on the site may carry a stray standalone 'V' where a digit belonged.
 
 The batch file is a JSON object: {"<page>.html": "<intended headline>", ...}
+
+Main, 30 Dec 2026, on the 86-against-53 dispute: the pair this guard compares is the page's own
+<h1> against the field `title` in .build/articles/<slug>.json. It does NOT compare the page's
+JSON-LD `headline`, which is the page's copy of its own h1 and will always agree with it. So when
+a reader reports a different pair of numbers, ask which field they read: a desk reading 86/86 was
+reading the served h1 against the JSON-LD headline, and both of those were right while the record
+title was the stale one. Two fields, both true, one of them older than the page.
 """
 import glob, html, json, os, re, sys
 
