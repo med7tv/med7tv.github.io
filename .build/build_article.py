@@ -607,7 +607,12 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
     # path and its trailing «— orientation» aside, and stop there. Checked against all 89 notes
     # that carry a local-copy line: this changes exactly the one that lost a denial, and leaves
     # the other 88 printing what they print today.
-    _note = re.sub(r'\s*[،,]?\s*نسخة محلية:\s*\S+(\s*—\s*[^،.]*)?', '', _note)
+    # 30 Dec 2026 (second recurrence, main 09:10): the aside after the path was cut at «،» and
+    # «.» only, so a path followed by «— أفقية؛ وليست …» kept going through the «؛» and took the
+    # denial with it. A sentence separator of any kind ends the aside now. Proved against all 90
+    # notes that carry a local-copy line (none of them changes) and against a note whose path sits
+    # mid-sentence with no comma after it (the denial survives).
+    _note = re.sub(r'\s*[،,]?\s*نسخة محلية:\s*\S+(\s*—\s*[^،.؛!؟]*)?', '', _note)
     _note = re.sub(r'\s*[،,]?\s*[^،]*1080x1920[^،]*', '', _note)
     _note = re.sub(r'^\s*\d{3,4}\s*[x×]\s*\d{3,4}\s*[،,]\s*', '', _note).strip()
     note = FIGNOTE % _note if _note else ''

@@ -140,6 +140,39 @@ def major_outlet(raw):
     return ''
 
 
+
+_CREDITS_CACHE = None
+
+
+def credit_photographer(url):
+    """The photographer .build/credits.json holds for this picture, or ''.
+
+    Main, 30 Dec 2026: an illustrative frame carries an empty credit line, so a licence that
+    needs attribution is satisfied in our own registry instead. The registry is keyed by the
+    file's name, sometimes with its images/ folder; a variant suffix or a stem match is enough.
+    """
+    global _CREDITS_CACHE
+    if _CREDITS_CACHE is None:
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                            '.build', 'credits.json')
+        try:
+            _CREDITS_CACHE = json.load(open(path, encoding='utf8'))
+        except Exception:
+            _CREDITS_CACHE = {}
+    if not isinstance(url, str) or not url:
+        return ''
+    name = url.rsplit('/', 1)[-1]
+    stem = name.split('.')[0]
+    for key, row in _CREDITS_CACHE.items():
+        if not isinstance(row, dict):
+            continue
+        kname = key.rsplit('/', 1)[-1]
+        if kname == name or kname.split('.')[0] == stem:
+            who = (row.get('photographer') or '').strip()
+            if who:
+                return who
+    return ''
+
 def needs_attribution(lic):
     """A licence whose terms require naming the author: CC BY, CC BY-SA."""
     return bool(re.search(r'CC[\s-]?BY', lic or '', re.I))
@@ -329,8 +362,14 @@ def validate(data, site=SITE):
         # and the licence here, and a source URL to point at.
         if needs_attribution(lic):
             if not norm(credit):
-                errors.append('image: licence %r requires attribution; name the photographer in '
-                              'credit so the credits page can carry it' % lic)
+                # Main, 30 Dec 2026 (08:32): an illustrative frame keeps its credit line empty,
+                # so the photographer cannot live there. The obligation does not disappear with
+                # the credit line, so it lives in .build/credits.json instead; the build refuses
+                # when that row is missing, which is where the rule should bite.
+                if not credit_photographer(img.get('url')):
+                    errors.append('image: licence %r requires attribution; the credit line is '
+                                  'empty and .build/credits.json holds no photographer for %r, '
+                                  'so nothing we keep records the obligation' % (lic, img.get('url')))
             if not norm(img.get('url')):
                 errors.append('image: a licensed picture needs its url for the credits page')
         if isinstance(img.get('url'), str) and not re.match(r'^https?://', img['url']):
