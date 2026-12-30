@@ -834,9 +834,9 @@
  },
  "carthage-pro-cinema-hall-pexels-2026.jpg": {
   "file": "carthage-pro-cinema-hall-pexels-2026.jpg",
-  "licence": "Pexels",
+  "licence": "Pexels License",
   "photographer": "Pexels",
-  "provenance": "desk",
+  "provenance": "pexels:7991475",
   "source": "https://www.pexels.com/photo/7991475/"
  },
  "carthage-pro-cinema-hall-pexels-2026t.jpg": {
@@ -948,8 +948,8 @@
  },
  "city-dusk-illustrative-2026.jpg": {
   "file": "city-dusk-illustrative-2026.jpg",
-  "licence": "Pexels",
-  "photographer": "",
+  "licence": "Pexels License",
+  "photographer": "Pexels",
   "provenance": "pexels:618610",
   "source": "https://www.pexels.com/photo/618610/"
  },
@@ -2546,7 +2546,7 @@
  },
  "euro-coins-pexels-2026.jpg": {
   "file": "euro-coins-pexels-2026.jpg",
-  "licence": "Pexels",
+  "licence": "Pexels License",
   "photographer": "Pexels",
   "provenance": "pexels:34637758",
   "source": "https://www.pexels.com/photo/34637758/"
@@ -3386,9 +3386,9 @@
  },
  "hospital-building-dusk-pexels-2026.jpg": {
   "file": "hospital-building-dusk-pexels-2026.jpg",
-  "licence": "Pexels",
+  "licence": "Pexels License",
   "photographer": "Pexels",
-  "provenance": "desk",
+  "provenance": "pexels:9741531",
   "source": "https://www.pexels.com/photo/9741531/"
  },
  "hospital-building-dusk-pexels-2026t.jpg": {
@@ -4296,9 +4296,9 @@
  },
  "morocco-flag-pexels-2026.jpg": {
   "file": "morocco-flag-pexels-2026.jpg",
-  "licence": "Pexels",
+  "licence": "Pexels License",
   "photographer": "Pexels",
-  "provenance": "desk",
+  "provenance": "pexels:34527090",
   "source": "https://www.pexels.com/photo/34527090/"
  },
  "morocco-flag-pexels-2026t.jpg": {
@@ -4622,7 +4622,7 @@
   "file": "parliament-rabat-2026.jpg",
   "licence": "CC0",
   "photographer": "CAPTAIN RAJU",
-  "provenance": "desk",
+  "provenance": "commons",
   "source": "https://commons.wikimedia.org/wiki/File:Parliament_of_Morocco_in_2026.01.jpg"
  },
  "parliament-rabat-2026b-c.jpg": {
@@ -5406,9 +5406,9 @@
  },
  "smartphone-hand-pexels-2026.jpg": {
   "file": "smartphone-hand-pexels-2026.jpg",
-  "licence": "Pexels",
+  "licence": "Pexels License",
   "photographer": "Pexels",
-  "provenance": "desk",
+  "provenance": "pexels:6373189",
   "source": "https://www.pexels.com/photo/6373189/"
  },
  "smartphone-hand-pexels-2026t.jpg": {
@@ -5698,9 +5698,9 @@
  },
  "soccer-pitch-lines-pexels-2026.jpg": {
   "file": "soccer-pitch-lines-pexels-2026.jpg",
-  "licence": "Pexels",
+  "licence": "Pexels License",
   "photographer": "Pexels",
-  "provenance": "desk",
+  "provenance": "pexels:33267122",
   "source": "https://www.pexels.com/photo/33267122/"
  },
  "soccer-pitch-lines-pexels-2026t.jpg": {
@@ -6139,10 +6139,9 @@
  },
  "sport-seats-yellow-pexels-2026.jpg": {
   "file": "sport-seats-yellow-pexels-2026.jpg",
-  "licence": "Pexels",
-  "pages": [],
-  "photographer": "",
-  "provenance": "desk",
+  "licence": "Pexels License",
+  "photographer": "Pexels",
+  "provenance": "pexels:13030348",
   "source": "https://www.pexels.com/photo/13030348/"
  },
  "sport-seats-yellow-pexels-2026t.jpg": {
@@ -6331,9 +6330,9 @@
  },
  "stadium-seats-pexels-2026.jpg": {
   "file": "stadium-seats-pexels-2026.jpg",
-  "licence": "Pexels",
+  "licence": "Pexels License",
   "photographer": "Pexels",
-  "provenance": "desk",
+  "provenance": "pexels:34197454",
   "source": "https://www.pexels.com/photo/34197454/"
  },
  "stadium-seats-pexels-2026t.jpg": {
@@ -6918,9 +6917,9 @@
  },
  "truck-queue-motorway-pexels-2026.jpg": {
   "file": "truck-queue-motorway-pexels-2026.jpg",
-  "licence": "Pexels",
+  "licence": "Pexels License",
   "photographer": "Pexels",
-  "provenance": "desk",
+  "provenance": "pexels:13008068",
   "source": "https://www.pexels.com/photo/13008068/"
  },
  "truck-queue-motorway-pexels-2026t.jpg": {
@@ -7212,9 +7211,9 @@
  },
  "wheat-ears-pexels-2026.jpg": {
   "file": "wheat-ears-pexels-2026.jpg",
-  "licence": "Pexels",
+  "licence": "Pexels License",
   "photographer": "Pexels",
-  "provenance": "desk",
+  "provenance": "pexels:38701897",
   "source": "https://www.pexels.com/photo/38701897/"
  },
  "wheat-ears-pexels-2026t.jpg": {
