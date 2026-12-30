@@ -26,16 +26,18 @@
  ],
  "image": {
   "url": "https://mawja7.com/images/99a3297013.jpg",
-  "credit": "Timothy A. Gonsalves / Wikimedia Commons",
-  "licence": "CC BY-SA 4.0",
+  "credit": "",
+  "licence": "Pexels License",
   "crop": "center",
-  "kind": "illustrative"
+  "kind": "illustrative",
+  "provenance": "بيكسلز، الصورة رقم 19064004، الصفحة: https://www.pexels.com/photo/19064004/"
  },
  "slug": "tangier-school-land-shortage-academy",
- "alt": "قسم دراسي فارغ، صورة توضيحية",
- "fignote": "صورة توضيحية لمدرسة ابتدائية عمومية، وليست من دورة المجلس الإداري للأكاديمية الجهوية للتربية والتكوين بجهة طنجة تطوان الحسيمة.",
+ "alt": "مدرسة قروية صغيرة بجدران ملونة وسقف قرميدي وعلم مغربي أمامها",
+ "fignote": "مدرسة قروية صغيرة بجدران ملونة وسقف قرميدي وعلم مغربي على سارية أمامها، وليست من دورة المجلس الإداري ولا لقسم دراسي من الداخل",
  "badge": "left",
  "fit": "full",
  "aspect": "800/471",
- "date": ""
+ "date": "",
+ "published": "2026-12-13"
 }
