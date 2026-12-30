@@ -29,6 +29,11 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WRITE = '--write' in sys.argv
+# Main, 30 Dec 2026: a batch carries only what this build wrote. A new file in the clone that
+# nobody claims is not "new output", it is something lying there, and the next person to run it
+# will assume it was deliberate. Every new non-media file must be named with --new, or the batch
+# refuses. Pictures and audio are exempt: they are chosen by what a page references.
+NEW_OK = [a.split('=', 1)[1].strip() for a in sys.argv if a.startswith('--new=')]
 MEDIA = ('.jpg', '.jpeg', '.png', '.webp', '.mp3')
 PAGE = ('.html',)
 # Main, 30 Dec 2026: the reference must keep its directory. The old pattern captured only the
@@ -110,7 +115,7 @@ def main():
             if p not in tree:
                 new.append(p)
 
-    picked, skipped_media, orphan = [], [], []
+    picked, skipped_media, orphan, unclaimed = [], [], [], []
     for p in changed:
         picked.append(p)
     for p in new:
@@ -121,7 +126,16 @@ def main():
             else:
                 skipped_media.append(p)
             continue
-        picked.append(p)
+        if p in NEW_OK:
+            picked.append(p)
+        else:
+            unclaimed.append(p)
+    if unclaimed:
+        print('FAILED: %d new file(s) in this clone that this batch did not write:' % len(unclaimed))
+        for p in sorted(unclaimed):
+            print('   %s' % p)
+        print('Name each one you wrote with --new=<path>, or take it out of the clone.')
+        return 1
     for p in picked:
         if not os.path.exists(os.path.join(ROOT, p)):
             print('FAILED: the batch would publish %s, which is not in this clone' % p)
