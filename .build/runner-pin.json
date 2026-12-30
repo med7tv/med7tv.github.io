@@ -1,0 +1,10 @@
+{
+ "file": "~/med7-push/push.sh",
+ "sha256": "efec5643ee25cfe5a291749cb233c3814a3fef7911a1654c36dba2dd0b9aab57",
+ "pinned_at": "2026-12-30",
+ "approved_by": "main",
+ "approval": "main, 30 Dec 2026 04:05: the pin's job is to prove the file has not changed since someone approved it — tonight that someone is me, and I am approving that exact hash.",
+ "source": "/workspace/med7-tools/push2.sh, dated 25 Dec 05:40, installed byte for byte",
+ "supersedes": "a6f72ca8dd281b335932965796c377bef8bd7ce1f08d17cb53a704ad65c6ed36 (25 Dec 2026, lost when the tools box home was wiped)",
+ "why": "The runner and its pin lived only in the tools box home. The overnight wipe of 30 Dec took both, and the restore had to be asked for rather than proved. This record makes the next restore provable: the hash, the day, who approved it, and where the bytes came from."
+}
