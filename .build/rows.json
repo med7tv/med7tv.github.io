@@ -398,10 +398,12 @@
   },
   "society.html": {
    "groups": [
-    48,
+    50,
     7
    ],
    "order": [
+    "soc-youth-houses-psychological-support-24-2026.html",
+    "soc-casablanca-settat-school-reintegration-16165-2026.html",
     "soc-violent-discipline-children-survey-2026.html",
     "soc-migrant-deaths-strait-ceuta-report-2026.html",
     "soc-vocational-training-overhaul-2027-2026.html",
@@ -4639,6 +4641,22 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "society.html|soc-casablanca-settat-school-reintegration-16165-2026.html": {
+   "u": "soc-casablanca-settat-school-reintegration-16165-2026.html",
+   "dek": "حصيلة قافلة التعبئة المجتمعية لمحاربة الهدر المدرسي بالجهة: 16165 تلميذا وتلميذة أعيدوا إلى المؤسسات التعليمية، بينهم 6329 فتاة و5510 من الوسط القروي، في 1933 مؤسسة تعليمية",
+   "img": "<img src=\"https://mawja7.com/morocco-school-yard-2026-12-30t.jpg\" alt=\"ساحة مدرسة مغربية وتلاميذ يدخلونها\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-youth-houses-psychological-support-24-2026.html": {
+   "u": "soc-youth-houses-psychological-support-24-2026.html",
+   "dek": "الوزير المنتدب المكلف بالشباب يعلن بمجلس المستشارين إطلاق خدمات الإنصات والمواكبة النفسية ومحاربة الإدمان في 24 دار شباب كمرحلة تجريبية، وبرمجة تأهيل 35 دارا سنويا",
+   "img": "<img src=\"https://mawja7.com/casablanca-cultural-foundation-2026-12-30.jpg\" alt=\"بناية مؤسسة ثقافية عمومية بالدار البيضاء\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }
