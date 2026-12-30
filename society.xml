@@ -5,7 +5,14 @@
 <atom:link href="https://mawja7.com/society.xml" rel="self" type="application/rss+xml"/>
 <description>موجة 7 — أخبار المغرب والعالم</description>
 <language>ar</language>
-<lastBuildDate>Tue, 29 Dec 2026 06:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:00:00 +0000</lastBuildDate>
+<item>
+<title>تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026</title>
+<link>https://mawja7.com/soc-migrant-deaths-strait-ceuta-report-2026.html</link>
+<guid isPermaLink="true">https://mawja7.com/soc-migrant-deaths-strait-ceuta-report-2026.html</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+<description>منظمة إسبانية توثق نحو ثلاثة أضعاف حصيلة السنة الماضية في المضيق، و68 وفاة على سياج سبتة، وأكثر من 5730 على امتداد الحدود الإسبانية، معظمها على المسار الأطلسي نحو جزر الكناري</description>
+</item>
 <item>
 <title>الحكومة تعلن مراجعة جذرية للتكوين المهني و322 برنامجا محدثا</title>
 <link>https://mawja7.com/soc-vocational-training-overhaul-2027-2026.html</link>
@@ -348,12 +355,5 @@
 <guid isPermaLink="true">https://mawja7.com/soc-education-social-dialogue-500-dh.html</guid>
 <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
 <description>أعلنت وزارة التربية الوطنية مخرجات اللجنة العليا للحوار الاجتماعي القطاعي: زيادة 500 درهم شهريا لفائدة أطر التعليم الأولي، وتعويض تكميلي بـ500 درهم لفئات من أطر التدريس، ومنحة 5000 درهم سنويا للعمل بالمناطق الصعبة، ابتداء من فاتح يناير 2027.</description>
-</item>
-<item>
-<title>المجلس الأعلى للتربية: تقدّم في المناهج وتعثّر في ترجمتها داخل الفصول</title>
-<link>https://mawja7.com/soc-education-council-decade-report.html</link>
-<guid isPermaLink="true">https://mawja7.com/soc-education-council-decade-report.html</guid>
-<pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-<description>تقرير صدر في نونبر الماضي يرصد تحسّن التمدرس والتعليم الأولي، ويبرز تراجع استمرارية تمدرس الأطفال في وضعية إعاقة</description>
 </item>
 </channel></rss>
