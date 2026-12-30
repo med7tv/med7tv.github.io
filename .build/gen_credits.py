@@ -16,6 +16,8 @@ import json
 import os
 import re
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import outlet_names as ON  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE) + '/'
@@ -116,6 +118,32 @@ def rows_html(rows):
     return '\n'.join(out)
 
 
+ATTRIB = re.compile(r'CC BY|Getty|All rights', re.I)
+
+
+def outlet_row(r):
+    """True when this row would put an outlet's name on the page.
+
+    Main, 30 Dec 2026 (09:18): the page carries one row per frame whose licence requires
+    attribution, and any row that would name an outlet means the frame comes off the site
+    instead — a frame that can only be attributed by naming an outlet is a frame we cannot
+    use. The names come from .build/outlet_names.py, the same list check_content uses, so
+    there is one list and not two.
+    """
+    text = ((r['photographer'] or '') + ' ' + (r['licence'] or '')).lower()
+    return any(n.lower() in text for n in list(ON.NAMES) + list(ON.WORDS))
+
+
+def attribution_rows(rows):
+    keep, drop = [], []
+    for r in rows:
+        if not ATTRIB.search(r['licence'] or ''):
+            continue
+        (drop if outlet_row(r) else keep).append(r)
+    keep.sort(key=lambda r: (r['file'].lower()))
+    return keep, drop
+
+
 def page(rows):
     s = open(TEMPLATE, encoding='utf8').read()
     title = 'حقوق الصور ومصادرها | موجة 7'
@@ -135,11 +163,17 @@ def page(rows):
     for attr in ('property="og:description"', 'name="twitter:description"'):
         s = re.sub(r'(<meta %s content=")[^"]*(">)' % re.escape(attr),
                    lambda m: m.group(1) + desc + m.group(2), s, count=1)
+    keep, drop = attribution_rows(rows)
+    for r in drop:
+        print('NOT LISTED (would name an outlet, the frame comes off the site): %s | %s'
+              % (r['file'], r['photographer']))
     body = ('<div class="wrap"><nav class="bc"><a href="index.html">الرئيسية</a> &#8250; '
             'حقوق الصور</nav><h1>حقوق الصور</h1>'
             '<p class="sub">%s</p>'
-            '<div class="txt"><p>%d صورة منشورة على الموقع، وكل واحدة منها مسجلة عندنا.</p></div></div>'
-            % (INTRO, len(rows)))
+            '<div class="txt"><p>%d صورة منشورة على الموقع، وكل واحدة منها مسجلة عندنا. '
+            'وفي ما يلي الصور التي تلزم رخصتها ذكر صاحبها أو المصدر.</p></div>'
+            '<ul class="credits" style="list-style:none;padding:0;margin:18px 0 0">%s</ul></div>'
+            % (INTRO, len(rows), rows_html(keep)))
     # the template's content sits between the header and the footer
     start = s.index('<main') if '<main' in s else s.index('<footer')
     if '<main' in s:
