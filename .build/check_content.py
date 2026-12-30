@@ -112,12 +112,34 @@ def photo_key(url):
     return m.group(1) if m else url.split('?')[0]
 
 
-def check_images(problems, warnings, page):
-    """One photograph, one story.
+def _front_leads():
+    """Which story leads each front page, and which fronts each story leads.
 
-    A repeated picture is a fault, not a style choice: two articles sharing a file read as
-    decoration, and nobody notices until it is on the front page twice. Fatal when the page
-    under test is one of the two, reported for older pages until their pictures are replaced.
+    A front is any page that is not an article: index.html and the section fronts. Its lead
+    is the first article it points at (the big card at the top). This is the map the picture
+    rule needs: the same photograph is a fault only when it heads two stories shown at the
+    same time on the same front (main, 30 Dec 18:48), not when two stories anywhere share it.
+    """
+    leads = defaultdict(set)
+    for f in sorted(glob.glob('*.html')):
+        if ART.match(f):
+            continue
+        s = open(f, encoding='utf8').read()
+        for m in re.finditer(r'href="([a-z0-9-]+\.html)"', s):
+            if os.path.exists(m.group(1)) and ART.match(m.group(1)):
+                leads[m.group(1)].add(f)
+                break
+    return leads
+
+
+def check_images(problems, warnings, page):
+    """One photograph, one story on a front page.
+
+    Two stories may share a picture; what a reader must not see is the same photograph
+    heading two stories at once on one front page (main, 30 Dec 2026 18:48: "the constraint
+    is not reuse, it is the same picture as the hero of two stories on the same front page at
+    the same moment"). Fatal when this page and another share the photo and both lead the same
+    front; a warning otherwise, so the shelf can serve more than one story.
     """
     seen = defaultdict(list)
     for f in sorted(glob.glob('*.html')):
@@ -127,11 +149,30 @@ def check_images(problems, warnings, page):
         m = re.search(r'<figure class="fig">.*?<img src="([^"]+)"', s, re.S)
         if m:
             seen[photo_key(m.group(1))].append(f)
+    leads = _front_leads()
+    shared = fatal = 0
     for key, who in seen.items():
         if len(who) < 2:
             continue
-        msg = f'images: photograph {key} is used by {", ".join(who)}'
-        (problems if page in who else warnings).append(msg)
+        shared += 1
+        clashes = []
+        for a in who:
+            for b in who:
+                if a < b:
+                    both = leads.get(a, set()) & leads.get(b, set())
+                    if both:
+                        clashes.append((a, b, sorted(both)))
+        if not clashes:
+            warnings.append('images: photograph %s is shared by %s (no shared front lead)'
+                            % (key, ', '.join(who)))
+            continue
+        for a, b, fronts in clashes:
+            fatal += 1
+            msg = ('images: photograph %s leads %s and %s on the same front (%s)'
+                   % (key, a, b, ', '.join(fronts)))
+            (problems if page in (a, b) else warnings).append(msg)
+    warnings.append('images: %d shared photograph(s), %d same-front clash(es), %d article page(s) read'
+                    % (shared, fatal, sum(len(v) for v in seen.values())))
 
 
 def check_rows_registry(problems):
@@ -381,7 +422,7 @@ def check_whole_cards(problems):
     article's own figure is the one place a picture may be shown whole, and it is skipped
     here. This replaced the 19 Dec rule that a whole-frame picture stay whole on its cards.
     """
-    import glob, re
+    import glob, os, re
     bad = []
     for page in sorted(glob.glob('*.html')):
         s = open(page, encoding='utf8').read()

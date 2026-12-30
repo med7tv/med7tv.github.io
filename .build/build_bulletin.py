@@ -115,6 +115,63 @@ def head_for(skel, title, desc, canon, kind='bulletin'):
     return s
 
 
+
+LOGO = 'https://mawja7.com/logo-600.png'
+SITE_URL = 'https://mawja7.com/'
+
+
+def _ld(obj):
+    return ('<script type="application/ld+json">\n'
+            + json.dumps(obj, ensure_ascii=False) + '\n</script>')
+
+
+def _set_ld(head, blocks):
+    """Put this page's own structured data in the head, replacing whatever the shell carried.
+
+    The shell is another page; its JSON-LD names that page's date, url and picture, and reusing
+    it is how a bulletin once claimed another story's photograph (30 Dec 2026). check_structured
+    wants an Article on an edition and a CollectionPage on the index, so the builder writes both.
+    """
+    joined = '\n'.join(_ld(b) for b in blocks)
+    if '<!--ld-->' not in head:   # the marker the structured-data guard looks for
+        joined = '<!--ld-->' + joined
+    first = re.search(r'<script type="application/ld\+json">.*?</script>', head, re.S)
+    if not first:
+        return head.replace('</head>', joined + '</head>', 1)
+    rest = head[first.end():]
+    rest = re.sub(r'\s*<script type="application/ld\+json">.*?</script>', '', rest, flags=re.S)
+    return head[:first.start()] + joined + rest
+
+
+def edition_ld(e, name):
+    url = SITE_URL + name
+    trail = [{'@type': 'ListItem', 'position': 1, 'name': 'الرئيسية', 'item': SITE_URL + 'index.html'},
+             {'@type': 'ListItem', 'position': 2, 'name': 'دقيقة مع موجة 7', 'item': SITE_URL + 'bulletin.html'},
+             {'@type': 'ListItem', 'position': 3, 'name': e['title'], 'item': url}]
+    art = {'@context': 'https://schema.org', '@type': 'Article',
+           'headline': page_title(e), 'description': e['summary'],
+           'datePublished': e['date'], 'dateModified': e['date'],
+           'author': {'@type': 'Organization', 'name': 'هيئة تحرير موجة 7'},
+           'publisher': {'@type': 'Organization', 'name': 'موجة 7',
+                         'logo': {'@type': 'ImageObject', 'url': LOGO, 'width': 600, 'height': 179}},
+           'image': [LOGO], 'mainEntityOfPage': {'@type': 'WebPage', '@id': url},
+           'url': url, 'articleSection': 'دقيقة مع موجة 7',
+           'inLanguage': 'ar', 'isAccessibleForFree': True}
+    return [art, {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': trail}]
+
+
+def index_ld(eds):
+    url = SITE_URL + 'bulletin.html'
+    items = [{'@type': 'ListItem', 'position': i + 1, 'url': SITE_URL + e['page'], 'name': e['title']}
+             for i, e in enumerate(eds)]
+    coll = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'دقيقة مع موجة 7',
+            'url': url, 'inLanguage': 'ar',
+            'isPartOf': {'@type': 'WebSite', 'name': 'موجة 7', 'url': SITE_URL},
+            'mainEntity': {'@type': 'ItemList', 'itemListElement': items}}
+    trail = [{'@type': 'ListItem', 'position': 1, 'name': 'الرئيسية', 'item': SITE_URL + 'index.html'},
+             {'@type': 'ListItem', 'position': 2, 'name': 'دقيقة مع موجة 7', 'item': url}]
+    return [coll, {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': trail}]
+
 def player_html(n, parts, dur=''):
     dur = ('<span class="bdur">%s</span>' % html.escape(dur)) if dur else ''
     return ('<div class="bplayer" data-n="%d" data-parts="%d">'
@@ -178,11 +235,18 @@ def write_edition(path):
     skel_page = newest_page()
     skel = rd(skel_page)
     head = head_for(skel[:skel.index('</head>') + 7], page_title(e), page_desc(e), name)
+    head = _set_ld(head, edition_ld(e, name))
+    while STYLE in head:   # a rebuild takes its shell from a bulletin page that already has it
+        head = head.replace(STYLE, '')
     head = head.replace('</head>', STYLE + '</head>', 1)
     tail = skel[skel.index('</head>') + 7:]
     tail = re.sub(r'<main class="wrap[^"]*">.*?</main>', bulletin_main(e), tail, count=1, flags=re.S)
     assert bulletin_main(e)[:40] in tail, 'the shell did not take the bulletin body'
     wr(name, head + tail)
+    # a builder that makes a page the sitemap cannot see is a builder its own guard catches
+    # tomorrow (main, 30 Dec 2026 18:48); the edition writes its own line.
+    import datetime
+    BA.add_sitemap({'slug': name[:-5]}, datetime.date.fromisoformat(e['date']))
     # the clip row: this is what puts the edition on audio.html and in radio.js
     rows = json.load(open(SITE + '.build/clips.json', encoding='utf8'))
     row = {'n': e['clip'], 'u': name, 't': e['title'].split('—')[0].strip() or e['title'],
@@ -214,6 +278,9 @@ def write_index():
     head = head_for(skel[:skel.index('</head>') + 7], 'دقيقة مع موجة 7',
                     'نشرة يومية قصيرة: خمسة عناوين من أخبار اليوم في نحو دقيقة، مع النص مكتوبا.',
                     'bulletin.html')
+    head = _set_ld(head, index_ld(eds))
+    while STYLE in head:
+        head = head.replace(STYLE, '')
     head = head.replace('</head>', STYLE + '</head>', 1)
     tail = skel[skel.index('</head>') + 7:]
     cards = ''.join(
