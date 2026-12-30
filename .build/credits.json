@@ -46,10 +46,10 @@
  },
  "1308f787c2.jpg": {
   "file": "1308f787c2.jpg",
-  "photographer": "NicholasNCE",
   "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Al_Boraq_RGV2N2_at_Tanger_Ville.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Al Boraq RGV2N2 at Tanger Ville.jpg (NicholasNCE، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (1.000)"
+  "photographer": "NicholasNCE",
+  "provenance": "ويكيميديا كومنز، الملف File:Al Boraq RGV2N2 at Tanger Ville.jpg (NicholasNCE، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (1.000)",
+  "source": "https://commons.wikimedia.org/wiki/File:Al_Boraq_RGV2N2_at_Tanger_Ville.jpg"
  },
  "1bd33ae555.jpg": {
   "file": "1bd33ae555.jpg",
@@ -82,10 +82,10 @@
  },
  "228b84da5d.jpg": {
   "file": "228b84da5d.jpg",
-  "photographer": "Vladimir Srajber",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/images/228b84da5d.jpg",
-  "provenance": "ملف مستضاف على الموقع باسم images/228b84da5d.jpg، 1200x801؛ لا صفحة مصدر ولا مصور مسجل"
+  "photographer": "Vladimir Srajber",
+  "provenance": "ملف مستضاف على الموقع باسم images/228b84da5d.jpg، 1200x801؛ لا صفحة مصدر ولا مصور مسجل",
+  "source": "https://mawja7.com/images/228b84da5d.jpg"
  },
  "279012c510t.jpg": {
   "file": "279012c510t.jpg",
@@ -107,10 +107,10 @@
  },
  "29af159c09.jpg": {
   "file": "29af159c09.jpg",
-  "photographer": "Renee Razumov",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/images/29af159c09.jpg",
-  "provenance": "ملف مستضاف على الموقع باسم images/29af159c09.jpg، 1200x800؛ لا صفحة مصدر ولا مصور مسجل"
+  "photographer": "Renee Razumov",
+  "provenance": "ملف مستضاف على الموقع باسم images/29af159c09.jpg، 1200x800؛ لا صفحة مصدر ولا مصور مسجل",
+  "source": "https://mawja7.com/images/29af159c09.jpg"
  },
  "2bd540421a.jpg": {
   "file": "2bd540421a.jpg",
@@ -121,12 +121,19 @@
   "photographer": "Earth Photart",
   "provenance": "desk"
  },
+ "31d91c4b15.jpg": {
+  "file": "31d91c4b15.jpg",
+  "licence": "ملكية عامة (PD-Pre1978)",
+  "photographer": "ABC Television",
+  "provenance": "desk",
+  "source": "https://commons.wikimedia.org/wiki/File:Lee_Majors_1972.JPG"
+ },
  "3465524125.jpg": {
   "file": "3465524125.jpg",
-  "photographer": "pierre matile",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/images/3465524125.jpg",
-  "provenance": "ملف مستضاف على الموقع باسم images/3465524125.jpg، 1200x690؛ لا صفحة مصدر ولا مصور مسجل"
+  "photographer": "pierre matile",
+  "provenance": "ملف مستضاف على الموقع باسم images/3465524125.jpg، 1200x690؛ لا صفحة مصدر ولا مصور مسجل",
+  "source": "https://mawja7.com/images/3465524125.jpg"
  },
  "414b1b559c.jpg": {
   "file": "414b1b559c.jpg",
@@ -149,10 +156,10 @@
  },
  "4873cee933.jpg": {
   "file": "4873cee933.jpg",
-  "photographer": "Moussa Idrissi",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/images/4873cee933.jpg",
-  "provenance": "ملف مستضاف على الموقع باسم images/4873cee933.jpg، 1200x800؛ سجل الحقوق يذكر المصور Moussa Idrissi ورخصة لا تتطلب توقيعا، ولا صفحة مصدر محفوظة"
+  "photographer": "Moussa Idrissi",
+  "provenance": "ملف مستضاف على الموقع باسم images/4873cee933.jpg، 1200x800؛ سجل الحقوق يذكر المصور Moussa Idrissi ورخصة لا تتطلب توقيعا، ولا صفحة مصدر محفوظة",
+  "source": "https://mawja7.com/images/4873cee933.jpg"
  },
  "4e35011e7at.jpg": {
   "file": "4e35011e7at.jpg",
@@ -165,17 +172,17 @@
  },
  "535ff5dff5.jpg": {
   "file": "535ff5dff5.jpg",
-  "photographer": "Adam Cli",
   "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:PortofTangerMed1.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:PortofTangerMed1.jpg (Adam Cli، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (1.000)"
+  "photographer": "Adam Cli",
+  "provenance": "ويكيميديا كومنز، الملف File:PortofTangerMed1.jpg (Adam Cli، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (1.000)",
+  "source": "https://commons.wikimedia.org/wiki/File:PortofTangerMed1.jpg"
  },
  "53ce225ba8.jpg": {
   "file": "53ce225ba8.jpg",
-  "photographer": "CAPTAIN RAJU",
   "licence": "CC0",
-  "source": "https://mawja7.com/images/53ce225ba8.jpg",
-  "provenance": "ملف مستضاف على الموقع (images/53ce225ba8.jpg)؛ لا صفحة مصدر ولا مصور مسجل"
+  "photographer": "CAPTAIN RAJU",
+  "provenance": "ملف مستضاف على الموقع (images/53ce225ba8.jpg)؛ لا صفحة مصدر ولا مصور مسجل",
+  "source": "https://mawja7.com/images/53ce225ba8.jpg"
  },
  "591a1ad6d2.jpg": {
   "file": "591a1ad6d2.jpg",
@@ -257,17 +264,17 @@
  },
  "816dfe8017.jpg": {
   "file": "816dfe8017.jpg",
-  "photographer": "Mehmet Turgut Kirkgoz",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/images/816dfe8017.jpg",
-  "provenance": "ملف مستضاف على الموقع باسم images/816dfe8017.jpg، 1200x800؛ لا صفحة مصدر ولا مصور مسجل"
+  "photographer": "Mehmet Turgut Kirkgoz",
+  "provenance": "ملف مستضاف على الموقع باسم images/816dfe8017.jpg، 1200x800؛ لا صفحة مصدر ولا مصور مسجل",
+  "source": "https://mawja7.com/images/816dfe8017.jpg"
  },
  "8759b85527.jpg": {
   "file": "8759b85527.jpg",
-  "photographer": "DimaCharq",
   "licence": "CC BY-SA 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Berkane_baladiya.JPG",
-  "provenance": "ويكيميديا كومنز، الملف File:Berkane_baladiya.JPG، مطابق ببصمة الصورة عند الفحص"
+  "photographer": "DimaCharq",
+  "provenance": "ويكيميديا كومنز، الملف File:Berkane_baladiya.JPG، مطابق ببصمة الصورة عند الفحص",
+  "source": "https://commons.wikimedia.org/wiki/File:Berkane_baladiya.JPG"
  },
  "87b007d68a.jpg": {
   "file": "87b007d68a.jpg",
@@ -290,10 +297,10 @@
  },
  "99a3297013.jpg": {
   "file": "99a3297013.jpg",
-  "photographer": "Timothy A. Gonsalves",
   "licence": "Pexels License",
-  "source": "https://commons.wikimedia.org/wiki/File:School_Bab_Boudir_Taza_Nov25_A7CR_09227.jpg",
-  "provenance": "بيكسلز، الصورة رقم 19064004، الصفحة: https://www.pexels.com/photo/19064004/"
+  "photographer": "Timothy A. Gonsalves",
+  "provenance": "بيكسلز، الصورة رقم 19064004، الصفحة: https://www.pexels.com/photo/19064004/",
+  "source": "https://commons.wikimedia.org/wiki/File:School_Bab_Boudir_Taza_Nov25_A7CR_09227.jpg"
  },
  "9a3df9bc94t.jpg": {
   "file": "9a3df9bc94t.jpg",
@@ -789,6 +796,41 @@
   "photographer": "",
   "provenance": "صورة من مباراة بالبطولة الاحترافية، 29 دجنبر 2026 (السجل الخاص)",
   "source": "https://mawja7.com/botola-match-players-2026-12-29.jpg"
+ },
+ "bouchawen-health-centre-2026-12-29-c.jpg": {
+  "file": "bouchawen-health-centre-2026-12-29-c.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة مدخل المركز الصحي بأنوال بجماعة بوشاون، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg"
+ },
+ "bouchawen-health-centre-2026-12-29.jpg": {
+  "file": "bouchawen-health-centre-2026-12-29.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة مدخل المركز الصحي بأنوال بجماعة بوشاون، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg"
+ },
+ "bouchawen-health-centre-2026-12-29b.jpg": {
+  "file": "bouchawen-health-centre-2026-12-29b.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة مدخل المركز الصحي بأنوال بجماعة بوشاون، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg"
+ },
+ "bouchawen-health-centre-2026-12-29t.jpg": {
+  "file": "bouchawen-health-centre-2026-12-29t.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة مدخل المركز الصحي بأنوال بجماعة بوشاون، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg"
+ },
+ "c4e6eb3da1.jpg": {
+  "file": "c4e6eb3da1.jpg",
+  "licence": "Pexels License - صورة توضيحية",
+  "photographer": "",
+  "provenance": "ملف مستضاف على الموقع باسم images/c4e6eb3da1.jpg، 1200x1800؛ لا صفحة مصدر ولا مصور مسجل",
+  "source": "https://mawja7.com/images/c4e6eb3da1.jpg"
  },
  "carthage-pro-cinema-hall-pexels-2026.jpg": {
   "file": "carthage-pro-cinema-hall-pexels-2026.jpg",
@@ -1299,10 +1341,10 @@
  },
  "cul-saqqara-19th-dynasty-discovery-2026.jpg": {
   "file": "cul-saqqara-19th-dynasty-discovery-2026.jpg",
-  "photographer": "صورة: وزارة السياحة والآثار المصرية (نشرتها «اليوم السابع» اليوم)",
   "licence": "All rights reserved، صورة رسمية وزعتها وزارة السياحة والآثار مع إعلان الكشف، تنشر مع الإشارة إلى المصدر",
-  "source": "https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026.jpg",
-  "provenance": "ملف باسم saqqara-discovery-ministry-2026.jpg من معطيات وزارة السياحة والآثار المصرية عن الكشف؛ لا صفحة مصدر محفوظة"
+  "photographer": "صورة: وزارة السياحة والآثار المصرية (نشرتها «اليوم السابع» اليوم)",
+  "provenance": "ملف باسم saqqara-discovery-ministry-2026.jpg من معطيات وزارة السياحة والآثار المصرية عن الكشف؛ لا صفحة مصدر محفوظة",
+  "source": "https://mawja7.com/cul-saqqara-19th-dynasty-discovery-2026.jpg"
  },
  "cul-saqqara-19th-dynasty-discovery-2026b.jpg": {
   "file": "cul-saqqara-19th-dynasty-discovery-2026b.jpg",
@@ -1526,10 +1568,10 @@
  },
  "dates-import-spec-2027-2026.jpg": {
   "file": "dates-import-spec-2027-2026.jpg",
-  "photographer": "Yahuzaishat",
   "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:ARRANGED_DATE_FOR_SALE.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:ARRANGED_DATE_FOR_SALE.jpg (Yahuzaishat، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص"
+  "photographer": "Yahuzaishat",
+  "provenance": "ويكيميديا كومنز، الملف File:ARRANGED_DATE_FOR_SALE.jpg (Yahuzaishat، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص",
+  "source": "https://commons.wikimedia.org/wiki/File:ARRANGED_DATE_FOR_SALE.jpg"
  },
  "dates-import-spec-2027-2026b.jpg": {
   "file": "dates-import-spec-2027-2026b.jpg",
@@ -1547,10 +1589,31 @@
  },
  "db813da2cb.jpg": {
   "file": "db813da2cb.jpg",
-  "photographer": "kallerna",
   "licence": "CC BY-SA 4.0",
-  "source": "https://mawja7.com/images/db813da2cb.jpg",
-  "provenance": "ملف مستضاف على الموقع (images/db813da2cb.jpg)؛ لا صفحة مصدر مسجلة"
+  "photographer": "kallerna",
+  "provenance": "ملف مستضاف على الموقع (images/db813da2cb.jpg)؛ لا صفحة مصدر مسجلة",
+  "source": "https://mawja7.com/images/db813da2cb.jpg"
+ },
+ "de-wever-portrait-2026-12-30.jpg": {
+  "file": "de-wever-portrait-2026-12-30.jpg",
+  "licence": "CC BY-SA 2.0",
+  "photographer": "Miel Pieters",
+  "provenance": "desk",
+  "source": "https://commons.wikimedia.org/wiki/File:BartDeWever.jpg"
+ },
+ "de-wever-portrait-2026-12-30t.jpg": {
+  "file": "de-wever-portrait-2026-12-30t.jpg",
+  "licence": "CC BY-SA 2.0",
+  "photographer": "Miel Pieters",
+  "provenance": "desk",
+  "source": "https://commons.wikimedia.org/wiki/File:BartDeWever.jpg"
+ },
+ "df8c077036.jpg": {
+  "file": "df8c077036.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "بيكسلز، الصورة رقم 5980585، الصفحة: https://www.pexels.com/photo/5980585/ (مطابقة ببصمة الصورة عند الفحص)",
+  "source": "https://mawja7.com/images/df8c077036.jpg"
  },
  "dgsn-security-camera-pexels-2026.jpg": {
   "file": "dgsn-security-camera-pexels-2026.jpg",
@@ -1593,6 +1656,34 @@
   "provenance": "desk",
   "source": "https://mawja7.com/diplomatic-building-illustrative-2026.jpg"
  },
+ "driouch-hospital-2026-12-30-c.jpg": {
+  "file": "driouch-hospital-2026-12-30-c.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Visma17",
+  "provenance": "ويكيميديا كومنز، الملف File:Hopital Driouch.jpg (Visma17، CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg"
+ },
+ "driouch-hospital-2026-12-30.jpg": {
+  "file": "driouch-hospital-2026-12-30.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Visma17",
+  "provenance": "ويكيميديا كومنز، الملف File:Hopital Driouch.jpg (Visma17، CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg"
+ },
+ "driouch-hospital-2026-12-30b.jpg": {
+  "file": "driouch-hospital-2026-12-30b.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Visma17",
+  "provenance": "ويكيميديا كومنز، الملف File:Hopital Driouch.jpg (Visma17، CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg"
+ },
+ "driouch-hospital-2026-12-30t.jpg": {
+  "file": "driouch-hospital-2026-12-30t.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Visma17",
+  "provenance": "ويكيميديا كومنز، الملف File:Hopital Driouch.jpg (Visma17، CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg"
+ },
  "e8f9da96f4.jpg": {
   "file": "e8f9da96f4.jpg",
   "licence": "",
@@ -1613,10 +1704,10 @@
  },
  "eco-agri-inputs-payment-180-days-2026.jpg": {
   "file": "eco-agri-inputs-payment-180-days-2026.jpg",
-  "photographer": "",
   "licence": "Free use (carried by several outlets)",
-  "source": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026.jpg",
-  "provenance": "بيكسلز، الصورة رقم 28375744، الصفحة: https://www.pexels.com/photo/28375744/"
+  "photographer": "",
+  "provenance": "بيكسلز، الصورة رقم 28375744، الصفحة: https://www.pexels.com/photo/28375744/",
+  "source": "https://mawja7.com/eco-agri-inputs-payment-180-days-2026.jpg"
  },
  "eco-agri-inputs-payment-180-days-2026b.jpg": {
   "file": "eco-agri-inputs-payment-180-days-2026b.jpg",
@@ -1863,10 +1954,10 @@
  },
  "eco-inflation-november-2026-tangier-tetouan.jpg": {
   "file": "eco-inflation-november-2026-tangier-tetouan.jpg",
-  "photographer": "طنجة 24",
   "licence": "All rights reserved، صورة «طنجة 24» نشرتها مع تقريرها وتنشر مع الإشارة إلى المصدر",
-  "source": "https://mawja7.com/eco-inflation-november-2026-tangier-tetouan.jpg",
-  "provenance": "صورة نشرتها طنجة 24 مع تقريرها؛ الصفحة لم تُفتح عند الفحص (403) فلا مصدر خارجي مسجل"
+  "photographer": "طنجة 24",
+  "provenance": "صورة نشرتها طنجة 24 مع تقريرها؛ الصفحة لم تُفتح عند الفحص (403) فلا مصدر خارجي مسجل",
+  "source": "https://mawja7.com/eco-inflation-november-2026-tangier-tetouan.jpg"
  },
  "eco-inflation-november-2026-tangier-tetouant.jpg": {
   "file": "eco-inflation-november-2026-tangier-tetouant.jpg",
@@ -2045,10 +2136,10 @@
  },
  "eco-ouarzazate-ambassadors-tourism-2026.jpg": {
   "file": "eco-ouarzazate-ambassadors-tourism-2026.jpg",
-  "photographer": "العمق المغربي",
   "licence": "Al3omk، صورة متداولة، الإشارة إلى المصدر",
-  "source": "https://al3omk.com/1220807.html",
-  "provenance": "بيكسلز، الصورة رقم 30254942، الصفحة: https://www.pexels.com/photo/ancient-kasbah-in-ouarzazate-desert-landscape-30254942/"
+  "photographer": "العمق المغربي",
+  "provenance": "بيكسلز، الصورة رقم 30254942، الصفحة: https://www.pexels.com/photo/ancient-kasbah-in-ouarzazate-desert-landscape-30254942/",
+  "source": "https://al3omk.com/1220807.html"
  },
  "eco-ouarzazate-ambassadors-tourism-2026t.jpg": {
   "file": "eco-ouarzazate-ambassadors-tourism-2026t.jpg",
@@ -2059,10 +2150,10 @@
  },
  "eco-scrap-exports-morocco-2026.jpg": {
   "file": "eco-scrap-exports-morocco-2026.jpg",
-  "photographer": "Wikimedia Commons",
   "licence": "CC BY-SA 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:CompactedSteelScraps.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:CompactedSteelScraps.jpg، مطابق ببصمة الصورة عند الفحص"
+  "photographer": "Wikimedia Commons",
+  "provenance": "ويكيميديا كومنز، الملف File:CompactedSteelScraps.jpg، مطابق ببصمة الصورة عند الفحص",
+  "source": "https://commons.wikimedia.org/wiki/File:CompactedSteelScraps.jpg"
  },
  "eco-scrap-exports-morocco-2026t.jpg": {
   "file": "eco-scrap-exports-morocco-2026t.jpg",
@@ -2171,10 +2262,10 @@
  },
  "eco-waste-mooring-tanger-med-2026.jpg": {
   "file": "eco-waste-mooring-tanger-med-2026.jpg",
-  "photographer": "NAC",
   "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_mooring_040917.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:1 Tanger Med mooring 040917.jpg (NAC، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (1.000)"
+  "photographer": "NAC",
+  "provenance": "ويكيميديا كومنز، الملف File:1 Tanger Med mooring 040917.jpg (NAC، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (1.000)",
+  "source": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_mooring_040917.jpg"
  },
  "eco-waste-mooring-tanger-med-2026b.jpg": {
   "file": "eco-waste-mooring-tanger-med-2026b.jpg",
@@ -3120,10 +3211,10 @@
  },
  "health-gov-committee-2026.jpg": {
   "file": "health-gov-committee-2026.jpg",
-  "photographer": "",
   "licence": "All rights reserved",
-  "source": "https://www.cg.gov.ma/ar/انشطة-رئيس-الحكومة/رئيسة-الحكومة-تترأس-اجتماعا-خصص-لتدارس-وضعية-قطاع-الصحة",
-  "provenance": "صورة من البوابة الرسمية للحكومة (https://www.cg.gov.ma/) كما في سجل الصفحة"
+  "photographer": "",
+  "provenance": "صورة من البوابة الرسمية للحكومة (https://www.cg.gov.ma/) كما في سجل الصفحة",
+  "source": "https://www.cg.gov.ma/ar/انشطة-رئيس-الحكومة/رئيسة-الحكومة-تترأس-اجتماعا-خصص-لتدارس-وضعية-قطاع-الصحة"
  },
  "health-gov-committee-2026t.jpg": {
   "file": "health-gov-committee-2026t.jpg",
@@ -3538,6 +3629,13 @@
   "provenance": "desk",
   "source": "https://www.pexels.com/photo/30211159/"
  },
+ "inezgane-vegetable-market-2026-12-30.jpg": {
+  "file": "inezgane-vegetable-market-2026-12-30.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Amaloumed",
+  "provenance": "ويكيميديا كومنز، الملف File:Inezgane marché de gros.jpg (Amaloumed، CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:Inezgane_march%C3%A9_de_gros.jpg"
+ },
  "kasbah-towers-heritage-illustrative-2026-12-28.jpg": {
   "file": "kasbah-towers-heritage-illustrative-2026-12-28.jpg",
   "licence": "",
@@ -3718,6 +3816,34 @@
   "provenance": "صورة لساحل العرائش من أرشيف حر، 29 دجنبر 2026 (السجل الخاص)",
   "source": "https://mawja7.com/larache-coast-2026-12-29.jpg"
  },
+ "larache-old-courthouse-demolition-2026-12-29-c.jpg": {
+  "file": "larache-old-courthouse-demolition-2026-12-29-c.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة البناية أثناء الهدم بالعرائش، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29.jpg"
+ },
+ "larache-old-courthouse-demolition-2026-12-29.jpg": {
+  "file": "larache-old-courthouse-demolition-2026-12-29.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة البناية أثناء الهدم بالعرائش، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29.jpg"
+ },
+ "larache-old-courthouse-demolition-2026-12-29b.jpg": {
+  "file": "larache-old-courthouse-demolition-2026-12-29b.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة البناية أثناء الهدم بالعرائش، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29.jpg"
+ },
+ "larache-old-courthouse-demolition-2026-12-29t.jpg": {
+  "file": "larache-old-courthouse-demolition-2026-12-29t.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة البناية أثناء الهدم بالعرائش، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29.jpg"
+ },
  "lecture-hall-empty-illustrative-2026-c.jpg": {
   "file": "lecture-hall-empty-illustrative-2026-c.jpg",
   "licence": "",
@@ -3801,6 +3927,34 @@
   "photographer": "Pexels",
   "provenance": "desk",
   "source": "https://www.pexels.com/photo/41449998/"
+ },
+ "massira-reservoir-2026-12-30-c.jpg": {
+  "file": "massira-reservoir-2026-12-30-c.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Bertrand Soubeyrand",
+  "provenance": "ويكيميديا كومنز، الملف File:Barrage al massira.jpg (Bertrand Soubeyrand، CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg"
+ },
+ "massira-reservoir-2026-12-30.jpg": {
+  "file": "massira-reservoir-2026-12-30.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Bertrand Soubeyrand",
+  "provenance": "ويكيميديا كومنز، الملف File:Barrage al massira.jpg (Bertrand Soubeyrand، CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg"
+ },
+ "massira-reservoir-2026-12-30b.jpg": {
+  "file": "massira-reservoir-2026-12-30b.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Bertrand Soubeyrand",
+  "provenance": "ويكيميديا كومنز، الملف File:Barrage al massira.jpg (Bertrand Soubeyrand، CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg"
+ },
+ "massira-reservoir-2026-12-30t.jpg": {
+  "file": "massira-reservoir-2026-12-30t.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Bertrand Soubeyrand",
+  "provenance": "ويكيميديا كومنز، الملف File:Barrage al massira.jpg (Bertrand Soubeyrand، CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg"
  },
  "mauritania-livestock-market-2026-c.jpg": {
   "file": "mauritania-livestock-market-2026-c.jpg",
@@ -3890,10 +4044,10 @@
  },
  "mers-china-quarantine-drill-2015.jpg": {
   "file": "mers-china-quarantine-drill-2015.jpg",
-  "photographer": "Getty Images، عبر الجزيرة نت",
   "licence": "Getty Images، صورة أرشيفية نشرتها الجزيرة نت مع خبرها، تنشر مع الإشارة إلى المصدر",
-  "source": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who",
-  "provenance": "ملف باسم mers-china-quarantine-drill-2015.jpg؛ لا صفحة مصدر محفوظة"
+  "photographer": "Getty Images، عبر الجزيرة نت",
+  "provenance": "ملف باسم mers-china-quarantine-drill-2015.jpg؛ لا صفحة مصدر محفوظة",
+  "source": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who"
  },
  "mers-china-quarantine-drill-2015t.jpg": {
   "file": "mers-china-quarantine-drill-2015t.jpg",
@@ -3904,6 +4058,20 @@
   "photographer": "Getty Images، عبر الجزيرة نت",
   "provenance": "desk",
   "source": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who"
+ },
+ "mers-cov-particle-micrograph-2026-12-30.jpg": {
+  "file": "mers-cov-particle-micrograph-2026-12-30.jpg",
+  "licence": "Public domain",
+  "photographer": "NIAID",
+  "provenance": "ويكيميديا كومنز، الملف File:18112 lores.jpg (NIAID، ملكية عامة)",
+  "source": "https://commons.wikimedia.org/wiki/File:18112_lores.jpg"
+ },
+ "mers-cov-particle-micrograph-2026-12-30t.jpg": {
+  "file": "mers-cov-particle-micrograph-2026-12-30t.jpg",
+  "licence": "Public domain",
+  "photographer": "NIAID",
+  "provenance": "ويكيميديا كومنز، الملف File:18112 lores.jpg (NIAID، ملكية عامة)",
+  "source": "https://commons.wikimedia.org/wiki/File:18112_lores.jpg"
  },
  "microchip-processor-pins-illustrative-2026.jpg": {
   "file": "microchip-processor-pins-illustrative-2026.jpg",
@@ -4048,6 +4216,34 @@
   "photographer": "وزارة الصحة والحماية الاجتماعية",
   "provenance": "desk",
   "source": "https://www.sante.gov.ma/PublishingImages/2026/10/M.%20le%20Ministre.jpeg"
+ },
+ "moroccan-parliament-rabat-2026-12-30-c.jpg": {
+  "file": "moroccan-parliament-rabat-2026-12-30-c.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "مبنى البرلمان بالرباط، صورة من أرشيف حر، 30 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30.jpg"
+ },
+ "moroccan-parliament-rabat-2026-12-30.jpg": {
+  "file": "moroccan-parliament-rabat-2026-12-30.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "مبنى البرلمان بالرباط، صورة من أرشيف حر، 30 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30.jpg"
+ },
+ "moroccan-parliament-rabat-2026-12-30b.jpg": {
+  "file": "moroccan-parliament-rabat-2026-12-30b.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "مبنى البرلمان بالرباط، صورة من أرشيف حر، 30 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30.jpg"
+ },
+ "moroccan-parliament-rabat-2026-12-30t.jpg": {
+  "file": "moroccan-parliament-rabat-2026-12-30t.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "مبنى البرلمان بالرباط، صورة من أرشيف حر، 30 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30.jpg"
  },
  "moroccan-street-daylight-illustrative-2026-c.jpg": {
   "file": "moroccan-street-daylight-illustrative-2026-c.jpg",
@@ -4358,6 +4554,34 @@
   "photographer": "Pexels",
   "provenance": "desk",
   "source": "https://www.pexels.com/photo/30254942/"
+ },
+ "packed-peppers-market-2026-12-29-c.jpg": {
+  "file": "packed-peppers-market-2026-12-29-c.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة لمنتجات غذائية معروضة، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/packed-peppers-market-2026-12-29.jpg"
+ },
+ "packed-peppers-market-2026-12-29.jpg": {
+  "file": "packed-peppers-market-2026-12-29.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة لمنتجات غذائية معروضة، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/packed-peppers-market-2026-12-29.jpg"
+ },
+ "packed-peppers-market-2026-12-29b.jpg": {
+  "file": "packed-peppers-market-2026-12-29b.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة لمنتجات غذائية معروضة، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/packed-peppers-market-2026-12-29.jpg"
+ },
+ "packed-peppers-market-2026-12-29t.jpg": {
+  "file": "packed-peppers-market-2026-12-29t.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة لمنتجات غذائية معروضة، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/packed-peppers-market-2026-12-29.jpg"
  },
  "parliament-building-illustrative-2026-c.jpg": {
   "file": "parliament-building-illustrative-2026-c.jpg",
@@ -4698,6 +4922,34 @@
   "provenance": "صورة توضيحية عن البطاطس، 29 دجنبر 2026 (السجل الخاص)",
   "source": "https://mawja7.com/potato-field-illustrative-2026-12-29.jpg"
  },
+ "power-pylons-dusk-2026-12-29-c.jpg": {
+  "file": "power-pylons-dusk-2026-12-29-c.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة تعبيرية لأبراج الكهرباء (السجل الخاص)",
+  "source": "https://mawja7.com/power-pylons-dusk-2026-12-29.jpg"
+ },
+ "power-pylons-dusk-2026-12-29.jpg": {
+  "file": "power-pylons-dusk-2026-12-29.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة تعبيرية لأبراج الكهرباء (السجل الخاص)",
+  "source": "https://mawja7.com/power-pylons-dusk-2026-12-29.jpg"
+ },
+ "power-pylons-dusk-2026-12-29b.jpg": {
+  "file": "power-pylons-dusk-2026-12-29b.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة تعبيرية لأبراج الكهرباء (السجل الخاص)",
+  "source": "https://mawja7.com/power-pylons-dusk-2026-12-29.jpg"
+ },
+ "power-pylons-dusk-2026-12-29t.jpg": {
+  "file": "power-pylons-dusk-2026-12-29t.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة تعبيرية لأبراج الكهرباء (السجل الخاص)",
+  "source": "https://mawja7.com/power-pylons-dusk-2026-12-29.jpg"
+ },
  "precision-machined-parts-illustrative-2026.jpg": {
   "file": "precision-machined-parts-illustrative-2026.jpg",
   "licence": "Pexels License",
@@ -4782,6 +5034,27 @@
   "photographer": "Pexels",
   "provenance": "desk",
   "source": "https://www.pexels.com/photo/11074303/"
+ },
+ "rabat-university-film-festival-2026-12-30.jpg": {
+  "file": "rabat-university-film-festival-2026-12-30.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة تغطية حفل الافتتاح بالرباط، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/rabat-university-film-festival-2026-12-30.jpg"
+ },
+ "rabat-university-film-festival-2026-12-30b.jpg": {
+  "file": "rabat-university-film-festival-2026-12-30b.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة تغطية حفل الافتتاح بالرباط، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/rabat-university-film-festival-2026-12-30.jpg"
+ },
+ "rabat-university-film-festival-2026-12-30t.jpg": {
+  "file": "rabat-university-film-festival-2026-12-30t.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة تغطية حفل الافتتاح بالرباط، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/rabat-university-film-festival-2026-12-30.jpg"
  },
  "rail-station-platform-pexels-2026.jpg": {
   "file": "rail-station-platform-pexels-2026.jpg",
@@ -4879,6 +5152,20 @@
   "provenance": "desk",
   "source": "https://mawja7.com/remote-id-renewal-phone-illustrative-2026.jpg"
  },
+ "renfe-ave-s103-atocha-2026-12-30.jpg": {
+  "file": "renfe-ave-s103-atocha-2026-12-30.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "MNXANL",
+  "provenance": "ويكيميديا كومنز، الملف File:202112 Renfe S-103-212 as AVE2173 at Madrid-Atocha.jpg (MNXANL، CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:202112_Renfe_S-103-212_as_AVE2173_at_Madrid-Atocha.jpg"
+ },
+ "renfe-ave-s103-atocha-2026-12-30t.jpg": {
+  "file": "renfe-ave-s103-atocha-2026-12-30t.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "MNXANL",
+  "provenance": "ويكيميديا كومنز، الملف File:202112 Renfe S-103-212 as AVE2173 at Madrid-Atocha.jpg (MNXANL، CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:202112_Renfe_S-103-212_as_AVE2173_at_Madrid-Atocha.jpg"
+ },
  "road-closure-barriers-illustrative-2026-c.jpg": {
   "file": "road-closure-barriers-illustrative-2026-c.jpg",
   "licence": "",
@@ -4899,6 +5186,34 @@
   "photographer": "",
   "provenance": "desk",
   "source": "https://mawja7.com/road-closure-barriers-illustrative-2026.jpg"
+ },
+ "road-maintenance-works-2026-12-30-c.jpg": {
+  "file": "road-maintenance-works-2026-12-30-c.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة من تغطية ملف صيانة الطرق، 30 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/road-maintenance-works-2026-12-30.jpg"
+ },
+ "road-maintenance-works-2026-12-30.jpg": {
+  "file": "road-maintenance-works-2026-12-30.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة من تغطية ملف صيانة الطرق، 30 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/road-maintenance-works-2026-12-30.jpg"
+ },
+ "road-maintenance-works-2026-12-30b.jpg": {
+  "file": "road-maintenance-works-2026-12-30b.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة من تغطية ملف صيانة الطرق، 30 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/road-maintenance-works-2026-12-30.jpg"
+ },
+ "road-maintenance-works-2026-12-30t.jpg": {
+  "file": "road-maintenance-works-2026-12-30t.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة من تغطية ملف صيانة الطرق، 30 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/road-maintenance-works-2026-12-30.jpg"
  },
  "road-night-illustrative-2026.jpg": {
   "file": "road-night-illustrative-2026.jpg",
@@ -4937,10 +5252,10 @@
  },
  "school-taounate-2026.jpg": {
   "file": "school-taounate-2026.jpg",
-  "photographer": "Auiuitrev",
   "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg",
-  "provenance": "الإطار الحالي مبنى بمفرده، ولا يطابق ملف كومنز المذكور في سجل الحقوق (تشابه 0.51 فقط)؛ لا مصدر خارجي مسجل"
+  "photographer": "Auiuitrev",
+  "provenance": "الإطار الحالي مبنى بمفرده، ولا يطابق ملف كومنز المذكور في سجل الحقوق (تشابه 0.51 فقط)؛ لا مصدر خارجي مسجل",
+  "source": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg"
  },
  "school-taounate-2026t.jpg": {
   "file": "school-taounate-2026t.jpg",
@@ -5182,10 +5497,10 @@
  },
  "soc-eid-herd-sheep-aitzer-2026.jpg": {
   "file": "soc-eid-herd-sheep-aitzer-2026.jpg",
-  "photographer": "Agoujil1992",
   "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:20170407_114514%D8%A7%D9%8A%D8%AA%D8%B2%D8%B1_%D9%81%D9%8A_%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:20170407 114514 ايتزر في فصل الربيع.jpg (Agoujil1992، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (1.000)"
+  "photographer": "Agoujil1992",
+  "provenance": "ويكيميديا كومنز، الملف File:20170407 114514 ايتزر في فصل الربيع.jpg (Agoujil1992، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (1.000)",
+  "source": "https://commons.wikimedia.org/wiki/File:20170407_114514%D8%A7%D9%8A%D8%AA%D8%B2%D8%B1_%D9%81%D9%8A_%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9.jpg"
  },
  "soc-eid-herd-sheep-aitzer-2026b.jpg": {
   "file": "soc-eid-herd-sheep-aitzer-2026b.jpg",
@@ -5203,10 +5518,10 @@
  },
  "soc-exams-classroom-2026.jpg": {
   "file": "soc-exams-classroom-2026.jpg",
-  "photographer": "Jeyzoley",
   "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Un_cours_assur%C3%A9s_avec_des_methodes_professionnels.jpg",
-  "provenance": "الإطار الحالي قاعة تكوين، ولا يطابق ملف كومنز المذكور في سجل الحقوق (تشابه 0.72 فقط)؛ لا مصدر خارجي مسجل"
+  "photographer": "Jeyzoley",
+  "provenance": "الإطار الحالي قاعة تكوين، ولا يطابق ملف كومنز المذكور في سجل الحقوق (تشابه 0.72 فقط)؛ لا مصدر خارجي مسجل",
+  "source": "https://commons.wikimedia.org/wiki/File:Un_cours_assur%C3%A9s_avec_des_methodes_professionnels.jpg"
  },
  "soc-exams-classroom-2026t.jpg": {
   "file": "soc-exams-classroom-2026t.jpg",
@@ -5217,10 +5532,10 @@
  },
  "soc-fire-flames-2026.jpg": {
   "file": "soc-fire-flames-2026.jpg",
-  "photographer": "Wikimedia Commons",
   "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Fire_fire_flames.jpg، مطابق ببصمة الصورة عند الفحص"
+  "photographer": "Wikimedia Commons",
+  "provenance": "ويكيميديا كومنز، الملف File:Fire_fire_flames.jpg، مطابق ببصمة الصورة عند الفحص",
+  "source": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg"
  },
  "soc-fire-flames-2026t.jpg": {
   "file": "soc-fire-flames-2026t.jpg",
@@ -5342,10 +5657,10 @@
  },
  "soc-snow-azilal-2026.jpg": {
   "file": "soc-snow-azilal-2026.jpg",
-  "photographer": "Hamdinoure",
   "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:La_neige.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:La neige.jpg (Hamdinoure، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (0.999)"
+  "photographer": "Hamdinoure",
+  "provenance": "ويكيميديا كومنز، الملف File:La neige.jpg (Hamdinoure، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (0.999)",
+  "source": "https://commons.wikimedia.org/wiki/File:La_neige.jpg"
  },
  "soc-snow-azilal-2026t.jpg": {
   "file": "soc-snow-azilal-2026t.jpg",
@@ -5450,6 +5765,13 @@
   "photographer": "Pexels",
   "provenance": "desk",
   "source": "https://www.pexels.com/photo/35825580/"
+ },
+ "somali-airlines-2026-2.jpg": {
+  "file": "somali-airlines-2026-2.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "ملف باسم somali-airlines-2026-2.jpg؛ لا صفحة مصدر مسجلة",
+  "source": "https://mawja7.com/somali-airlines-2026-2.jpg"
  },
  "spain-king-feijoo-zarzuela-2026-12-29-c.jpg": {
   "file": "spain-king-feijoo-zarzuela-2026-12-29-c.jpg",
@@ -6000,6 +6322,13 @@
   "provenance": "desk",
   "source": "https://mawja7.com/stadium-bowl-illustrative-2026.jpg"
  },
+ "stadium-night-illustrative-2026.jpg": {
+  "file": "stadium-night-illustrative-2026.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "إطار من مكتبة الموقع (stadium-night-illustrative-2026.jpg)؛ لا مصدر خارجي مسجل",
+  "source": "https://mawja7.com/stadium-night-illustrative-2026.jpg"
+ },
  "stadium-seats-pexels-2026.jpg": {
   "file": "stadium-seats-pexels-2026.jpg",
   "licence": "Pexels",
@@ -6175,6 +6504,13 @@
   "provenance": "desk",
   "source": "https://mawja7.com/tan-tangier-airport-terminal-illustrative-2026.jpg"
  },
+ "tan-tangier-rain-alert-2026.jpg": {
+  "file": "tan-tangier-rain-alert-2026.jpg",
+  "licence": "Hespress، صورة منبر واحد",
+  "photographer": "",
+  "provenance": "إطار من مكتبة بيكسلز الحرة؛ رقم الصورة غير مسجل في أي سجل عندي، والملف على الصفحة باسمه الحالي فقط",
+  "source": "https://i1.hespress.com/wp-content/uploads/2026/02/Inondations64.jpg"
+ },
  "tan-wali-private-clinics-meeting-2026-c.jpg": {
   "file": "tan-wali-private-clinics-meeting-2026-c.jpg",
   "licence": "Tanger News، صورة صحافية، الإشارة إلى المصدر",
@@ -6258,6 +6594,13 @@
   "photographer": "",
   "provenance": "صورة لمدينة طنجة، 29 دجنبر 2026 (السجل الخاص)",
   "source": "https://mawja7.com/tangier-alley-illustrative-2026-12-29.jpg"
+ },
+ "tangier-cereal-field-2026.jpg": {
+  "file": "tangier-cereal-field-2026.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "ملف مستضاف على الموقع باسم images/a05493c02a.jpg، 1200x900؛ لا صفحة مصدر ولا مصور مسجل",
+  "source": "https://mawja7.com/tangier-cereal-field-2026.jpg"
  },
  "tangier-cereal-field-2026b-c.jpg": {
   "file": "tangier-cereal-field-2026b-c.jpg",
@@ -6391,12 +6734,26 @@
   "provenance": "صورة لحلويات الشباكية في محل بيع، 29 دجنبر 2026 (السجل الخاص)",
   "source": "https://mawja7.com/tangier-shabakia-market-2026-12-29.jpg"
  },
+ "taourirt-kasbah-2026-12-30-v2.jpg": {
+  "file": "taourirt-kasbah-2026-12-30-v2.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Draceane",
+  "provenance": "desk",
+  "source": "https://commons.wikimedia.org/wiki/File:Kasba_Taur%C3%ADrt,_Warzaz%C3%A1t,_2025_(01).jpg"
+ },
+ "taourirt-kasbah-2026-12-30-v2t.jpg": {
+  "file": "taourirt-kasbah-2026-12-30-v2t.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Draceane",
+  "provenance": "desk",
+  "source": "https://commons.wikimedia.org/wiki/File:Kasba_Taur%C3%ADrt,_Warzaz%C3%A1t,_2025_(01).jpg"
+ },
  "tech-fez-flood-ai-models-comparison-2026.jpg": {
   "file": "tech-fez-flood-ai-models-comparison-2026.jpg",
-  "photographer": "المصدر: مجلة GeoHazards، الشكل 4 من الدراسة",
   "licence": "CC BY 4.0، شكل من مقال علمي مفتوح الوصول، ينشر مع الإشارة إلى المصدر",
-  "source": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg",
-  "provenance": "شكل من الدراسة العلمية نفسها (fez-flood-ai-study-2026.jpg)؛ لا صفحة مصدر محفوظة"
+  "photographer": "المصدر: مجلة GeoHazards، الشكل 4 من الدراسة",
+  "provenance": "شكل من الدراسة العلمية نفسها (fez-flood-ai-study-2026.jpg)؛ لا صفحة مصدر محفوظة",
+  "source": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg"
  },
  "tech-fez-flood-ai-models-comparison-2026b.jpg": {
   "file": "tech-fez-flood-ai-models-comparison-2026b.jpg",
@@ -6414,10 +6771,10 @@
  },
  "tech-khadamat-portal-2026.jpg": {
   "file": "tech-khadamat-portal-2026.jpg",
-  "photographer": "",
   "licence": "Screenshot of the official portal",
-  "source": "https://khadamat.pmp.ma",
-  "provenance": "لقطة من البوابة الرسمية https://khadamat.pmp.ma كما في سجل الصفحة"
+  "photographer": "",
+  "provenance": "لقطة من البوابة الرسمية https://khadamat.pmp.ma كما في سجل الصفحة",
+  "source": "https://khadamat.pmp.ma"
  },
  "tech-khadamat-portal-2026b.jpg": {
   "file": "tech-khadamat-portal-2026b.jpg",
@@ -6449,10 +6806,10 @@
  },
  "tech-moulouya-flood-susceptibility-2026.jpg": {
   "file": "tech-moulouya-flood-susceptibility-2026.jpg",
-  "photographer": "خريطة: الباحثون، مجلة Applied Sciences، رخصة CC BY",
   "licence": "CC BY، المقال منشور برخصة المشاع الإبداعي مع الإشارة إلى المصدر",
-  "source": "https://www.mdpi.com/2076-3417/16/24/12582",
-  "provenance": "خريطة من الدراسة العلمية نفسها؛ لا صفحة مصدر محفوظة"
+  "photographer": "خريطة: الباحثون، مجلة Applied Sciences، رخصة CC BY",
+  "provenance": "خريطة من الدراسة العلمية نفسها؛ لا صفحة مصدر محفوظة",
+  "source": "https://www.mdpi.com/2076-3417/16/24/12582"
  },
  "tech-moulouya-flood-susceptibility-2026t.jpg": {
   "file": "tech-moulouya-flood-susceptibility-2026t.jpg",
@@ -6463,10 +6820,10 @@
  },
  "tech-sumsub-identity-fraud-2026.jpg": {
   "file": "tech-sumsub-identity-fraud-2026.jpg",
-  "photographer": "Sumsub",
   "licence": "All rights reserved",
-  "source": "https://sumsub.com/identity-fraud-report-2026/",
-  "provenance": "صفحة التقرير: https://sumsub.com/identity-fraud-report/"
+  "photographer": "Sumsub",
+  "provenance": "صفحة التقرير: https://sumsub.com/identity-fraud-report/",
+  "source": "https://sumsub.com/identity-fraud-report-2026/"
  },
  "tech-sumsub-identity-fraud-2026b.jpg": {
   "file": "tech-sumsub-identity-fraud-2026b.jpg",
@@ -6769,12 +7126,33 @@
   "provenance": "desk",
   "source": ""
  },
+ "vocational-training-workshop-2026-12-29-c.jpg": {
+  "file": "vocational-training-workshop-2026-12-29-c.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة أرشيفية لورشة تكوين مهني، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg"
+ },
  "vocational-training-workshop-2026-12-29.jpg": {
   "file": "vocational-training-workshop-2026-12-29.jpg",
-  "photographer": "",
   "licence": "",
-  "source": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg",
-  "provenance": "صورة أرشيفية لورشة تكوين مهني، 29 دجنبر 2026 (السجل الخاص)"
+  "photographer": "",
+  "provenance": "صورة أرشيفية لورشة تكوين مهني، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg"
+ },
+ "vocational-training-workshop-2026-12-29b.jpg": {
+  "file": "vocational-training-workshop-2026-12-29b.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة أرشيفية لورشة تكوين مهني، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg"
+ },
+ "vocational-training-workshop-2026-12-29t.jpg": {
+  "file": "vocational-training-workshop-2026-12-29t.jpg",
+  "licence": "",
+  "photographer": "",
+  "provenance": "صورة أرشيفية لورشة تكوين مهني، 29 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg"
  },
  "waiting-room-chairs-illustrative-2026-c.jpg": {
   "file": "waiting-room-chairs-illustrative-2026-c.jpg",
@@ -6862,10 +7240,10 @@
  },
  "wooden-gavel-court-desk-illustrative-2026.jpg": {
   "file": "wooden-gavel-court-desk-illustrative-2026.jpg",
-  "photographer": "Sora Shimazaki",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026.jpg",
-  "provenance": "صورة تعبيرية لمطرقة قاض (السجل الخاص)"
+  "photographer": "Sora Shimazaki",
+  "provenance": "صورة تعبيرية لمطرقة قاض (السجل الخاص)",
+  "source": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026.jpg"
  },
  "wooden-gavel-court-desk-illustrative-2026b.jpg": {
   "file": "wooden-gavel-court-desk-illustrative-2026b.jpg",
@@ -6914,10 +7292,10 @@
  },
  "world-hormuz-tankers-mines-2026.jpg": {
   "file": "world-hormuz-tankers-mines-2026.jpg",
-  "photographer": "NASA",
   "licence": "ملك عام (NASA)",
-  "source": "https://commons.wikimedia.org/wiki/File:ISS-46_Gulf_of_Oman_with_Strait_of_Hormuz_at_night.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:ISS-46 Gulf of Oman with Strait of Hormuz at night.jpg، مطابق ببصمة الصورة عند الفحص"
+  "photographer": "NASA",
+  "provenance": "ويكيميديا كومنز، الملف File:ISS-46 Gulf of Oman with Strait of Hormuz at night.jpg، مطابق ببصمة الصورة عند الفحص",
+  "source": "https://commons.wikimedia.org/wiki/File:ISS-46_Gulf_of_Oman_with_Strait_of_Hormuz_at_night.jpg"
  },
  "world-hormuz-tankers-mines-2026t.jpg": {
   "file": "world-hormuz-tankers-mines-2026t.jpg",
@@ -6975,417 +7353,32 @@
   "provenance": "desk",
   "source": "https://www.elconfidencial.com/espana/2026-12-20/borrasca-diane-temporal-costero-alc-1tna-1tps_4488594/"
  },
- "vocational-training-workshop-2026-12-29-c.jpg": {
-  "file": "vocational-training-workshop-2026-12-29-c.jpg",
-  "photographer": "",
+ "zakoura-watermelon-clearance-2026-12-30-c.jpg": {
+  "file": "zakoura-watermelon-clearance-2026-12-30-c.jpg",
   "licence": "",
-  "source": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg",
-  "provenance": "صورة أرشيفية لورشة تكوين مهني، 29 دجنبر 2026 (السجل الخاص)"
- },
- "vocational-training-workshop-2026-12-29t.jpg": {
-  "file": "vocational-training-workshop-2026-12-29t.jpg",
   "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg",
-  "provenance": "صورة أرشيفية لورشة تكوين مهني، 29 دجنبر 2026 (السجل الخاص)"
- },
- "vocational-training-workshop-2026-12-29b.jpg": {
-  "file": "vocational-training-workshop-2026-12-29b.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/vocational-training-workshop-2026-12-29.jpg",
-  "provenance": "صورة أرشيفية لورشة تكوين مهني، 29 دجنبر 2026 (السجل الخاص)"
- },
- "packed-peppers-market-2026-12-29.jpg": {
-  "file": "packed-peppers-market-2026-12-29.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/packed-peppers-market-2026-12-29.jpg",
-  "provenance": "صورة لمنتجات غذائية معروضة، 29 دجنبر 2026 (السجل الخاص)"
- },
- "packed-peppers-market-2026-12-29-c.jpg": {
-  "file": "packed-peppers-market-2026-12-29-c.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/packed-peppers-market-2026-12-29.jpg",
-  "provenance": "صورة لمنتجات غذائية معروضة، 29 دجنبر 2026 (السجل الخاص)"
- },
- "packed-peppers-market-2026-12-29t.jpg": {
-  "file": "packed-peppers-market-2026-12-29t.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/packed-peppers-market-2026-12-29.jpg",
-  "provenance": "صورة لمنتجات غذائية معروضة، 29 دجنبر 2026 (السجل الخاص)"
- },
- "packed-peppers-market-2026-12-29b.jpg": {
-  "file": "packed-peppers-market-2026-12-29b.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/packed-peppers-market-2026-12-29.jpg",
-  "provenance": "صورة لمنتجات غذائية معروضة، 29 دجنبر 2026 (السجل الخاص)"
- },
- "larache-old-courthouse-demolition-2026-12-29.jpg": {
-  "file": "larache-old-courthouse-demolition-2026-12-29.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29.jpg",
-  "provenance": "صورة البناية أثناء الهدم بالعرائش، 29 دجنبر 2026 (السجل الخاص)"
- },
- "larache-old-courthouse-demolition-2026-12-29-c.jpg": {
-  "file": "larache-old-courthouse-demolition-2026-12-29-c.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29.jpg",
-  "provenance": "صورة البناية أثناء الهدم بالعرائش، 29 دجنبر 2026 (السجل الخاص)"
- },
- "larache-old-courthouse-demolition-2026-12-29t.jpg": {
-  "file": "larache-old-courthouse-demolition-2026-12-29t.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29.jpg",
-  "provenance": "صورة البناية أثناء الهدم بالعرائش، 29 دجنبر 2026 (السجل الخاص)"
- },
- "larache-old-courthouse-demolition-2026-12-29b.jpg": {
-  "file": "larache-old-courthouse-demolition-2026-12-29b.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29.jpg",
-  "provenance": "صورة البناية أثناء الهدم بالعرائش، 29 دجنبر 2026 (السجل الخاص)"
- },
- "power-pylons-dusk-2026-12-29.jpg": {
-  "file": "power-pylons-dusk-2026-12-29.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/power-pylons-dusk-2026-12-29.jpg",
-  "provenance": "صورة تعبيرية لأبراج الكهرباء (السجل الخاص)"
- },
- "power-pylons-dusk-2026-12-29-c.jpg": {
-  "file": "power-pylons-dusk-2026-12-29-c.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/power-pylons-dusk-2026-12-29.jpg",
-  "provenance": "صورة تعبيرية لأبراج الكهرباء (السجل الخاص)"
- },
- "power-pylons-dusk-2026-12-29t.jpg": {
-  "file": "power-pylons-dusk-2026-12-29t.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/power-pylons-dusk-2026-12-29.jpg",
-  "provenance": "صورة تعبيرية لأبراج الكهرباء (السجل الخاص)"
- },
- "power-pylons-dusk-2026-12-29b.jpg": {
-  "file": "power-pylons-dusk-2026-12-29b.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/power-pylons-dusk-2026-12-29.jpg",
-  "provenance": "صورة تعبيرية لأبراج الكهرباء (السجل الخاص)"
- },
- "bouchawen-health-centre-2026-12-29.jpg": {
-  "file": "bouchawen-health-centre-2026-12-29.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg",
-  "provenance": "صورة مدخل المركز الصحي بأنوال بجماعة بوشاون، 29 دجنبر 2026 (السجل الخاص)"
- },
- "bouchawen-health-centre-2026-12-29-c.jpg": {
-  "file": "bouchawen-health-centre-2026-12-29-c.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg",
-  "provenance": "صورة مدخل المركز الصحي بأنوال بجماعة بوشاون، 29 دجنبر 2026 (السجل الخاص)"
- },
- "bouchawen-health-centre-2026-12-29t.jpg": {
-  "file": "bouchawen-health-centre-2026-12-29t.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg",
-  "provenance": "صورة مدخل المركز الصحي بأنوال بجماعة بوشاون، 29 دجنبر 2026 (السجل الخاص)"
- },
- "bouchawen-health-centre-2026-12-29b.jpg": {
-  "file": "bouchawen-health-centre-2026-12-29b.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/bouchawen-health-centre-2026-12-29.jpg",
-  "provenance": "صورة مدخل المركز الصحي بأنوال بجماعة بوشاون، 29 دجنبر 2026 (السجل الخاص)"
- },
- "moroccan-parliament-rabat-2026-12-30.jpg": {
-  "file": "moroccan-parliament-rabat-2026-12-30.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30.jpg",
-  "provenance": "مبنى البرلمان بالرباط، صورة من أرشيف حر، 30 دجنبر 2026 (السجل الخاص)"
- },
- "moroccan-parliament-rabat-2026-12-30-c.jpg": {
-  "file": "moroccan-parliament-rabat-2026-12-30-c.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30.jpg",
-  "provenance": "مبنى البرلمان بالرباط، صورة من أرشيف حر، 30 دجنبر 2026 (السجل الخاص)"
- },
- "moroccan-parliament-rabat-2026-12-30t.jpg": {
-  "file": "moroccan-parliament-rabat-2026-12-30t.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30.jpg",
-  "provenance": "مبنى البرلمان بالرباط، صورة من أرشيف حر، 30 دجنبر 2026 (السجل الخاص)"
- },
- "moroccan-parliament-rabat-2026-12-30b.jpg": {
-  "file": "moroccan-parliament-rabat-2026-12-30b.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30.jpg",
-  "provenance": "مبنى البرلمان بالرباط، صورة من أرشيف حر، 30 دجنبر 2026 (السجل الخاص)"
- },
- "c4e6eb3da1.jpg": {
-  "file": "c4e6eb3da1.jpg",
-  "photographer": "",
-  "licence": "Pexels License - صورة توضيحية",
-  "source": "https://mawja7.com/images/c4e6eb3da1.jpg",
-  "provenance": "ملف مستضاف على الموقع باسم images/c4e6eb3da1.jpg، 1200x1800؛ لا صفحة مصدر ولا مصور مسجل"
- },
- "tangier-cereal-field-2026.jpg": {
-  "file": "tangier-cereal-field-2026.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/tangier-cereal-field-2026.jpg",
-  "provenance": "ملف مستضاف على الموقع باسم images/a05493c02a.jpg، 1200x900؛ لا صفحة مصدر ولا مصور مسجل"
- },
- "tan-tangier-rain-alert-2026.jpg": {
-  "file": "tan-tangier-rain-alert-2026.jpg",
-  "photographer": "",
-  "licence": "Hespress، صورة منبر واحد",
-  "source": "https://i1.hespress.com/wp-content/uploads/2026/02/Inondations64.jpg",
-  "provenance": "إطار من مكتبة بيكسلز الحرة؛ رقم الصورة غير مسجل في أي سجل عندي، والملف على الصفحة باسمه الحالي فقط"
+  "provenance": "صورة من صفحة الخبر عن عمليات الإزالة بتافراوت، 30 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg"
  },
  "zakoura-watermelon-clearance-2026-12-30.jpg": {
   "file": "zakoura-watermelon-clearance-2026-12-30.jpg",
-  "photographer": "",
   "licence": "",
-  "source": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg",
-  "provenance": "صورة من صفحة الخبر عن عمليات الإزالة بتافراوت، 30 دجنبر 2026 (السجل الخاص)"
- },
- "zakoura-watermelon-clearance-2026-12-30-c.jpg": {
-  "file": "zakoura-watermelon-clearance-2026-12-30-c.jpg",
   "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg",
-  "provenance": "صورة من صفحة الخبر عن عمليات الإزالة بتافراوت، 30 دجنبر 2026 (السجل الخاص)"
- },
- "zakoura-watermelon-clearance-2026-12-30t.jpg": {
-  "file": "zakoura-watermelon-clearance-2026-12-30t.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg",
-  "provenance": "صورة من صفحة الخبر عن عمليات الإزالة بتافراوت، 30 دجنبر 2026 (السجل الخاص)"
+  "provenance": "صورة من صفحة الخبر عن عمليات الإزالة بتافراوت، 30 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg"
  },
  "zakoura-watermelon-clearance-2026-12-30b.jpg": {
   "file": "zakoura-watermelon-clearance-2026-12-30b.jpg",
-  "photographer": "",
   "licence": "",
-  "source": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg",
-  "provenance": "صورة من صفحة الخبر عن عمليات الإزالة بتافراوت، 30 دجنبر 2026 (السجل الخاص)"
- },
- "rabat-university-film-festival-2026-12-30.jpg": {
-  "file": "rabat-university-film-festival-2026-12-30.jpg",
   "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/rabat-university-film-festival-2026-12-30.jpg",
-  "provenance": "صورة تغطية حفل الافتتاح بالرباط، 29 دجنبر 2026 (السجل الخاص)"
+  "provenance": "صورة من صفحة الخبر عن عمليات الإزالة بتافراوت، 30 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg"
  },
- "rabat-university-film-festival-2026-12-30t.jpg": {
-  "file": "rabat-university-film-festival-2026-12-30t.jpg",
+ "zakoura-watermelon-clearance-2026-12-30t.jpg": {
+  "file": "zakoura-watermelon-clearance-2026-12-30t.jpg",
+  "licence": "",
   "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/rabat-university-film-festival-2026-12-30.jpg",
-  "provenance": "صورة تغطية حفل الافتتاح بالرباط، 29 دجنبر 2026 (السجل الخاص)"
- },
- "rabat-university-film-festival-2026-12-30b.jpg": {
-  "file": "rabat-university-film-festival-2026-12-30b.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/rabat-university-film-festival-2026-12-30.jpg",
-  "provenance": "صورة تغطية حفل الافتتاح بالرباط، 29 دجنبر 2026 (السجل الخاص)"
- },
- "stadium-night-illustrative-2026.jpg": {
-  "file": "stadium-night-illustrative-2026.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/stadium-night-illustrative-2026.jpg",
-  "provenance": "إطار من مكتبة الموقع (stadium-night-illustrative-2026.jpg)؛ لا مصدر خارجي مسجل"
- },
- "df8c077036.jpg": {
-  "file": "df8c077036.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/images/df8c077036.jpg",
-  "provenance": "بيكسلز، الصورة رقم 5980585، الصفحة: https://www.pexels.com/photo/5980585/ (مطابقة ببصمة الصورة عند الفحص)"
- },
- "somali-airlines-2026-2.jpg": {
-  "file": "somali-airlines-2026-2.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/somali-airlines-2026-2.jpg",
-  "provenance": "ملف باسم somali-airlines-2026-2.jpg؛ لا صفحة مصدر مسجلة"
- },
- "road-maintenance-works-2026-12-30.jpg": {
-  "file": "road-maintenance-works-2026-12-30.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/road-maintenance-works-2026-12-30.jpg",
-  "provenance": "صورة من تغطية ملف صيانة الطرق، 30 دجنبر 2026 (السجل الخاص)"
- },
- "road-maintenance-works-2026-12-30-c.jpg": {
-  "file": "road-maintenance-works-2026-12-30-c.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/road-maintenance-works-2026-12-30.jpg",
-  "provenance": "صورة من تغطية ملف صيانة الطرق، 30 دجنبر 2026 (السجل الخاص)"
- },
- "road-maintenance-works-2026-12-30t.jpg": {
-  "file": "road-maintenance-works-2026-12-30t.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/road-maintenance-works-2026-12-30.jpg",
-  "provenance": "صورة من تغطية ملف صيانة الطرق، 30 دجنبر 2026 (السجل الخاص)"
- },
- "road-maintenance-works-2026-12-30b.jpg": {
-  "file": "road-maintenance-works-2026-12-30b.jpg",
-  "photographer": "",
-  "licence": "",
-  "source": "https://mawja7.com/road-maintenance-works-2026-12-30.jpg",
-  "provenance": "صورة من تغطية ملف صيانة الطرق، 30 دجنبر 2026 (السجل الخاص)"
- },
- "renfe-ave-s103-atocha-2026-12-30.jpg": {
-  "file": "renfe-ave-s103-atocha-2026-12-30.jpg",
-  "photographer": "MNXANL",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:202112_Renfe_S-103-212_as_AVE2173_at_Madrid-Atocha.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:202112 Renfe S-103-212 as AVE2173 at Madrid-Atocha.jpg (MNXANL، CC BY-SA 4.0)"
- },
- "mers-cov-particle-micrograph-2026-12-30.jpg": {
-  "file": "mers-cov-particle-micrograph-2026-12-30.jpg",
-  "photographer": "NIAID",
-  "licence": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:18112_lores.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:18112 lores.jpg (NIAID، ملكية عامة)"
- },
- "mers-cov-particle-micrograph-2026-12-30t.jpg": {
-  "file": "mers-cov-particle-micrograph-2026-12-30t.jpg",
-  "photographer": "NIAID",
-  "licence": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:18112_lores.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:18112 lores.jpg (NIAID، ملكية عامة)"
- },
- "renfe-ave-s103-atocha-2026-12-30t.jpg": {
-  "file": "renfe-ave-s103-atocha-2026-12-30t.jpg",
-  "photographer": "MNXANL",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:202112_Renfe_S-103-212_as_AVE2173_at_Madrid-Atocha.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:202112 Renfe S-103-212 as AVE2173 at Madrid-Atocha.jpg (MNXANL، CC BY-SA 4.0)"
- },
- "driouch-hospital-2026-12-30.jpg": {
-  "file": "driouch-hospital-2026-12-30.jpg",
-  "photographer": "Visma17",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Hopital Driouch.jpg (Visma17، CC BY-SA 4.0)"
- },
- "driouch-hospital-2026-12-30-c.jpg": {
-  "file": "driouch-hospital-2026-12-30-c.jpg",
-  "photographer": "Visma17",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Hopital Driouch.jpg (Visma17، CC BY-SA 4.0)"
- },
- "driouch-hospital-2026-12-30t.jpg": {
-  "file": "driouch-hospital-2026-12-30t.jpg",
-  "photographer": "Visma17",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Hopital Driouch.jpg (Visma17، CC BY-SA 4.0)"
- },
- "driouch-hospital-2026-12-30b.jpg": {
-  "file": "driouch-hospital-2026-12-30b.jpg",
-  "photographer": "Visma17",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Hopital Driouch.jpg (Visma17، CC BY-SA 4.0)"
- },
- "massira-reservoir-2026-12-30.jpg": {
-  "file": "massira-reservoir-2026-12-30.jpg",
-  "photographer": "Bertrand Soubeyrand",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Barrage al massira.jpg (Bertrand Soubeyrand، CC BY-SA 4.0)"
- },
- "massira-reservoir-2026-12-30-c.jpg": {
-  "file": "massira-reservoir-2026-12-30-c.jpg",
-  "photographer": "Bertrand Soubeyrand",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Barrage al massira.jpg (Bertrand Soubeyrand، CC BY-SA 4.0)"
- },
- "massira-reservoir-2026-12-30t.jpg": {
-  "file": "massira-reservoir-2026-12-30t.jpg",
-  "photographer": "Bertrand Soubeyrand",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Barrage al massira.jpg (Bertrand Soubeyrand، CC BY-SA 4.0)"
- },
- "massira-reservoir-2026-12-30b.jpg": {
-  "file": "massira-reservoir-2026-12-30b.jpg",
-  "photographer": "Bertrand Soubeyrand",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Barrage al massira.jpg (Bertrand Soubeyrand، CC BY-SA 4.0)"
- },
- "inezgane-vegetable-market-2026-12-30.jpg": {
-  "file": "inezgane-vegetable-market-2026-12-30.jpg",
-  "photographer": "Amaloumed",
-  "licence": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Inezgane_march%C3%A9_de_gros.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Inezgane marché de gros.jpg (Amaloumed، CC BY-SA 4.0)"
- },
- "ouarzazate-taourirt-kasbah-2026-12-30.jpg": {
-  "file": "ouarzazate-taourirt-kasbah-2026-12-30.jpg",
-  "licence": "CC BY 2.0",
-  "photographer": "Wikimedia Commons contributor",
-  "provenance": "desk",
-  "source": "https://commons.wikimedia.org/wiki/File:Kasbah_Taourirt,_Ouarzazate.jpg"
- },
- "taourirt-kasbah-2026-12-30-v2.jpg": {
-  "file": "taourirt-kasbah-2026-12-30-v2.jpg",
-  "licence": "CC BY-SA 4.0",
-  "photographer": "Draceane",
-  "provenance": "desk",
-  "source": "https://commons.wikimedia.org/wiki/File:Kasba_Taur%C3%ADrt,_Warzaz%C3%A1t,_2025_(01).jpg"
- },
- "taourirt-kasbah-2026-12-30-v2t.jpg": {
-  "file": "taourirt-kasbah-2026-12-30-v2t.jpg",
-  "licence": "CC BY-SA 4.0",
-  "photographer": "Draceane",
-  "provenance": "desk",
-  "source": "https://commons.wikimedia.org/wiki/File:Kasba_Taur%C3%ADrt,_Warzaz%C3%A1t,_2025_(01).jpg"
- },
- "31d91c4b15.jpg": {
-  "file": "31d91c4b15.jpg",
-  "licence": "ملكية عامة (PD-Pre1978)",
-  "photographer": "ABC Television",
-  "provenance": "desk",
-  "source": "https://commons.wikimedia.org/wiki/File:Lee_Majors_1972.JPG"
- },
- "de-wever-portrait-2026-12-30.jpg": {
-  "file": "de-wever-portrait-2026-12-30.jpg",
-  "licence": "CC BY-SA 2.0",
-  "photographer": "Miel Pieters",
-  "provenance": "desk",
-  "source": "https://commons.wikimedia.org/wiki/File:BartDeWever.jpg"
- },
- "de-wever-portrait-2026-12-30t.jpg": {
-  "file": "de-wever-portrait-2026-12-30t.jpg",
-  "licence": "CC BY-SA 2.0",
-  "photographer": "Miel Pieters",
-  "provenance": "desk",
-  "source": "https://commons.wikimedia.org/wiki/File:BartDeWever.jpg"
+  "provenance": "صورة من صفحة الخبر عن عمليات الإزالة بتافراوت، 30 دجنبر 2026 (السجل الخاص)",
+  "source": "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg"
  }
 }
