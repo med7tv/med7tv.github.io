@@ -632,6 +632,11 @@
    "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
   },
   {
+   "u": "eco-remittances-116-billion-october-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
+  },
+  {
    "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
    "date": "30 دجنبر 2026",
    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
@@ -665,11 +670,6 @@
    "u": "tan-larache-old-courthouse-demolition-2026.html",
    "date": "29 دجنبر 2026",
    "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
-  },
-  {
-   "u": "tan-larache-asilah-light-earthquakes-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "هزات أرضية خفيفة قبالة العرائش وأصيلة لثلاثة أيام دون أضرار"
   }
  ],
  "stories": [
@@ -720,6 +720,14 @@
    "img": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30t.jpg",
    "k": "سياسة",
    "title": "المستشارون يمررون وكالة صناعة الدفاع"
+  },
+  {
+   "cls": "c-اقتصاد",
+   "u": "eco-remittances-116-billion-october-2026.html",
+   "au": "408",
+   "img": "piggy-bank-coins-illustrative-2026.jpg",
+   "k": "اقتصاد",
+   "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
   },
   {
    "cls": "c-مجتمع",
@@ -864,14 +872,6 @@
    "img": "https://mawja7.com/laftit-committee-session-2026-12-28t.jpg",
    "k": "سياسة",
    "title": "قانون المستشارين يمر من لجنة الداخلية"
-  },
-  {
-   "cls": "c-tech",
-   "u": "sci-forensic-police-lab-accreditation-2026.html",
-   "au": "368",
-   "img": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28t.jpg",
-   "k": "علوم وتكنولوجيا",
-   "title": "اعتماد دولي جديد لمختبر الشرطة العلمية"
   }
  ],
  "hero": {
