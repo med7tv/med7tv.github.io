@@ -174,7 +174,7 @@
   "photographer": "BriYYZ from Toronto, Canada",
   "provenance": "desk",
   "served": "/images/42371e20ec.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:IndiGo_Airbus_A320neo_F-WWDG_%28to_VT-ITI%29_%2828915135713%29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:IndiGo_Airbus_A320neo_F-WWDG_(to_VT-ITI)_(28915135713).jpg",
   "deed": "https://creativecommons.org/licenses/by-sa/2.0",
   "commons": "https://commons.wikimedia.org/wiki/File:IndiGo_Airbus_A320neo_F-WWDG_(to_VT-ITI)_(28915135713).jpg"
  },
@@ -223,9 +223,9 @@
   "photographer": "Holger Uwe Schmitt",
   "provenance": "desk",
   "served": "/images/591a1ad6d2.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:%22Ein_lebendiger_Ort%2C_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:%22Ein_lebendiger_Ort,_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg",
   "deed": "https://creativecommons.org/licenses/by-sa/4.0",
-  "commons": "https://commons.wikimedia.org/wiki/File:\"Ein_lebendiger_Ort,_der_von_Touristen_und_Einheimischen_gleichermaßen_geschätzt_wird\"._08.jpg"
+  "commons": "https://commons.wikimedia.org/wiki/File:%22Ein_lebendiger_Ort,_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg"
  },
  "5cfb5783b8t.jpg": {
   "file": "5cfb5783b8t.jpg",
@@ -1059,7 +1059,9 @@
   "photographer": "Hamza Izourane",
   "provenance": "desk",
   "served": "/casablanca-airport-terminal1-2026.jpg",
-  "source": "https://mawja7.com/casablanca-airport-terminal1-2026.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Mohammed_V_International_Airport_-_Terminal_1.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_V_International_Airport_-_Terminal_1.jpg"
  },
  "casablanca-airport-terminal1-2026t.jpg": {
   "file": "casablanca-airport-terminal1-2026t.jpg",
@@ -1067,7 +1069,9 @@
   "photographer": "Hamza Izourane",
   "provenance": "desk",
   "served": "/casablanca-airport-terminal1-2026t.jpg",
-  "source": "https://mawja7.com/casablanca-airport-terminal1-2026.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Mohammed_V_International_Airport_-_Terminal_1.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Mohammed_V_International_Airport_-_Terminal_1.jpg"
  },
  "ce24200523t.jpg": {
   "file": "ce24200523t.jpg",
@@ -1463,7 +1467,7 @@
  "cul-caftan-moroccan-2026.jpg": {
   "file": "cul-caftan-moroccan-2026.jpg",
   "licence": "CC BY-SA 3.0",
-  "photographer": "Lviatou",
+  "photographer": "No machine-readable author provided. Lviatou",
   "provenance": "desk",
   "served": "/cul-caftan-moroccan-2026.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Moroccan_Caftan,_Bahia_Palace,_Marrakech,_Morocco.jpg",
@@ -1473,7 +1477,7 @@
  "cul-caftan-moroccan-2026t.jpg": {
   "file": "cul-caftan-moroccan-2026t.jpg",
   "licence": "CC BY-SA 3.0",
-  "photographer": "Lviatou",
+  "photographer": "No machine-readable author provided. Lviatou",
   "provenance": "desk",
   "served": "/cul-caftan-moroccan-2026t.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Moroccan_Caftan,_Bahia_Palace,_Marrakech,_Morocco.jpg",
@@ -2141,7 +2145,7 @@
  "eco-cement-plant-2026.jpg": {
   "file": "eco-cement-plant-2026.jpg",
   "licence": "CC BY-SA 4.0",
-  "photographer": "Smailtn",
+  "photographer": "Smailtn Camera location36° 35′ 00.52″ N, 10°",
   "provenance": "desk",
   "served": "/eco-cement-plant-2026.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Cimenterie_Jbal_Ressas_la_nuit.jpg",
@@ -2151,7 +2155,7 @@
  "eco-cement-plant-2026t.jpg": {
   "file": "eco-cement-plant-2026t.jpg",
   "licence": "CC BY-SA 4.0",
-  "photographer": "Smailtn",
+  "photographer": "Smailtn Camera location36° 35′ 00.52″ N, 10°",
   "provenance": "desk",
   "served": "/eco-cement-plant-2026t.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Cimenterie_Jbal_Ressas_la_nuit.jpg",
@@ -4270,7 +4274,9 @@
   "photographer": "Amaloumed",
   "provenance": "ويكيميديا كومنز، الملف File:Inezgane marché de gros.jpg (Amaloumed، CC BY-SA 4.0)",
   "served": "/inezgane-vegetable-market-2026-12-30.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Inezgane_march%C3%A9_de_gros.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:A_picture_from_the_heart_of_the_wholesale_and_half_wholesale_vegetable_and_fruit_market_in_Inezgane.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:A_picture_from_the_heart_of_the_wholesale_and_half_wholesale_vegetable_and_fruit_market_in_Inezgane.jpg"
  },
  "kasbah-towers-heritage-illustrative-2026-12-28.jpg": {
   "file": "kasbah-towers-heritage-illustrative-2026-12-28.jpg",
@@ -5335,7 +5341,9 @@
   "photographer": "Khammal92",
   "provenance": "desk",
   "served": "/ouad-rmel-dam-2026.jpg",
-  "source": "https://mawja7.com/ouad-rmel-dam-2026.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Ouad_Rmel_Dam,_North_Morocco.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Ouad_Rmel_Dam,_North_Morocco.jpg"
  },
  "ouad-rmel-dam-2026t.jpg": {
   "file": "ouad-rmel-dam-2026t.jpg",
@@ -5343,7 +5351,9 @@
   "photographer": "Khammal92",
   "provenance": "desk",
   "served": "/ouad-rmel-dam-2026t.jpg",
-  "source": "https://mawja7.com/ouad-rmel-dam-2026.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Ouad_Rmel_Dam,_North_Morocco.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Ouad_Rmel_Dam,_North_Morocco.jpg"
  },
  "ouahbi-tv-still-2026.jpg": {
   "file": "ouahbi-tv-still-2026.jpg",
@@ -6469,7 +6479,7 @@
   "served": "/soc-eid-herd-sheep-aitzer-2026.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:20170407_114514%D8%A7%D9%8A%D8%AA%D8%B2%D8%B1_%D9%81%D9%8A_%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9.jpg",
   "deed": "https://creativecommons.org/licenses/by-sa/4.0",
-  "commons": "https://commons.wikimedia.org/wiki/File:20170407_114514ايتزر_في_فصل_الربيع.jpg"
+  "commons": "https://commons.wikimedia.org/wiki/File:20170407_114514%D8%A7%D9%8A%D8%AA%D8%B2%D8%B1_%D9%81%D9%8A_%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9.jpg"
  },
  "soc-eid-herd-sheep-aitzer-2026b.jpg": {
   "file": "soc-eid-herd-sheep-aitzer-2026b.jpg",
@@ -6487,7 +6497,7 @@
   "served": "/soc-eid-herd-sheep-aitzer-2026t.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:20170407_114514%D8%A7%D9%8A%D8%AA%D8%B2%D8%B1_%D9%81%D9%8A_%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9.jpg",
   "deed": "https://creativecommons.org/licenses/by-sa/4.0",
-  "commons": "https://commons.wikimedia.org/wiki/File:20170407_114514ايتزر_في_فصل_الربيع.jpg"
+  "commons": "https://commons.wikimedia.org/wiki/File:20170407_114514%D8%A7%D9%8A%D8%AA%D8%B2%D8%B1_%D9%81%D9%8A_%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9.jpg"
  },
  "soc-exams-classroom-2026.jpg": {
   "file": "soc-exams-classroom-2026.jpg",
@@ -6497,7 +6507,7 @@
   "served": "/soc-exams-classroom-2026.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Un_cours_assur%C3%A9s_avec_des_methodes_professionnels.jpg",
   "deed": "https://creativecommons.org/licenses/by-sa/4.0",
-  "commons": "https://commons.wikimedia.org/wiki/File:Un_cours_assurés_avec_des_methodes_professionnels.jpg"
+  "commons": "https://commons.wikimedia.org/wiki/File:Un_cours_assur%C3%A9s_avec_des_methodes_professionnels.jpg"
  },
  "soc-exams-classroom-2026t.jpg": {
   "file": "soc-exams-classroom-2026t.jpg",
@@ -6507,23 +6517,27 @@
   "served": "/soc-exams-classroom-2026t.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Un_cours_assur%C3%A9s_avec_des_methodes_professionnels.jpg",
   "deed": "https://creativecommons.org/licenses/by-sa/4.0",
-  "commons": "https://commons.wikimedia.org/wiki/File:Un_cours_assurés_avec_des_methodes_professionnels.jpg"
+  "commons": "https://commons.wikimedia.org/wiki/File:Un_cours_assur%C3%A9s_avec_des_methodes_professionnels.jpg"
  },
  "soc-fire-flames-2026.jpg": {
   "file": "soc-fire-flames-2026.jpg",
   "licence": "Public domain",
-  "photographer": "Jon Sullivan",
+  "photographer": "",
   "provenance": "ويكيميديا كومنز، الملف File:Fire_fire_flames.jpg، مطابق ببصمة الصورة عند الفحص",
   "served": "/soc-fire-flames-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg",
+  "deed": "",
+  "commons": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg"
  },
  "soc-fire-flames-2026t.jpg": {
   "file": "soc-fire-flames-2026t.jpg",
   "licence": "Public domain",
-  "photographer": "Jon Sullivan",
+  "photographer": "",
   "provenance": "desk",
   "served": "/soc-fire-flames-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg",
+  "deed": "",
+  "commons": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg"
  },
  "soc-fire-scene-2026.jpg": {
   "file": "soc-fire-scene-2026.jpg",
@@ -6590,7 +6604,7 @@
   "provenance": "desk",
   "served": "/soc-medical-care-2026.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg",
-  "deed": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "deed": "https://creativecommons.org/licenses/by-sa/3.0",
   "commons": "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg"
  },
  "soc-medical-care-2026t.jpg": {
@@ -6600,7 +6614,7 @@
   "provenance": "desk",
   "served": "/soc-medical-care-2026t.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg",
-  "deed": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "deed": "https://creativecommons.org/licenses/by-sa/3.0",
   "commons": "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg"
  },
  "soc-midaoui-student-cost-2026-c.jpg": {
@@ -7816,7 +7830,7 @@
   "served": "/tangier-medina-2026.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Ancienne_m%C3%A9dina.jpg",
   "deed": "https://creativecommons.org/licenses/by-sa/4.0",
-  "commons": "https://commons.wikimedia.org/wiki/File:Ancienne_médina.jpg"
+  "commons": "https://commons.wikimedia.org/wiki/File:Ancienne_m%C3%A9dina.jpg"
  },
  "tangier-medina-2026b.jpg": {
   "file": "tangier-medina-2026b.jpg",
@@ -7834,7 +7848,7 @@
   "served": "/tangier-medina-2026t.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Ancienne_m%C3%A9dina.jpg",
   "deed": "https://creativecommons.org/licenses/by-sa/4.0",
-  "commons": "https://commons.wikimedia.org/wiki/File:Ancienne_médina.jpg"
+  "commons": "https://commons.wikimedia.org/wiki/File:Ancienne_m%C3%A9dina.jpg"
  },
  "tangier-rail-junction-pexels-2026.jpg": {
   "file": "tangier-rail-junction-pexels-2026.jpg",
@@ -7898,7 +7912,7 @@
   "served": "/taourirt-kasbah-2026-12-30-v2.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Kasba_Taur%C3%ADrt,_Warzaz%C3%A1t,_2025_(01).jpg",
   "deed": "https://creativecommons.org/licenses/by-sa/4.0",
-  "commons": "https://commons.wikimedia.org/wiki/File:Kasba_Taurírt,_Warzazát,_2025_(01).jpg"
+  "commons": "https://commons.wikimedia.org/wiki/File:Kasba_Taur%C3%ADrt,_Warzaz%C3%A1t,_2025_(01).jpg"
  },
  "taourirt-kasbah-2026-12-30-v2t.jpg": {
   "file": "taourirt-kasbah-2026-12-30-v2t.jpg",
@@ -7914,8 +7928,9 @@
   "photographer": "Kzadri, Begdouri, El Fazazy, Tairi and Riffi",
   "provenance": "شكل من الدراسة العلمية نفسها (fez-flood-ai-study-2026.jpg)؛ لا صفحة مصدر محفوظة",
   "served": "/tech-fez-flood-ai-models-comparison-2026.jpg",
-  "source": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg",
-  "deed": "https://creativecommons.org/licenses/by/4.0"
+  "source": "https://doi.org/10.3390/geohazards7050149",
+  "deed": "https://creativecommons.org/licenses/by/4.0",
+  "commons": "https://doi.org/10.3390/geohazards7050149"
  },
  "tech-fez-flood-ai-models-comparison-2026b.jpg": {
   "file": "tech-fez-flood-ai-models-comparison-2026b.jpg",
@@ -7931,8 +7946,9 @@
   "photographer": "Kzadri, Begdouri, El Fazazy, Tairi and Riffi",
   "provenance": "desk",
   "served": "/tech-fez-flood-ai-models-comparison-2026t.jpg",
-  "source": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg",
-  "deed": "https://creativecommons.org/licenses/by/4.0"
+  "source": "https://doi.org/10.3390/geohazards7050149",
+  "deed": "https://creativecommons.org/licenses/by/4.0",
+  "commons": "https://doi.org/10.3390/geohazards7050149"
  },
  "tech-khadamat-portal-2026.jpg": {
   "file": "tech-khadamat-portal-2026.jpg",
@@ -7981,7 +7997,8 @@
   "provenance": "خريطة من الدراسة العلمية نفسها؛ لا صفحة مصدر محفوظة",
   "served": "/tech-moulouya-flood-susceptibility-2026.jpg",
   "source": "https://www.mdpi.com/2076-3417/16/24/12582",
-  "deed": "https://creativecommons.org/licenses/by/4.0"
+  "deed": "https://creativecommons.org/licenses/by/4.0",
+  "commons": "https://www.mdpi.com/2076-3417/16/24/12582"
  },
  "tech-moulouya-flood-susceptibility-2026t.jpg": {
   "file": "tech-moulouya-flood-susceptibility-2026t.jpg",
@@ -7990,7 +8007,8 @@
   "provenance": "desk",
   "served": "/tech-moulouya-flood-susceptibility-2026t.jpg",
   "source": "https://www.mdpi.com/2076-3417/16/24/12582",
-  "deed": "https://creativecommons.org/licenses/by/4.0"
+  "deed": "https://creativecommons.org/licenses/by/4.0",
+  "commons": "https://www.mdpi.com/2076-3417/16/24/12582"
  },
  "tech-sumsub-identity-fraud-2026.jpg": {
   "file": "tech-sumsub-identity-fraud-2026.jpg",
