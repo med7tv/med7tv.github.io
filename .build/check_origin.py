@@ -1,6 +1,17 @@
 #!/usr/bin/env python3
 """Read the SITE, not the clone: compare what mawja7.com serves against what the repo records.
 
+WHAT A GREEN HERE DOES NOT MEAN (main, 31 Dec 2026, 07:29). This check answers a narrower
+question than its name suggests. It compares the SERVED pages against the registries in the
+CHECKOUT, so it cannot tell you:
+  * whether a registry in the checkout is itself current — if rows.json, picks.json or home.json
+    are stale or were never pushed, the served page is compared against a stale record and the
+    check can pass while the site is wrong in exactly the way this guard exists to catch;
+  * whether the served read came from origin or from a CDN header — a cached copy of an older
+    page can match a cached copy of an older registry.
+Read "origin: OK" as "the served pages agree with the records in this checkout", nothing more.
+Do not report it as "everything on the site is right".
+
 Usage:
     python3 .build/check_origin.py                  # every section, the homepage, all picks boxes
     python3 .build/check_origin.py --page society.html
