@@ -9220,5 +9220,44 @@
   "licence": "Pexels License",
   "source": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28.jpg",
   "provenance": "pexels:9629701 — رخصة Pexels، 2400x1601 أصلا، نسخة مقتصة عند y 125-1475 إلى 2400x1350، بلا تكبير، 519127 بايت، md5 6bc643232d606e98e8a172321bc65304"
+ },
+ "moroccan-coin-illustrative-2026.jpg": {
+  "file": "moroccan-coin-illustrative-2026.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Bouhada Mbark",
+  "provenance": "desk",
+  "served": "/moroccan-coin-illustrative-2026.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg",
+  "pages": [
+   "eco-casablanca-tramway-busway-fares-2027.html"
+  ]
+ },
+ "moroccan-coin-illustrative-2026p.jpg": {
+  "file": "moroccan-coin-illustrative-2026p.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Bouhada Mbark",
+  "provenance": "desk",
+  "served": "/moroccan-coin-illustrative-2026p.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg",
+  "pages": [
+   "eco-casablanca-tramway-busway-fares-2027.html"
+  ]
+ },
+ "moroccan-coin-illustrative-2026t.jpg": {
+  "file": "moroccan-coin-illustrative-2026t.jpg",
+  "licence": "CC BY-SA 4.0",
+  "photographer": "Bouhada Mbark",
+  "provenance": "desk",
+  "served": "/moroccan-coin-illustrative-2026t.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg",
+  "pages": [
+   "eco-casablanca-tramway-busway-fares-2027.html"
+  ]
  }
 }
