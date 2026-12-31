@@ -8602,8 +8602,10 @@
  "dam-reservoir-aerial-illustrative-2026.jpg": {
   "file": "dam-reservoir-aerial-illustrative-2026.jpg",
   "licence": "Pexels License",
-  "pages": [],
-  "photographer": "Quang Nguyen Vinh",
+  "pages": [
+   "eco-casablanca-water-reservoir-15k-households.html"
+  ],
+  "photographer": "",
   "provenance": "pexels:10615217",
   "served": "/dam-reservoir-aerial-illustrative-2026.jpg",
   "source": "https://www.pexels.com/photo/10615217/"
@@ -8665,8 +8667,10 @@
  "refinery-towers-illustrative-2026.jpg": {
   "file": "refinery-towers-illustrative-2026.jpg",
   "licence": "Pexels License",
-  "pages": [],
-  "photographer": "Jakub Pabis",
+  "pages": [
+   "world-iran-gas-largest-trade-center.html"
+  ],
+  "photographer": "",
   "provenance": "pexels:15970032",
   "served": "/refinery-towers-illustrative-2026.jpg",
   "source": "https://www.pexels.com/photo/15970032/"
@@ -8742,5 +8746,184 @@
   "provenance": "pexels:8331324",
   "served": "/concrete-bridge-river-illustrative-2026.jpg",
   "source": "https://www.pexels.com/photo/8331324/"
+ },
+ "bus-shelter-illustrative-2026.jpg": {
+  "file": "bus-shelter-illustrative-2026.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "eco-casablanca-tramway-busway-fares-2027.html"
+  ],
+  "photographer": "",
+  "provenance": "pexels:33470081",
+  "served": "/bus-shelter-illustrative-2026.jpg",
+  "source": "https://www.pexels.com/photo/33470081/",
+  "role": "full frame"
+ },
+ "bus-shelter-illustrative-2026p.jpg": {
+  "file": "bus-shelter-illustrative-2026p.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "eco-casablanca-tramway-busway-fares-2027.html"
+  ],
+  "photographer": "",
+  "provenance": "pexels:33470081",
+  "served": "/bus-shelter-illustrative-2026p.jpg",
+  "source": "https://www.pexels.com/photo/33470081/",
+  "role": "1200 px copy"
+ },
+ "bus-shelter-illustrative-2026t.jpg": {
+  "file": "bus-shelter-illustrative-2026t.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "eco-casablanca-tramway-busway-fares-2027.html"
+  ],
+  "photographer": "",
+  "provenance": "pexels:33470081",
+  "served": "/bus-shelter-illustrative-2026t.jpg",
+  "source": "https://www.pexels.com/photo/33470081/",
+  "role": "640 px thumbnail"
+ },
+ "dam-reservoir-aerial-illustrative-2026p.jpg": {
+  "file": "dam-reservoir-aerial-illustrative-2026p.jpg",
+  "licence": "Pexels License",
+  "provenance": "pexels:10615217",
+  "served": "/dam-reservoir-aerial-illustrative-2026p.jpg",
+  "source": "https://www.pexels.com/photo/10615217/",
+  "photographer": "",
+  "pages": [
+   "eco-casablanca-water-reservoir-15k-households.html"
+  ]
+ },
+ "dam-reservoir-aerial-illustrative-2026t.jpg": {
+  "file": "dam-reservoir-aerial-illustrative-2026t.jpg",
+  "licence": "Pexels License",
+  "provenance": "pexels:10615217",
+  "served": "/dam-reservoir-aerial-illustrative-2026t.jpg",
+  "source": "https://www.pexels.com/photo/10615217/",
+  "photographer": "",
+  "pages": [
+   "eco-casablanca-water-reservoir-15k-households.html"
+  ]
+ },
+ "refinery-towers-illustrative-2026p.jpg": {
+  "file": "refinery-towers-illustrative-2026p.jpg",
+  "licence": "Pexels License",
+  "provenance": "pexels:15970032",
+  "served": "/refinery-towers-illustrative-2026p.jpg",
+  "source": "https://www.pexels.com/photo/15970032/",
+  "photographer": "",
+  "pages": [
+   "world-iran-gas-largest-trade-center.html"
+  ]
+ },
+ "refinery-towers-illustrative-2026t.jpg": {
+  "file": "refinery-towers-illustrative-2026t.jpg",
+  "licence": "Pexels License",
+  "provenance": "pexels:15970032",
+  "served": "/refinery-towers-illustrative-2026t.jpg",
+  "source": "https://www.pexels.com/photo/15970032/",
+  "photographer": "",
+  "pages": [
+   "world-iran-gas-largest-trade-center.html"
+  ]
+ },
+ "gallery-wall-exhibition-illustrative-2026.jpg": {
+  "file": "gallery-wall-exhibition-illustrative-2026.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "culture-tangier-exhibition-250-american-friendship-2026.html"
+  ],
+  "photographer": "Adrien Olichon",
+  "provenance": "pexels:9221307",
+  "served": "/gallery-wall-exhibition-illustrative-2026.jpg",
+  "source": "https://www.pexels.com/photo/9221307/"
+ },
+ "gallery-wall-exhibition-illustrative-2026p.jpg": {
+  "file": "gallery-wall-exhibition-illustrative-2026p.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "culture-tangier-exhibition-250-american-friendship-2026.html"
+  ],
+  "photographer": "Adrien Olichon",
+  "provenance": "pexels:9221307",
+  "served": "/gallery-wall-exhibition-illustrative-2026p.jpg",
+  "source": "https://www.pexels.com/photo/9221307/"
+ },
+ "gallery-wall-exhibition-illustrative-2026t.jpg": {
+  "file": "gallery-wall-exhibition-illustrative-2026t.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "culture-tangier-exhibition-250-american-friendship-2026.html"
+  ],
+  "photographer": "Adrien Olichon",
+  "provenance": "pexels:9221307",
+  "served": "/gallery-wall-exhibition-illustrative-2026t.jpg",
+  "source": "https://www.pexels.com/photo/9221307/"
+ },
+ "tangier-rooftops-illustrative-2026.jpg": {
+  "file": "tangier-rooftops-illustrative-2026.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "tan-amendis-tangier-tetouan-25-years-2026.html"
+  ],
+  "photographer": "Issam Hajar",
+  "provenance": "pexels:20890428",
+  "served": "/tangier-rooftops-illustrative-2026.jpg",
+  "source": "https://www.pexels.com/photo/20890428/"
+ },
+ "tangier-rooftops-illustrative-2026p.jpg": {
+  "file": "tangier-rooftops-illustrative-2026p.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "tan-amendis-tangier-tetouan-25-years-2026.html"
+  ],
+  "photographer": "Issam Hajar",
+  "provenance": "pexels:20890428",
+  "served": "/tangier-rooftops-illustrative-2026p.jpg",
+  "source": "https://www.pexels.com/photo/20890428/"
+ },
+ "tangier-rooftops-illustrative-2026t.jpg": {
+  "file": "tangier-rooftops-illustrative-2026t.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "tan-amendis-tangier-tetouan-25-years-2026.html"
+  ],
+  "photographer": "Issam Hajar",
+  "provenance": "pexels:20890428",
+  "served": "/tangier-rooftops-illustrative-2026t.jpg",
+  "source": "https://www.pexels.com/photo/20890428/"
+ },
+ "empty-classroom-illustrative-2026.jpg": {
+  "file": "empty-classroom-illustrative-2026.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "soc-casablanca-settat-school-reintegration-16165-2026.html"
+  ],
+  "photographer": "Berna Elif",
+  "provenance": "pexels:19064004",
+  "served": "/empty-classroom-illustrative-2026.jpg",
+  "source": "https://www.pexels.com/photo/19064004/"
+ },
+ "empty-classroom-illustrative-2026p.jpg": {
+  "file": "empty-classroom-illustrative-2026p.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "soc-casablanca-settat-school-reintegration-16165-2026.html"
+  ],
+  "photographer": "Berna Elif",
+  "provenance": "pexels:19064004",
+  "served": "/empty-classroom-illustrative-2026p.jpg",
+  "source": "https://www.pexels.com/photo/19064004/"
+ },
+ "empty-classroom-illustrative-2026t.jpg": {
+  "file": "empty-classroom-illustrative-2026t.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "soc-casablanca-settat-school-reintegration-16165-2026.html"
+  ],
+  "photographer": "Berna Elif",
+  "provenance": "pexels:19064004",
+  "served": "/empty-classroom-illustrative-2026t.jpg",
+  "source": "https://www.pexels.com/photo/19064004/"
  }
 }

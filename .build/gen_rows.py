@@ -28,6 +28,30 @@ def article(u):
             'date': dt.group(1).strip() if dt else ''}
 
 
+# 31 Dec 2026: a row's picture may be a CC BY / CC BY-SA frame, and that licence obliges the
+# credit to travel with the work. The row prints author, Commons and the licence name as plain
+# text (no link: a nested anchor breaks the row parsers), and the story page carries the deed.
+CREDITS_ROW = {}
+try:
+    CREDITS_ROW = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'credits.json'), encoding='utf8'))
+except Exception:
+    pass
+_CC = re.compile(r'CC[ -]BY', re.I)
+
+
+def credit_chip(img):
+    m = re.search(r'src="([^"]+)"', img or '')
+    if not m:
+        return ''
+    f = os.path.basename(m.group(1).replace('https://mawja7.com/', ''))
+    row = CREDITS_ROW.get(f) or CREDITS_ROW.get(re.sub(r'[tbc]\.jpg$', '.jpg', f)) or {}
+    lic = (row.get('licence') or '').strip()
+    if not _CC.search(lic):
+        return ''
+    who = (row.get('photographer') or '').strip()
+    return '<span class="cred">%s</span>' % '، '.join([x for x in (who, 'ويكيميديا كومنز', lic) if x])
+
+
 def row_html(u, r):
     a = article(u) or {}
     title = r.get('title') or a.get('title') or ''
@@ -45,9 +69,9 @@ def row_html(u, r):
         return ('<a class="row nopic" href="%s">'
                 '<div><span class="k">%s</span><h3>%s</h3><small>%s</small></div></a>'
                 % (u, label, title, date)), []
-    return ('<a class="row" href="%s"><div class="ph %s">%s<span>%s</span></div>'
+    return ('<a class="row" href="%s"><div class="ph %s">%s<span>%s</span>%s</div>'
             '<div><span class="k">%s</span><h3>%s</h3><small>%s</small></div></a>'
-            % (u, cls, img, chip, label, title, date)), []
+            % (u, cls, img, chip, credit_chip(img), label, title, date)), []
 
 
 def main():
@@ -99,6 +123,22 @@ def main():
         out = s
         for g, seg in zip(reversed(groups), reversed(segs)):
             out = out[:g[0].start()] + seg + out[g[-1].end():]
+        # main, 31 Dec 00:39: «المزيد» closes the grid, pointing at the section's own archive.
+        # The foot link stays where it is. Inserted after the last row, in both modes, so the
+        # check and the writer see the same page.
+        arc = page.replace('.html', '-archive.html')
+        chip = (reg['rows'].get('%s|%s' % (page, spec['order'][0])) or {}).get('chip') or ''
+        more = ''
+        if os.path.exists(arc) and chip:
+            more = ('<p class="morel" style="text-align:center;margin:16px 0 6px">'
+                    '<a href="%s" style="display:inline-block;border:1px solid #d9dde3;'
+                    'border-radius:999px;padding:9px 20px;font-weight:700;color:#111;'
+                    'text-decoration:none">المزيد من %s</a></p>' % (arc, chip))
+        out = re.sub(r'<p class="morel".*?</p>', '', out, flags=re.S)
+        if more:
+            last = list(re.finditer(r'<a class="row(?: nopic)?" href="[^"]+">.*?</a>', out, re.S))[-1]
+            out = out[:last.end()] + more + out[last.end():]
+
         if CHECK:
             if out != s:
                 problems.append(f'{page}: generated rows differ from the page')

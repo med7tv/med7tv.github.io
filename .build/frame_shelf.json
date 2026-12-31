@@ -483,7 +483,8 @@
     "height": 1599,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail dam-reservoir-aerial-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 corners, ground, wall/panel text and people: clean"
   },
   "irrigation-canal-illustrative-2026.jpg": {
    "tags": [
@@ -507,7 +508,8 @@
     "height": 1600,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail irrigation-canal-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 corners, ground, wall/panel text and people: clean"
   },
   "irrigation-aerial-illustrative-2026.jpg": {
    "tags": [
@@ -531,7 +533,8 @@
     "height": 1800,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail irrigation-aerial-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 FLAGGED: a distant motorcyclist on the road, no face and no plate; the canal is the subject"
   },
   "water-treatment-tanks-illustrative-2026.jpg": {
    "tags": [
@@ -577,7 +580,8 @@
     "height": 1800,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail water-treatment-aerial-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 FLAGGED: a small dark mark on the white building wall, possibly a sign; re-open at 1:1 before placing"
   },
   "greenhouse-tomato-rows-illustrative-2026.jpg": {
    "tags": [
@@ -600,7 +604,8 @@
     "height": 3600,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail greenhouse-tomato-rows-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 corners, ground, wall/panel text and people: clean"
   },
   "building-site-cranes-illustrative-2026.jpg": {
    "tags": [
@@ -624,7 +629,8 @@
     "height": 1600,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail building-site-cranes-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 corners, ground, wall/panel text and people: clean"
   },
   "refinery-towers-illustrative-2026.jpg": {
    "tags": [
@@ -648,7 +654,8 @@
     "height": 1600,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail refinery-towers-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 FLAGGED: equipment tags on pipes, not readable at 1:1; re-open before placing"
   },
   "open-plan-office-empty-illustrative-2026.jpg": {
    "tags": [
@@ -672,7 +679,8 @@
     "height": 1600,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail open-plan-office-empty-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 corners, ground, wall/panel text and people: clean"
   },
   "classroom-white-tables-illustrative-2026.jpg": {
    "tags": [
@@ -695,7 +703,8 @@
     "height": 3200,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail classroom-white-tables-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 corners, ground, wall/panel text and people: clean"
   },
   "classroom-green-chairs-illustrative-2026.jpg": {
    "tags": [
@@ -718,7 +727,8 @@
     "height": 1877,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail classroom-green-chairs-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 corners, ground, wall/panel text and people: clean"
   },
   "lecture-hall-students-illustrative-2026.jpg": {
    "tags": [
@@ -741,7 +751,8 @@
     "height": 3600,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail lecture-hall-students-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 corners, ground, wall/panel text and people: clean"
   },
   "modern-building-facade-illustrative-2026.jpg": {
    "tags": [
@@ -764,7 +775,8 @@
     "height": 3200,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail modern-building-facade-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 corners, ground, wall/panel text and people: clean"
   },
   "urban-highway-aerial-illustrative-2026.jpg": {
    "tags": [
@@ -812,7 +824,8 @@
     "height": 1348,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail highway-skyline-aerial-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 corners, ground, wall/panel text and people: clean"
   },
   "concrete-bridge-river-illustrative-2026.jpg": {
    "tags": [
@@ -836,7 +849,8 @@
     "height": 3595,
     "at": "2026-12-31",
     "note": "downloaded from Pexels at 2400 px wide, thumbnail concrete-bridge-river-illustrative-2026t.jpg"
-   }
+   },
+   "checked_1to1": "2026-12-31 corners, ground, wall/panel text and people: clean"
   }
  }
 }

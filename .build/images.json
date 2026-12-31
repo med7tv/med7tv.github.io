@@ -3084,7 +3084,7 @@
   "bytes": 1007533,
   "file": "dam-reservoir-aerial-illustrative-2026.jpg",
   "source": "https://mawja7.com/dam-reservoir-aerial-illustrative-2026.jpg",
-  "thumb_bytes": 82276
+  "thumb_bytes": 0
  },
  "742748": {
   "bytes": 742748,
@@ -3126,7 +3126,7 @@
   "bytes": 671657,
   "file": "refinery-towers-illustrative-2026.jpg",
   "source": "https://mawja7.com/refinery-towers-illustrative-2026.jpg",
-  "thumb_bytes": 60959
+  "thumb_bytes": 0
  },
  "231141": {
   "bytes": 231141,
@@ -3175,5 +3175,125 @@
   "file": "concrete-bridge-river-illustrative-2026.jpg",
   "source": "https://mawja7.com/concrete-bridge-river-illustrative-2026.jpg",
   "thumb_bytes": 61887
+ },
+ "https://mawja7.com/bus-shelter-illustrative-2026.jpg": {
+  "bytes": 868011,
+  "file": "bus-shelter-illustrative-2026",
+  "source": "https://mawja7.com/bus-shelter-illustrative-2026.jpg",
+  "thumb_bytes": 77310
+ },
+ "868011": {
+  "bytes": 868011,
+  "file": "bus-shelter-illustrative-2026.jpg",
+  "source": "https://mawja7.com/bus-shelter-illustrative-2026.jpg",
+  "thumb_bytes": 0
+ },
+ "232181": {
+  "bytes": 232181,
+  "file": "bus-shelter-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/bus-shelter-illustrative-2026p.jpg",
+  "thumb_bytes": 0
+ },
+ "77310": {
+  "bytes": 77310,
+  "file": "bus-shelter-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/bus-shelter-illustrative-2026t.jpg",
+  "thumb_bytes": 77310
+ },
+ "265096": {
+  "bytes": 265096,
+  "file": "dam-reservoir-aerial-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/dam-reservoir-aerial-illustrative-2026p.jpg",
+  "thumb_bytes": 0
+ },
+ "82276": {
+  "bytes": 82276,
+  "file": "dam-reservoir-aerial-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/dam-reservoir-aerial-illustrative-2026t.jpg",
+  "thumb_bytes": 82276
+ },
+ "183758": {
+  "bytes": 183758,
+  "file": "refinery-towers-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/refinery-towers-illustrative-2026p.jpg",
+  "thumb_bytes": 0
+ },
+ "60959": {
+  "bytes": 60959,
+  "file": "refinery-towers-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/refinery-towers-illustrative-2026t.jpg",
+  "thumb_bytes": 60959
+ },
+ "768142": {
+  "bytes": 768142,
+  "file": "gallery-wall-exhibition-illustrative-2026.jpg",
+  "source": "https://mawja7.com/gallery-wall-exhibition-illustrative-2026.jpg",
+  "thumb_bytes": 0
+ },
+ "121266": {
+  "bytes": 121266,
+  "file": "gallery-wall-exhibition-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/gallery-wall-exhibition-illustrative-2026p.jpg",
+  "thumb_bytes": 0
+ },
+ "35486": {
+  "bytes": 35486,
+  "file": "gallery-wall-exhibition-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/gallery-wall-exhibition-illustrative-2026t.jpg",
+  "thumb_bytes": 35486
+ },
+ "890581": {
+  "bytes": 890581,
+  "file": "tangier-rooftops-illustrative-2026.jpg",
+  "source": "https://mawja7.com/tangier-rooftops-illustrative-2026.jpg",
+  "thumb_bytes": 0
+ },
+ "239301": {
+  "bytes": 239301,
+  "file": "tangier-rooftops-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/tangier-rooftops-illustrative-2026p.jpg",
+  "thumb_bytes": 0
+ },
+ "79884": {
+  "bytes": 79884,
+  "file": "tangier-rooftops-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/tangier-rooftops-illustrative-2026t.jpg",
+  "thumb_bytes": 79884
+ },
+ "889395": {
+  "bytes": 889395,
+  "file": "tangier-rooftops-illustrative-2026.jpg",
+  "source": "https://mawja7.com/tangier-rooftops-illustrative-2026.jpg",
+  "thumb_bytes": 0
+ },
+ "238728": {
+  "bytes": 238728,
+  "file": "tangier-rooftops-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/tangier-rooftops-illustrative-2026p.jpg",
+  "thumb_bytes": 0
+ },
+ "80317": {
+  "bytes": 80317,
+  "file": "tangier-rooftops-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/tangier-rooftops-illustrative-2026t.jpg",
+  "thumb_bytes": 80317
+ },
+ "549037": {
+  "bytes": 549037,
+  "file": "empty-classroom-illustrative-2026.jpg",
+  "source": "https://mawja7.com/empty-classroom-illustrative-2026.jpg",
+  "thumb_bytes": 0
+ },
+ "97127": {
+  "bytes": 97127,
+  "file": "empty-classroom-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/empty-classroom-illustrative-2026p.jpg",
+  "thumb_bytes": 0
+ },
+ "31032": {
+  "bytes": 31032,
+  "file": "empty-classroom-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/empty-classroom-illustrative-2026t.jpg",
+  "thumb_bytes": 31032
  }
 }

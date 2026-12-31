@@ -82,6 +82,10 @@ slugs = {os.path.basename(x)[:-5] for x in glob.glob(SITE + '.build/articles/*.j
 LICENCE = re.compile(r'CC[ -]?BY|BY-SA|BY-NC|BY-ND|رخصة|Wikimedia|ويكيميديا|©', re.I)
 CREDITNOTE = re.compile(r'\(\s*صورة\s*:|صورة\s*:|\(\s*خريطة\s*:|خريطة\s*:')
 upscaled, captioned, credited, creditnote, label, label_legacy, pages = [], [], [], [], [], [], 0
+# 31 Dec 2026: a licence that REQUIRES attribution (CC BY-SA and the like) must be visible to the
+# reader, so a page printing it under the picture is correct rather than a fault. The ban stays
+# for every other licence, where credits.html is the right home.
+attributed_ok = []
 unlisted, unsourced, unregistered = [], [], []
 # 25 Dec 2026: with credits.json absent this guard loaded {} and still printed "rules ok",
 # including the claim that every attribution licence is listed on credits.html — a claim it
@@ -125,8 +129,15 @@ for f in sorted(glob.glob(SITE + '*.html')):
         captioned.append(name)
     rest = re.sub(r'<span[^>]*>.*?</span>', '', block, flags=re.S)
     rest = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', rest)).strip()
+    _img0 = re.search(r'<img src="([^"]+)"', block)
+    _base0 = os.path.basename(_img0.group(1).replace('https://mawja7.com/', '')) if _img0 else ''
+    _lic0 = (CREDITS.get(_base0) or {}).get('licence') or ''
+    _needs_attr = bool(ATTR.search(_lic0) and not NOATTR.search(_lic0))
     if rest and LICENCE.search(rest):
-        credited.append('%s (%s)' % (name, rest[:70]))
+        if _needs_attr:
+            attributed_ok.append(name)
+        else:
+            credited.append('%s (%s)' % (name, rest[:70]))
     elif rest and CREDITNOTE.search(rest):
         creditnote.append(name)
     img = re.search(r'<img src="([^"]+)"', block)
@@ -169,6 +180,9 @@ if captioned:
 if credited:
     bad.append('picture: %d page(s) print an attribution licence under the picture; it belongs '
                'on credits.html: %s' % (len(credited), '; '.join(credited[:6])))
+if attributed_ok:
+    print('note: %d page(s) print an attribution-required licence under the picture, which that '
+          'licence obliges: %s' % (len(attributed_ok), ', '.join(attributed_ok[:6])))
 if creditnote:
     print('note: %d page(s) print a credit under the picture. His 19 Dec rule keeps the outlet '
           'name visible on an outlet-exclusive picture (check_content enforces it), so this is '
