@@ -164,6 +164,20 @@ def check(name, s, others):
     desc = meta(head, 'description')
     if noindex:
         return out
+    # 31 Dec 2026: the reel page went up carrying the clip-415 dek in og:description and
+    # twitter:description, which is what Telegram builds the preview from, so the first
+    # person to receive the link read another story's summary. The two share tags must say
+    # what the page's own description says. brief.html and published.html are utility
+    # pages with no story of their own, so they are named here rather than fixed.
+    if not noindex and name not in ('brief.html', 'published.html'):
+        own_desc = meta(head, 'description')
+        for key in ('og:description', 'twitter:description'):
+            v = meta(head, key)
+            if v is None:
+                out.append('%s: no %s' % (name, key))
+            elif own_desc and v != own_desc:
+                out.append('%s: %s does not carry this page\'s own description' % (name, key))
+
     if not desc:
         out.append('%s: no description' % name)
     elif h1:
