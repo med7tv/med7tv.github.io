@@ -246,27 +246,39 @@
    "items": [
     {
      "type": "big",
-     "u": "culture-rabat-university-film-festival-2026.html",
+     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
      "wrap": false,
      "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/cinema-screen-empty-illustrative-2026t.jpg\" alt=\"شاشة سينما فارغة وستارة حمراء\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/rabat-museum-hall-2026-12-30b.jpg\" alt=\"قاعة متحف حجرية بأعمدة وأقواس مضاءة\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
-     "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز",
+     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية",
      "date": "30 دجنبر 2026",
      "dek": ""
     },
     {
      "type": "row",
-     "u": "culture-kasbah-heritage-protection-house-2026.html",
+     "u": "culture-rabat-university-film-festival-2026.html",
      "wrap": true,
      "cls": "c-culture th",
+     "img": "<img src=\"https://mawja7.com/cinema-screen-empty-illustrative-2026t.jpg\" alt=\"شاشة سينما فارغة وستارة حمراء\" loading=\"lazy\">",
+     "label": "ثقافة وفن",
+     "k": "ثقافة وفن",
+     "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز",
+     "date": "30 دجنبر 2026",
+     "dek": "الدورة الأولى من المهرجان الدولي الجامعي للفيلم والابتكار الرقمي بالرباط تمتد من 28 إلى 30 دجنبر، بمسابقة رسمية في أربع فئات وورشات للمهنيين وتكريم ست شخصيات"
+    },
+    {
+     "type": "card",
+     "u": "culture-kasbah-heritage-protection-house-2026.html",
+     "wrap": false,
+     "cls": "c-culture ",
      "img": "<img src=\"https://mawja7.com/kasbah-towers-heritage-illustrative-2026-12-28t.jpg\" alt=\"أبراج قصبة من الطين بلون ترابي تحت سماء باهتة، صورة توضيحية\" loading=\"lazy\">",
      "label": "ثقافة وفن",
      "k": "ثقافة وفن",
      "title": "بنسعيد يعرض حماية القصور والقصبات وترميمها بشراكة مع الإسكان",
      "date": "28 دجنبر 2026",
-     "dek": "وزير الشباب والثقافة والتواصل يعرض بمجلس النواب مقاربة تقوم على الحماية القانونية والمادية والترميم، ويشير إلى إدراج قصر الفيضة قرب الريصاني في سجل التراث المعماري والعمراني العربي"
+     "dek": ""
     },
     {
      "type": "card",
@@ -290,18 +302,6 @@
      "k": "ثقافة وفن",
      "title": "عيوش يبدأ في 4 يناير تصوير فيلمه الجديد عن زوجين من امرأتين",
      "date": "27 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "culture-jannat-egypt-singing-ban-artists-club-2026.html",
-     "wrap": false,
-     "cls": "c-culture ",
-     "img": "<img src=\"https://mawja7.com/microphone-stage-blue-light-illustrative-2026t.jpg\" alt=\"ميكروفون على خشبة مسرح تحت ضوء أزرق، صورة توضيحية\" loading=\"lazy\">",
-     "label": "ثقافة وفن",
-     "k": "ثقافة وفن",
-     "title": "نادي الفنانين المغاربة يتضامن مع جنات بعد وقفها عن الغناء في مصر",
-     "date": "26 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
+  },
+  {
    "u": "pol-collective-lands-elected-officials-laftit-2026.html",
    "date": "30 دجنبر 2026",
    "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
@@ -543,11 +548,6 @@
    "u": "soc-youth-houses-psychological-support-24-2026.html",
    "date": "30 دجنبر 2026",
    "title": "عبقري: مواكبة نفسية في 24 دار شباب وتأهيل 175 دارا بنهاية الولاية"
-  },
-  {
-   "u": "soc-casablanca-settat-school-reintegration-16165-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "الدار البيضاء-سطات: إعادة إدماج 16165 تلميذا والأولى وطنيا"
   }
  ],
  "ticker": [
@@ -647,6 +647,11 @@
    "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
   },
   {
+   "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
+  },
+  {
    "u": "culture-rabat-university-film-festival-2026.html",
    "date": "30 دجنبر 2026",
    "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
@@ -665,14 +670,17 @@
    "u": "tan-tangier-shabakia-inspections-2026.html",
    "date": "29 دجنبر 2026",
    "title": "طنجة تكثف مراقبة محلات الشباكية والمقروط قبل رمضان"
-  },
-  {
-   "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
   }
  ],
  "stories": [
+  {
+   "cls": "c-culture",
+   "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
+   "au": "410",
+   "k": "ثقافة وفن",
+   "img": "https://mawja7.com/rabat-museum-hall-2026-12-30.jpg",
+   "title": "معرض بطنجة يحتفي بـ250 عاما من الصداقة مع أمريكا"
+  },
   {
    "cls": "c-politics",
    "u": "pol-collective-lands-elected-officials-laftit-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/potato-field-illustrative-2026-12-29t.jpg",
    "k": "اقتصاد",
    "title": "مطالب بضبط بيع بذور البطاطس"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
-   "au": "370",
-   "img": "https://mawja7.com/tangier-alley-illustrative-2026-12-29t.jpg",
-   "k": "طنجة",
-   "title": "وفاة عاملة منزلية سنغالية بطنجة"
   }
  ],
  "hero": {
-  "cls": "hero c-politics",
+  "cls": "hero c-culture",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/rabat-museum-hall-2026-12-30.jpg",
+    "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
+    "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية",
+    "whole": false,
+    "ar": "",
+    "k": "ثقافة وفن",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28.jpg",
     "u": "pol-collective-lands-elected-officials-laftit-2026.html",
     "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية",
@@ -912,16 +922,6 @@
     "img": "https://mawja7.com/casablanca-cultural-foundation-2026-12-30.jpg",
     "u": "soc-youth-houses-psychological-support-24-2026.html",
     "title": "عبقري: مواكبة نفسية في 24 دار شباب وتأهيل 175 دارا بنهاية الولاية",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/morocco-school-yard-2026-12-30.jpg",
-    "u": "soc-casablanca-settat-school-reintegration-16165-2026.html",
-    "title": "الدار البيضاء-سطات: إعادة إدماج 16165 تلميذا والأولى وطنيا",
     "whole": false,
     "ar": "",
     "k": "مجتمع",

@@ -288,10 +288,11 @@
   },
   "culture.html": {
    "groups": [
-    20,
+    21,
     20
    ],
    "order": [
+    "culture-tangier-exhibition-250-american-friendship-2026.html",
     "culture-rabat-university-film-festival-2026.html",
     "culture-kasbah-heritage-protection-house-2026.html",
     "culture-toutou-concert-ministry-denial-2026.html",
@@ -4684,6 +4685,14 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
+  },
+  "culture.html|culture-tangier-exhibition-250-american-friendship-2026.html": {
+   "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
+   "dek": "المفوضية الأمريكية تفتتح «أصدقاء عظماء ونبلاء» بأعمال ستة فنانين مغاربة أنجزوها في إقامة فنية داخلها، ويستمر إلى 24 شتنبر 2027",
+   "img": "<img src=\"https://mawja7.com/rabat-museum-hall-2026-12-30t.jpg\" alt=\"قاعة متحف حجرية بأعمدة وأقواس مضاءة\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }
