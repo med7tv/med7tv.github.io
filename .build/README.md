@@ -431,6 +431,16 @@ delete route works or someone deletes them by hand:
   check made straight after a commit shows the old file, which looks exactly like a failed
   upload. Re-fetch and diff the served bytes against the checkout, give the wait at least five
   minutes before treating a mismatch as a fault, and treat the second answer as the real one.
+- **The push itself can lie, and did twice on 30 Dec 2026.** A commit reported success while
+  origin kept the previous bytes: the uploader had staged an older copy of the file and the
+  commit landed that one. A commit line, a success message and a `name (2).html` are symptoms of
+  the same failure, not three different ones, and the only proof that a file reached origin is
+  to fetch it back and diff it against what you meant to send. So the two lies are separate and
+  the lesson is one: the repository and the site each have to be read back, never believed -
+  origin for "did it land", the served file for "is it live". (Re-landed 31 Dec after commit
+  8b81b8fa, "30 Dec 19:25 - registries and head guard", dropped it; and the `(2)` filename it
+  names turned up at origin the same night as
+  `eco-marrakech-public-transport-court-of-accounts (2).html`.)
 - **After every push: `python3 .build/verify_push.py` - it proves the served bytes, not the
   commit.** It reads the list of files the last push committed and compares each one, fetched
   from the served site with a cache-buster, against the built file - and against the repo copy
