@@ -291,10 +291,11 @@
   },
   "culture.html": {
    "groups": [
-    21,
+    22,
     20
    ],
    "order": [
+    "culture-lami-darija-improvisation-rabat-2026.html",
     "culture-tangier-exhibition-250-american-friendship-2026.html",
     "culture-rabat-university-film-festival-2026.html",
     "culture-kasbah-heritage-protection-house-2026.html",
@@ -4729,6 +4730,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "culture.html|culture-lami-darija-improvisation-rabat-2026.html": {
+   "u": "culture-lami-darija-improvisation-rabat-2026.html",
+   "dek": "فرقة المغربية للارتجال قدمت العرض مساء الأربعاء بقاعة معهد فرنسا بالرباط، والجمهور يقترح المواضيع والكوميديون يبنون المشاهد في الحين",
+   "img": "<img src=\"https://mawja7.com/lecture-hall-seats-empty-illustrative-2026t.jpg\" alt=\"مقاعد فارغة في قاعة بعيدة عن الخشبة\" loading=\"lazy\">",
+   "chip": "ثقافة وفن",
+   "k": "ثقافة وفن",
+   "cls": "c-culture th"
   }
  }
 }
