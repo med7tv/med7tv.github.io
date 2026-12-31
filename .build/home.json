@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-remittances-116-billion-october-2026.html",
+     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/port-crane-illustrative-2026t.jpg\" alt=\"رافعات حاويات في ميناء مع صناديق مصفوفة\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب بـ43 مليون دولار",
+     "date": "31 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-remittances-116-billion-october-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/piggy-bank-coins-illustrative-2026pt.jpg\" alt=\"يد تضع قطعة نقدية في حصالة شفافة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر",
      "date": "30 دجنبر 2026",
-     "dek": ""
+     "dek": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "وزير التجهيز والماء والغابات يقول بمجلس المستشارين إن المخزون الحالي يكفي سنتين من الماء الصالح للشرب في المتوسط، بنسبة ملء 64,5 في المائة تتراوح بين 41 في المائة بدرعة-واد نون و82 في المائة بتانسيفت"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/road-maintenance-works-2026-12-30t.jpg\" alt=\"أشغال تعبيد طريق جديدة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال",
      "date": "30 دجنبر 2026",
-     "dek": "وزير التجهيز والماء والغابات يدافع أمام مجلس المستشارين عن تخصيص أكثر من 45 في المائة من ميزانية الطرق للصيانة، ومستشارون يطالبون ببرنامج استعجالي لفك العزلة"
+     "dek": ""
     },
     {
      "type": "card",
@@ -170,18 +182,6 @@
      "k": "اقتصاد",
      "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت",
      "date": "30 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-electricity-demand-imports-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/power-pylons-dusk-2026-12-29t.jpg\" alt=\"أبراج نقل الكهرباء عند الغروب\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "واردات الكهرباء ترتفع 31,4 في المائة والطلب يتجاوز نمو الإنتاج",
-     "date": "29 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب بـ43 مليون دولار"
+  },
+  {
    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
    "date": "31 دجنبر 2026",
    "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
@@ -543,11 +548,6 @@
    "u": "eco-remittances-116-billion-october-2026.html",
    "date": "30 دجنبر 2026",
    "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
-  },
-  {
-   "u": "soc-marrakech-camera-network-150-million-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
   }
  ],
  "ticker": [
@@ -555,6 +555,11 @@
    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
    "date": "31 دجنبر 2026",
    "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
+  },
+  {
+   "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب بـ43 مليون دولار"
   },
   {
    "u": "world-nile-reservoirs-satellite-decline-2026.html",
@@ -665,14 +670,17 @@
    "u": "world-spain-king-tasks-feijoo-government-2026.html",
    "date": "29 دجنبر 2026",
    "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
-  },
-  {
-   "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "لاهاي تلغي قرارا هولنديا بنقل طالب لجوء مغربي إلى إسبانيا"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
+   "au": "413",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/port-crane-illustrative-2026t.jpg",
+   "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب"
+  },
   {
    "cls": "c-tangier",
    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/tangier-shabakia-market-2026-12-29t.jpg",
    "k": "طنجة",
    "title": "تكثيف مراقبة الشباكية بطنجة قبل رمضان"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-exam-fraud-sentences-taza-2026.html",
-   "au": "372",
-   "img": "https://mawja7.com/courtroom-session-illustrative-2026-12-29t.jpg",
-   "k": "مجتمع",
-   "title": "المحكمة الابتدائية بتازة تدين 12 متهما في ملف الغش بمباريات التعليم"
   }
  ],
  "hero": {
-  "cls": "hero c-tangier",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/port-crane-illustrative-2026p.jpg",
+    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
+    "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب بـ43 مليون دولار",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "31 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/thermal-power-station-illustrative-2026.jpg",
     "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/moroccan-street-daylight-illustrative-2026.jpg",
-    "u": "soc-marrakech-camera-network-150-million-2026.html",
-    "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة",
-    "whole": false,
-    "ar": "",
-    "k": "مجتمع",
     "d": "30 دجنبر 2026"
    }
   ]

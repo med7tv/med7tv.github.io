@@ -2,66 +2,66 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
+    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب بـ43 مليون دولار"
+   },
+   {
+    "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
+    "n": "2",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
    },
    {
     "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
    },
    {
     "u": "eco-remittances-116-billion-october-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
    },
    {
     "u": "soc-marrakech-camera-network-150-million-2026.html",
-    "n": "4",
-    "k": "مجتمع",
-    "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
-   },
-   {
-    "u": "soc-youth-houses-psychological-support-24-2026.html",
     "n": "5",
     "k": "مجتمع",
-    "title": "عبقري: مواكبة نفسية في 24 دار شباب وتأهيل 175 دارا بنهاية الولاية"
+    "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
    }
   ],
   "politics.html": [
    {
-    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب بـ43 مليون دولار"
+   },
+   {
+    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
    },
    {
     "u": "eco-remittances-116-billion-october-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
    },
    {
     "u": "soc-marrakech-camera-network-150-million-2026.html",
-    "n": "4",
-    "k": "مجتمع",
-    "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
-   },
-   {
-    "u": "soc-youth-houses-psychological-support-24-2026.html",
     "n": "5",
     "k": "مجتمع",
-    "title": "عبقري: مواكبة نفسية في 24 دار شباب وتأهيل 175 دارا بنهاية الولاية"
+    "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
    }
   ],
   "economy.html": [
@@ -86,182 +86,182 @@
   ],
   "sports.html": [
    {
-    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب بـ43 مليون دولار"
+   },
+   {
+    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
    },
    {
     "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "سياسة",
     "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
    },
    {
     "u": "eco-remittances-116-billion-october-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
-   },
-   {
-    "u": "soc-marrakech-camera-network-150-million-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
    }
   ],
   "culture.html": [
    {
-    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب بـ43 مليون دولار"
+   },
+   {
+    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "سياسة",
     "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
    },
    {
     "u": "eco-remittances-116-billion-october-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "اقتصاد",
     "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
-   },
-   {
-    "u": "soc-marrakech-camera-network-150-million-2026.html",
-    "n": "4",
-    "k": "مجتمع",
-    "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
    }
   ],
   "world.html": [
    {
-    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب بـ43 مليون دولار"
+   },
+   {
+    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
    },
    {
     "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "سياسة",
     "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
    },
    {
     "u": "eco-remittances-116-billion-october-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
-   },
-   {
-    "u": "soc-marrakech-camera-network-150-million-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
    }
   ],
   "society.html": [
    {
-    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب بـ43 مليون دولار"
+   },
+   {
+    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
    },
    {
     "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "سياسة",
     "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
-   },
-   {
-    "u": "eco-remittances-116-billion-october-2026.html",
-    "n": "4",
-    "k": "اقتصاد",
-    "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
    }
   ],
   "health.html": [
    {
-    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب بـ43 مليون دولار"
+   },
+   {
+    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
    },
    {
     "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "سياسة",
     "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
    },
    {
     "u": "eco-remittances-116-billion-october-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
-   },
-   {
-    "u": "soc-marrakech-camera-network-150-million-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
    }
   ],
   "tech.html": [
    {
-    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "أمريكا أول مصدّر للأسلحة والذخائر إلى المغرب بـ43 مليون دولار"
+   },
+   {
+    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+    "n": "2",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
    },
    {
     "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "سياسة",
     "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
    },
    {
     "u": "eco-remittances-116-billion-october-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "اقتصاد",
     "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
-   },
-   {
-    "u": "soc-marrakech-camera-network-150-million-2026.html",
-    "n": "5",
-    "k": "مجتمع",
-    "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
    }
   ]
  }

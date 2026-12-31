@@ -103,9 +103,10 @@
   },
   "economy.html": {
    "groups": [
-    60
+    61
    ],
    "order": [
+    "eco-arms-ammunition-imports-2025-wits-2026.html",
     "eco-remittances-116-billion-october-2026.html",
     "eco-dam-reserves-two-years-drinking-water-2026.html",
     "eco-roads-maintenance-budget-baraka-parliament-2026.html",
@@ -4702,6 +4703,14 @@
    "chip": "طنجة",
    "k": "طنجة",
    "cls": "c-tangier th"
+  },
+  "economy.html|eco-arms-ammunition-imports-2025-wits-2026.html": {
+   "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
+   "dek": "بيانات منصة تابعة للبنك الدولي مبنية على التصريحات الجمركية للدول المصدّرة: إسبانيا ثانية ثم التشيك وتركيا وإيطاليا، وكوريا الجنوبية والبوسنة والهرسك وفرنسا في مستويات أدنى",
+   "img": "<img src=\"https://mawja7.com/port-crane-illustrative-2026t.jpg\" alt=\"رافعات حاويات في ميناء مع صناديق مصفوفة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
