@@ -460,6 +460,383 @@
     "at": "2026-12-30",
     "note": "measured from the served URL, not from a local copy"
    }
+  },
+  "dam-reservoir-aerial-illustrative-2026.jpg": {
+   "tags": [
+    "water",
+    "dam"
+   ],
+   "describe": "سد وخزان مائي من الجو، ماء أخضر وضفاف صخرية",
+   "denial": "ليست صورة لسد بعينه ولا لمشروع مائي معين",
+   "width": 2400,
+   "height": 1599,
+   "credit": "Quang Nguyen Vinh",
+   "licence": "Pexels License",
+   "provenance": "pexels:10615217",
+   "source": "https://www.pexels.com/photo/10615217/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/dam-reservoir-aerial-illustrative-2026.jpg",
+    "bytes": 1007533,
+    "md5": "878eac0b067608a104156c319c9af802",
+    "width": 2400,
+    "height": 1599,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail dam-reservoir-aerial-illustrative-2026t.jpg"
+   }
+  },
+  "irrigation-canal-illustrative-2026.jpg": {
+   "tags": [
+    "water",
+    "agriculture"
+   ],
+   "describe": "قناة ري إسمنتية تجري بين حقول زراعية",
+   "denial": "ليست صورة لمشروع فلاحي بعينه ولا لقناة في منطقة محددة",
+   "width": 2400,
+   "height": 1600,
+   "credit": "Mark Stebnicki",
+   "licence": "Pexels License",
+   "provenance": "pexels:11678439",
+   "source": "https://www.pexels.com/photo/11678439/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/irrigation-canal-illustrative-2026.jpg",
+    "bytes": 742748,
+    "md5": "ac75dd2b8f4a93ad319d22c60063686f",
+    "width": 2400,
+    "height": 1600,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail irrigation-canal-illustrative-2026t.jpg"
+   }
+  },
+  "irrigation-aerial-illustrative-2026.jpg": {
+   "tags": [
+    "water",
+    "agriculture"
+   ],
+   "describe": "قناة ري وملتقى مياه من الجو بين قطع زراعية",
+   "denial": "ليست صورة لقناة بعينها ولا لمنطقة محددة",
+   "width": 2400,
+   "height": 1800,
+   "credit": "Kashif Shah",
+   "licence": "Pexels License",
+   "provenance": "pexels:31454647",
+   "source": "https://www.pexels.com/photo/31454647/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/irrigation-aerial-illustrative-2026.jpg",
+    "bytes": 1150560,
+    "md5": "4c2bca3f056d7295fa4e639e66101ddb",
+    "width": 2400,
+    "height": 1800,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail irrigation-aerial-illustrative-2026t.jpg"
+   }
+  },
+  "water-treatment-tanks-illustrative-2026.jpg": {
+   "tags": [
+    "water"
+   ],
+   "describe": "صوامع وأنابيب محطة معالجة مياه تحت سماء صافية",
+   "denial": "ليست صورة لمحطة بعينها ولا لمشروع محدد",
+   "width": 2400,
+   "height": 3200,
+   "credit": "Mumtaz Niazi",
+   "licence": "Pexels License",
+   "provenance": "pexels:34670087",
+   "source": "https://www.pexels.com/photo/34670087/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/water-treatment-tanks-illustrative-2026.jpg",
+    "bytes": 1491331,
+    "md5": "7bde209828a5cde249bf32ae0f8f437d",
+    "width": 2400,
+    "height": 3200,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail water-treatment-tanks-illustrative-2026t.jpg"
+   }
+  },
+  "water-treatment-aerial-illustrative-2026.jpg": {
+   "tags": [
+    "water"
+   ],
+   "describe": "أحواض ترسيب دائرية لمحطة معالجة من الجو",
+   "denial": "ليست صورة لمحطة بعينها ولا لمشروع محدد",
+   "width": 2400,
+   "height": 1800,
+   "credit": "Giant Asparagus",
+   "licence": "Pexels License",
+   "provenance": "pexels:35425759",
+   "source": "https://www.pexels.com/photo/35425759/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/water-treatment-aerial-illustrative-2026.jpg",
+    "bytes": 1130729,
+    "md5": "3ae03bf31222b465abb4c23081782a60",
+    "width": 2400,
+    "height": 1800,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail water-treatment-aerial-illustrative-2026t.jpg"
+   }
+  },
+  "greenhouse-tomato-rows-illustrative-2026.jpg": {
+   "tags": [
+    "agriculture"
+   ],
+   "describe": "صفوف نبات طماطم داخل بيت بلاستيكي",
+   "denial": "ليست صورة لضيع بعينها ولا لحصاد معين",
+   "width": 2400,
+   "height": 3600,
+   "credit": "Jonathan Borba",
+   "licence": "Pexels License",
+   "provenance": "pexels:15876332",
+   "source": "https://www.pexels.com/photo/15876332/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/greenhouse-tomato-rows-illustrative-2026.jpg",
+    "bytes": 1670961,
+    "md5": "4201713c0ce2462da15c8b06e46bbd89",
+    "width": 2400,
+    "height": 3600,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail greenhouse-tomato-rows-illustrative-2026t.jpg"
+   }
+  },
+  "building-site-cranes-illustrative-2026.jpg": {
+   "tags": [
+    "economy",
+    "construction"
+   ],
+   "describe": "رافعتان فوق بناية قيد الإنجاز",
+   "denial": "ليست صورة لمشروع بعينه ولا لشركة بناء",
+   "width": 2400,
+   "height": 1600,
+   "credit": "Mike van Schoonderwalt",
+   "licence": "Pexels License",
+   "provenance": "pexels:5505119",
+   "source": "https://www.pexels.com/photo/5505119/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/building-site-cranes-illustrative-2026.jpg",
+    "bytes": 769868,
+    "md5": "cc28d55c777c636fb5e7beff480b2669",
+    "width": 2400,
+    "height": 1600,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail building-site-cranes-illustrative-2026t.jpg"
+   }
+  },
+  "refinery-towers-illustrative-2026.jpg": {
+   "tags": [
+    "economy",
+    "industry"
+   ],
+   "describe": "أبراج وأنابيب مصفاة من الأسفل",
+   "denial": "ليست صورة لمصفاة بعينها ولا لشركة نفط",
+   "width": 2400,
+   "height": 1600,
+   "credit": "Jakub Pabis",
+   "licence": "Pexels License",
+   "provenance": "pexels:15970032",
+   "source": "https://www.pexels.com/photo/15970032/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/refinery-towers-illustrative-2026.jpg",
+    "bytes": 671657,
+    "md5": "3b413ceadb7722635be8ee1fcde3d2d4",
+    "width": 2400,
+    "height": 1600,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail refinery-towers-illustrative-2026t.jpg"
+   }
+  },
+  "open-plan-office-empty-illustrative-2026.jpg": {
+   "tags": [
+    "administration",
+    "office"
+   ],
+   "describe": "مكتب مفتوح فارغ بصفوف من الطاولات",
+   "denial": "ليست صورة لإدارة بعينها ولا لشركة",
+   "width": 2400,
+   "height": 1600,
+   "credit": "cottonbro studio",
+   "licence": "Pexels License",
+   "provenance": "pexels:5483236",
+   "source": "https://www.pexels.com/photo/5483236/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/open-plan-office-empty-illustrative-2026.jpg",
+    "bytes": 231141,
+    "md5": "2cec6df40362a670832aa14848ad43f6",
+    "width": 2400,
+    "height": 1600,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail open-plan-office-empty-illustrative-2026t.jpg"
+   }
+  },
+  "classroom-white-tables-illustrative-2026.jpg": {
+   "tags": [
+    "education"
+   ],
+   "describe": "قسم دراسي فارغ بطاولات وكراسي بيضاء",
+   "denial": "ليست صورة لمؤسسة تعليمية بعينها",
+   "width": 2400,
+   "height": 3200,
+   "credit": "Berna Elif",
+   "licence": "Pexels License",
+   "provenance": "pexels:19064004",
+   "source": "https://www.pexels.com/photo/19064004/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/classroom-white-tables-illustrative-2026.jpg",
+    "bytes": 1074630,
+    "md5": "ddecb5d53589e524a17db4b837159427",
+    "width": 2400,
+    "height": 3200,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail classroom-white-tables-illustrative-2026t.jpg"
+   }
+  },
+  "classroom-green-chairs-illustrative-2026.jpg": {
+   "tags": [
+    "education"
+   ],
+   "describe": "قسم دراسي فارغ بكراسي خضراء تدخله الشمس",
+   "denial": "ليست صورة لمؤسسة تعليمية بعينها",
+   "width": 2400,
+   "height": 1877,
+   "credit": "Oliver Hung",
+   "licence": "Pexels License",
+   "provenance": "pexels:30281236",
+   "source": "https://www.pexels.com/photo/30281236/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/classroom-green-chairs-illustrative-2026.jpg",
+    "bytes": 484045,
+    "md5": "ce47b6d2f1d2723bfe11949e8730cea3",
+    "width": 2400,
+    "height": 1877,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail classroom-green-chairs-illustrative-2026t.jpg"
+   }
+  },
+  "lecture-hall-students-illustrative-2026.jpg": {
+   "tags": [
+    "education"
+   ],
+   "describe": "مدرج بطلبة جالسين من الخلف في الظل",
+   "denial": "ليست صورة لمؤسسة بعينها، والوجوه غير ظاهرة",
+   "width": 2400,
+   "height": 3600,
+   "credit": "Bruno Werneck",
+   "licence": "Pexels License",
+   "provenance": "pexels:39134581",
+   "source": "https://www.pexels.com/photo/39134581/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/lecture-hall-students-illustrative-2026.jpg",
+    "bytes": 851780,
+    "md5": "9c12d26c4908582a43bda10dfe1ba176",
+    "width": 2400,
+    "height": 3600,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail lecture-hall-students-illustrative-2026t.jpg"
+   }
+  },
+  "modern-building-facade-illustrative-2026.jpg": {
+   "tags": [
+    "administration"
+   ],
+   "describe": "واجهة بناية حديثة بنوافذ وستائر معدنية",
+   "denial": "ليست صورة لمؤسسة بعينها ولا لمستشفى",
+   "width": 2400,
+   "height": 3200,
+   "credit": "Mehmet Turgut Kirkgoz",
+   "licence": "Pexels License",
+   "provenance": "pexels:19447467",
+   "source": "https://www.pexels.com/photo/19447467/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/modern-building-facade-illustrative-2026.jpg",
+    "bytes": 1103114,
+    "md5": "f7784e0543ca8c08723d7677f3631039",
+    "width": 2400,
+    "height": 3200,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail modern-building-facade-illustrative-2026t.jpg"
+   }
+  },
+  "urban-highway-aerial-illustrative-2026.jpg": {
+   "tags": [
+    "transport",
+    "road"
+   ],
+   "describe": "طريق سيار متعدد المسارات من الجو",
+   "denial": "ليست صورة لطريق بعينه",
+   "width": 2400,
+   "height": 1800,
+   "credit": "Erik Mclean",
+   "licence": "Pexels License",
+   "provenance": "pexels:8811580",
+   "source": "https://www.pexels.com/photo/8811580/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/urban-highway-aerial-illustrative-2026.jpg",
+    "bytes": 1082813,
+    "md5": "18da95a664ee38c372c38480aec06194",
+    "width": 2400,
+    "height": 1800,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail urban-highway-aerial-illustrative-2026t.jpg"
+   }
+  },
+  "highway-skyline-aerial-illustrative-2026.jpg": {
+   "tags": [
+    "transport",
+    "road"
+   ],
+   "describe": "طريق سيار بين الأشجار من الجو",
+   "denial": "ليست صورة لطريق بعينه",
+   "width": 2400,
+   "height": 1348,
+   "credit": "Kelly",
+   "licence": "Pexels License",
+   "provenance": "pexels:2833694",
+   "source": "https://www.pexels.com/photo/2833694/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/highway-skyline-aerial-illustrative-2026.jpg",
+    "bytes": 929378,
+    "md5": "e2fb6674d076a5468f710b839d0cf5eb",
+    "width": 2400,
+    "height": 1348,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail highway-skyline-aerial-illustrative-2026t.jpg"
+   }
+  },
+  "concrete-bridge-river-illustrative-2026.jpg": {
+   "tags": [
+    "transport",
+    "bridge"
+   ],
+   "describe": "جسر إسمنتي فوق نهر، من الأسفل",
+   "denial": "ليست صورة لجسر بعينه",
+   "width": 2400,
+   "height": 3595,
+   "credit": "",
+   "licence": "Pexels License",
+   "provenance": "pexels:8331324",
+   "source": "https://www.pexels.com/photo/8331324/",
+   "opened": "2026-12-31",
+   "hosted": {
+    "path": "/concrete-bridge-river-illustrative-2026.jpg",
+    "bytes": 1645863,
+    "md5": "81afac858b8b0f46ce1e5034fe24291d",
+    "width": 2400,
+    "height": 3595,
+    "at": "2026-12-31",
+    "note": "downloaded from Pexels at 2400 px wide, thumbnail concrete-bridge-river-illustrative-2026t.jpg"
+   }
   }
  }
 }
