@@ -31,7 +31,7 @@ SITE = os.path.dirname(HERE) + '/'
 LIVE = '--live' in sys.argv
 BASE = 'https://mawja7.com/'
 
-MAIN = ['index.html', 'brief.html', 'video.html', 'about.html', 'audio.html', 'radio.html',
+MAIN = ['index.html', 'brief.html', 'about.html', 'audio.html', 'radio.html',
         'search.html', 'published.html', 'tangier.html', 'politics.html', 'economy.html',
         'sports.html', 'culture.html', 'world.html', 'society.html', 'health.html', 'tech.html', '404.html']
 

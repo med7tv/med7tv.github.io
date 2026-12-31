@@ -43,8 +43,7 @@ def meta(u):
     return chip, 'c-society'
 
 
-LIST_PAGES = {'index.html', 'brief.html', 'radio.html', 'audio.html', 'video.html',
-              'search.html', 'published.html', 'credits.html', 'about.html',
+LIST_PAGES = {'index.html', 'brief.html', 'radio.html', 'audio.html',               'search.html', 'published.html', 'credits.html', 'about.html',
               'tangier.html', 'politics.html', 'economy.html', 'sports.html',
               'culture.html', 'world.html', 'society.html', 'health.html', 'tech.html'}
 MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز', 'غشت',

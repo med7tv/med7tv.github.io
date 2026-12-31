@@ -29,7 +29,7 @@ sys.path.insert(0, HERE)
 import structured as st
 
 SECTION_PAGES = {'tangier.html', 'politics.html', 'economy.html', 'sports.html', 'culture.html',
-                 'world.html', 'society.html', 'health.html', 'tech.html', 'video.html'}
+                 'world.html', 'society.html', 'health.html', 'tech.html'}
 NEEDED = ('headline', 'description', 'datePublished', 'dateModified', 'author', 'publisher',
           'image', 'mainEntityOfPage', 'url', 'articleSection')
 

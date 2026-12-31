@@ -31,7 +31,7 @@ SECTIONS = {
     'رياضة': ('sports.html', 'c-sports'),
     'ثقافة وفن': ('culture.html', 'c-culture'),
     'حول العالم': ('world.html', 'c-world'),
-    'فيديو': ('video.html', 'c-video'),
+    'فيديو': ('c-video'),
     'صحة': ('health.html', 'c-health'),
     'علوم وتكنولوجيا': ('tech.html', 'c-tech'),
 }

@@ -19,8 +19,7 @@ SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 CHECK = '--check' in sys.argv
 MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز',
           'غشت', 'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
-LIST_PAGES = {'index.html', 'brief.html', 'radio.html', 'audio.html', 'video.html',
-              'search.html', 'published.html', 'credits.html', 'about.html',
+LIST_PAGES = {'index.html', 'brief.html', 'radio.html', 'audio.html',               'search.html', 'published.html', 'credits.html', 'about.html',
               'tangier.html', 'politics.html', 'economy.html', 'sports.html',
               'culture.html', 'world.html', 'society.html', 'health.html', 'tech.html'}
 SECTIONS = ['tangier.html', 'politics.html', 'economy.html', 'sports.html',

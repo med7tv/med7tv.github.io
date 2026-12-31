@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE) + '/'
 
-MAIN = ['index.html', 'brief.html', 'video.html', 'about.html', 'audio.html', 'radio.html',
+MAIN = ['index.html', 'brief.html', 'about.html', 'audio.html', 'radio.html',
         'search.html', 'published.html', 'tangier.html', 'politics.html', 'economy.html',
         'sports.html', 'culture.html', 'world.html', 'society.html', 'health.html', 'tech.html']
 
