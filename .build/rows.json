@@ -101,9 +101,10 @@
   },
   "economy.html": {
    "groups": [
-    59
+    60
    ],
    "order": [
+    "eco-remittances-116-billion-october-2026.html",
     "eco-dam-reserves-two-years-drinking-water-2026.html",
     "eco-roads-maintenance-budget-baraka-parliament-2026.html",
     "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
@@ -398,10 +399,11 @@
   },
   "society.html": {
    "groups": [
-    50,
+    51,
     7
    ],
    "order": [
+    "soc-marrakech-camera-network-150-million-2026.html",
     "soc-youth-houses-psychological-support-24-2026.html",
     "soc-casablanca-settat-school-reintegration-16165-2026.html",
     "soc-violent-discipline-children-survey-2026.html",
@@ -4657,6 +4659,22 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "society.html|soc-marrakech-camera-network-150-million-2026.html": {
+   "u": "soc-marrakech-camera-network-150-million-2026.html",
+   "dek": "اتفاقية شراكة صادق عليها مجلس الجماعة تمتد على 2027 و2028 وتضيف 927 كاميرا في 243 موقعا، وتربط المنظومة بمركز قيادة وتنسيق تابع للولاية",
+   "img": "<img src=\"https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg\" alt=\"زقاق مغربي ضيق بين جدران بيضاء ومصباح معدني معلق\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "economy.html|eco-remittances-116-billion-october-2026.html": {
+   "u": "eco-remittances-116-billion-october-2026.html",
+   "dek": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر",
+   "img": "<img src=\"https://mawja7.com/piggy-bank-coins-illustrative-2026pt.jpg\" alt=\"يد تضع قطعة نقدية في حصالة شفافة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }
