@@ -1942,7 +1942,8 @@
  "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28.jpg": {
   "bytes": 519127,
   "file": "forensic-lab-glassware-illustrative-2026-12-28",
-  "source": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28.jpg"
+  "source": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28.jpg",
+  "thumb_bytes": 25804
  },
  "https://mawja7.com/futsal-court-illustrative-2026.jpg": {
   "bytes": 898023,
@@ -2722,10 +2723,10 @@
   "thumb_bytes": 13986
  },
  "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026.jpg": {
-  "bytes": 663099,
+  "bytes": 503167,
   "file": "wooden-gavel-court-desk-illustrative-2026",
   "source": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026.jpg",
-  "thumb_bytes": 11607
+  "thumb_bytes": 19132
  },
  "https://mawja7.com/zakoura-watermelon-clearance-2026-12-30.jpg": {
   "bytes": 127653,
@@ -3295,5 +3296,89 @@
   "file": "empty-classroom-illustrative-2026t.jpg",
   "source": "https://mawja7.com/empty-classroom-illustrative-2026t.jpg",
   "thumb_bytes": 31032
+ },
+ "557752": {
+  "bytes": 557752,
+  "file": "produce-crates-illustrative-2026.jpg",
+  "source": "https://mawja7.com/produce-crates-illustrative-2026.jpg",
+  "thumb_bytes": 0
+ },
+ "144757": {
+  "bytes": 144757,
+  "file": "produce-crates-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/produce-crates-illustrative-2026p.jpg",
+  "thumb_bytes": 0
+ },
+ "55430": {
+  "bytes": 55430,
+  "file": "produce-crates-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/produce-crates-illustrative-2026t.jpg",
+  "thumb_bytes": 55430
+ },
+ "https://mawja7.com/classroom-desks-sunlit-illustrative-2026.jpg": {
+  "bytes": 416067,
+  "file": "classroom-desks-sunlit-illustrative-2026",
+  "source": "https://mawja7.com/classroom-desks-sunlit-illustrative-2026.jpg",
+  "thumb_bytes": 38461
+ },
+ "487024": {
+  "bytes": 487024,
+  "file": "airport-terminal-illustrative-2026.jpg",
+  "source": "https://mawja7.com/airport-terminal-illustrative-2026.jpg",
+  "thumb_bytes": 0
+ },
+ "133624": {
+  "bytes": 133624,
+  "file": "airport-terminal-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/airport-terminal-illustrative-2026p.jpg",
+  "thumb_bytes": 0
+ },
+ "45565": {
+  "bytes": 45565,
+  "file": "airport-terminal-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/airport-terminal-illustrative-2026t.jpg",
+  "thumb_bytes": 45565
+ },
+ "416067": {
+  "bytes": 416067,
+  "file": "classroom-desks-sunlit-illustrative-2026.jpg",
+  "source": "https://mawja7.com/classroom-desks-sunlit-illustrative-2026.jpg",
+  "thumb_bytes": 0
+ },
+ "102582": {
+  "bytes": 102582,
+  "file": "classroom-desks-sunlit-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/classroom-desks-sunlit-illustrative-2026p.jpg",
+  "thumb_bytes": 0
+ },
+ "38461": {
+  "bytes": 38461,
+  "file": "classroom-desks-sunlit-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/classroom-desks-sunlit-illustrative-2026t.jpg",
+  "thumb_bytes": 38461
+ },
+ "503167": {
+  "bytes": 503167,
+  "file": "wooden-gavel-court-desk-illustrative-2026.jpg",
+  "source": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026.jpg",
+  "thumb_bytes": 0
+ },
+ "70244": {
+  "bytes": 70244,
+  "file": "wooden-gavel-court-desk-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026p.jpg",
+  "thumb_bytes": 0
+ },
+ "19132": {
+  "bytes": 19132,
+  "file": "wooden-gavel-court-desk-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg",
+  "thumb_bytes": 19132
+ },
+ "https://mawja7.com/airport-terminal-illustrative-2026.jpg": {
+  "bytes": 487024,
+  "file": "airport-terminal-illustrative-2026",
+  "source": "https://mawja7.com/airport-terminal-illustrative-2026.jpg",
+  "thumb_bytes": 45565
  }
 }

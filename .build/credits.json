@@ -55,7 +55,9 @@
   "photographer": "NicholasNCE",
   "provenance": "ويكيميديا كومنز، الملف File:Al Boraq RGV2N2 at Tanger Ville.jpg (NicholasNCE، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (1.000)",
   "served": "/images/1308f787c2.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Al_Boraq_RGV2N2_at_Tanger_Ville.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Al_Boraq_RGV2N2_at_Tanger_Ville.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Al_Boraq_RGV2N2_at_Tanger_Ville.jpg"
  },
  "1bd33ae555.jpg": {
   "file": "1bd33ae555.jpg",
@@ -77,7 +79,9 @@
   "photographer": "Ftpmail",
   "provenance": "desk",
   "served": "/images/1c9f27b828.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:UM5_Presidence.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:UM5_Presidence.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:UM5_Presidence.jpg"
  },
  "1f889cfdcc.jpg": {
   "file": "1f889cfdcc.jpg",
@@ -167,10 +171,12 @@
   "pages": [
    "tech-microsoft-outage-indigo-flight-cancellations.html"
   ],
-  "photographer": "BriYYZ",
+  "photographer": "BriYYZ from Toronto, Canada",
   "provenance": "desk",
   "served": "/images/42371e20ec.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:IndiGo_Airbus_A320neo_F-WWDG_%28to_VT-ITI%29_%2828915135713%29.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:IndiGo_Airbus_A320neo_F-WWDG_%28to_VT-ITI%29_%2828915135713%29.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/2.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:IndiGo_Airbus_A320neo_F-WWDG_(to_VT-ITI)_(28915135713).jpg"
  },
  "4873cee933.jpg": {
   "file": "4873cee933.jpg",
@@ -196,7 +202,9 @@
   "photographer": "Adam Cli",
   "provenance": "ويكيميديا كومنز، الملف File:PortofTangerMed1.jpg (Adam Cli، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (1.000)",
   "served": "/images/535ff5dff5.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:PortofTangerMed1.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:PortofTangerMed1.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:PortofTangerMed1.jpg"
  },
  "53ce225ba8.jpg": {
   "file": "53ce225ba8.jpg",
@@ -215,7 +223,9 @@
   "photographer": "Holger Uwe Schmitt",
   "provenance": "desk",
   "served": "/images/591a1ad6d2.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:%22Ein_lebendiger_Ort%2C_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:%22Ein_lebendiger_Ort%2C_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:\"Ein_lebendiger_Ort,_der_von_Touristen_und_Einheimischen_gleichermaßen_geschätzt_wird\"._08.jpg"
  },
  "5cfb5783b8t.jpg": {
   "file": "5cfb5783b8t.jpg",
@@ -307,7 +317,9 @@
   "photographer": "DimaCharq",
   "provenance": "ويكيميديا كومنز، الملف File:Berkane_baladiya.JPG، مطابق ببصمة الصورة عند الفحص",
   "served": "/images/8759b85527.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Berkane_baladiya.JPG"
+  "source": "https://commons.wikimedia.org/wiki/File:Berkane_baladiya.JPG",
+  "deed": "https://creativecommons.org/licenses/by-sa/3.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Berkane_baladiya.JPG"
  },
  "87b007d68a.jpg": {
   "file": "87b007d68a.jpg",
@@ -318,7 +330,9 @@
   "photographer": "Junta de Andalucía",
   "provenance": "desk",
   "served": "/images/87b007d68a.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Fabian_Picardo_(2018).jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Fabian_Picardo_(2018).jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/2.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Fabian_Picardo_(2018).jpg"
  },
  "8d9ff57e61.jpg": {
   "file": "8d9ff57e61.jpg",
@@ -507,7 +521,9 @@
   "licence": "CC BY-SA 4.0",
   "photographer": "Buiobuione",
   "provenance": "ويكيميديا كومنز، الملف File:City of Tangier 200200.jpg، رخصة CC BY-SA 4.0، المصور Buiobuione، 18 شتنبر 2023، 5521x3681 مقتصة إلى 5521x3105 (x0-5521، y288-3393) ثم مصغرة إلى 2400x1350، بلا تكبير",
-  "source": "https://commons.wikimedia.org/wiki/File:City_of_Tangier_200200.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:City_of_Tangier_200200.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:City_of_Tangier_200200.jpg"
  },
  "amendis-tangier-cables-2026-12-30b.jpg": {
   "file": "amendis-tangier-cables-2026-12-30b.jpg",
@@ -521,7 +537,9 @@
   "licence": "CC BY-SA 4.0",
   "photographer": "Buiobuione",
   "provenance": "ويكيميديا كومنز، الملف File:City of Tangier 200200.jpg، رخصة CC BY-SA 4.0، المصور Buiobuione، 18 شتنبر 2023، 5521x3681 مقتصة إلى 5521x3105 (x0-5521، y288-3393) ثم مصغرة إلى 2400x1350، بلا تكبير",
-  "source": "https://commons.wikimedia.org/wiki/File:City_of_Tangier_200200.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:City_of_Tangier_200200.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:City_of_Tangier_200200.jpg"
  },
  "ancfcc-land-parcels-aerial-pexels-2026.jpg": {
   "file": "ancfcc-land-parcels-aerial-pexels-2026.jpg",
@@ -717,7 +735,9 @@
   "photographer": "Aemazy",
   "provenance": "desk",
   "served": "/bam-rabat-facade-2026-c.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_full_facade.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_full_facade.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_full_facade.jpg"
  },
  "bam-rabat-facade-2026.jpg": {
   "file": "bam-rabat-facade-2026.jpg",
@@ -725,7 +745,9 @@
   "photographer": "Aemazy",
   "provenance": "desk",
   "served": "/bam-rabat-facade-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_full_facade.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_full_facade.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_full_facade.jpg"
  },
  "bam-rabat-facade-2026b-c.jpg": {
   "file": "bam-rabat-facade-2026b-c.jpg",
@@ -749,7 +771,9 @@
   "photographer": "Aemazy",
   "provenance": "desk",
   "served": "/bam-rabat-facade-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_full_facade.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_full_facade.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_full_facade.jpg"
  },
  "bitcoin-coin-2026-c.jpg": {
   "file": "bitcoin-coin-2026-c.jpg",
@@ -781,7 +805,9 @@
   "photographer": "Wald-Burger8",
   "provenance": "desk",
   "served": "/bitcoin-coin-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Bitcoin_2026.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Bitcoin_2026.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Bitcoin_2026.jpg"
  },
  "bkam-rabat-2026-c.jpg": {
   "file": "bkam-rabat-2026-c.jpg",
@@ -797,7 +823,9 @@
   "photographer": "Aemazy",
   "provenance": "desk",
   "served": "/bkam-rabat-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_central_facade.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_central_facade.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_central_facade.jpg"
  },
  "bkam-rabat-2026t.jpg": {
   "file": "bkam-rabat-2026t.jpg",
@@ -805,7 +833,9 @@
   "photographer": "Aemazy",
   "provenance": "desk",
   "served": "/bkam-rabat-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_central_facade.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_central_facade.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Bank_al-Maghrib,_Rabat_-_central_facade.jpg"
  },
  "blank-notebook-pexels-2026.jpg": {
   "file": "blank-notebook-pexels-2026.jpg",
@@ -850,10 +880,12 @@
  "boraq-tanger-ville-2026.jpg": {
   "file": "boraq-tanger-ville-2026.jpg",
   "licence": "CC BY-SA 2.0",
-  "photographer": "Phil Richards",
+  "photographer": "Phil Richards from London, UK",
   "provenance": "desk",
   "served": "/boraq-tanger-ville-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:22.11.24_Tanger-Ville_1208_(54166318289).jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:22.11.24_Tanger-Ville_1208_(54166318289).jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/2.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:22.11.24_Tanger-Ville_1208_(54166318289).jpg"
  },
  "boraq-tanger-ville-2026b-c.jpg": {
   "file": "boraq-tanger-ville-2026b-c.jpg",
@@ -874,10 +906,12 @@
  "boraq-tanger-ville-2026t.jpg": {
   "file": "boraq-tanger-ville-2026t.jpg",
   "licence": "CC BY-SA 2.0",
-  "photographer": "Phil Richards",
+  "photographer": "Phil Richards from London, UK",
   "provenance": "desk",
   "served": "/boraq-tanger-ville-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:22.11.24_Tanger-Ville_1208_(54166318289).jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:22.11.24_Tanger-Ville_1208_(54166318289).jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/2.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:22.11.24_Tanger-Ville_1208_(54166318289).jpg"
  },
  "border-fence-illustrative-2026.jpg": {
   "file": "border-fence-illustrative-2026.jpg",
@@ -1429,18 +1463,22 @@
  "cul-caftan-moroccan-2026.jpg": {
   "file": "cul-caftan-moroccan-2026.jpg",
   "licence": "CC BY-SA 3.0",
-  "photographer": "Lvi",
+  "photographer": "Lviatou",
   "provenance": "desk",
   "served": "/cul-caftan-moroccan-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Moroccan_Caftan,_Bahia_Palace,_Marrakech,_Morocco.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Moroccan_Caftan,_Bahia_Palace,_Marrakech,_Morocco.jpg",
+  "deed": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "commons": "https://commons.wikimedia.org/wiki/File:Moroccan_Caftan,_Bahia_Palace,_Marrakech,_Morocco.jpg"
  },
  "cul-caftan-moroccan-2026t.jpg": {
   "file": "cul-caftan-moroccan-2026t.jpg",
   "licence": "CC BY-SA 3.0",
-  "photographer": "Lvi",
+  "photographer": "Lviatou",
   "provenance": "desk",
   "served": "/cul-caftan-moroccan-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Moroccan_Caftan,_Bahia_Palace,_Marrakech,_Morocco.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Moroccan_Caftan,_Bahia_Palace,_Marrakech,_Morocco.jpg",
+  "deed": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "commons": "https://commons.wikimedia.org/wiki/File:Moroccan_Caftan,_Bahia_Palace,_Marrakech,_Morocco.jpg"
  },
  "cul-caftan-zellige-2026.jpg": {
   "file": "cul-caftan-zellige-2026.jpg",
@@ -1832,7 +1870,9 @@
   "photographer": "Yahuzaishat",
   "provenance": "ويكيميديا كومنز، الملف File:ARRANGED_DATE_FOR_SALE.jpg (Yahuzaishat، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص",
   "served": "/dates-import-spec-2027-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:ARRANGED_DATE_FOR_SALE.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:ARRANGED_DATE_FOR_SALE.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:ARRANGED_DATE_FOR_SALE.jpg"
  },
  "dates-import-spec-2027-2026b.jpg": {
   "file": "dates-import-spec-2027-2026b.jpg",
@@ -1848,7 +1888,9 @@
   "photographer": "Yahuzaishat",
   "provenance": "desk",
   "served": "/dates-import-spec-2027-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:ARRANGED_DATE_FOR_SALE.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:ARRANGED_DATE_FOR_SALE.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:ARRANGED_DATE_FOR_SALE.jpg"
  },
  "db813da2cb.jpg": {
   "file": "db813da2cb.jpg",
@@ -1864,7 +1906,9 @@
   "photographer": "Miel Pieters",
   "provenance": "desk",
   "served": "/de-wever-portrait-2026-12-30.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:BartDeWever.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:BartDeWever.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/2.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:BartDeWever.jpg"
  },
  "de-wever-portrait-2026-12-30t.jpg": {
   "file": "de-wever-portrait-2026-12-30t.jpg",
@@ -1942,7 +1986,9 @@
   "photographer": "Visma17",
   "provenance": "ويكيميديا كومنز، الملف File:Hopital Driouch.jpg (Visma17، CC BY-SA 4.0)",
   "served": "/driouch-hospital-2026-12-30.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg"
  },
  "driouch-hospital-2026-12-30b.jpg": {
   "file": "driouch-hospital-2026-12-30b.jpg",
@@ -1958,7 +2004,9 @@
   "photographer": "Visma17",
   "provenance": "ويكيميديا كومنز، الملف File:Hopital Driouch.jpg (Visma17، CC BY-SA 4.0)",
   "served": "/driouch-hospital-2026-12-30t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Driouch_Hospital.jpg"
  },
  "e8f9da96f4.jpg": {
   "file": "e8f9da96f4.jpg",
@@ -2096,7 +2144,9 @@
   "photographer": "Smailtn",
   "provenance": "desk",
   "served": "/eco-cement-plant-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Cimenterie_Jbal_Ressas_la_nuit.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Cimenterie_Jbal_Ressas_la_nuit.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Cimenterie_Jbal_Ressas_la_nuit.jpg"
  },
  "eco-cement-plant-2026t.jpg": {
   "file": "eco-cement-plant-2026t.jpg",
@@ -2104,7 +2154,9 @@
   "photographer": "Smailtn",
   "provenance": "desk",
   "served": "/eco-cement-plant-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Cimenterie_Jbal_Ressas_la_nuit.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Cimenterie_Jbal_Ressas_la_nuit.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Cimenterie_Jbal_Ressas_la_nuit.jpg"
  },
  "eco-cndp-ai-procurement-data-2026-c.jpg": {
   "file": "eco-cndp-ai-procurement-data-2026-c.jpg",
@@ -2158,7 +2210,9 @@
   "photographer": "Anass Sedrati",
   "provenance": "desk",
   "served": "/eco-diesel-afriquia-bouznika-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Afriquia_Station_-_Bouznika_-_October_2023.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Afriquia_Station_-_Bouznika_-_October_2023.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Afriquia_Station_-_Bouznika_-_October_2023.jpg"
  },
  "eco-diesel-afriquia-bouznika-2026t.jpg": {
   "file": "eco-diesel-afriquia-bouznika-2026t.jpg",
@@ -2166,7 +2220,9 @@
   "photographer": "Anass Sedrati",
   "provenance": "desk",
   "served": "/eco-diesel-afriquia-bouznika-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Afriquia_Station_-_Bouznika_-_October_2023.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Afriquia_Station_-_Bouznika_-_October_2023.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Afriquia_Station_-_Bouznika_-_October_2023.jpg"
  },
  "eco-holdings-tax-groups-lekjaa-2026-c.jpg": {
   "file": "eco-holdings-tax-groups-lekjaa-2026-c.jpg",
@@ -2326,7 +2382,9 @@
   "photographer": "Bouhada Mbark",
   "provenance": "desk",
   "served": "/eco-lekjaa-pensions-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg"
  },
  "eco-lekjaa-pensions-2026t.jpg": {
   "file": "eco-lekjaa-pensions-2026t.jpg",
@@ -2334,7 +2392,9 @@
   "photographer": "Bouhada Mbark",
   "provenance": "desk",
   "served": "/eco-lekjaa-pensions-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:5_Dirhams.jpg"
  },
  "eco-made-in-europe-cars-morocco-2026-c.jpg": {
   "file": "eco-made-in-europe-cars-morocco-2026-c.jpg",
@@ -2374,7 +2434,9 @@
   "photographer": "PattayaPatrol",
   "provenance": "desk",
   "served": "/eco-mandarins-russia-market-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:DFC_4356_Fresh_mandarins_piled_high_at_a_market_stall_-_sweet_sun-kissed_citrus_ready_for_sale.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:DFC_4356_Fresh_mandarins_piled_high_at_a_market_stall_-_sweet_sun-kissed_citrus_ready_for_sale.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:DFC_4356_Fresh_mandarins_piled_high_at_a_market_stall_-_sweet_sun-kissed_citrus_ready_for_sale.jpg"
  },
  "eco-mandarins-russia-market-2026b.jpg": {
   "file": "eco-mandarins-russia-market-2026b.jpg",
@@ -2390,7 +2452,9 @@
   "photographer": "PattayaPatrol",
   "provenance": "desk",
   "served": "/eco-mandarins-russia-market-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:DFC_4356_Fresh_mandarins_piled_high_at_a_market_stall_-_sweet_sun-kissed_citrus_ready_for_sale.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:DFC_4356_Fresh_mandarins_piled_high_at_a_market_stall_-_sweet_sun-kissed_citrus_ready_for_sale.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:DFC_4356_Fresh_mandarins_piled_high_at_a_market_stall_-_sweet_sun-kissed_citrus_ready_for_sale.jpg"
  },
  "eco-morocco-exports-tanger-med-2026-c.jpg": {
   "file": "eco-morocco-exports-tanger-med-2026-c.jpg",
@@ -2406,7 +2470,9 @@
   "photographer": "NAC",
   "provenance": "desk",
   "served": "/eco-morocco-exports-tanger-med-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_gantry_cranes_040917.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_gantry_cranes_040917.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_gantry_cranes_040917.jpg"
  },
  "eco-morocco-exports-tanger-med-2026t.jpg": {
   "file": "eco-morocco-exports-tanger-med-2026t.jpg",
@@ -2414,7 +2480,9 @@
   "photographer": "NAC",
   "provenance": "desk",
   "served": "/eco-morocco-exports-tanger-med-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_gantry_cranes_040917.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_gantry_cranes_040917.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_gantry_cranes_040917.jpg"
  },
  "eco-morocco-india-trade-surplus-2026-c.jpg": {
   "file": "eco-morocco-india-trade-surplus-2026-c.jpg",
@@ -2491,18 +2559,22 @@
  "eco-scrap-exports-morocco-2026.jpg": {
   "file": "eco-scrap-exports-morocco-2026.jpg",
   "licence": "CC BY-SA 3.0",
-  "photographer": "Wikimedia Commons",
+  "photographer": "Rotor DB",
   "provenance": "ويكيميديا كومنز، الملف File:CompactedSteelScraps.jpg، مطابق ببصمة الصورة عند الفحص",
   "served": "/eco-scrap-exports-morocco-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:CompactedSteelScraps.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:CompactedSteelScraps.jpg",
+  "deed": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "commons": "https://commons.wikimedia.org/wiki/File:CompactedSteelScraps.jpg"
  },
  "eco-scrap-exports-morocco-2026t.jpg": {
   "file": "eco-scrap-exports-morocco-2026t.jpg",
   "licence": "CC BY-SA 3.0",
-  "photographer": "Wikimedia Commons",
+  "photographer": "Rotor DB",
   "provenance": "desk",
   "served": "/eco-scrap-exports-morocco-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:CompactedSteelScraps.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:CompactedSteelScraps.jpg",
+  "deed": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "commons": "https://commons.wikimedia.org/wiki/File:CompactedSteelScraps.jpg"
  },
  "eco-tanger-med-marsa-maroc-stake-2026-c.jpg": {
   "file": "eco-tanger-med-marsa-maroc-stake-2026-c.jpg",
@@ -2518,7 +2590,9 @@
   "photographer": "NAC",
   "provenance": "desk",
   "served": "/eco-tanger-med-marsa-maroc-stake-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:1_VB_Spartel_Tanger_Med_040917.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:1_VB_Spartel_Tanger_Med_040917.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:1_VB_Spartel_Tanger_Med_040917.jpg"
  },
  "eco-tanger-med-marsa-maroc-stake-2026b.jpg": {
   "file": "eco-tanger-med-marsa-maroc-stake-2026b.jpg",
@@ -2534,7 +2608,9 @@
   "photographer": "NAC",
   "provenance": "desk",
   "served": "/eco-tanger-med-marsa-maroc-stake-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:1_VB_Spartel_Tanger_Med_040917.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:1_VB_Spartel_Tanger_Med_040917.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:1_VB_Spartel_Tanger_Med_040917.jpg"
  },
  "eco-tourism-jemaa-el-fna-2026-c.jpg": {
   "file": "eco-tourism-jemaa-el-fna-2026-c.jpg",
@@ -2550,7 +2626,9 @@
   "photographer": "bobistraveling",
   "provenance": "desk",
   "served": "/eco-tourism-jemaa-el-fna-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Jemaa_El_Fna_Square_Marrakech_Morocco_173933_(49701985992).jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Jemaa_El_Fna_Square_Marrakech_Morocco_173933_(49701985992).jpg",
+  "deed": "https://creativecommons.org/licenses/by/2.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Jemaa_El_Fna_Square_Marrakech_Morocco_173933_(49701985992).jpg"
  },
  "eco-tourism-jemaa-el-fna-2026b.jpg": {
   "file": "eco-tourism-jemaa-el-fna-2026b.jpg",
@@ -2566,7 +2644,9 @@
   "photographer": "bobistraveling",
   "provenance": "desk",
   "served": "/eco-tourism-jemaa-el-fna-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Jemaa_El_Fna_Square_Marrakech_Morocco_173933_(49701985992).jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Jemaa_El_Fna_Square_Marrakech_Morocco_173933_(49701985992).jpg",
+  "deed": "https://creativecommons.org/licenses/by/2.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Jemaa_El_Fna_Square_Marrakech_Morocco_173933_(49701985992).jpg"
  },
  "eco-treasury-debt-external-share-69-pexels-38808615.jpg": {
   "file": "eco-treasury-debt-external-share-69-pexels-38808615.jpg",
@@ -2622,7 +2702,9 @@
   "photographer": "NAC",
   "provenance": "ويكيميديا كومنز، الملف File:1 Tanger Med mooring 040917.jpg (NAC، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (1.000)",
   "served": "/eco-waste-mooring-tanger-med-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_mooring_040917.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_mooring_040917.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_mooring_040917.jpg"
  },
  "eco-waste-mooring-tanger-med-2026b.jpg": {
   "file": "eco-waste-mooring-tanger-med-2026b.jpg",
@@ -2638,7 +2720,9 @@
   "photographer": "NAC",
   "provenance": "desk",
   "served": "/eco-waste-mooring-tanger-med-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_mooring_040917.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_mooring_040917.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:1_Tanger_Med_mooring_040917.jpg"
  },
  "education-minister-parliament-2026-12-29-c.jpg": {
   "file": "education-minister-parliament-2026-12-29-c.jpg",
@@ -2920,7 +3004,9 @@
   "photographer": "Boulhya91",
   "provenance": "desk",
   "served": "/errachidia-oasis-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Errachidia_city.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Errachidia_city.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Errachidia_city.jpg"
  },
  "errachidia-oasis-2026b.jpg": {
   "file": "errachidia-oasis-2026b.jpg",
@@ -2936,7 +3022,9 @@
   "photographer": "Boulhya91",
   "provenance": "desk",
   "served": "/errachidia-oasis-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Errachidia_city.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Errachidia_city.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Errachidia_city.jpg"
  },
  "euro-coins-pexels-2026.jpg": {
   "file": "euro-coins-pexels-2026.jpg",
@@ -3014,7 +3102,9 @@
   "photographer": "Nawfel Ajari",
   "provenance": "desk",
   "served": "/images/ff0bfeadf3.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:RegraguiCoach.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:RegraguiCoach.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:RegraguiCoach.jpg"
  },
  "fifa-council-doha-2030-2026-c.jpg": {
   "file": "fifa-council-doha-2030-2026-c.jpg",
@@ -3285,11 +3375,10 @@
  },
  "forensic-lab-glassware-illustrative-2026-12-28.jpg": {
   "file": "forensic-lab-glassware-illustrative-2026-12-28.jpg",
-  "licence": "Pexels",
   "photographer": "",
-  "provenance": "pexels:9629701",
-  "served": "/forensic-lab-glassware-illustrative-2026-12-28.jpg",
-  "source": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28.jpg"
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28.jpg",
+  "provenance": "pexels:9629701 — رخصة Pexels، 2400x1601 أصلا، نسخة مقتصة عند y 125-1475 إلى 2400x1350، بلا تكبير، 519127 بايت، md5 6bc643232d606e98e8a172321bc65304"
  },
  "forensic-lab-glassware-illustrative-2026-12-28b.jpg": {
   "file": "forensic-lab-glassware-illustrative-2026-12-28b.jpg",
@@ -3921,7 +4010,9 @@
   "photographer": "RACHID BAYA",
   "provenance": "desk",
   "served": "/hospital-moulay-youssef-rabat-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Moulay_Youssef_Hospital_Center_Rabat.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Moulay_Youssef_Hospital_Center_Rabat.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Moulay_Youssef_Hospital_Center_Rabat.jpg"
  },
  "hospital-moulay-youssef-rabat-2026b-c.jpg": {
   "file": "hospital-moulay-youssef-rabat-2026b-c.jpg",
@@ -3945,7 +4036,9 @@
   "photographer": "RACHID BAYA",
   "provenance": "desk",
   "served": "/hospital-moulay-youssef-rabat-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Moulay_Youssef_Hospital_Center_Rabat.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Moulay_Youssef_Hospital_Center_Rabat.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Moulay_Youssef_Hospital_Center_Rabat.jpg"
  },
  "hospital-waiting-benches-empty-illustrative-2026-c.jpg": {
   "file": "hospital-waiting-benches-empty-illustrative-2026-c.jpg",
@@ -4550,10 +4643,12 @@
  "massira-reservoir-2026-12-30.jpg": {
   "file": "massira-reservoir-2026-12-30.jpg",
   "licence": "CC BY-SA 4.0",
-  "photographer": "Bertrand Soubeyrand",
+  "photographer": "Bertrand SOUBEYRAND",
   "provenance": "ويكيميديا كومنز، الملف File:Barrage al massira.jpg (Bertrand Soubeyrand، CC BY-SA 4.0)",
   "served": "/massira-reservoir-2026-12-30.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg"
  },
  "massira-reservoir-2026-12-30b.jpg": {
   "file": "massira-reservoir-2026-12-30b.jpg",
@@ -4566,10 +4661,12 @@
  "massira-reservoir-2026-12-30t.jpg": {
   "file": "massira-reservoir-2026-12-30t.jpg",
   "licence": "CC BY-SA 4.0",
-  "photographer": "Bertrand Soubeyrand",
+  "photographer": "Bertrand SOUBEYRAND",
   "provenance": "ويكيميديا كومنز، الملف File:Barrage al massira.jpg (Bertrand Soubeyrand، CC BY-SA 4.0)",
   "served": "/massira-reservoir-2026-12-30t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg"
  },
  "mauritania-livestock-market-2026-c.jpg": {
   "file": "mauritania-livestock-market-2026-c.jpg",
@@ -4582,18 +4679,22 @@
  "mauritania-livestock-market-2026.jpg": {
   "file": "mauritania-livestock-market-2026.jpg",
   "licence": "CC BY-SA 2.0",
-  "photographer": "Ferdinand Reus",
+  "photographer": "Ferdinand Reus from Arnhem, Holland",
   "provenance": "desk",
   "served": "/mauritania-livestock-market-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Nouakchott_goat_market.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Nouakchott_goat_market.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/2.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Nouakchott_goat_market.jpg"
  },
  "mauritania-livestock-market-2026t.jpg": {
   "file": "mauritania-livestock-market-2026t.jpg",
   "licence": "CC BY-SA 2.0",
-  "photographer": "Ferdinand Reus",
+  "photographer": "Ferdinand Reus from Arnhem, Holland",
   "provenance": "desk",
   "served": "/mauritania-livestock-market-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Nouakchott_goat_market.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Nouakchott_goat_market.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/2.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Nouakchott_goat_market.jpg"
  },
  "meat-distribution-raw-beef-illustrative-2026.jpg": {
   "file": "meat-distribution-raw-beef-illustrative-2026.jpg",
@@ -4980,7 +5081,9 @@
   "licence": "CC BY-SA 4.0",
   "photographer": "Mounir Neddi",
   "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير",
-  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg"
  },
  "morocco-rural-school-2026-12-30b.jpg": {
   "file": "morocco-rural-school-2026-12-30b.jpg",
@@ -4994,7 +5097,9 @@
   "licence": "CC BY-SA 4.0",
   "photographer": "Mounir Neddi",
   "provenance": "ويكيميديا كومنز، الملف File:Douar Ait Haddou El Hejjaj school.jpg، رخصة CC BY-SA 4.0، المصور Mounir Neddi، 3 يونيو 2023، 3879x1507 مقتصة من x600 إلى x3279 ثم مصغرة إلى 2400x1350، بلا تكبير",
-  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Douar_Ait_Haddou_El_Hejjaj_school.jpg"
  },
  "mountain-road-slope-illustrative-2026.jpg": {
   "file": "mountain-road-slope-illustrative-2026.jpg",
@@ -5951,7 +6056,9 @@
   "photographer": "MNXANL",
   "provenance": "ويكيميديا كومنز، الملف File:202112 Renfe S-103-212 as AVE2173 at Madrid-Atocha.jpg (MNXANL، CC BY-SA 4.0)",
   "served": "/renfe-ave-s103-atocha-2026-12-30.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:202112_Renfe_S-103-212_as_AVE2173_at_Madrid-Atocha.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:202112_Renfe_S-103-212_as_AVE2173_at_Madrid-Atocha.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:202112_Renfe_S-103-212_as_AVE2173_at_Madrid-Atocha.jpg"
  },
  "renfe-ave-s103-atocha-2026-12-30t.jpg": {
   "file": "renfe-ave-s103-atocha-2026-12-30t.jpg",
@@ -5959,7 +6066,9 @@
   "photographer": "MNXANL",
   "provenance": "ويكيميديا كومنز، الملف File:202112 Renfe S-103-212 as AVE2173 at Madrid-Atocha.jpg (MNXANL، CC BY-SA 4.0)",
   "served": "/renfe-ave-s103-atocha-2026-12-30t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:202112_Renfe_S-103-212_as_AVE2173_at_Madrid-Atocha.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:202112_Renfe_S-103-212_as_AVE2173_at_Madrid-Atocha.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:202112_Renfe_S-103-212_as_AVE2173_at_Madrid-Atocha.jpg"
  },
  "road-closure-barriers-illustrative-2026-c.jpg": {
   "file": "road-closure-barriers-illustrative-2026-c.jpg",
@@ -6070,7 +6179,9 @@
   "photographer": "Auiuitrev",
   "provenance": "الإطار الحالي مبنى بمفرده، ولا يطابق ملف كومنز المذكور في سجل الحقوق (تشابه 0.51 فقط)؛ لا مصدر خارجي مسجل",
   "served": "/school-taounate-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg"
  },
  "school-taounate-2026t.jpg": {
   "file": "school-taounate-2026t.jpg",
@@ -6078,7 +6189,9 @@
   "photographer": "Auiuitrev",
   "provenance": "desk",
   "served": "/school-taounate-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg"
  },
  "sea-fish-farms-aerial-pexels-2026-c.jpg": {
   "file": "sea-fish-farms-aerial-pexels-2026-c.jpg",
@@ -6315,10 +6428,12 @@
  "soc-drought-al-massira-august-2026.jpg": {
   "file": "soc-drought-al-massira-august-2026.jpg",
   "licence": "CC BY-SA 4.0",
-  "photographer": "Bertrand Soubeyrand",
+  "photographer": "Bertrand SOUBEYRAND",
   "provenance": "desk",
   "served": "/soc-drought-al-massira-august-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg"
  },
  "soc-drought-al-massira-august-2026b.jpg": {
   "file": "soc-drought-al-massira-august-2026b.jpg",
@@ -6331,10 +6446,12 @@
  "soc-drought-al-massira-august-2026t.jpg": {
   "file": "soc-drought-al-massira-august-2026t.jpg",
   "licence": "CC BY-SA 4.0",
-  "photographer": "Bertrand Soubeyrand",
+  "photographer": "Bertrand SOUBEYRAND",
   "provenance": "desk",
   "served": "/soc-drought-al-massira-august-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Barrage_al_massira_au_maroc_09-08-2026-Photo_Bertrand_SOUBEYRAND.jpg"
  },
  "soc-eid-herd-sheep-aitzer-2026-c.jpg": {
   "file": "soc-eid-herd-sheep-aitzer-2026-c.jpg",
@@ -6350,7 +6467,9 @@
   "photographer": "Agoujil1992",
   "provenance": "ويكيميديا كومنز، الملف File:20170407 114514 ايتزر في فصل الربيع.jpg (Agoujil1992، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (1.000)",
   "served": "/soc-eid-herd-sheep-aitzer-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:20170407_114514%D8%A7%D9%8A%D8%AA%D8%B2%D8%B1_%D9%81%D9%8A_%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:20170407_114514%D8%A7%D9%8A%D8%AA%D8%B2%D8%B1_%D9%81%D9%8A_%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:20170407_114514ايتزر_في_فصل_الربيع.jpg"
  },
  "soc-eid-herd-sheep-aitzer-2026b.jpg": {
   "file": "soc-eid-herd-sheep-aitzer-2026b.jpg",
@@ -6366,7 +6485,9 @@
   "photographer": "Agoujil1992",
   "provenance": "desk",
   "served": "/soc-eid-herd-sheep-aitzer-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:20170407_114514%D8%A7%D9%8A%D8%AA%D8%B2%D8%B1_%D9%81%D9%8A_%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:20170407_114514%D8%A7%D9%8A%D8%AA%D8%B2%D8%B1_%D9%81%D9%8A_%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:20170407_114514ايتزر_في_فصل_الربيع.jpg"
  },
  "soc-exams-classroom-2026.jpg": {
   "file": "soc-exams-classroom-2026.jpg",
@@ -6374,7 +6495,9 @@
   "photographer": "Jeyzoley",
   "provenance": "الإطار الحالي قاعة تكوين، ولا يطابق ملف كومنز المذكور في سجل الحقوق (تشابه 0.72 فقط)؛ لا مصدر خارجي مسجل",
   "served": "/soc-exams-classroom-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Un_cours_assur%C3%A9s_avec_des_methodes_professionnels.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Un_cours_assur%C3%A9s_avec_des_methodes_professionnels.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Un_cours_assurés_avec_des_methodes_professionnels.jpg"
  },
  "soc-exams-classroom-2026t.jpg": {
   "file": "soc-exams-classroom-2026t.jpg",
@@ -6382,20 +6505,22 @@
   "photographer": "Jeyzoley",
   "provenance": "desk",
   "served": "/soc-exams-classroom-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Un_cours_assur%C3%A9s_avec_des_methodes_professionnels.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Un_cours_assur%C3%A9s_avec_des_methodes_professionnels.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Un_cours_assurés_avec_des_methodes_professionnels.jpg"
  },
  "soc-fire-flames-2026.jpg": {
   "file": "soc-fire-flames-2026.jpg",
-  "licence": "CC BY-SA 4.0",
-  "photographer": "Wikimedia Commons",
+  "licence": "Public domain",
+  "photographer": "Jon Sullivan",
   "provenance": "ويكيميديا كومنز، الملف File:Fire_fire_flames.jpg، مطابق ببصمة الصورة عند الفحص",
   "served": "/soc-fire-flames-2026.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg"
  },
  "soc-fire-flames-2026t.jpg": {
   "file": "soc-fire-flames-2026t.jpg",
-  "licence": "CC BY-SA 4.0",
-  "photographer": "Wikimedia Commons",
+  "licence": "Public domain",
+  "photographer": "Jon Sullivan",
   "provenance": "desk",
   "served": "/soc-fire-flames-2026t.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Fire_fire_flames.jpg"
@@ -6422,10 +6547,12 @@
   "pages": [
    "soc-marine-warning-waves-seven-metres-2026.html"
   ],
-  "photographer": "Bertrand Soubeyrand",
+  "photographer": "Bertrand SOUBEYRAND",
   "provenance": "desk",
   "served": "/soc-marine-oualidia-swell-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Oualidia_vague_sur_la_plage-photo_Bertrand_SOUBEYRAND.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Oualidia_vague_sur_la_plage-photo_Bertrand_SOUBEYRAND.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Oualidia_vague_sur_la_plage-photo_Bertrand_SOUBEYRAND.jpg"
  },
  "soc-marine-oualidia-swell-2026t.jpg": {
   "file": "soc-marine-oualidia-swell-2026t.jpg",
@@ -6433,10 +6560,12 @@
   "pages": [
    "soc-marine-warning-waves-seven-metres-2026.html"
   ],
-  "photographer": "Bertrand Soubeyrand",
+  "photographer": "Bertrand SOUBEYRAND",
   "provenance": "desk",
   "served": "/soc-marine-oualidia-swell-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Oualidia_vague_sur_la_plage-photo_Bertrand_SOUBEYRAND.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Oualidia_vague_sur_la_plage-photo_Bertrand_SOUBEYRAND.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Oualidia_vague_sur_la_plage-photo_Bertrand_SOUBEYRAND.jpg"
  },
  "soc-medical-caravan-2026.jpg": {
   "file": "soc-medical-caravan-2026.jpg",
@@ -6456,19 +6585,23 @@
  },
  "soc-medical-care-2026.jpg": {
   "file": "soc-medical-care-2026.jpg",
-  "licence": "CC BY-SA 4.0",
-  "photographer": "Wikimedia Commons",
+  "licence": "CC BY-SA 3.0",
+  "photographer": "~riley",
   "provenance": "desk",
   "served": "/soc-medical-care-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "commons": "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg"
  },
  "soc-medical-care-2026t.jpg": {
   "file": "soc-medical-care-2026t.jpg",
-  "licence": "CC BY-SA 4.0",
-  "photographer": "Wikimedia Commons",
+  "licence": "CC BY-SA 3.0",
+  "photographer": "~riley",
   "provenance": "desk",
   "served": "/soc-medical-care-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "commons": "https://commons.wikimedia.org/wiki/File:Black_Stethoscope.jpg"
  },
  "soc-midaoui-student-cost-2026-c.jpg": {
   "file": "soc-midaoui-student-cost-2026-c.jpg",
@@ -6532,7 +6665,9 @@
   "photographer": "Hamdinoure",
   "provenance": "ويكيميديا كومنز، الملف File:La neige.jpg (Hamdinoure، CC BY-SA 4.0)، مطابق ببصمة الصورة عند الفحص (0.999)",
   "served": "/soc-snow-azilal-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:La_neige.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:La_neige.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:La_neige.jpg"
  },
  "soc-snow-azilal-2026t.jpg": {
   "file": "soc-snow-azilal-2026t.jpg",
@@ -6543,7 +6678,9 @@
   "photographer": "Hamdinoure",
   "provenance": "desk",
   "served": "/soc-snow-azilal-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:La_neige.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:La_neige.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:La_neige.jpg"
  },
  "soc-social-support-agency-board-2026.jpg": {
   "file": "soc-social-support-agency-board-2026.jpg",
@@ -7253,7 +7390,9 @@
   "photographer": "KSKB1935",
   "provenance": "desk",
   "served": "/stade-mohamed-v-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Stade_Mohamed_V,_Casablanca.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Stade_Mohamed_V,_Casablanca.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Stade_Mohamed_V,_Casablanca.jpg"
  },
  "stadium-bowl-illustrative-2026-c.jpg": {
   "file": "stadium-bowl-illustrative-2026-c.jpg",
@@ -7472,11 +7611,10 @@
  },
  "tan-tangier-airport-terminal-illustrative-2026.jpg": {
   "file": "tan-tangier-airport-terminal-illustrative-2026.jpg",
-  "licence": "",
   "photographer": "",
-  "provenance": "desk",
-  "served": "/tan-tangier-airport-terminal-illustrative-2026.jpg",
-  "source": "https://mawja7.com/tan-tangier-airport-terminal-illustrative-2026.jpg"
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/tan-tangier-airport-terminal-illustrative-2026.jpg",
+  "provenance": "pexels:19190599 — رخصة Pexels، 2400x1800 أصلا، نسخة مقتصة عند y 225-1575 إلى 2400x1350، بلا تكبير، 548169 بايت، md5 2f50e813fb6e0584c058f4683754e730"
  },
  "tan-tangier-airport-terminal-illustrative-2026t.jpg": {
   "file": "tan-tangier-airport-terminal-illustrative-2026t.jpg",
@@ -7676,7 +7814,9 @@
   "photographer": "Amal nano",
   "provenance": "desk",
   "served": "/tangier-medina-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Ancienne_m%C3%A9dina.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Ancienne_m%C3%A9dina.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Ancienne_médina.jpg"
  },
  "tangier-medina-2026b.jpg": {
   "file": "tangier-medina-2026b.jpg",
@@ -7692,7 +7832,9 @@
   "photographer": "Amal nano",
   "provenance": "desk",
   "served": "/tangier-medina-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Ancienne_m%C3%A9dina.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Ancienne_m%C3%A9dina.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Ancienne_médina.jpg"
  },
  "tangier-rail-junction-pexels-2026.jpg": {
   "file": "tangier-rail-junction-pexels-2026.jpg",
@@ -7754,7 +7896,9 @@
   "photographer": "Draceane",
   "provenance": "desk",
   "served": "/taourirt-kasbah-2026-12-30-v2.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Kasba_Taur%C3%ADrt,_Warzaz%C3%A1t,_2025_(01).jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Kasba_Taur%C3%ADrt,_Warzaz%C3%A1t,_2025_(01).jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Kasba_Taurírt,_Warzazát,_2025_(01).jpg"
  },
  "taourirt-kasbah-2026-12-30-v2t.jpg": {
   "file": "taourirt-kasbah-2026-12-30-v2t.jpg",
@@ -7766,11 +7910,12 @@
  },
  "tech-fez-flood-ai-models-comparison-2026.jpg": {
   "file": "tech-fez-flood-ai-models-comparison-2026.jpg",
-  "licence": "CC BY 4.0، شكل من مقال علمي مفتوح الوصول، ينشر مع الإشارة إلى المصدر",
-  "photographer": "المصدر: مجلة GeoHazards، الشكل 4 من الدراسة",
+  "licence": "CC BY 4.0",
+  "photographer": "Kzadri, Begdouri, El Fazazy, Tairi and Riffi",
   "provenance": "شكل من الدراسة العلمية نفسها (fez-flood-ai-study-2026.jpg)؛ لا صفحة مصدر محفوظة",
   "served": "/tech-fez-flood-ai-models-comparison-2026.jpg",
-  "source": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg"
+  "source": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg",
+  "deed": "https://creativecommons.org/licenses/by/4.0"
  },
  "tech-fez-flood-ai-models-comparison-2026b.jpg": {
   "file": "tech-fez-flood-ai-models-comparison-2026b.jpg",
@@ -7782,11 +7927,12 @@
  },
  "tech-fez-flood-ai-models-comparison-2026t.jpg": {
   "file": "tech-fez-flood-ai-models-comparison-2026t.jpg",
-  "licence": "CC BY 4.0، شكل من مقال علمي مفتوح الوصول، ينشر مع الإشارة إلى المصدر",
-  "photographer": "المصدر: مجلة GeoHazards، الشكل 4 من الدراسة",
+  "licence": "CC BY 4.0",
+  "photographer": "Kzadri, Begdouri, El Fazazy, Tairi and Riffi",
   "provenance": "desk",
   "served": "/tech-fez-flood-ai-models-comparison-2026t.jpg",
-  "source": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg"
+  "source": "https://mawja7.com/tech-fez-flood-ai-models-comparison-2026.jpg",
+  "deed": "https://creativecommons.org/licenses/by/4.0"
  },
  "tech-khadamat-portal-2026.jpg": {
   "file": "tech-khadamat-portal-2026.jpg",
@@ -7830,19 +7976,21 @@
  },
  "tech-moulouya-flood-susceptibility-2026.jpg": {
   "file": "tech-moulouya-flood-susceptibility-2026.jpg",
-  "licence": "CC BY، المقال منشور برخصة المشاع الإبداعي مع الإشارة إلى المصدر",
-  "photographer": "خريطة: الباحثون، مجلة Applied Sciences، رخصة CC BY",
+  "licence": "CC BY 4.0",
+  "photographer": "Amiri, Mustapha; Bouaida, Jihad; Elair, Chai",
   "provenance": "خريطة من الدراسة العلمية نفسها؛ لا صفحة مصدر محفوظة",
   "served": "/tech-moulouya-flood-susceptibility-2026.jpg",
-  "source": "https://www.mdpi.com/2076-3417/16/24/12582"
+  "source": "https://www.mdpi.com/2076-3417/16/24/12582",
+  "deed": "https://creativecommons.org/licenses/by/4.0"
  },
  "tech-moulouya-flood-susceptibility-2026t.jpg": {
   "file": "tech-moulouya-flood-susceptibility-2026t.jpg",
-  "licence": "CC BY، المقال منشور برخصة المشاع الإبداعي مع الإشارة إلى المصدر",
-  "photographer": "خريطة: الباحثون، مجلة Applied Sciences، رخصة CC BY",
+  "licence": "CC BY 4.0",
+  "photographer": "Amiri, Mustapha; Bouaida, Jihad; Elair, Chai",
   "provenance": "desk",
   "served": "/tech-moulouya-flood-susceptibility-2026t.jpg",
-  "source": "https://www.mdpi.com/2076-3417/16/24/12582"
+  "source": "https://www.mdpi.com/2076-3417/16/24/12582",
+  "deed": "https://creativecommons.org/licenses/by/4.0"
  },
  "tech-sumsub-identity-fraud-2026.jpg": {
   "file": "tech-sumsub-identity-fraud-2026.jpg",
@@ -7921,7 +8069,9 @@
   "photographer": "Elena Tatiana Chis",
   "provenance": "desk",
   "served": "/tinghir-oasis-2026.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Tinghir_oasis_Morocco.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Tinghir_oasis_Morocco.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Tinghir_oasis_Morocco.jpg"
  },
  "tinghir-oasis-2026b.jpg": {
   "file": "tinghir-oasis-2026b.jpg",
@@ -7937,7 +8087,9 @@
   "photographer": "Elena Tatiana Chis",
   "provenance": "desk",
   "served": "/tinghir-oasis-2026t.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Tinghir_oasis_Morocco.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Tinghir_oasis_Morocco.jpg",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Tinghir_oasis_Morocco.jpg"
  },
  "tractor-ploughing-pexels-2026.jpg": {
   "file": "tractor-ploughing-pexels-2026.jpg",
@@ -8209,11 +8361,10 @@
  },
  "wooden-gavel-court-desk-illustrative-2026.jpg": {
   "file": "wooden-gavel-court-desk-illustrative-2026.jpg",
+  "photographer": "",
   "licence": "Pexels License",
-  "photographer": "Sora Shimazaki",
-  "provenance": "صورة تعبيرية لمطرقة قاض (السجل الخاص)",
-  "served": "/wooden-gavel-court-desk-illustrative-2026.jpg",
-  "source": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026.jpg"
+  "source": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026.jpg",
+  "provenance": "pexels:5668473 — Sora Shimazaki، رخصة Pexels، 2400x1600 أصلا، نسخة مقتطة إلى 2400x1350 بلا تكبير، 663099 بايت، md5 003cbdfadb38a98161f846536136fd43"
  },
  "wooden-gavel-court-desk-illustrative-2026b.jpg": {
   "file": "wooden-gavel-court-desk-illustrative-2026b.jpg",
@@ -8240,22 +8391,23 @@
   "file": "wooden-gavel-court-desk-illustrative-2026p.jpg",
   "licence": "Pexels License",
   "pages": [
-   "tanja-tangier-bar-association-baghil-election-2026"
+   "pol-rabat-bar-election-annulled-2026.html"
   ],
-  "photographer": "Sora Shimazaki",
+  "photographer": "",
   "provenance": "pexels:5668473",
   "served": "/wooden-gavel-court-desk-illustrative-2026p.jpg",
-  "source": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026.jpg"
+  "source": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026p.jpg"
  },
  "wooden-gavel-court-desk-illustrative-2026t.jpg": {
   "file": "wooden-gavel-court-desk-illustrative-2026t.jpg",
   "licence": "Pexels License",
   "pages": [
-   "tanja-tangier-bar-association-baghil-election-2026"
+   "pol-rabat-bar-election-annulled-2026.html"
   ],
-  "photographer": "Sora Shimazaki",
+  "photographer": "",
   "provenance": "pexels:5668473",
-  "served": "/wooden-gavel-court-desk-illustrative-2026t.jpg"
+  "served": "/wooden-gavel-court-desk-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg"
  },
  "world-hormuz-tankers-mines-2026-c.jpg": {
   "file": "world-hormuz-tankers-mines-2026-c.jpg",
@@ -8409,7 +8561,9 @@
   "photographer": "Flaspec",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:University_Hospital_Center_in_Tangier_(general_view).jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:University Hospital Center in Tangier (general view).jpg، رخصة CC BY-SA 4.0، المصور Flaspec، 7 يوليو 2021، 2583x1732 مقتصة إلى 2204x1240 (x0-2204، y0-1240)، بلا تصغير وبلا تكبير"
+  "provenance": "ويكيميديا كومنز، الملف File:University Hospital Center in Tangier (general view).jpg، رخصة CC BY-SA 4.0، المصور Flaspec، 7 يوليو 2021، 2583x1732 مقتصة إلى 2204x1240 (x0-2204، y0-1240)، بلا تصغير وبلا تكبير",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:University_Hospital_Center_in_Tangier_(general_view).jpg"
  },
  "blood-bag-transfusion-2026-12-30.jpg": {
   "file": "blood-bag-transfusion-2026-12-30.jpg",
@@ -8423,7 +8577,9 @@
   "photographer": "Flaspec",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:University_Hospital_Center_in_Tangier_(general_view).jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:University Hospital Center in Tangier (general view).jpg، رخصة CC BY-SA 4.0، المصور Flaspec، 7 يوليو 2021، 2583x1732 مقتصة إلى 2204x1240 (x0-2204، y0-1240)، بلا تصغير وبلا تكبير"
+  "provenance": "ويكيميديا كومنز، الملف File:University Hospital Center in Tangier (general view).jpg، رخصة CC BY-SA 4.0، المصور Flaspec، 7 يوليو 2021، 2583x1732 مقتصة إلى 2204x1240 (x0-2204، y0-1240)، بلا تصغير وبلا تكبير",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:University_Hospital_Center_in_Tangier_(general_view).jpg"
  },
  "tangier-chu-hospital-2026-12-30b.jpg": {
   "file": "tangier-chu-hospital-2026-12-30b.jpg",
@@ -8451,14 +8607,18 @@
   "photographer": "Auiuitrev",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:A school in Morocco.jpg، رخصة CC BY-SA 4.0، المصور Auiuitrev، 3872x2592 مقتصة إلى 2400x1350"
+  "provenance": "ويكيميديا كومنز، الملف File:A school in Morocco.jpg، رخصة CC BY-SA 4.0، المصور Auiuitrev، 3872x2592 مقتصة إلى 2400x1350",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg"
  },
  "casablanca-cultural-foundation-2026-12-30.jpg": {
   "file": "casablanca-cultural-foundation-2026-12-30.jpg",
   "photographer": "Wisebard",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Fondation_Al_Saoud_-_Casablanca.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Fondation Al Saoud - Casablanca.jpg، رخصة CC BY-SA 4.0، المصور Wisebard، 3872x2592 مقتصة إلى 2400x1350"
+  "provenance": "ويكيميديا كومنز، الملف File:Fondation Al Saoud - Casablanca.jpg، رخصة CC BY-SA 4.0، المصور Wisebard، 3872x2592 مقتصة إلى 2400x1350",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Fondation_Al_Saoud_-_Casablanca.jpg"
  },
  "morocco-school-yard-2026-12-30-c.jpg": {
   "file": "morocco-school-yard-2026-12-30-c.jpg",
@@ -8472,7 +8632,9 @@
   "photographer": "Auiuitrev",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:A school in Morocco.jpg، رخصة CC BY-SA 4.0، المصور Auiuitrev، 3872x2592 مقتصة إلى 2400x1350"
+  "provenance": "ويكيميديا كومنز، الملف File:A school in Morocco.jpg، رخصة CC BY-SA 4.0، المصور Auiuitrev، 3872x2592 مقتصة إلى 2400x1350",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:A_school_in_Morocco.jpg"
  },
  "morocco-school-yard-2026-12-30b.jpg": {
   "file": "morocco-school-yard-2026-12-30b.jpg",
@@ -8493,7 +8655,9 @@
   "photographer": "Wisebard",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Fondation_Al_Saoud_-_Casablanca.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Fondation Al Saoud - Casablanca.jpg، رخصة CC BY-SA 4.0، المصور Wisebard، 3872x2592 مقتصة إلى 2400x1350"
+  "provenance": "ويكيميديا كومنز، الملف File:Fondation Al Saoud - Casablanca.jpg، رخصة CC BY-SA 4.0، المصور Wisebard، 3872x2592 مقتصة إلى 2400x1350",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Fondation_Al_Saoud_-_Casablanca.jpg"
  },
  "casablanca-cultural-foundation-2026-12-30b.jpg": {
   "file": "casablanca-cultural-foundation-2026-12-30b.jpg",
@@ -8518,14 +8682,18 @@
   "photographer": "Ideophagous",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Museum_of_History_and_Civilizations_in_Rabat.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Museum of History and Civilizations in Rabat.jpg، رخصة CC BY-SA 4.0، Ideophagous، 3264x2448 مقتصة عند y 220-2056 ثم مصغرة إلى 2400x1350، بلا تكبير"
+  "provenance": "ويكيميديا كومنز، الملف File:Museum of History and Civilizations in Rabat.jpg، رخصة CC BY-SA 4.0، Ideophagous، 3264x2448 مقتصة عند y 220-2056 ثم مصغرة إلى 2400x1350، بلا تكبير",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Museum_of_History_and_Civilizations_in_Rabat.jpg"
  },
  "rabat-museum-hall-2026-12-30t.jpg": {
   "file": "rabat-museum-hall-2026-12-30t.jpg",
   "photographer": "Ideophagous",
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Museum_of_History_and_Civilizations_in_Rabat.jpg",
-  "provenance": "ويكيميديا كومنز، الملف File:Museum of History and Civilizations in Rabat.jpg، رخصة CC BY-SA 4.0، Ideophagous، 3264x2448 مقتصة عند y 220-2056 ثم مصغرة إلى 2400x1350، بلا تكبير"
+  "provenance": "ويكيميديا كومنز، الملف File:Museum of History and Civilizations in Rabat.jpg، رخصة CC BY-SA 4.0، Ideophagous، 3264x2448 مقتصة عند y 220-2056 ثم مصغرة إلى 2400x1350، بلا تكبير",
+  "deed": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Museum_of_History_and_Civilizations_in_Rabat.jpg"
  },
  "rabat-museum-hall-2026-12-30b.jpg": {
   "file": "rabat-museum-hall-2026-12-30b.jpg",
@@ -8925,5 +9093,114 @@
   "provenance": "pexels:19064004",
   "served": "/empty-classroom-illustrative-2026t.jpg",
   "source": "https://www.pexels.com/photo/19064004/"
+ },
+ "produce-crates-illustrative-2026.jpg": {
+  "file": "produce-crates-illustrative-2026.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "eco-inflation-november-2026-tangier-tetouan.html"
+  ],
+  "photographer": "Natalia S",
+  "provenance": "pexels:29099724",
+  "served": "/produce-crates-illustrative-2026.jpg",
+  "source": "https://www.pexels.com/photo/29099724/"
+ },
+ "produce-crates-illustrative-2026p.jpg": {
+  "file": "produce-crates-illustrative-2026p.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "eco-inflation-november-2026-tangier-tetouan.html"
+  ],
+  "photographer": "Natalia S",
+  "provenance": "pexels:29099724",
+  "served": "/produce-crates-illustrative-2026p.jpg",
+  "source": "https://www.pexels.com/photo/29099724/"
+ },
+ "produce-crates-illustrative-2026t.jpg": {
+  "file": "produce-crates-illustrative-2026t.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "eco-inflation-november-2026-tangier-tetouan.html"
+  ],
+  "photographer": "Natalia S",
+  "provenance": "pexels:29099724",
+  "served": "/produce-crates-illustrative-2026t.jpg",
+  "source": "https://www.pexels.com/photo/29099724/"
+ },
+ "classroom-desks-sunlit-illustrative-2026.jpg": {
+  "file": "classroom-desks-sunlit-illustrative-2026.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/classroom-desks-sunlit-illustrative-2026.jpg",
+  "provenance": "pexels:30281236 — رخصة Pexels، 3613x2825 أصلا، مصغرة إلى 2400 عرضا ثم مقتصة إلى 2400x1350، بلا تكبير، 451822 بايت، md5 1233d206abc3b2644b8de3c73f3f5d01"
+ },
+ "airport-terminal-illustrative-2026.jpg": {
+  "file": "airport-terminal-illustrative-2026.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/airport-terminal-illustrative-2026.jpg",
+  "provenance": "pexels:19190599 — رخصة Pexels، 2400x1800 أصلا، نسخة مقتصة عند y 225-1575 إلى 2400x1350، بلا تكبير، 548169 بايت، md5 2f50e813fb6e0584c058f4683754e730"
+ },
+ "airport-terminal-illustrative-2026p.jpg": {
+  "file": "airport-terminal-illustrative-2026p.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "eco-marrakech-menara-airport-11-million-passengers-2026.html"
+  ],
+  "photographer": "",
+  "provenance": "pexels:19190599",
+  "served": "/airport-terminal-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/airport-terminal-illustrative-2026p.jpg"
+ },
+ "airport-terminal-illustrative-2026t.jpg": {
+  "file": "airport-terminal-illustrative-2026t.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "eco-marrakech-menara-airport-11-million-passengers-2026.html"
+  ],
+  "photographer": "",
+  "provenance": "pexels:19190599",
+  "served": "/airport-terminal-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/airport-terminal-illustrative-2026t.jpg"
+ },
+ "classroom-desks-sunlit-illustrative-2026p.jpg": {
+  "file": "classroom-desks-sunlit-illustrative-2026p.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "tan-tanger-asilah-school-return-5384-2026.html"
+  ],
+  "photographer": "",
+  "provenance": "pexels:30281236",
+  "served": "/classroom-desks-sunlit-illustrative-2026p.jpg",
+  "source": "https://mawja7.com/classroom-desks-sunlit-illustrative-2026p.jpg"
+ },
+ "classroom-desks-sunlit-illustrative-2026t.jpg": {
+  "file": "classroom-desks-sunlit-illustrative-2026t.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "tan-tanger-asilah-school-return-5384-2026.html"
+  ],
+  "photographer": "",
+  "provenance": "pexels:30281236",
+  "served": "/classroom-desks-sunlit-illustrative-2026t.jpg",
+  "source": "https://mawja7.com/classroom-desks-sunlit-illustrative-2026t.jpg"
+ },
+ "classroom-desks-sunlit-illustrative-2026b.jpg": {
+  "file": "classroom-desks-sunlit-illustrative-2026b.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "tan-tanger-asilah-school-return-5384-2026.html"
+  ],
+  "photographer": "",
+  "provenance": "pexels:30281236",
+  "served": "/classroom-desks-sunlit-illustrative-2026.jpg",
+  "source": "https://mawja7.com/classroom-desks-sunlit-illustrative-2026.jpg"
+ },
+ "forensic-lab-glassware-illustrative-2026-12-28-c.jpg": {
+  "file": "forensic-lab-glassware-illustrative-2026-12-28-c.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28.jpg",
+  "provenance": "pexels:9629701 — رخصة Pexels، 2400x1601 أصلا، نسخة مقتصة عند y 125-1475 إلى 2400x1350، بلا تكبير، 519127 بايت، md5 6bc643232d606e98e8a172321bc65304"
  }
 }
