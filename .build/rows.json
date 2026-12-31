@@ -405,10 +405,11 @@
   },
   "society.html": {
    "groups": [
-    52,
+    53,
     7
    ],
    "order": [
+    "soc-disabled-pupils-medical-certificate-memo-2026.html",
     "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
     "soc-marrakech-camera-network-150-million-2026.html",
     "soc-youth-houses-psychological-support-24-2026.html",
@@ -4738,6 +4739,14 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "society.html|soc-disabled-pupils-medical-certificate-memo-2026.html": {
+   "u": "soc-disabled-pupils-medical-certificate-memo-2026.html",
+   "dek": "مذكرة لوزارة التربية الوطنية تلغي التجديد السنوي للملفات الطبية وتقر التسجيل الفوري ومنح الأسرة ثلاثين يوما لاستكمال الوثائق",
+   "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مغلق وقلم على سطح بنفسجي\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

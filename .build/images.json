@@ -1582,7 +1582,8 @@
  "https://mawja7.com/aerial-construction-site-illustrative-2026.jpg": {
   "bytes": 564756,
   "file": "aerial-construction-site-illustrative-2026",
-  "source": "https://mawja7.com/aerial-construction-site-illustrative-2026.jpg"
+  "source": "https://mawja7.com/aerial-construction-site-illustrative-2026.jpg",
+  "thumb_bytes": 36761
  },
  "https://mawja7.com/ai-retinal-eye-illustrative-2026.jpg": {
   "bytes": 688919,
@@ -1740,7 +1741,8 @@
  "https://mawja7.com/courtroom-chamber-empty-illustrative-2026.jpg": {
   "bytes": 827920,
   "file": "courtroom-chamber-empty-illustrative-2026",
-  "source": "https://mawja7.com/courtroom-chamber-empty-illustrative-2026.jpg"
+  "source": "https://mawja7.com/courtroom-chamber-empty-illustrative-2026.jpg",
+  "thumb_bytes": 35210
  },
  "https://mawja7.com/courtroom-illustrative-2026.jpg": {
   "bytes": 295776,
@@ -1876,7 +1878,8 @@
  "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28.jpg": {
   "bytes": 738636,
   "file": "empty-boardroom-table-illustrative-2026-12-28",
-  "source": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28.jpg"
+  "source": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28.jpg",
+  "thumb_bytes": 16799
  },
  "https://mawja7.com/empty-classroom-desks-pexels-2026.jpg": {
   "bytes": 184270,
@@ -2273,7 +2276,7 @@
   "thumb_bytes": 24603
  },
  "https://mawja7.com/olive-mill-intake-illustrative-2026.jpg": {
-  "bytes": 666376,
+  "bytes": 910702,
   "file": "olive-mill-intake-illustrative-2026",
   "source": "https://mawja7.com/olive-mill-intake-illustrative-2026.jpg",
   "thumb_bytes": 31176
@@ -2332,7 +2335,8 @@
  "https://mawja7.com/potato-field-illustrative-2026-12-29.jpg": {
   "bytes": 1903036,
   "file": "potato-field-illustrative-2026-12-29",
-  "source": "https://mawja7.com/potato-field-illustrative-2026-12-29.jpg"
+  "source": "https://mawja7.com/potato-field-illustrative-2026-12-29.jpg",
+  "thumb_bytes": 59182
  },
  "https://mawja7.com/power-pylons-dusk-2026-12-29.jpg": {
   "bytes": 67744,
@@ -2667,7 +2671,8 @@
  "https://mawja7.com/thermal-power-station-illustrative-2026.jpg": {
   "bytes": 222891,
   "file": "thermal-power-station-illustrative-2026",
-  "source": "https://mawja7.com/thermal-power-station-illustrative-2026.jpg"
+  "source": "https://mawja7.com/thermal-power-station-illustrative-2026.jpg",
+  "thumb_bytes": 13221
  },
  "https://mawja7.com/van-interior-illustrative-2026.jpg": {
   "bytes": 336208,
@@ -2982,5 +2987,97 @@
   "bytes": 487114,
   "file": "amendis-tangier-cables-2026-12-30",
   "source": "https://mawja7.com/amendis-tangier-cables-2026-12-30.jpg"
+ },
+ "https://mawja7.com/border-wire-ceuta-report-2026-12-30.jpg": {
+  "bytes": 243432,
+  "file": "border-wire-ceuta-report-2026-12-30",
+  "source": "https://mawja7.com/border-wire-ceuta-report-2026-12-30.jpg"
+ },
+ "https://mawja7.com/lake-nasser-iss-2026-12-30.jpg": {
+  "bytes": 374880,
+  "file": "lake-nasser-iss-2026-12-30",
+  "source": "https://mawja7.com/lake-nasser-iss-2026-12-30.jpg"
+ },
+ "https://mawja7.com/morocco-rural-school-2026-12-30.jpg": {
+  "bytes": 470909,
+  "file": "morocco-rural-school-2026-12-30",
+  "source": "https://mawja7.com/morocco-rural-school-2026-12-30.jpg"
+ },
+ "https://mawja7.com/hospital-building-dusk-pexels-2026.jpg": {
+  "bytes": 173216,
+  "file": "hospital-building-dusk-pexels-2026",
+  "source": "https://mawja7.com/hospital-building-dusk-pexels-2026.jpg",
+  "thumb_bytes": 6351
+ },
+ "https://mawja7.com/road-crossing-illustrative-2026.jpg": {
+  "bytes": 1097595,
+  "file": "road-crossing-illustrative-2026",
+  "source": "https://mawja7.com/road-crossing-illustrative-2026.jpg"
+ },
+ "https://mawja7.com/football-pitch-ball-illustrative-2026.jpg": {
+  "bytes": 966913,
+  "file": "football-pitch-ball-illustrative-2026",
+  "source": "https://mawja7.com/football-pitch-ball-illustrative-2026.jpg",
+  "thumb_bytes": 26997
+ },
+ "https://mawja7.com/soccer-pitch-lines-pexels-2026.jpg": {
+  "bytes": 514159,
+  "file": "soccer-pitch-lines-pexels-2026",
+  "source": "https://mawja7.com/soccer-pitch-lines-pexels-2026.jpg",
+  "thumb_bytes": 15350
+ },
+ "https://mawja7.com/stadium-seats-pexels-2026.jpg": {
+  "bytes": 173900,
+  "file": "stadium-seats-pexels-2026",
+  "source": "https://mawja7.com/stadium-seats-pexels-2026.jpg",
+  "thumb_bytes": 22238
+ },
+ "https://mawja7.com/tangier-chu-hospital-2026-12-30.jpg": {
+  "bytes": 628810,
+  "file": "tangier-chu-hospital-2026-12-30",
+  "source": "https://mawja7.com/tangier-chu-hospital-2026-12-30.jpg"
+ },
+ "https://mawja7.com/blood-bag-transfusion-2026-12-30.jpg": {
+  "bytes": 318433,
+  "file": "blood-bag-transfusion-2026-12-30",
+  "source": "https://mawja7.com/blood-bag-transfusion-2026-12-30.jpg"
+ },
+ "https://mawja7.com/morocco-school-yard-2026-12-30.jpg": {
+  "bytes": 705174,
+  "file": "morocco-school-yard-2026-12-30",
+  "source": "https://mawja7.com/morocco-school-yard-2026-12-30.jpg"
+ },
+ "https://mawja7.com/casablanca-cultural-foundation-2026-12-30.jpg": {
+  "bytes": 623131,
+  "file": "casablanca-cultural-foundation-2026-12-30",
+  "source": "https://mawja7.com/casablanca-cultural-foundation-2026-12-30.jpg"
+ },
+ "https://mawja7.com/rabat-museum-hall-2026-12-30.jpg": {
+  "bytes": 592654,
+  "file": "rabat-museum-hall-2026-12-30",
+  "source": "https://mawja7.com/rabat-museum-hall-2026-12-30.jpg"
+ },
+ "https://mawja7.com/port-crane-illustrative-2026.jpg": {
+  "bytes": 379717,
+  "file": "port-crane-illustrative-2026",
+  "source": "https://mawja7.com/port-crane-illustrative-2026.jpg",
+  "thumb_bytes": 17759
+ },
+ "https://mawja7.com/lecture-hall-seats-empty-illustrative-2026.jpg": {
+  "bytes": 539569,
+  "file": "lecture-hall-seats-empty-illustrative-2026",
+  "source": "https://mawja7.com/lecture-hall-seats-empty-illustrative-2026.jpg"
+ },
+ "310755": {
+  "bytes": 310755,
+  "file": "eco-gdp-growth-q3-2026-reel-hero.jpg",
+  "source": "https://mawja7.com/eco-gdp-growth-q3-2026-reel-hero.jpg",
+  "thumb_bytes": 0
+ },
+ "163016": {
+  "bytes": 163016,
+  "file": "soc-education-medical-file-permanent-disability-reel-hero.jpg",
+  "source": "https://mawja7.com/soc-education-medical-file-permanent-disability-reel-hero.jpg",
+  "thumb_bytes": 0
  }
 }

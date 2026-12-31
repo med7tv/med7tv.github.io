@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+     "u": "soc-disabled-pupils-medical-certificate-memo-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مغلق وقلم على سطح بنفسجي\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة",
+     "date": "31 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمنصة قضاة ومقاعد خشبية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين",
      "date": "31 دجنبر 2026",
-     "dek": ""
+     "dek": "غرفة الجنايات الابتدائية بمحكمة الاستئناف بسطات تصدر الحكم مساء الأربعاء، بعد خبرة طبية عقلية خلصت إلى تمتعه بالوعي والإدراك"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "اتفاقية شراكة صادق عليها مجلس الجماعة تمتد على 2027 و2028 وتضيف 927 كاميرا في 243 موقعا، وتربط المنظومة بمركز قيادة وتنسيق تابع للولاية"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-youth-houses-psychological-support-24-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/casablanca-cultural-foundation-2026-12-30t.jpg\" alt=\"بناية مؤسسة ثقافية عمومية بالدار البيضاء\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "مواكبة نفسية في 24 دار شباب وتأهيل 175 دارا بنهاية الولاية",
      "date": "30 دجنبر 2026",
-     "dek": "الوزير المنتدب المكلف بالشباب يعلن بمجلس المستشارين إطلاق خدمات الإنصات والمواكبة النفسية ومحاربة الإدمان في 24 دار شباب كمرحلة تجريبية، وبرمجة تأهيل 35 دارا سنويا"
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الدار البيضاء-سطات: إعادة إدماج 16165 تلميذا والأولى وطنيا",
-     "date": "30 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-violent-discipline-children-survey-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/morocco-rural-school-2026-12-30t.jpg\" alt=\"مدرسة قروية بجدران صفراء وسقف قرميدي أمام تلال\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "84 في المائة من أطفال المغرب تعرضوا للتأديب العنيف خلال شهر",
      "date": "30 دجنبر 2026",
      "dek": ""
     }
@@ -525,41 +525,61 @@
  ],
  "tline": [
   {
+   "u": "eco-gdp-growth-q3-2026-reel.html",
+   "date": "1 يناير 2027",
+   "title": "بالأرقام: الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+  },
+  {
+   "u": "soc-education-medical-file-permanent-disability-reel.html",
+   "date": "1 يناير 2027",
+   "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة دائمة"
+  },
+  {
+   "u": "soc-marrakech-cameras-reel-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "مراكش توسع شبكة المراقبة إلى 1698 كاميرا بـ150 مليون درهم"
+  },
+  {
+   "u": "soc-disabled-pupils-medical-certificate-memo-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة"
+  },
+  {
    "u": "culture-lami-darija-improvisation-rabat-2026.html",
    "date": "31 دجنبر 2026",
    "title": "لامي دارجة: ارتجال مسرحي كامل بالدارجة أمام جمهور الرباط"
-  },
-  {
-   "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
-  },
-  {
-   "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
-  },
-  {
-   "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة"
-  },
-  {
-   "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
   }
  ],
  "ticker": [
   {
+   "u": "soc-education-medical-file-permanent-disability-reel.html",
+   "date": "1 يناير 2027",
+   "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة دائمة"
+  },
+  {
+   "u": "eco-gdp-growth-q3-2026-reel.html",
+   "date": "1 يناير 2027",
+   "title": "بالأرقام: الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+  },
+  {
    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
    "date": "31 دجنبر 2026",
    "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
   },
   {
+   "u": "soc-marrakech-cameras-reel-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "مراكش توسع شبكة المراقبة إلى 1698 كاميرا بـ150 مليون درهم"
+  },
+  {
    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
    "date": "31 دجنبر 2026",
    "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
+  },
+  {
+   "u": "soc-disabled-pupils-medical-certificate-memo-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة"
   },
   {
    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
@@ -650,26 +670,6 @@
    "u": "health-blood-agency-stock-centres-2026.html",
    "date": "30 دجنبر 2026",
    "title": "مخزون كريات الدم يرتفع 92 في المائة ومراكز جهوية جديدة في 2027"
-  },
-  {
-   "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت"
-  },
-  {
-   "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال"
-  },
-  {
-   "u": "eco-remittances-116-billion-october-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
-  },
-  {
-   "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة"
   }
  ],
  "stories": [
@@ -879,29 +879,29 @@
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/lecture-hall-seats-empty-illustrative-2026.jpg",
-    "u": "culture-lami-darija-improvisation-rabat-2026.html",
-    "title": "لامي دارجة: ارتجال مسرحي كامل بالدارجة أمام جمهور الرباط",
-    "whole": false,
-    "ar": "",
-    "k": "ثقافة وفن",
-    "d": "31 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/olive-mill-intake-illustrative-2026.jpg",
-    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
-    "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع",
+    "img": "https://mawja7.com/eco-gdp-growth-q3-2026-reel-poster.jpg",
+    "u": "eco-gdp-growth-q3-2026-reel.html",
+    "title": "بالأرقام: الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "31 دجنبر 2026"
+    "d": "1 يناير 2027"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/courtroom-chamber-empty-illustrative-2026.jpg",
-    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
-    "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين",
+    "img": "https://mawja7.com/soc-education-medical-file-permanent-disability-reel-poster.jpg",
+    "u": "soc-education-medical-file-permanent-disability-reel.html",
+    "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة دائمة",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "1 يناير 2027"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/soc-marrakech-cameras-reel-2026-poster.jpg",
+    "u": "soc-marrakech-cameras-reel-2026.html",
+    "title": "مراكش توسع شبكة المراقبة إلى 1698 كاميرا بـ150 مليون درهم",
     "whole": false,
     "ar": "",
     "k": "مجتمع",
@@ -909,22 +909,22 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/port-crane-illustrative-2026p.jpg",
-    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
-    "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة",
+    "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026.jpg",
+    "u": "soc-disabled-pupils-medical-certificate-memo-2026.html",
+    "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة",
     "whole": false,
     "ar": "",
-    "k": "اقتصاد",
+    "k": "مجتمع",
     "d": "31 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/thermal-power-station-illustrative-2026.jpg",
-    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
-    "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة",
+    "img": "https://mawja7.com/lecture-hall-seats-empty-illustrative-2026.jpg",
+    "u": "culture-lami-darija-improvisation-rabat-2026.html",
+    "title": "لامي دارجة: ارتجال مسرحي كامل بالدارجة أمام جمهور الرباط",
     "whole": false,
     "ar": "",
-    "k": "طنجة",
+    "k": "ثقافة وفن",
     "d": "31 دجنبر 2026"
    }
   ]

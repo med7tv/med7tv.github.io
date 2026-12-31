@@ -31,9 +31,11 @@ SECTIONS = {
     'رياضة': ('sports.html', 'c-sports'),
     'ثقافة وفن': ('culture.html', 'c-culture'),
     'حول العالم': ('world.html', 'c-world'),
-    'فيديو': ('c-video'),
     'صحة': ('health.html', 'c-health'),
     'علوم وتكنولوجيا': ('tech.html', 'c-tech'),
+    # 31 Dec 2026: the video section was withdrawn from the site (video.html deleted, nav entry
+    # gone), so its row is removed here too. It had been left as a one-element tuple ('c-video'),
+    # which crashed site_text() with 'too many values to unpack' and took every article build with it.
 }
 
 # Main, 18 Dec 2026 (a rule as much as a fix): the line under the headline is the day the

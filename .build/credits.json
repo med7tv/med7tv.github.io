@@ -5128,11 +5128,10 @@
  },
  "notebook-blank-pages-illustrative-2026.jpg": {
   "file": "notebook-blank-pages-illustrative-2026.jpg",
-  "licence": "",
   "photographer": "",
-  "provenance": "pexels:193340",
-  "served": "/notebook-blank-pages-illustrative-2026.jpg",
-  "source": "https://mawja7.com/notebook-blank-pages-illustrative-2026.jpg"
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/notebook-blank-pages-illustrative-2026.jpg",
+  "provenance": "pexels:193340 — رخصة Pexels، 2400x1600 أصلا، نسخة مقتصة عند y 125-1475 إلى 2400x1350، بلا تكبير، 231063 بايت، md5 5eace44b6382bd5f6cd331487116d3a6"
  },
  "notebook-blank-pages-illustrative-2026b.jpg": {
   "file": "notebook-blank-pages-illustrative-2026b.jpg",
@@ -8556,15 +8555,48 @@
   "source": "https://mawja7.com/lecture-hall-seats-empty-illustrative-2026.jpg",
   "provenance": "pexels:17081979 — رخصة Pexels، 2400x3000 أصلا، نسخة مقتصة عند y 825-2175 إلى 2400x1350، بلا تكبير، 539569 بايت، md5 c8ee99e3a94e982a14c7a9a7b3fff76b"
  },
- "marrakech-cameras-reel-2026-poster.jpg": {
-  "file": "marrakech-cameras-reel-2026-poster.jpg",
+ "soc-marrakech-cameras-reel-2026-hero.jpg": {
+  "file": "soc-marrakech-cameras-reel-2026-hero.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "soc-marrakech-cameras-reel-2026.html"
+  ],
+  "photographer": "",
+  "provenance": "top 1080x1250 of the reel poster: aerial of Marrakech, Pexels still used in the reel (no attribution required)",
+  "served": "/soc-marrakech-cameras-reel-2026-hero.jpg",
+  "source": "https://www.pexels.com/"
+ },
+ "soc-marrakech-cameras-reel-2026-poster.jpg": {
+  "file": "soc-marrakech-cameras-reel-2026-poster.jpg",
   "licence": "Pexels License",
   "pages": [
    "soc-marrakech-cameras-reel-2026.html"
   ],
   "photographer": "",
   "provenance": "own reel; poster frame from the cut, stills from Pexels (no attribution required, modification allowed)",
-  "served": "/marrakech-cameras-reel-2026-poster.jpg",
+  "served": "/soc-marrakech-cameras-reel-2026-poster.jpg",
   "source": "https://www.pexels.com/"
+ },
+ "eco-gdp-growth-q3-2026-reel-hero.jpg": {
+  "file": "eco-gdp-growth-q3-2026-reel-hero.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "eco-gdp-growth-q3-2026-reel.html"
+  ],
+  "photographer": "",
+  "provenance": "top 1080x1250 of the reel poster: field under the Atlas, Pexels still used in the reel",
+  "served": "/eco-gdp-growth-q3-2026-reel-hero.jpg",
+  "source": "https://www.pexels.com/photo/scenic-landscape-with-atlas-mountains-in-morocco-36909829/"
+ },
+ "soc-education-medical-file-permanent-disability-reel-hero.jpg": {
+  "file": "soc-education-medical-file-permanent-disability-reel-hero.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "soc-education-medical-file-permanent-disability-reel.html"
+  ],
+  "photographer": "",
+  "provenance": "top 1080x1250 of the reel poster: empty classroom, Pexels still used in the reel",
+  "served": "/soc-education-medical-file-permanent-disability-reel-hero.jpg",
+  "source": "https://www.pexels.com/photo/empty-classroom-with-sunlit-desks-30281236/"
  }
 }
