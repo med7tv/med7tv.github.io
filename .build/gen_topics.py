@@ -20,7 +20,7 @@ MONTHS = {m: i + 1 for i, m in enumerate(
     ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز', 'غشت', 'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر'])}
 SECTIONS = ['سياسة', 'حول العالم', 'مجتمع', 'طنجة', 'صحة', 'اقتصاد', 'رياضة']
 LIST_PAGES = {'index.html', 'economy.html', 'society.html', 'tangier.html', 'politics.html', 'sports.html',
-              'culture.html', 'world.html', 'video.html', 'health.html', 'tech.html', 'audio.html',
+              'culture.html', 'world.html', 'health.html', 'tech.html', 'audio.html',
               'radio.html', 'search.html', 'about.html', 'credits.html', 'brief.html', 'published.html'}
 
 rd = lambda f: open(SITE + f, encoding='utf8').read()

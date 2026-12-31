@@ -27,7 +27,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE) + '/'
 BASE = 'https://mawja7.com/'
 UA = {'User-Agent': 'Mozilla/5.0 (med7 deploy check)'}
-MAIN = ['index.html', 'brief.html', 'video.html', 'about.html', 'audio.html', 'radio.html',
+MAIN = ['index.html', 'brief.html', 'about.html', 'audio.html', 'radio.html',
         'search.html', 'published.html', 'tangier.html', 'politics.html', 'economy.html',
         'sports.html', 'culture.html', 'world.html', 'society.html', 'health.html', 'tech.html']
 

@@ -23,7 +23,7 @@ TITLES = {'tangier.html': 'طنجة', 'politics.html': 'سياسة', 'economy.ht
           'sports.html': 'رياضة', 'culture.html': 'ثقافة', 'world.html': 'العالم',
           'society.html': 'مجتمع', 'health.html': 'صحة', 'tech.html': 'تقنية'}
 SKIP = {'index.html', 'credits.html', 'about.html', 'privacy.html', 'contact.html',
-        'video.html', 'videos.html', 'clips.html'} | set(FEEDS)
+        'videos.html', 'clips.html'} | set(FEEDS)
 
 
 def page_info(p):

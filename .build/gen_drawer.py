@@ -26,8 +26,7 @@ KEEP = 6
 CSS_V = '89'        # stylesheet version this pass stamps into every page (27 Dec 2026)
 MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي', 'يونيو', 'يوليوز', 'غشت',
           'شتنبر', 'أكتوبر', 'نونبر', 'دجنبر']
-LIST_PAGES = {'index.html', 'brief.html', 'radio.html', 'audio.html', 'video.html',
-              'search.html', 'published.html', 'credits.html', 'about.html',
+LIST_PAGES = {'index.html', 'brief.html', 'radio.html', 'audio.html',               'search.html', 'published.html', 'credits.html', 'about.html',
               'tangier.html', 'politics.html', 'economy.html', 'sports.html',
               'culture.html', 'world.html', 'society.html', 'health.html', 'tech.html'}
 BLOCK = re.compile(r'(<div class="briefp" id="briefp">)(.*?)(</div>)', re.S)

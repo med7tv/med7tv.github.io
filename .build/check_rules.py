@@ -61,7 +61,7 @@ for f in R.PRE_PUBLISH_CHECKS:
         bad.append('rules: %s is listed as a pre-publish check and does not exist' % f)
 
 LIST = {'index.html', 'economy.html', 'society.html', 'tangier.html', 'politics.html', 'sports.html',
-        'culture.html', 'world.html', 'video.html', 'health.html', 'tech.html', 'audio.html',
+        'culture.html', 'world.html', 'health.html', 'tech.html', 'audio.html',
         'radio.html', 'search.html', 'about.html', 'credits.html', 'brief.html', 'published.html'}
 slugs = {os.path.basename(x)[:-5] for x in glob.glob(SITE + '.build/articles/*.json')}
 

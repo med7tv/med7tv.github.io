@@ -26,7 +26,7 @@ SITE = os.path.dirname(HERE) + '/'
 LIST_PAGES = ('index.html', 'audio.html', 'radio.html', 'search.html', 'published.html')
 SECTION_PAGES = {p for p, _ in __import__('article_schema').SECTIONS.values()} \
     if False else {'tangier.html', 'politics.html', 'economy.html', 'sports.html', 'culture.html',
-                   'world.html', 'society.html', 'health.html', 'tech.html', 'video.html'}
+                   'world.html', 'society.html', 'health.html', 'tech.html'}
 
 
 BULLETIN_EDITION = re.compile(r'^bulletin-\d{4}-\d{2}-\d{2}-\d+\.html$')

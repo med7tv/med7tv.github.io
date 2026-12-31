@@ -19,7 +19,7 @@ TAGS = ('<link rel="manifest" href="/manifest.webmanifest">'
         '<link rel="apple-touch-icon" href="/apple-touch-icon.png">'
         '<meta name="apple-mobile-web-app-title" content="موجة 7">')
 LIST = ['index.html', 'economy.html', 'society.html', 'tangier.html', 'politics.html', 'sports.html',
-        'culture.html', 'world.html', 'health.html', 'tech.html', 'video.html', 'audio.html',
+        'culture.html', 'world.html', 'health.html', 'tech.html', 'audio.html',
         'radio.html', 'credits.html', 'about.html', 'search.html', 'brief.html', 'published.html']
 
 pages = sorted(glob.glob(SITE + '*.html')) if '--all' in sys.argv else [SITE + f for f in LIST]
