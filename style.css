@@ -245,3 +245,10 @@ body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
 .stick{overflow:hidden;max-width:100vw}
 .stick .wrap{max-width:100%;box-sizing:border-box;overflow:hidden}
 .stick span{flex:1 1 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* main, 31 Dec 06:00: the three section cards forced a 470px document on a 390 viewport, because
+   repeat(3,1fr) cannot shrink below the longest headline. minmax(0,1fr) lets it, and below 520 the
+   cards stack. */
+.g3c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 6px}
+.g3c img{width:100%;height:100%;object-fit:cover}
+@media(max-width:520px){.g3c{grid-template-columns:1fr}}
