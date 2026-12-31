@@ -238,3 +238,10 @@ body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
 .vlist .vt{display:block;font-weight:700;margin-top:10px;line-height:1.55}
 .vlist .vmeta{display:block;font-weight:400;color:var(--mut);font-size:13px;margin-top:5px}
 @media(max-width:520px){.vlist{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+
+/* main, 31 Dec 05:54: the sticky bar must never widen the page. A long headline in the bar made
+   scrollWidth 470 on a 390 viewport and cut the headline, the caption and the share row. The bar
+   clips, the wrap is border-box, and the headline shrinks to nothing before it pushes. */
+.stick{overflow:hidden;max-width:100vw}
+.stick .wrap{max-width:100%;box-sizing:border-box;overflow:hidden}
+.stick span{flex:1 1 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
