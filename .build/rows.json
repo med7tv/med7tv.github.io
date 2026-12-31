@@ -403,10 +403,11 @@
   },
   "society.html": {
    "groups": [
-    51,
+    52,
     7
    ],
    "order": [
+    "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
     "soc-marrakech-camera-network-150-million-2026.html",
     "soc-youth-houses-psychological-support-24-2026.html",
     "soc-casablanca-settat-school-reintegration-16165-2026.html",
@@ -4711,6 +4712,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "society.html|soc-ibn-ahmed-mosque-killer-life-sentence-2026.html": {
+   "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+   "dek": "غرفة الجنايات الابتدائية بمحكمة الاستئناف بسطات تصدر الحكم مساء الأربعاء، بعد خبرة طبية عقلية خلصت إلى تمتعه بالوعي والإدراك",
+   "img": "<img src=\"https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمنصة قضاة ومقاعد خشبية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
   }
  }
 }

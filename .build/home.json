@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-marrakech-camera-network-150-million-2026.html",
+     "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
      "wrap": false,
      "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمنصة قضاة ومقاعد خشبية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين",
+     "date": "31 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-marrakech-camera-network-150-million-2026.html",
+     "wrap": true,
+     "cls": "c-society th",
      "img": "<img src=\"https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg\" alt=\"زقاق مغربي ضيق بين جدران بيضاء ومصباح معدني معلق\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة",
      "date": "30 دجنبر 2026",
-     "dek": ""
+     "dek": "اتفاقية شراكة صادق عليها مجلس الجماعة تمتد على 2027 و2028 وتضيف 927 كاميرا في 243 موقعا، وتربط المنظومة بمركز قيادة وتنسيق تابع للولاية"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "الوزير المنتدب المكلف بالشباب يعلن بمجلس المستشارين إطلاق خدمات الإنصات والمواكبة النفسية ومحاربة الإدمان في 24 دار شباب كمرحلة تجريبية، وبرمجة تأهيل 35 دارا سنويا"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-casablanca-settat-school-reintegration-16165-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/morocco-school-yard-2026-12-30t.jpg\" alt=\"ساحة مدرسة مغربية وتلاميذ يدخلونها\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "الدار البيضاء-سطات: إعادة إدماج 16165 تلميذا والأولى وطنيا",
      "date": "30 دجنبر 2026",
-     "dek": "حصيلة قافلة التعبئة المجتمعية لمحاربة الهدر المدرسي بالجهة: 16165 تلميذا وتلميذة أعيدوا إلى المؤسسات التعليمية، بينهم 6329 فتاة و5510 من الوسط القروي، في 1933 مؤسسة تعليمية"
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "84 في المائة من أطفال المغرب تعرضوا للتأديب العنيف خلال شهر",
-     "date": "30 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/border-wire-ceuta-report-2026-12-30t.jpg\" alt=\"سلك شائك أمام خلفية نباتية ضبابية\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026",
      "date": "30 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
+  },
+  {
    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
    "date": "31 دجنبر 2026",
    "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة"
@@ -543,11 +548,6 @@
    "u": "pol-collective-lands-elected-officials-laftit-2026.html",
    "date": "30 دجنبر 2026",
    "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
-  },
-  {
-   "u": "eco-remittances-116-billion-october-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
   }
  ],
  "ticker": [
@@ -555,6 +555,11 @@
    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
    "date": "31 دجنبر 2026",
    "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
+  },
+  {
+   "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
   },
   {
    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
@@ -665,14 +670,17 @@
    "u": "culture-rabat-university-film-festival-2026.html",
    "date": "30 دجنبر 2026",
    "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
-  },
-  {
-   "u": "world-spain-king-tasks-feijoo-government-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة بعد فوز الشعبي"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+   "au": "414",
+   "k": "مجتمع",
+   "img": "https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg",
+   "title": "المؤبد في حق سفاح ابن أحمد"
+  },
   {
    "cls": "c-economy",
    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/education-minister-parliament-2026-12-29t.jpg",
    "k": "مجتمع",
    "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-tangier-shabakia-inspections-2026.html",
-   "au": "373",
-   "img": "https://mawja7.com/tangier-shabakia-market-2026-12-29t.jpg",
-   "k": "طنجة",
-   "title": "تكثيف مراقبة الشباكية بطنجة قبل رمضان"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-society",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/courtroom-chamber-empty-illustrative-2026.jpg",
+    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين",
+    "whole": false,
+    "ar": "",
+    "k": "مجتمع",
+    "d": "31 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/port-crane-illustrative-2026p.jpg",
     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
     "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "سياسة",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/piggy-bank-coins-illustrative-2026p.jpg",
-    "u": "eco-remittances-116-billion-october-2026.html",
-    "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "30 دجنبر 2026"
    }
   ]
