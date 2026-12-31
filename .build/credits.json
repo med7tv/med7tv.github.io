@@ -2767,11 +2767,10 @@
  },
  "empty-boardroom-table-illustrative-2026-12-28.jpg": {
   "file": "empty-boardroom-table-illustrative-2026-12-28.jpg",
-  "licence": "",
   "photographer": "",
-  "provenance": "pexels:3906592",
-  "served": "/empty-boardroom-table-illustrative-2026-12-28.jpg",
-  "source": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28.jpg"
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28.jpg",
+  "provenance": "pexels:3906592 — قاعة اجتماعات فارغة، رخصة Pexels، 2400x1350 مقتصة من أصل 2400x1600 عند y 250-1600، بلا تكبير"
  },
  "empty-boardroom-table-illustrative-2026-12-28b.jpg": {
   "file": "empty-boardroom-table-illustrative-2026-12-28b.jpg",
@@ -4912,11 +4911,7 @@
   "photographer": "",
   "licence": "Pexels License",
   "source": "https://www.pexels.com/photo/10206495/",
-  "provenance": "pexels:10206495, 2400x1350 as supplied, no crop and no upscale",
-  "served": "/moroccan-street-daylight-illustrative-2026.jpg",
-  "pages": [
-   "soc-marrakech-camera-network-150-million-2026.html"
-  ]
+  "provenance": "pexels:10206495 — زقاق مغربي بالنهار، رخصة Pexels، 2400x1350 مقتصة من أصل 2400x3610 عند y 678-2028، بلا تكبير"
  },
  "moroccan-street-daylight-illustrative-2026b.jpg": {
   "file": "moroccan-street-daylight-illustrative-2026b.jpg",
@@ -8622,5 +8617,16 @@
   "licence": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Fondation_Al_Saoud_-_Casablanca.jpg",
   "provenance": "ويكيميديا كومنز، الملف File:Fondation Al Saoud - Casablanca.jpg، رخصة CC BY-SA 4.0، المصور Wisebard، 3872x2592 مقتصة إلى 2400x1350"
+ },
+ "piggy-bank-coins-illustrative-2026pt.jpg": {
+  "file": "piggy-bank-coins-illustrative-2026pt.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "eco-morocco-2027-income-tax-reform-2026"
+  ],
+  "photographer": "Joslyn Pickens",
+  "provenance": "pexels:3833052",
+  "served": "/piggy-bank-coins-illustrative-2026p.jpg",
+  "source": "https://www.pexels.com/photo/3833052/"
  }
 }

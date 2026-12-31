@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-collective-lands-elected-officials-laftit-2026.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة طويلة وكراسي جلدية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -103,18 +115,6 @@
      "label": "سياسة",
      "k": "سياسة",
      "title": "الرباط: إدانة ثلاثة قضاة في ملف التلاعب بأحكام قضائية",
-     "date": "28 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/stone-institution-building-illustrative-2026t.jpg\" alt=\"واجهة مبنى مؤسسي حجري كبير، صورة توضيحية\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "الداخلية: 31 دجنبر آخر أجل للتسجيل في اللوائح الانتخابية",
      "date": "28 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "pol-collective-lands-elected-officials-laftit-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
+  },
+  {
    "u": "eco-remittances-116-billion-october-2026.html",
    "date": "30 دجنبر 2026",
    "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
@@ -543,11 +548,6 @@
    "u": "soc-casablanca-settat-school-reintegration-16165-2026.html",
    "date": "30 دجنبر 2026",
    "title": "الدار البيضاء-سطات: إعادة إدماج 16165 تلميذا والأولى وطنيا"
-  },
-  {
-   "u": "tan-cervantes-theatre-equipment-tender-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "طلب عروض بـ18 مليون درهم لتجهيز خشبة مسرح سيرفانتيس بطنجة"
   }
  ],
  "ticker": [
@@ -605,6 +605,11 @@
    "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
    "date": "30 دجنبر 2026",
    "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
+  },
+  {
+   "u": "pol-collective-lands-elected-officials-laftit-2026.html",
+   "date": "30 دجنبر 2026",
+   "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
   },
   {
    "u": "health-rural-health-services-four-levels-2026.html",
@@ -665,14 +670,17 @@
    "u": "tan-senegalese-domestic-worker-death-tangier-2026.html",
    "date": "29 دجنبر 2026",
    "title": "وفاة عاملة منزلية سنغالية بطنجة ومطالب بتحقيق مستقل"
-  },
-  {
-   "u": "tan-larache-old-courthouse-demolition-2026.html",
-   "date": "29 دجنبر 2026",
-   "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق"
   }
  ],
  "stories": [
+  {
+   "cls": "c-politics",
+   "u": "pol-collective-lands-elected-officials-laftit-2026.html",
+   "au": "409",
+   "k": "سياسة",
+   "img": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28t.jpg",
+   "title": "لفتيت: منتخبون متورطون في الاعتداء على أراضي الجماعات"
+  },
   {
    "cls": "c-economy",
    "u": "eco-remittances-116-billion-october-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/tangier-alley-illustrative-2026-12-29t.jpg",
    "k": "طنجة",
    "title": "وفاة عاملة منزلية سنغالية بطنجة"
-  },
-  {
-   "cls": "c-politics",
-   "u": "pol-councillors-bill-committee-75-26-2026.html",
-   "au": "369",
-   "img": "https://mawja7.com/laftit-committee-session-2026-12-28t.jpg",
-   "k": "سياسة",
-   "title": "قانون المستشارين يمر من لجنة الداخلية"
   }
  ],
  "hero": {
-  "cls": "hero c-economy",
+  "cls": "hero c-politics",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28.jpg",
+    "u": "pol-collective-lands-elected-officials-laftit-2026.html",
+    "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية",
+    "whole": false,
+    "ar": "",
+    "k": "سياسة",
+    "d": "30 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/piggy-bank-coins-illustrative-2026p.jpg",
     "u": "eco-remittances-116-billion-october-2026.html",
     "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "مجتمع",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/aerial-construction-site-illustrative-2026.jpg",
-    "u": "tan-cervantes-theatre-equipment-tender-2026.html",
-    "title": "طلب عروض بـ18 مليون درهم لتجهيز خشبة مسرح سيرفانتيس بطنجة",
-    "whole": false,
-    "ar": "",
-    "k": "طنجة",
     "d": "30 دجنبر 2026"
    }
   ]

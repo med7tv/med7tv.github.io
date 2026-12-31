@@ -62,9 +62,10 @@
   },
   "politics.html": {
    "groups": [
-    29
+    30
    ],
    "order": [
+    "pol-collective-lands-elected-officials-laftit-2026.html",
     "pol-moroccan-defence-industry-agency-difaa-2026.html",
     "pol-councillors-bill-committee-75-26-2026.html",
     "pol-rabat-appeal-court-three-judges-conviction-2026.html",
@@ -4675,6 +4676,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "politics.html|pol-collective-lands-elected-officials-laftit-2026.html": {
+   "u": "pol-collective-lands-elected-officials-laftit-2026.html",
+   "dek": "وزير الداخلية يدافع أمام لجنة برلمانية عن مشروع قانون يمنع عشر سنوات من القيد في اللوائح الانتخابية كل من أدين ابتدائيا بإلحاق ضرر بأملاك الجماعات السلالية أو الأملاك الوقفية",
+   "img": "<img src=\"https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة طويلة وكراسي جلدية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
   }
  }
 }
