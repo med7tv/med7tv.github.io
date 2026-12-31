@@ -2,66 +2,66 @@
  "picks": {
   "tangier.html": [
    {
-    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+   },
+   {
+    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "n": "2",
     "k": "مجتمع",
     "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
    },
    {
     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
    },
    {
     "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "سياسة",
     "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
-   },
-   {
-    "u": "eco-remittances-116-billion-october-2026.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
    }
   ],
   "politics.html": [
    {
-    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+   },
+   {
+    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "n": "2",
     "k": "مجتمع",
     "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
    },
    {
     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة"
    },
    {
     "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
-   },
-   {
-    "u": "eco-remittances-116-billion-october-2026.html",
-    "n": "5",
-    "k": "اقتصاد",
-    "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
    }
   ],
   "economy.html": [
@@ -86,182 +86,182 @@
   ],
   "sports.html": [
    {
-    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+   },
+   {
+    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "n": "2",
     "k": "مجتمع",
     "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
    },
    {
     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة"
    },
    {
     "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
-   },
-   {
-    "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
    }
   ],
   "culture.html": [
    {
-    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+   },
+   {
+    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "n": "2",
     "k": "مجتمع",
     "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
    },
    {
     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة"
    },
    {
     "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
-   },
-   {
-    "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "4",
-    "k": "سياسة",
-    "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
    }
   ],
   "world.html": [
    {
-    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+   },
+   {
+    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "n": "2",
     "k": "مجتمع",
     "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
    },
    {
     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة"
    },
    {
     "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
-   },
-   {
-    "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
    }
   ],
   "society.html": [
    {
-    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
+    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+   },
+   {
+    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
+    "n": "2",
     "k": "اقتصاد",
     "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة"
    },
    {
     "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
-   },
-   {
-    "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "4",
-    "k": "سياسة",
-    "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
    }
   ],
   "health.html": [
    {
-    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+   },
+   {
+    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "n": "2",
     "k": "مجتمع",
     "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
    },
    {
     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة"
    },
    {
     "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
-   },
-   {
-    "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
    }
   ],
   "tech.html": [
    {
-    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
     "n": "1",
+    "k": "اقتصاد",
+    "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+   },
+   {
+    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "n": "2",
     "k": "مجتمع",
     "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
    },
    {
     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
-    "n": "2",
+    "n": "3",
     "k": "اقتصاد",
     "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة"
    },
    {
     "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
-    "n": "3",
+    "n": "4",
     "k": "طنجة",
     "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
    },
    {
     "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
-    "n": "4",
+    "n": "5",
     "k": "ثقافة وفن",
     "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
-   },
-   {
-    "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "n": "5",
-    "k": "سياسة",
-    "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
    }
   ]
  }

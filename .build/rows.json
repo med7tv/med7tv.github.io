@@ -103,9 +103,10 @@
   },
   "economy.html": {
    "groups": [
-    61
+    62
    ],
    "order": [
+    "eco-gdp-growth-q3-2026-agriculture-2026.html",
     "eco-arms-ammunition-imports-2025-wits-2026.html",
     "eco-remittances-116-billion-october-2026.html",
     "eco-dam-reserves-two-years-drinking-water-2026.html",
@@ -4720,6 +4721,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "economy.html|eco-gdp-growth-q3-2026-agriculture-2026.html": {
+   "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
+   "dek": "إغلاق الحسابات الوطنية للفصل الثالث: القيمة المضافة الفلاحية زادت 21,5 في المائة والقطاع الثانوي انكمش 1,2 في المائة",
+   "img": "<img src=\"https://mawja7.com/olive-mill-intake-illustrative-2026t.jpg\" alt=\"زيتون أخضر وأسود مجمّع في حاوية استقبال داخل منشأة تحويل\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
   }
  }
 }

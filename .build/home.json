@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
+     "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/olive-mill-intake-illustrative-2026t.jpg\" alt=\"زيتون أخضر وأسود مجمّع في حاوية استقبال داخل منشأة تحويل\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع",
+     "date": "31 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/port-crane-illustrative-2026t.jpg\" alt=\"رافعات حاويات في ميناء مع صناديق مصفاة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة",
      "date": "31 دجنبر 2026",
-     "dek": ""
+     "dek": "بيانات الأمم المتحدة للتجارة: من 119.8 مليون دولار سنة 2024 إلى 43.2 مليونا سنة 2025، فيما ارتفعت إسبانيا نحو النصف والتشيك بأكثر من أربعة أضعاف"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/massira-reservoir-2026-12-30t.jpg\" alt=\"ماء سد المسيرة عند ضفة جرفها الانحسار\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة",
      "date": "30 دجنبر 2026",
-     "dek": "وزير التجهيز والماء والغابات يقول بمجلس المستشارين إن المخزون الحالي يكفي سنتين من الماء الصالح للشرب في المتوسط، بنسبة ملء 64,5 في المائة تتراوح بين 41 في المائة بدرعة-واد نون و82 في المائة بتانسيفت"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال",
-     "date": "30 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/zakoura-watermelon-clearance-2026-12-30t.jpg\" alt=\"جرافتان في حقل أُتلفت فيه زراعة البطيخ بزاكورة\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "زاكورة: إتلاف 17 هكتارا من زراعات البطيخ المخالفة بتاكونيت",
      "date": "30 دجنبر 2026",
      "dek": ""
     }
@@ -525,6 +525,11 @@
  ],
  "tline": [
   {
+   "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+  },
+  {
    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
    "date": "31 دجنبر 2026",
    "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
@@ -543,11 +548,6 @@
    "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
    "date": "30 دجنبر 2026",
    "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
-  },
-  {
-   "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
   }
  ],
  "ticker": [
@@ -560,6 +560,11 @@
    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
    "date": "31 دجنبر 2026",
    "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
+  },
+  {
+   "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
   },
   {
    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
@@ -665,14 +670,17 @@
    "u": "culture-tangier-exhibition-250-american-friendship-2026.html",
    "date": "30 دجنبر 2026",
    "title": "معرض بطنجة يحتفي بـ250 عاما على الصداقة المغربية الأمريكية"
-  },
-  {
-   "u": "culture-rabat-university-film-festival-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "مهرجان الرباط للسينما الجامعية: 20 فيلما من 96 على سبع جوائز"
   }
  ],
  "stories": [
+  {
+   "cls": "c-economy",
+   "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
+   "au": "415",
+   "k": "اقتصاد",
+   "img": "https://mawja7.com/olive-mill-intake-illustrative-2026t.jpg",
+   "title": "نمو الاقتصاد 4,3 في المائة في الفصل الثالث"
+  },
   {
    "cls": "c-society",
    "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
@@ -864,21 +872,23 @@
    "img": "https://mawja7.com/cobra-venom-illustrative-2026-12-29t.jpg",
    "k": "علوم وتكنولوجيا",
    "title": "سم الكوبرا المغربية في دراسة ضد سرطان الأطفال"
-  },
-  {
-   "cls": "c-society",
-   "u": "soc-preschool-coverage-82-percent-2026.html",
-   "au": "374",
-   "img": "https://mawja7.com/education-minister-parliament-2026-12-29t.jpg",
-   "k": "مجتمع",
-   "title": "تغطية التعليم الأولي تبلغ 82.3 في المائة"
   }
  ],
  "hero": {
-  "cls": "hero c-society",
+  "cls": "hero c-economy",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/olive-mill-intake-illustrative-2026.jpg",
+    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
+    "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "31 دجنبر 2026"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/courtroom-chamber-empty-illustrative-2026.jpg",
     "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
     "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين",
@@ -915,16 +925,6 @@
     "whole": false,
     "ar": "",
     "k": "ثقافة وفن",
-    "d": "30 دجنبر 2026"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28.jpg",
-    "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-    "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية",
-    "whole": false,
-    "ar": "",
-    "k": "سياسة",
     "d": "30 دجنبر 2026"
    }
   ]
