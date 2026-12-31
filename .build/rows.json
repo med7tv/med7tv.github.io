@@ -2,9 +2,10 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    50
+    51
    ],
    "order": [
+    "tan-tahaddart-two-units-chinese-consortium-2026.html",
     "tan-cervantes-theatre-equipment-tender-2026.html",
     "tan-amendis-tangier-tetouan-25-years-2026.html",
     "tan-larache-old-courthouse-demolition-2026.html",
@@ -4693,6 +4694,14 @@
    "chip": "ثقافة وفن",
    "k": "ثقافة وفن",
    "cls": "c-culture th"
+  },
+  "tangier.html|tan-tahaddart-two-units-chinese-consortium-2026.html": {
+   "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
+   "dek": "طاقة المغرب وناريفا تسندان المشروع لتحالف يضم شركة مغربية ومجموعتين صينيتين، مع أنبوب غاز بطول 14 كيلومترا ومحطة تحويل بجهد 400 كيلوفولط",
+   "img": "<img src=\"https://mawja7.com/thermal-power-station-illustrative-2026t.jpg\" alt=\"محطة كهرباء حرارية بمدخنة مخططة وبرج تبريد في واد مشجر\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-tangier th"
   }
  }
 }
