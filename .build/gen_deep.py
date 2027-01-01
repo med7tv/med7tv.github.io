@@ -16,6 +16,7 @@ Usage:
     python3 .build/gen_deep.py --check [--only politics.html]
     python3 .build/gen_deep.py --write [--only politics.html]
 """
+import rows_registry
 import html, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
