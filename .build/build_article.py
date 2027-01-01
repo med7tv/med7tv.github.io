@@ -13,6 +13,7 @@ run at the end, and the preflight has the last word.
 The body, summary, key points and title are the news side's words. This script
 formats them and never rewrites them.
 """
+import rows_registry
 import base64
 import datetime
 import json
