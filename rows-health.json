@@ -1,0 +1,584 @@
+{
+ "sections": {
+  "health.html": {
+   "groups": [
+    59
+   ],
+   "order": [
+    "health-hospital-working-hours-review-2027.html",
+    "health-doctors-regional-disparity-2027.html",
+    "health-jerada-silicosis-screening-days-2027.html",
+    "health-medicine-imports-12-66-billion-2025.html",
+    "health-atropine-promopharm-lot-recall-2026.html",
+    "health-blood-agency-stock-centres-2026.html",
+    "health-hospital-upgrade-tenders-701-million-2026.html",
+    "health-rural-health-services-four-levels-2026.html",
+    "health-bouchawen-rural-health-centre-closure-2026.html",
+    "health-food-chemical-residues-monitoring-2026.html",
+    "health-nurses-union-escalation-2026.html",
+    "health-drug-supplies-8000-posts-house-2026.html",
+    "health-khenifra-hospital-2028-appointment-2026.html",
+    "health-leishmaniasis-essaouira-study-2026.html",
+    "health-el-oirdi-lifestyle-scale-workers-2026.html",
+    "health-dakhla-regional-hospital-oued-eddahab-2026.html",
+    "health-hospitals-47-measures-circular-82-2026.html",
+    "health-maternal-mortality-survey-seventh-2026.html",
+    "health-blood-agency-donor-centre-tender-2026.html",
+    "health-45-primary-health-facilities-four-regions-2026.html",
+    "health-blood-agency-platelet-device-2026.html",
+    "health-minister-emergency-measures-2026.html",
+    "health-moroccan-surgeon-florence-retina.html",
+    "soc-health-reference-tariff-2006.html",
+    "health-mers-china-who-2026.html",
+    "health-private-sector-cheques-bijou-2026.html",
+    "health-cannabis-medical-casablanca-2026.html",
+    "health-uhc-tokyo-forum-2026.html",
+    "health-east-hospitals-visit-2026.html",
+    "health-government-committee-health-sector-2026.html",
+    "health-minister-circular-47-measures-2026.html",
+    "health-health-groups-meeting-mobilisation.html",
+    "health-leishmaniasis-errachidia-written-question.html",
+    "health-king-warns-health-sector.html",
+    "health-saudi-cardiac-mission-tangier-december.html",
+    "health-azilal-medical-caravans-1411.html",
+    "health-footballers-mnd-risk-study.html",
+    "health-moroccan-ai-brain-tumor-mri-research.html",
+    "health-tanger-hospital-workplace-stress-study.html",
+    "health-agadir-spoiled-meat-seizure.html",
+    "health-high-cost-drugs-distribution-inquiry.html",
+    "health-dental-education-symposium-casablanca.html",
+    "health-ouarzazate-leishmaniasis-emergency-plan.html",
+    "health-amo-cour-des-comptes-11-6-million.html",
+    "health-ibn-sina-chu-laayoune-december.html",
+    "health-drug-shortage-five-axes.html",
+    "health-who-ebola-drc-fighting.html",
+    "health-who-amr-independent-panel.html",
+    "health-rural-primary-care-2221.html",
+    "health-who-wash-3-8-million-lives.html",
+    "health-aids-sidaction-2026.html",
+    "world-unsc-2840-health-care.html",
+    "health-pharmacists-supply-substitution.html",
+    "soc-disability-survey.html",
+    "health-afrobarometer-bribes.html",
+    "health-nurses-parliament-protest.html",
+    "health-pj21-hmidi.html",
+    "health-chu-ibn-sina-rabat.html",
+    "health-caravan-fahs-anjra.html",
+    "health-diphtheria.html"
+   ],
+   "lead": 1,
+   "older": [
+    "health-adhd-meds.html",
+    "health-has-session.html",
+    "health-budget-2027.html"
+   ]
+  }
+ },
+ "rows": {
+  "health.html|health-dental-education-symposium-casablanca.html": {
+   "u": "health-dental-education-symposium-casablanca.html",
+   "dek": "120 مشاركا من 32 دولة وورشات حول معايير التكوين، واللقاء يتواصل يوم 12 دجنبر قبل «مدرسة العمداء».",
+   "img": "<img src=\"https://mawja7.com/images/883ad36d7at.jpg\" alt=\"عيادة أسنان مجهزة وفارغة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-ouarzazate-leishmaniasis-emergency-plan.html": {
+   "u": "health-ouarzazate-leishmaniasis-emergency-plan.html",
+   "dek": "خطة طوارئ تشمل مكافحة القوارض والنواقل وتحسين الظروف البيئية، في اجتماع خصص أيضا لمواجهة موجة البرد.",
+   "img": "<img src=\"https://mawja7.com/images/5a9279e61b.jpg\" alt=\"بستان نخيل كثيف تحت سماء صافية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-amo-cour-des-comptes-11-6-million.html": {
+   "u": "health-amo-cour-des-comptes-11-6-million.html",
+   "dek": "التقرير السنوي للمجلس الأعلى للحسابات: 28.8 مليون مسجل و25.1 مليون مستفيد فعلي، وتحصيل لا يتجاوز 45 في المائة لدى غير الأجراء.",
+   "img": "<img src=\"https://mawja7.com/images/5db31532c4t.jpg\" alt=\"ممر مستشفى فسيح بنوافذ\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-ibn-sina-chu-laayoune-december.html": {
+   "u": "health-ibn-sina-chu-laayoune-december.html",
+   "dek": "وزير الصحة والحماية الاجتماعية: 1089 سريرا بابن سينا و500 سرير بالعيون، ضمن خمسة مراكز جامعية قيد الإنجاز بسعة 2985 سريرا.",
+   "img": "<img src=\"https://mawja7.com/images/5ea00b5f7ft.jpg\" alt=\"محلول وريدي معلق في بيئة استشفائية دون أشخاص\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-drug-shortage-five-axes.html": {
+   "u": "health-drug-shortage-five-axes.html",
+   "dek": "الوزير يونس بجيجو أمام مجلس المستشارين: رقمنة المرصد الوطني للأدوية، وإنذار مبكر، ولائحة وطنية دينامية للأدوية ذات الأولوية.",
+   "img": "<img src=\"1-health-drug-shortage.jpg\" alt=\"أشرطة معدنية معبأة بأقراص دوائية بألوان مختلفة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-who-ebola-drc-fighting.html": {
+   "u": "health-who-ebola-drc-fighting.html",
+   "dek": "المنظمة حذرت يوم 8 دجنبر من موجة جديدة محتملة بعد إغلاق 18 منشأة صحية في نيزي وتعطل الإمدادات أسبوعين، والحصيلة المعلنة حتى 2 دجنبر: 12,550 إصابة و6,209 وفيات في ثماني مقاطعات.",
+   "img": "<img src=\"https://mawja7.com/health-worker-ppe-pexels-2026t.jpg\" alt=\"عاملة صحية بقفازات ونظارات واقية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-who-amr-independent-panel.html": {
+   "u": "health-who-amr-independent-panel.html",
+   "dek": "حسب منظمة الصحة العالمية، أُطلقت في أبوجا هيئة مستقلة للأدلة ضد مقاومة مضادات الميكروبات تضم 30 خبيرا مستقلا.",
+   "img": "<img src=\"https://mawja7.com/images/07bd4a9d29t.jpg\" alt=\"ثلاث علب بتري تحتوي مزارع بكتيرية في مختبر\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-rural-primary-care-2221.html": {
+   "u": "health-rural-primary-care-2221.html",
+   "dek": "حسب السفير 24، عرضت وزارة الصحة حصيلة تأهيل المؤسسات الصحية بالعالم القروي والبرنامج المقرر للسنوات الثلاث المقبلة.",
+   "img": "<img src=\"https://mawja7.com/images/ee38a3e9f7t.jpg\" alt=\"غرفة فحص في عيادة حديثة بمعدات طبية وكرسي فحص، بلا أشخاص\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-who-wash-3-8-million-lives.html": {
+   "u": "health-who-wash-3-8-million-lives.html",
+   "dek": "حسب منظمة الصحة العالمية، تراجعت الوفيات المرتبطة بالمياه غير الآمنة والصرف الصحي إلى النصف تقريبا منذ 2000، لكن التقدم يتباطأ.",
+   "img": "<img src=\"https://mawja7.com/images/0cba8803d8t.jpg\" alt=\"صنبور مياه شرب في شارع\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-aids-sidaction-2026.html": {
+   "u": "health-aids-sidaction-2026.html",
+   "dek": "حسب الجمعية، نحو 1100 إصابة جديدة سنويا، وحملة «سيداكسيون المغرب» تمتد طوال دجنبر تحت شعار «لنكسر الصمت».",
+   "img": "<img src=\"https://mawja7.com/images/f3bf15b0e1t.jpg\" alt=\"شريط أحمر للتوعية بالسيدا على سترة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|world-unsc-2840-health-care.html": {
+   "u": "world-unsc-2840-health-care.html",
+   "dek": "13 دولة أيدت القرار وامتنعت روسيا والولايات المتحدة. ويطالب الأطراف بالسماح بالوصول الطبي والإنساني دون عوائق.",
+   "img": "<img src=\"https://mawja7.com/images/8aeea19d00t.jpg\" alt=\"ممر مستشفى فارغ\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
+  },
+  "health.html|health-chu-ibn-sina-rabat.html": {
+   "u": "health-chu-ibn-sina-rabat.html",
+   "dek": "المشروع يضم برجا استشفائيا بيئيا وبرجا لأمراض القلب والشرايين، دون تحديد موعد للافتتاح.",
+   "img": "<img src=\"https://mawja7.com/images/1172c35e41t.jpg\" alt=\"صورة توضيحية عامة لمبنى حديث\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-pharmacists-supply-substitution.html": {
+   "u": "health-pharmacists-supply-substitution.html",
+   "dek": "الانقطاعات لم تعد بالحجم نفسه، لكن بعض الأصناف تغيب أحيانا. ودعوة إلى تفعيل حق الصيدلي في استبدال الدواء.",
+   "img": "<img src=\"https://mawja7.com/images/687be10e07t.jpg\" alt=\"أشرطة أقراص دوائية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|soc-disability-survey.html": {
+   "u": "soc-disability-survey.html",
+   "dek": "نتائج البحث الوطني الثالث حول الإعاقة، الأول منذ 12 سنة: 8.6 في المائة من السكان البالغين سنتين فما فوق، و28.4 في المائة من الأسر تضم شخصا في وضعية إعاقة، و57.6 في المائة بلا أي مستوى دراسي.",
+   "img": "<img src=\"https://mawja7.com/wheelchair-symbol-ground-pexels-2026t.jpg\" alt=\"رمز الكرسي المتحرك مرسوم على الرصيف، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "health.html|health-afrobarometer-bribes.html": {
+   "u": "health-afrobarometer-bribes.html",
+   "dek": "قال 37 في المائة من مستعملي الخدمات الصحية العمومية إنهم دفعوا رشوة، مقابل 22 في المائة كمتوسط إفريقي، حسب أفروباروميتر.",
+   "img": "<img src=\"https://mawja7.com/images/f2667e4627t.jpg\" alt=\"قاعة انتظار في مركز صحي\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-nurses-parliament-protest.html": {
+   "u": "health-nurses-parliament-protest.html",
+   "dek": "أكثر من 1800 ممرض وتقني في وقفة بالرباط، والنقابة تعلن مقاطعة التقارير باستثناء الاستعجال.",
+   "img": "<img src=\"https://mawja7.com/images/479e419ef4t.jpg\" alt=\"ممرضتان في ممر مستشفى\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-pj21-hmidi.html": {
+   "u": "health-pj21-hmidi.html",
+   "dek": "المتحور PJ.2.1 انتشر في أكثر من 18 دولة، واللقاحات المحدثة ما زالت فعالة ضده حسب حمضي.",
+   "img": "<img src=\"https://mawja7.com/images/a75104a3bct.jpg\" alt=\"رسم مجهري توضيحي لفيروسات كورونا\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-caravan-fahs-anjra.html": {
+   "u": "health-caravan-fahs-anjra.html",
+   "dek": "نحو 40 طبيبا و500 مستفيد بجماعة قصر المجاز.",
+   "img": "<img src=\"https://mawja7.com/images/d853c99063t.jpg\" alt=\"سماعة طبية على خلفية زرقاء\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-adhd-meds.html": {
+   "u": "health-adhd-meds.html",
+   "dek": "الدواء الوحيد سُحب من السوق والبديل ينتظر الترخيص، وأسر تلجأ إلى استيراد فردي معقد أو إلى علبة يتجاوز ثمنها 1000 درهم.",
+   "img": "<img src=\"https://mawja7.com/images/a7e80ef364t.jpg\" alt=\"يد بقفاز طبي تحمل علبة أقراص\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-has-session.html": {
+   "u": "health-has-session.html",
+   "dek": "المجلس يصادق على التوجه الاستراتيجي وأنظمة التنظيم والسير تحت رئاسة المصطفى أبومعروف.",
+   "img": "<img src=\"https://mawja7.com/images/cb9732809ct.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة وكراسي\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-budget-2027.html": {
+   "u": "health-budget-2027.html",
+   "dek": "زيادة بنسبة 9,32 في المائة، وأكثر من 32 مليون مستفيد من التغطية الصحية.",
+   "img": "<img src=\"https://mawja7.com/images/7f9bd9238et.jpg\" alt=\"سماعة طبية على خلفية صفراء\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-diphtheria.html": {
+   "u": "health-diphtheria.html",
+   "dek": "الحصيلة من مقابلة لمسؤول بالوزارة بتاريخ 9 نونبر وليست إعلانا جديدا.",
+   "img": "<img src=\"https://mawja7.com/images/c0f52eaa96t.jpg\" alt=\"صورة توضيحية طبية عامة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th",
+   "date": "6 دجنبر 2026"
+  },
+  "health.html|health-agadir-spoiled-meat-seizure.html": {
+   "u": "health-agadir-spoiled-meat-seizure.html",
+   "dek": "رئيس قسم البيئة بالجماعة قال إن المكان ضم تجهيزات لتحضير الكفتة وطحن اللحوم، وإن المواد كانت موجهة إلى محلات تجارية",
+   "img": "<img src=\"https://mawja7.com/images/ac2a79130dt.jpg\" alt=\"صورة توضيحية لمستودع برفوف معدنية فارغة، وليست للمكان موضوع الخبر\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-tanger-hospital-workplace-stress-study.html": {
+   "u": "health-tanger-hospital-workplace-stress-study.html",
+   "dek": "بحث لجامعة عبد المالك السعدي شمل 221 مهنيا صحيا وإداريا بعمالة طنجة أصيلة، ووجد أن التوازن بين الحياة المهنية والشخصية هو العامل الأكثر ارتباطا بتعزيز الانتماء.",
+   "img": "<img src=\"https://mawja7.com/images/e8f9da96f4t.jpg\" alt=\"ممر طويل واسع ومضيء في مؤسسة صحية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-moroccan-ai-brain-tumor-mri-research.html": {
+   "u": "health-moroccan-ai-brain-tumor-mri-research.html",
+   "dek": "دراستان في العدد نفسه من مجلة علمية واحدة، وقاعدة بيانات تتجاوز سبعة آلاف صورة.",
+   "img": "<img src=\"https://mawja7.com/images/02ef1fb2b3t.jpg\" alt=\"مجسم للدماغ بلون فاتح موضوع على طبق أزرق، صورة توضيحية لموضوع الدماغ وليست صورة مريض ولا صورة أشعة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-footballers-mnd-risk-study.html": {
+   "u": "health-footballers-mnd-risk-study.html",
+   "dek": "بحث شمل أكثر من ستة وعشرين ألف لاعب بريطاني سابق، عرضت نتائجه في مؤتمر علمي، ويؤكد باحثوه أنه لا يثبت أن كرة القدم تسبب المرض.",
+   "img": "<img src=\"https://mawja7.com/images/eff5f87810t.jpg\" alt=\"مدرجات ملعب فارغة بمقاعد خضراء من زاوية عالية، بلا لاعبين ولا جمهور، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-azilal-medical-caravans-1411.html": {
+   "u": "health-azilal-medical-caravans-1411.html",
+   "dek": "عشر جماعات ترابية شملتها القوافل بين 4 و12 دجنبر، في إطار عملية «رعاية» والاستعداد لموجة البرد.",
+   "img": "<img src=\"https://mawja7.com/soc-medical-care-2026t.jpg\" alt=\"سماعة طبية على خلفية بيضاء\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-saudi-cardiac-mission-tangier-december.html": {
+   "u": "health-saudi-cardiac-mission-tangier-december.html",
+   "dek": "25 متطوعا من مركز الملك سلمان للإغاثة يعملون بالمركز الاستشفائي الجامعي محمد السادس إلى غاية 19 دجنبر، مع تكوين أطر مغربية.",
+   "img": "<img src=\"https://mawja7.com/stethoscope-white-illustrative-2027t.jpg\" alt=\"سماعة طبية سوداء على سطح أبيض، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-king-warns-health-sector.html": {
+   "u": "health-king-warns-health-sector.html",
+   "dek": "بلاغ للديوان الملكي عقب المجلس الوزاري ليوم الاثنين 14 دجنبر يشير إلى ضعف غير مبرر في البنيات الصحية ونقص الخدمات في باقي الجهات، ويستثني الرباط من الوضع العام.",
+   "img": "<img src=\"https://mawja7.com/king-health-council-2026t.jpg\" alt=\"الملك محمد السادس جالسا إلى مكتب، وخلفه ولي العهد\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-high-cost-drugs-distribution-inquiry.html": {
+   "u": "health-high-cost-drugs-distribution-inquiry.html",
+   "dek": "طالبت كونفدرالية نقابات صيادلة المغرب وزارة الصحة بفتح تحقيق في مسالك توزيع وصرف الأدوية مرتفعة الثمن، بعد شكايات من حصر توزيع بعضها في 43 صيدلية ومصحات خاصة.",
+   "img": "<img src=\"https://mawja7.com/images/8551690324t.jpg\" alt=\"أدوية مرتفعة الثمن: صيادلة المغرب يطالبون بتحقيق في مسالك التوزيع\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-leishmaniasis-errachidia-written-question.html": {
+   "u": "health-leishmaniasis-errachidia-written-question.html",
+   "dek": "النائب محمد كراوي يسأل عن التدابير الاستعجالية والإحصائيات المحدثة والأدوية والأطر الطبية بالمناطق المتضررة، والوزارة لم تجب بعد.",
+   "img": "<img src=\"https://mawja7.com/errachidia-oasis-2026t.jpg\" alt=\"سهل ترابي أحمر تعبره بساتين كثيفة في محيط الرشيدية، وتلة منخفضة على الأفق، تحت سماء ضبابية شاحبة في الصباح\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-health-groups-meeting-mobilisation.html": {
+   "u": "health-health-groups-meeting-mobilisation.html",
+   "dek": "وزير الصحة يونس بجيجو ترأس الاجتماع السادس لمؤتمر المجموعات الصحية الترابية ووكالات الصحة، وحضره المديرون الستة المعينون حديثا إلى جانب المديرين الجهويين والمفتش العام.",
+   "img": "<img src=\"https://mawja7.com/hospital-moulay-youssef-rabat-2026t.jpg\" alt=\"واجهة المركز الاستشفائي مولاي يوسف بالرباط عند المغرب، مبنى أبيض بواجهة زخرفية وعلم المغرب فوق السطح\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-government-committee-health-sector-2026.html": {
+   "u": "health-government-committee-health-sector-2026.html",
+   "dek": "الاجتماع انعقد بالرباط بعد بلاغ الديوان الملكي، وخلص إلى لجنة تقنية وطنية تبدأ أشغالها الخميس تليها لجان محلية",
+   "img": "<img src=\"https://mawja7.com/health-gov-committee-2026t.jpg\" alt=\"اجتماع حكومي حول قطاع الصحة بالرباط\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-minister-circular-47-measures-2026.html": {
+   "u": "health-minister-circular-47-measures-2026.html",
+   "dek": "بجيجو وجّه الدورية إلى الإدارة المركزية ومديري المجموعات الصحية الترابية ووكالتي الدم والأدوية، وتنص على إعادة تشغيل التجهيزات المتوقفة داخل 30 يوما وبرنامج تنفيذ داخل سبعة أيام.",
+   "img": "<img src=\"https://mawja7.com/health-circular-medical-imaging-pexels-2026t.jpg\" alt=\"جهاز تصوير طبي داخل قاعة مستشفى\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-east-hospitals-visit-2026.html": {
+   "u": "health-east-hospitals-visit-2026.html",
+   "dek": "زيارة ميدانية أمس السبت شملت أوراش المراكز الاستشفائية الإقليمية الثلاثة بجهة الشرق، في إطار تتبع التوجيهات الملكية لإصلاح المنظومة الصحية.",
+   "img": "<img src=\"https://mawja7.com/hospital-building-dusk-pexels-2026t.jpg\" alt=\"واجهة مبنى حديث عند الغسق في سماء صافية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-uhc-tokyo-forum-2026.html": {
+   "u": "health-uhc-tokyo-forum-2026.html",
+   "dek": "منتدى طوكيو رفيع المستوى للتغطية الصحية الشاملة، الذي استضافته اليابان والبنك الدولي ومنظمة الصحة العالمية يوم 12 دجنبر، أعلن أولويات وتعهدات جديدة للدفعة الثانية من الدول.",
+   "img": "<img src=\"https://mawja7.com/health-uhc-tokyo-forum-2026t.jpg\" alt=\"قادة ومشاركون في منتدى طوكيو للتغطية الصحية الشاملة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-cannabis-medical-casablanca-2026.html": {
+   "u": "health-cannabis-medical-casablanca-2026.html",
+   "dek": "اليوم العلمي الثاني حول الاستعمال العلاجي للقنب الهندي بالدار البيضاء كشف حصيلة أربع سنوات: أربعة تراخيص لتسويق أدوية قائمة على النبتة، و177 شهادة تسجيل بين مكملات غذائية ومنتجات تجميلية، مع إقرار بفجوة بين المجهود الصناعي والوصف الطبي.",
+   "img": "<img src=\"https://mawja7.com/medical-cannabis-lab-pexels-2026t.jpg\" alt=\"طاولة مختبر بأدوات زجاجية وأقراص وعبوات دواء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-mers-china-who-2026.html": {
+   "u": "health-mers-china-who-2026.html",
+   "dek": "إشعار منظمة الصحة العالمية يقول إن السلطات الصينية أبلغتها في 18 دجنبر بثلاث حالات مؤكدة في أورومتشي، جميعها فوق الخمسين ولها أمراض مزمنة، مع متابعة 367 مخالطا دون تسجيل إصابات ثانوية حتى الآن",
+   "img": "<img src=\"https://mawja7.com/mers-cov-particle-micrograph-2026-12-30t.jpg\" alt=\"صورة مجهرية إلكترونية ملوّنة لجسيمات فيروس كورونا المسبب لمتلازمة الشرق الأوسط التنفسية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-private-sector-cheques-bijou-2026.html": {
+   "u": "health-private-sector-cheques-bijou-2026.html",
+   "dek": "لقاء تشاوري مع الهيئات النقابية والمهنية للقطاع الصحي الخاص ينتهي بالإعلان عن تصد صارم لشيكات الضمان والأداء خارج الفوترة الرسمية، وعن بنية إدارية جديدة بالوزارة وتسريع مراجعة التعريفة الوطنية المرجعية",
+   "img": "<img src=\"https://mawja7.com/min-bijou-official-2026t.jpg\" alt=\"صورة رسمية لوزير الصحة والحماية الاجتماعية يونس بجيجو، رجل بنظارات وبدلة سوداء وربطة عنق داكنة، وخلفه علم المغرب\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|soc-health-reference-tariff-2006.html": {
+   "u": "soc-health-reference-tariff-2006.html",
+   "dek": "الشبكة المغربية للدفاع عن الحق في الصحة تطالب بمراجعة متزامنة للتعريفة الوطنية المرجعية ونسب التعويض، وبسقف لنفقات الأسر، بعد التنبيه الملكي على اختلالات المنظومة الصحية",
+   "img": "<img src=\"https://mawja7.com/gov-room-3-illustrative-2026t.jpg\" alt=\"كراسي برتقالية حول طاولة خشبية في قاعة اجتماع\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-moroccan-surgeon-florence-retina.html": {
+   "u": "health-moroccan-surgeon-florence-retina.html",
+   "dek": "الدكتور محمد زيدي، استشاري طب العيون وجراح الشبكية، شارك للمرة الثانية في مؤتمر فلوريتينا بإيطاليا، وكان الطبيب الوحيد من إفريقيا في برنامجه الجراحي المباشر بتقنية ثلاثية الأبعاد",
+   "img": "<img src=\"https://mawja7.com/health-moroccan-surgeon-florence-2026t.jpg\" alt=\"فريق طبي داخل قاعة عمليات مجهزة بشاشة ثلاثية الأبعاد\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-minister-emergency-measures-2026.html": {
+   "u": "health-minister-emergency-measures-2026.html",
+   "dek": "بجيجو يعترف أمام لجنة القطاعات الاجتماعية بمجلس النواب باستمرار الفجوة بين الموارد المعبأة وأثرها على حياة المواطنين، ويعلن تفتيش المصحات الخاصة وتجديد التجهيزات وتشغيل قاعات العمليات الموقفة",
+   "img": "<img src=\"https://mawja7.com/health-minister-emergency-measures-2026-pexels-14555548t.jpg\" alt=\"واجهة مبنى حكومي بنوافذ منتظمة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-blood-agency-platelet-device-2026.html": {
+   "u": "health-blood-agency-platelet-device-2026.html",
+   "dek": "الوكالة المغربية للدم ومشتقاته والمدرسة الوطنية العليا للفنون والمهن بحرم الرباط توقعان اتفاقية إطار تطلق مشروع تصميم وتصنيع الجهاز، وتنظمان في اليوم نفسه حملة للتبرع بالدم لفائدة الطلبة.",
+   "img": "<img src=\"https://mawja7.com/lab-bench-illustrative-2026t.jpg\" alt=\"أدوات مختبر طبي على طاولة بيضاء بينها أنابيب وقرص وقطارة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-45-primary-health-facilities-four-regions-2026.html": {
+   "u": "health-45-primary-health-facilities-four-regions-2026.html",
+   "dek": "خمس وعشرون منشأة بفاس-مكناس وأربعة عشر بسوس-ماسة وخمس ببني ملال-خنيفرة وواحدة بالرباط-سلا-القنيطرة دخلت الخدمة بعد إعادة التأهيل والتجهيز، مع تفقد أشغال المستشفيين الجهوي والجامعي ببني ملال.",
+   "img": "<img src=\"https://mawja7.com/hospital-block-illustrative-2026t.jpg\" alt=\"واجهة مبنى مؤسساتي حديث بصفائح بيضاء ونوافذ شريطية وحديقة صغيرة أمامه، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-blood-agency-donor-centre-tender-2026.html": {
+   "u": "health-blood-agency-donor-centre-tender-2026.html",
+   "dek": "صفقة دولية مفتوحة بقيمة أربعة وثلاثين مليونا ومائتين وأربعة عشر ألف درهم، تشمل مركزا متعدد القنوات ومائة مستشار هاتفي وتطبيقا للمتبرعين وربطا بالنظام المرجعي للمعطيات الطبية.",
+   "img": "<img src=\"https://mawja7.com/blood-donor-arm-illustrative-2026t.jpg\" alt=\"ذراع متبرع بالدم وأنبوب سحب على مسند، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-maternal-mortality-survey-seventh-2026.html": {
+   "u": "health-maternal-mortality-survey-seventh-2026.html",
+   "dek": "المسح الوطني السابع حول السكان وصحة الأسرة يسجل تراجعا بنحو اثنين وثلاثين في المائة في وفيات الأمهات، وتحسنا في تتبع الحمل والتغذية والتلقيح، مع تحذير الوزير من الحصبة والدفتيريا.",
+   "img": "<img src=\"https://mawja7.com/pregnancy-maternity-illustrative-2026t.jpg\" alt=\"امرأة حامل بفستان برتقالي تضع يدها على بطنها، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-hospitals-47-measures-circular-82-2026.html": {
+   "u": "health-hospitals-47-measures-circular-82-2026.html",
+   "dek": "اجتماع موسع بالرباط بعد أسبوع من صدور الدورية الوزارية رقم اثنين وثمانين: الجهات الاثنتي عشرة تحيل نتائج التشخيص الميداني داخل الأجل المحدد، ولجان قيادة في كل مجموعة صحية ترابية ومسؤول عن كل محور من المحاور التسعة، والأولوية لتقليص آجال الاستشارات المتخصصة والفحوصات التكميلية والعمليات الجراحية.",
+   "img": "<img src=\"https://mawja7.com/clinic-waiting-chairs-illustrative-2026t.jpg\" alt=\"صف من كراسي انتظار برتقالية في فضاء صحي، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-dakhla-regional-hospital-oued-eddahab-2026.html": {
+   "u": "health-dakhla-regional-hospital-oued-eddahab-2026.html",
+   "dek": "وزير الصحة يونس بجيجو يعطي انطلاقة خدمات المركز الاستشفائي الجهوي الجديد وادي الذهب بالداخلة، على مساحة عشرين ألف متر مربع تقريبا وبكلفة تناهز ثلاثمائة وأربعة ملايين درهم، بطاقة مائة وواحد سرير وعشرين تخصصا طبيا.",
+   "img": "<img src=\"https://mawja7.com/hospital-ward-empty-illustrative-2026t.jpg\" alt=\"غرفة استشفاء حديثة فارغة بأسرّة بيضاء وستائر عزل زرقاء وضوء نهاري، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-el-oirdi-lifestyle-scale-workers-2026.html": {
+   "u": "health-el-oirdi-lifestyle-scale-workers-2026.html",
+   "dek": "دراسة منشورة في 23 دجنبر 2026 تعرض أداة من 84 سؤالا في سبعة محاور لأنماط عيش العاملين، اجتازت اختبار الصياغة بالعربية والفرنسية وتقييم سبعة خبراء، ويؤكد صاحبها أنها ليست معدة بعد للاستعمال بالدرجات.",
+   "img": "<img src=\"https://mawja7.com/vegetables-still-life-lifestyle-illustrative-2026t.jpg\" alt=\"خضر وفواكه على خلفية داكنة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-leishmaniasis-essaouira-study-2026.html": {
+   "u": "health-leishmaniasis-essaouira-study-2026.html",
+   "dek": "تحليل 984 حالة مشتبهة بين 2020 و2024: السكن في بؤرة معروفة أقوى ارتباط بالنتيجة الإيجابية، والمؤشرات المناخية لم تظهر أثرا مستقلا واضحا",
+   "img": "<img src=\"https://mawja7.com/lab-filtration-illustrative-2026t.jpg\" alt=\"قمع زجاجي في مختبر تحته قارورة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-khenifra-hospital-2028-appointment-2026.html": {
+   "u": "health-khenifra-hospital-2028-appointment-2026.html",
+   "dek": "وثيقة المستشفى الإقليمي بخنيفرة حملت موعدا في 2 فبراير 2028، وإدارة المؤسسة تقول إن النظام المعلوماتي برمج التاريخ تلقائيا وإن المعنية ستستقبل في 28 دجنبر 2026",
+   "img": "<img src=\"https://mawja7.com/waiting-room-chairs-illustrative-2026t.jpg\" alt=\"صف من كراسي انتظار برتقالية في قاعة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-drug-supplies-8000-posts-house-2026.html": {
+   "u": "health-drug-supplies-8000-posts-house-2026.html",
+   "dek": "وزير الصحة والحماية الاجتماعية يعرض بمجلس النواب تدابير استعجالية لتوفير الأدوية والمستلزمات داخل المستشفيات، ويربط بين توسيع التغطية الصحية والولوج الفعلي إلى العلاج",
+   "img": "<img src=\"https://mawja7.com/hospital-ward-illustrative-2026-12-28t.jpg\" alt=\"جناح بمستشفى بأسرّة فارغة وستائر عزل، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-nurses-union-escalation-2026.html": {
+   "u": "health-nurses-union-escalation-2026.html",
+   "dek": "النقابة المستقلة للممرضين وتقنيي الصحة تعقد ندوة صحفية بالرباط وتصدر بلاغا تطالب فيه بتفعيل الاتفاق وإخراج الهيئة الوطنية ومصنف الأعمال، محذرة من تدهور المستشفى العمومي",
+   "img": "<img src=\"https://mawja7.com/hospital-waiting-chairs-illustrative-2026-12-28t.jpg\" alt=\"كراسي انتظار برتقالية فارغة في مؤسسة صحية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-food-chemical-residues-monitoring-2026.html": {
+   "u": "health-food-chemical-residues-monitoring-2026.html",
+   "dek": "جواب كتابي لوزير الفلاحة يوضح منظومة رصد المبيدات والأدوية البيطرية والملوثات، ويكشف حجز وإتلاف 2276 طنا وتحرير 532 محضر مخالفة إلى شتنبر الماضي",
+   "img": "<img src=\"https://mawja7.com/packed-peppers-market-2026-12-29t.jpg\" alt=\"فلفل معبأ في صناديق بمحل تجاري\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-bouchawen-rural-health-centre-closure-2026.html": {
+   "u": "health-bouchawen-rural-health-centre-closure-2026.html",
+   "dek": "مركز أنوال بجماعة بوشاون مغلق منذ نحو شهر، وساكنة المنطقة تقصد تاسنت للعلاجات والتلقيحات، وقائد المنطقة يتحدث عن مهلة شهر وممرض قد يلتحق في 2027",
+   "img": "<img src=\"https://mawja7.com/bouchawen-health-centre-2026-12-29t.jpg\" alt=\"مدخل المركز الصحي القروي ببوشاون\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-rural-health-services-four-levels-2026.html": {
+   "u": "health-rural-health-services-four-levels-2026.html",
+   "dek": "وزير الصحة يعرض في البرلمان أربعة مستويات لتحويل التغطية الصحية القروية إلى استفادة فعلية: تأهيل 1400 مؤسسة ثم 1600، وتعبئة 497 طبيبا و363 ممرضا، و100 وحدة متنقلة",
+   "img": "<img src=\"https://mawja7.com/driouch-hospital-2026-12-30t.jpg\" alt=\"مبنى مستشفى الدريوش\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-hospital-upgrade-tenders-701-million-2026.html": {
+   "u": "health-hospital-upgrade-tenders-701-million-2026.html",
+   "dek": "رصد للبوابة الرسمية للصفقات العمومية بين 15 و30 دجنبر 2026: 216 حصة ضمن 17 طلبا، و477 مليون درهم منها في تأهيل أربعة مستشفيات، ثلاثة من إعلاناتها في ربع ساعة صباح 30 دجنبر",
+   "img": "<img src=\"https://mawja7.com/tangier-chu-hospital-2026-12-30t.jpg\" alt=\"مبنى المركز الاستشفائي الجامعي بطنجة خلف سياجه الأبيض وأشجار صغيرة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-blood-agency-stock-centres-2026.html": {
+   "u": "health-blood-agency-stock-centres-2026.html",
+   "dek": "الوكالة المغربية للدم ومشتقاته تعرض حصيلة 2026: المخزون من 6.445 إلى 12.372 كيسا، ونسبة التبرع من 0,76 إلى 1,06 في المائة، وبرنامج بنيات تحتية في 2027 يشمل مراكز جهوية جديدة",
+   "img": "<img src=\"https://mawja7.com/blood-bag-transfusion-2026-12-30t.jpg\" alt=\"كيس دم معلق على حاملة محاليل أمام جدار فاتح\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-atropine-promopharm-lot-recall-2026.html": {
+   "u": "health-atropine-promopharm-lot-recall-2026.html",
+   "dek": "تحذير الوكالة المغربية للأدوية والمنتجات الصحية في 31 دجنبر: ثلاث جرعات 0,25 و0,5 و1 ملغ في علب من مائة أمبولة، وسحب فوري من التوزيع والصرف والاستعمال مع حجر المخزون وإرجاعه",
+   "img": "<img src=\"https://mawja7.com/ampoules-glass-illustrative-2026t.jpg\" alt=\"أمبولات زجاجية شفافة ملقاة على رف من الخشب الداكن، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-medicine-imports-12-66-billion-2025.html": {
+   "u": "health-medicine-imports-12-66-billion-2025.html",
+   "dek": "مكتب الصرف: زيادة 16,5 في المائة عن 2024، وتقرير استراتيجي يقول إن نسبة 75 في المائة من الإنتاج المحلي لا تعني استقلالا دوائيا",
+   "img": "<img src=\"https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28t.jpg\" alt=\"واردات الأدوية تناهز 12,6 مليار درهم و90 في المائة منها مستوردة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "th"
+  },
+  "health.html|health-jerada-silicosis-screening-days-2027.html": {
+   "u": "health-jerada-silicosis-screening-days-2027.html",
+   "dek": "مندوبية الصحة بالإقليم تفتح مركز أمراض الرئة والفحوصات أيام 6 و8 و13 و15 و20 و22 يناير، بفريق من أربعة أطباء وأكثر من 15 إطارا صحيا وتقنيا",
+   "img": "<img src=\"https://mawja7.com/mine-tunnel-illustrative-2026t.jpg\" alt=\"نفق منجم تحت الأرض بقضبان ضيقة وإضاءة كهربائية على الصخور، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-doctors-regional-disparity-2027.html": {
+   "u": "health-doctors-regional-disparity-2027.html",
+   "dek": "تقرير استراتيجي: الكثافة الوطنية ترتفع من 6,5 إلى 8,7 أطباء لكل 10 آلاف نسمة، لكن أربع جهات تستأثر بـ88,9 في المائة من الزيادة في القطاع العام ودرعة تافيلالت تسجل 2,8",
+   "img": "<img src=\"https://mawja7.com/mountain-road-illustrative-2027t.jpg\" alt=\"طريق متعرج في واد صخري بين جبال جافة\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-hospital-working-hours-review-2027.html": {
+   "u": "health-hospital-working-hours-review-2027.html",
+   "dek": "مديرية الموارد البشرية تدعو إلى اجتماع تقني لبلورة تصور جديد لزمن العمل وتعويضات الحراسة والمداومة، في أفق مرسوم تطبيقي للمادة 13 من القانون 09.22",
+   "img": "<img src=\"https://mawja7.com/clock-face-illustrative-2027t.jpg\" alt=\"قرص ساعة جدارية بيضاء بأرقام بارزة على خلفية صفراء\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  }
+ }
+}
