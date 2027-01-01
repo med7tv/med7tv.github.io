@@ -22,6 +22,7 @@ Nothing older than the third newest is graded at all.
 Usage:
     python3 .build/check_home_registry.py [--home index.html]
 """
+import rows_registry
 import argparse
 import os
 import re
