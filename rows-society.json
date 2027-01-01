@@ -2,10 +2,11 @@
  "sections": {
   "society.html": {
    "groups": [
-    55,
+    56,
     7
    ],
    "order": [
+    "soc-marrakech-stray-dogs-soukoma-attack-2027.html",
     "soc-agadir-spoiled-meat-dcheira-verdict-2027.html",
     "soc-marrakech-cameras-reel-2026.html",
     "soc-disabled-pupils-medical-certificate-memo-2026.html",
@@ -801,6 +802,14 @@
    "u": "soc-agadir-spoiled-meat-dcheira-verdict-2027.html",
    "dek": "المحكمة الابتدائية قضت أيضا بثمانية عشر شهرا وغرامة عشرة آلاف درهم لكل واحد من أربعة متهمين آخرين، وأمرت بإرجاع سيارة محجوزة إلى صاحبها",
    "img": "<img src=\"https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg\" alt=\"سطح قطعة لحم أحمر نيئة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-marrakech-stray-dogs-soukoma-attack-2027.html": {
+   "u": "soc-marrakech-stray-dogs-soukoma-attack-2027.html",
+   "dek": "روايتان تتفقان على مكان الحادث ونقله إلى المستشفى وتختلفان في عمر الضحية: خمسيني في واحدة وسبعيني في الأخرى",
+   "img": "<img src=\"https://mawja7.com/stray-dog-walkway-illustrative-2027.jpg\" alt=\"كلب ضال بني اللون واقف على أرضية حجرية\" loading=\"lazy\">",
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
