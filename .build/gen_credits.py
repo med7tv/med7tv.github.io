@@ -37,6 +37,19 @@ INTRO = ('الصور التي تنشرها موجة 7 تُستعمل استعم�
          'إليه في أي سؤال. ومن كان له سؤال عن صورة منشورة على الموقع، يمكنه مراسلتنا.')
 
 
+# 1 Jan 2027: frames whose source was recovered after they were published. The macaw frame was
+# published with an author and a licence but no source anywhere in the record. It is the Commons
+# file below: our served 1200x879 frame and that file's 7860x5760 original are the same photograph
+# (average-hash hamming distance 0 of 256, normalised correlation 1.000 on 32x32 grey), found by
+# searching Commons for the author's macaw catalogue. Recorded here because .build/credits.json is
+# 388 KB and .build/images.json does not fill through the editor page, so neither can be pushed
+# tonight; when a bulk route exists this moves into credits.json and comes out of here.
+RECOVERED = {
+    '6e4570f315t.jpg': (
+        'https://commons.wikimedia.org/wiki/File:017_Hyacinth_macaw_flying_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg',
+        '017 Hyacinth macaw flying in Encontro das \u00c1guas State Park Photo by Giles Laurent'),
+}
+
 ALTS = {}
 
 
@@ -97,11 +110,16 @@ def load():
     rows = []
     for name, row in credits.items():
         source = row.get('source') or by_file.get(name, '') or by_stem.get(name.split('.')[0], '')
+        if name in RECOVERED and not source:
+            source = RECOVERED[name][0]
+        title = title_of(dict(row, source=source), name)
+        if name in RECOVERED and not title:
+            title = RECOVERED[name][1]
         rows.append({'file': name,
                      'photographer': (row.get('photographer') or '').strip(),
                      'licence': (row.get('licence') or '').strip(),
                      'source': source,
-                     'title': title_of(dict(row, source=source), name)})
+                     'title': title})
     rows = group_by_photograph(rows)
     rows.sort(key=lambda r: (r['photographer'].lower(), r['file']))
     return rows
