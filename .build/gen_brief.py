@@ -11,6 +11,7 @@ to clips.json meant «بالمختصر» could not move until an MP3 arrived (ma
 page is rebuilt on every publish. --from-clips restores the old behaviour, and a run
 that must leave the page alone skips the step with --no-brief.
 """
+import rows_registry
 import datetime
 import json
 import os
@@ -59,7 +60,7 @@ def stamps():
 
 def story_rows():
     """The newest stories, read from the pages themselves."""
-    rows = json.load(open(SITE + '.build/rows.json', encoding='utf8'))['rows']
+    rows = rows_registry.load()['rows']
     img = {}
     for r in rows.values():
         img.setdefault(r['u'], r.get('img') or '')
