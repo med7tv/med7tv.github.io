@@ -14,6 +14,7 @@ Edit the image block (url, credit, licence, crop) and the alt in
 Then run the generators and the preflight. Doing this by hand is how a page ends up
 with a new picture credited to the old photographer.
 """
+import rows_registry
 import importlib.util
 import json
 import os
