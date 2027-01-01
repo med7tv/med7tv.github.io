@@ -2,10 +2,12 @@
  "sections": {
   "economy.html": {
    "groups": [
-    75
+    76
    ],
    "order": [
+    "eco-onee-kontrolmatik-contract-termination-2027.html",
     "eco-rice-safeguard-duty-2027.html",
+    "eco-rice-import-safeguard-duty-2027-reel.html",
     "eco-trade-deficit-413-billion-november-2026.html",
     "eco-mauritania-sheep-import-trial-2027.html",
     "eco-real-estate-loans-november-2026.html",
@@ -1247,6 +1249,22 @@
    "u": "eco-rice-safeguard-duty-2027.html",
    "dek": "إعلان رسمي لوزارة التجارة الخارجية: الرسم يسري خارج حصة سنوية من 80 ألف طن، بعدما تضاعفت الواردات من 54.980 إلى 115.928 طنا بين 2022 و2025",
    "img": "<img src=\"https://mawja7.com/rice-bowl-illustrative-2027t.jpg\" alt=\"أرز أبيض في صحن خزفي رمادي\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-onee-kontrolmatik-contract-termination-2027.html": {
+   "u": "eco-onee-kontrolmatik-contract-termination-2027.html",
+   "dek": "العقدان يخصان توسعة محطة الشماعية وتحويل الجهد بالعوامر ومنشأة ربط بعلال الفاسي، والشركة التركية تحت إدارة قضائية منذ 26 أكتوبر الماضي",
+   "img": "<img src=\"https://mawja7.com/substation-illustrative-2027t.jpg\" alt=\"أبراج ومعدات محطة كهربائية عالية التوتر تحت سماء صافية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-rice-import-safeguard-duty-2027-reel.html": {
+   "u": "eco-rice-import-safeguard-duty-2027-reel.html",
+   "dek": "إعلان عمومي لوزارة التجارة الخارجية صادر بالرباط في 31 دجنبر 2026 يفرض الرسم مدة ثلاث سنوات، بحصة سنوية تبدأ بـ80 ألف طن وترتفع إلى 88,200 طن في السنة الثالثة، بعد تحقيق فُتح في أبريل 2026 وأُغلق في د",
+   "img": "<img src=\"https://mawja7.com/eco-rice-import-safeguard-duty-2027-reel-postert.jpg\" alt=\"حقل أرز عند الغروب، صورة توضيحية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
