@@ -45,6 +45,14 @@ _CC = re.compile(r'CC[ -]BY', re.I)
 
 
 def credit_chip(img):
+    """Nothing. Drissi, 1 Jan 2027 (01:05): no credit text under any picture, on any page.
+
+    A row's picture carried author, «ويكيميديا كومنز» and the licence. That text is gone from
+    the row, and the attribution lives on credits.html, which carries a complete row for every
+    CC frame (author, title, source, licence, deed). The function stays because row_html calls
+    it and an empty string is the honest answer.
+    """
+    return ''
     m = re.search(r'src="([^"]+)"', img or '')
     if not m:
         return ''
