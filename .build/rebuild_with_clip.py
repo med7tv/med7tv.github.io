@@ -21,6 +21,7 @@ The voice is the one the clip was delivered in; build_article records it at the 
 Nothing else is touched: home.json, the section pages, published.html, related.js,
 brief.html, audio.html, radio.js and the manifests are rebuilt by the build.
 """
+import rows_registry
 import json
 import os
 import re
@@ -48,7 +49,7 @@ if not os.path.exists(SITE + page):
 # the story must be out of every registry before build_article will take it back
 changes = []
 
-reg = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
+reg = rows_registry.load()
 for sec_page, sec in reg['sections'].items():
     if page in sec['order']:
         sec['order'] = [u for u in sec['order'] if u != page]
@@ -76,6 +77,7 @@ if DRY:
     sys.exit(0)
 
 json.dump(reg, open(SITE + '.build/rows.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    rows_registry.split(reg)
 wr('idx.js', idx)
 wr('sitemap.xml', sm)
 os.remove(SITE + page)
