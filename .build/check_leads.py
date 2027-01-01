@@ -16,6 +16,7 @@ is a failure.
 Usage:
     python3 .build/check_leads.py [site-dir]     # exit 1 only when a lead's story is wrong
 """
+import rows_registry
 import json
 import os
 import re
@@ -29,7 +30,7 @@ LEAD = re.compile(r'<a class="sfeat(?: nopic)?" href="([^"]+)"')
 problems = []
 notes = []
 
-reg = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
+reg = rows_registry.load()
 sections = reg.get('sections', {})
 
 
