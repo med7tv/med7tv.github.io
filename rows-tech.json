@@ -1,0 +1,303 @@
+{
+ "sections": {
+  "tech.html": {
+   "groups": [
+    31
+   ],
+   "order": [
+    "sci-greece-under-15-social-media-ban-2027.html",
+    "sci-google-gemini-intrusion-2026.html",
+    "sci-narsa-w18-cards-digital-2027.html",
+    "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
+    "sci-forensic-police-lab-accreditation-2026.html",
+    "sci-moroccan-ai-retinal-disease-model-2026.html",
+    "sci-adhd-visuospatial-perception-study-2026.html",
+    "sci-morocco-china-disaster-early-warning-2026.html",
+    "sci-alpine-a390-recall-fire-risk-2026.html",
+    "sci-ev-battery-energy-control-settat-2026.html",
+    "sci-china-us-chip-export-controls-2026.html",
+    "tech-dgsn-remote-id-renewal-2026.html",
+    "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+    "tech-moulouya-flood-susceptibility-2026.html",
+    "tech-fez-flood-ai-models-comparison-2026.html",
+    "tech-webb-hebe-first-stars-2026.html",
+    "tech-morocco-india-digital-payments-2026.html",
+    "tech-sumsub-identity-fraud-2026.html",
+    "tech-khadamat-judicial-documents-platform-2026.html",
+    "tech-ump-dla-1-pristine-galaxy-2026.html",
+    "tech-dgssi-ai-secure-use-guide.html",
+    "tech-oncf-cybersecurity-tender-17m.html",
+    "tech-meta-apps-outage-december-14.html",
+    "tech-court-of-accounts-5g-report.html",
+    "tech-microsoft-outage-indigo-flight-cancellations.html",
+    "tech-meta-whatsapp-ai-assistants-ban.html",
+    "tech-ride-hailing-regulation-2030.html",
+    "tech-euro-digital-bam-2026.html",
+    "tech-patent-applications-per-100-articles-morocco.html",
+    "tech-youtube-likeness-detection-all-users.html",
+    "tech-adopt-ai.html",
+    "tech-ai-courts.html"
+   ],
+   "lead": 1,
+   "older": []
+  }
+ },
+ "rows": {
+  "tech.html|tech-adopt-ai.html": {
+   "u": "tech-adopt-ai.html",
+   "dek": "الأهداف في أفق 2030: 10 مليارات دولار إضافية من الناتج و50 ألف منصب و200 ألف شخص مكون.",
+   "img": "<img src=\"https://mawja7.com/images/ae89d11288t.jpg\" alt=\"شريحة إلكترونية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-ai-courts.html": {
+   "u": "tech-ai-courts.html",
+   "dek": "المنشور رقم 49/26 يمنع أن يحل الذكاء الاصطناعي محل القاضي ويحصر دوره في البحث والمهام التقنية.",
+   "img": "<img src=\"https://mawja7.com/images/25a78c6654t.jpg\" alt=\"مطرقة قاضٍ\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-patent-applications-per-100-articles-morocco.html": {
+   "u": "tech-patent-applications-per-100-articles-morocco.html",
+   "dek": "بحث في مجلة دولية يرصد اتساع الفجوة بين إنتاج المعرفة العلمية وتثمينها التكنولوجيا في المغرب بين 1980 و2024.",
+   "img": "<img src=\"https://mawja7.com/patents-lab-2026t.jpg\" alt=\"باحثة تنظر في مجهر داخل مختبر علمي\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-euro-digital-bam-2026.html": {
+   "u": "tech-euro-digital-bam-2026.html",
+   "dek": "البنك المركزي الأوروبي يحضّر تجربة في النصف الثاني من 2027 مع 36 مؤسسة أداء، والإصدار ما زال رهينا بالمسار التشريعي.",
+   "img": "<img src=\"https://mawja7.com/euro-coins-pexels-2026t.jpg\" alt=\"قطع نقدية وأوراق يورو، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-ride-hailing-regulation-2030.html": {
+   "u": "tech-ride-hailing-regulation-2030.html",
+   "dek": "سؤال إلى وزير الداخلية يسائل غياب إطار قانوني لقطاع يشهد إقبالا متزايدا من المواطنين والسياح.",
+   "img": "<img src=\"https://mawja7.com/city-street-dusk-pexels-2026t.jpg\" alt=\"شارع مدينة عند الغسق مع حركة سير، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-meta-whatsapp-ai-assistants-ban.html": {
+   "u": "tech-meta-whatsapp-ai-assistants-ban.html",
+   "dek": "متحدث باسم الشركة يقول إن «المساعدات العامة» غير مسموح لها باستخدام واجهة واتساب للأعمال، والقاعدة لا تُطبق في دول تدخلت جهاتها التنظيمية.",
+   "img": "<img src=\"https://mawja7.com/images/c6bc28e4a7t.jpg\" alt=\"يد تمسك هاتفا بشاشة فارغة، صورة توضيحية لا تخص تطبيقا بعينه\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-meta-apps-outage-december-14.html": {
+   "u": "tech-meta-apps-outage-december-14.html",
+   "dek": "ميتا تقول إنها على علم بالصعوبات وتعمل على إعادة الأمور إلى طبيعتها، دون الكشف عن السبب.",
+   "img": "<img src=\"https://mawja7.com/images/c4e6eb3da1t.jpg\" alt=\"يدان تضعان هاتفا على قماش داكن، صورة توضيحية لا تخص تطبيقا بعينه\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-oncf-cybersecurity-tender-17m.html": {
+   "u": "tech-oncf-cybersecurity-tender-17m.html",
+   "dek": "طلب عروض دولي لإعادة هيكلة منظومة الأمن المعلوماتي، مع فتح الأظرفة في 27 يناير 2027 بالرباط، وثلاثة أشطر تشمل الحسابات ذات الامتيازات وحماية البريد وبوابة التصفح الآمنة.",
+   "img": "<img src=\"https://mawja7.com/images/1308f787c2t.jpg\" alt=\"قطار البراق متوقف في محطة طنجة المدينة\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-microsoft-outage-indigo-flight-cancellations.html": {
+   "u": "tech-microsoft-outage-indigo-flight-cancellations.html",
+   "dek": "الشركة الهندية أرجعته إلى انقطاع في خدمة أزور ستوريج، وقالت وزارة الطيران المدني إن الرحلات الملغاة شكلت نحو 12 في المائة من رحلات اليوم.",
+   "img": "<img src=\"https://mawja7.com/images/42371e20ect.jpg\" alt=\"طائرة إنديغو بيضاء وزرقاء أثناء الطيران في سماء صافية، مع خفض عجلات الهبوط\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-court-of-accounts-5g-report.html": {
+   "u": "tech-court-of-accounts-5g-report.html",
+   "dek": "التقرير السنوي 2025-2026 يسجل أن مشاريع الوكالة الوطنية لتقنين المواصلات انصبت على الجوانب التقنية والتنظيمية، ويشير إلى مشروع صناعي بطنجة يُعد الأول من نوعه في إفريقيا.",
+   "img": "<img src=\"https://mawja7.com/5g-tower-pexels-2026t.jpg\" alt=\"صورة قريبة لهوائي اتصالات مثبت على برج معدني، مع وحدات تقنية وأسلاك موصولة به\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-youtube-likeness-detection-all-users.html": {
+   "u": "tech-youtube-likeness-detection-all-users.html",
+   "dek": "وسّع يوتيوب أداة كشف تشابه الوجه لتشمل كل من يملك حسابا على المنصة، بعد أن كانت متاحة لأصحاب القنوات المنخرطين في برنامج الشراكة فقط، وصارت الآن متاحة داخل تطبيق يوتيوب على أندرويد وآي أو إس، حسب ما أوردته تقارير تقنية.",
+   "img": "<img src=\"https://mawja7.com/images/8d9ff57e61t.jpg\" alt=\"يوتيوب يوسع كشف تشابه الوجه ليشمل كل المستخدمين داخل التطبيق\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-dgssi-ai-secure-use-guide.html": {
+   "u": "tech-dgssi-ai-secure-use-guide.html",
+   "dek": "الدليل يحصر ستة مخاطر رئيسية، من بينها الكشف عن المعلومات الموكلة لخدمات الذكاء الاصطناعي و«حقن التعليمات»، ويضع مصفوفة تصنّف تقديم وثيقة داخلية أو محمية إلى مساعد عمومي ضمن الممارسات الواجب تجنبها.",
+   "img": "<img src=\"https://mawja7.com/data-centre-2026t.jpg\" alt=\"ممر داخل مركز بيانات: صفوف من خزائن الخوادم السوداء على اليمين، وعربة تحمل شاشة أمام جدار شبكي أبيض، وأرضية مصقولة\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-ump-dla-1-pristine-galaxy-2026.html": {
+   "u": "tech-ump-dla-1-pristine-galaxy-2026.html",
+   "dek": "نرى مجرة «UMP-DLA-1» كما كانت قبل نحو 12.6 مليار سنة، حين كان عمر الكون 1.1 مليار سنة، واستدل الفريق على تركيب غازها من ضوء كوازار يقع خلفها.",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th",
+   "img": "<img src=\"https://mawja7.com/ump-dla1-milky-way-pexels-2026t.jpg\" alt=\"مجرة درب التبانة في سماء ليلية\" loading=\"lazy\">"
+  },
+  "tech.html|tech-khadamat-judicial-documents-platform-2026.html": {
+   "u": "tech-khadamat-judicial-documents-platform-2026.html",
+   "dek": "منصة «خدمات – KHADAMAT» تتيح للمواطنين داخل المغرب وخارجه وللمحامين طلب الوثائق وتتبعها دون التنقل، وتشمل الشكاية الإلكترونية وطلب المواعيد",
+   "img": "<img src=\"https://mawja7.com/tech-khadamat-portal-2026t.jpg\" alt=\"لقطة من بوابة خدمات الإلكترونية للنيابة العامة\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-sumsub-identity-fraud-2026.html": {
+   "u": "tech-sumsub-identity-fraud-2026.html",
+   "dek": "تقرير «الاحتيال في الهوية 2026-2027» لشركة Sumsub بني على 5.8 ملايين عينة احتيال واستطلاع أزيد من 1400 مختص، ويسجل تراجع المعدل العالمي إلى 1.6 في المائة",
+   "img": "<img src=\"https://mawja7.com/tech-sumsub-identity-fraud-2026t.jpg\" alt=\"غلاف تقرير الاحتيال في الهوية 2026-2027\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-morocco-india-digital-payments-2026.html": {
+   "u": "tech-morocco-india-digital-payments-2026.html",
+   "dek": "مباحثات نيودلهي بين الوزير المنتدب المكلف بالتجارة الخارجية عمر حجيرة ووزير الدولة الهندي للتجارة والصناعة جيتين براسادا انتهت إلى إعراب المغرب عن اهتمامه بتجربة الهند في البنيات الرقمية العمومية، وعلى رأسها واجهة الأداء الموحدة ومنظومة الهوية الرقمية، مع فتح الباب أمام شركات التكنولوجيا المالية الهندية.",
+   "img": "<img src=\"https://mawja7.com/smartphone-hand-pexels-2026t.jpg\" alt=\"طرف حاسوب محمول على خلفية زرقاء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-webb-hebe-first-stars-2026.html": {
+   "u": "tech-webb-hebe-first-stars-2026.html",
+   "dek": "تجمعان نجميان في مجرة عمرها يعود إلى 440 مليون سنة بعد الانفجار العظيم، نصف نجومهما على الأقل من الجمهرة الثالثة التي تتجاوز كتلتها مائة ضعف كتلة الشمس، في ثلاث دراسات علمية أعلنت عنها وكالة الفضاء الأوروبية",
+   "img": "<img src=\"https://mawja7.com/tech-webb-hebe-first-stars-2026t.jpg\" alt=\"حقل مجرات عميق أسود تتخلله مجرات مضيئة، مع مربع مكبر يحدد موقع مجرة هيبي الزرقاء والمجرة جي إن زد 11\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-moulouya-flood-susceptibility-2026.html": {
+   "u": "tech-moulouya-flood-susceptibility-2026.html",
+   "dek": "بحث منشور في مجلة علمية متخصصة يضع 37.8 في المائة من حوض ملوية الأعلى والأوسط في فئتي القابلية المرتفعة والمرتفعة جدا، بينها 210 دواوير و32 ألف هكتار مسقي في الفئة المرتفعة وحدها",
+   "img": "<img src=\"https://mawja7.com/tech-moulouya-flood-susceptibility-2026t.jpg\" alt=\"جسر فوق نهر بمياه موحلة بعد فيضان، من الجو\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-fez-flood-ai-models-comparison-2026.html": {
+   "u": "tech-fez-flood-ai-models-comparison-2026.html",
+   "dek": "دراسة في مجلة علمية تقارن وفق بروتوكول مضبوط أربع بنى حسابية وخمسة إعدادات تدريب وخمس وحدات انتباه داخل نموذج واحد، وتخلص إلى أن أكبر الخسائر تأتي من إعدادات التدريب غير الملائمة وليس من حجم النموذج",
+   "img": "<img src=\"https://mawja7.com/tech-fez-flood-ai-models-comparison-2026t.jpg\" alt=\"خريطة رقمية لمساحات مغمورة بالمياه من صور الرادار\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-maroc-telecom-dataprotect-acquisition-2026.html": {
+   "u": "tech-maroc-telecom-dataprotect-acquisition-2026.html",
+   "dek": "اتفاق على 100 في المائة من رأسمال الشركة: 75 في المائة عند الإتمام و25 في المائة خلال خمس سنوات، مع بقاء مؤسسها على رأسها، وقيمة الصفقة غير معلنة.",
+   "img": "<img src=\"https://mawja7.com/dataprotect-server-racks-2026t.jpg\" alt=\"خادم حاسوبي بإضاءة زرقاء داخل قاعة بيانات\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|tech-dgsn-remote-id-renewal-2026.html": {
+   "u": "tech-dgsn-remote-id-renewal-2026.html",
+   "dek": "الحصيلة السنوية للمديرية العامة للأمن الوطني برسم ألفين وستة وعشرين تفيد بأن الخدمة ستكون متاحة للعموم في الأمد القريب دون تحديد موعد، وتورد إنتاج أكثر من ثلاثة ملايين بطاقة إلكترونية جديدة خلال السنة.",
+   "img": "<img src=\"https://mawja7.com/remote-id-renewal-phone-illustrative-2026t.jpg\" alt=\"يد تحمل هاتفا ذكيا بشاشة سوداء فارغة على خلفية ضبابية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|sci-china-us-chip-export-controls-2026.html": {
+   "u": "sci-china-us-chip-export-controls-2026.html",
+   "dek": "بيان لوزارة التجارة الصينية يحذر من اضطراب واسع في سلاسل الإمداد وتوعد بتدابير مضادة بعد إقرار الكونغرس قانونا يقيّد تصدير الرقائق ومعدات تصنيعها، والرئيس الأمريكي يقول إنه سيوقعه رغم تحفظه.",
+   "img": "<img src=\"https://mawja7.com/microchip-processor-pins-illustrative-2026t.jpg\" alt=\"لقطة قريبة لأسنان معالج إلكتروني ذهبية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|sci-ev-battery-energy-control-settat-2026.html": {
+   "u": "sci-ev-battery-energy-control-settat-2026.html",
+   "dek": "دراسة نشرت في 24 دجنبر 2026 تقترح تحكما تنبؤيا يقلص استهلاك البطارية بما يصل إلى 19,43 في المائة مقارنة باستراتيجية مرجعية، وإلى 29,93 في المائة مقارنة بتحكم تقليدي، في محاكاة على أربع دورات قيادة معيارية.",
+   "img": "<img src=\"https://mawja7.com/electric-car-charging-port-illustrative-2026t.jpg\" alt=\"قابس شحن في منفذ سيارة كهربائية صفراء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|sci-alpine-a390-recall-fire-risk-2026.html": {
+   "u": "sci-alpine-a390-recall-fire-risk-2026.html",
+   "dek": "طلب من أصحاب سيارات ألبين A390 التوقف الفوري عن القيادة بعد عطب محتمل في محول طاقة المحرك الخلفي؛ الشركة تتحدث عن نحو 1800 سيارة معنية و1152 سيارة مستعملة طُلب إيقافها.",
+   "img": "<img src=\"https://mawja7.com/copper-windings-electric-motor-illustrative-2026t.jpg\" alt=\"لفائف نحاسية لمحرك كهربائي، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|sci-morocco-china-disaster-early-warning-2026.html": {
+   "u": "sci-morocco-china-disaster-early-warning-2026.html",
+   "dek": "وفد حكومي صيني برئاسة نائب وزير إدارة الطوارئ زار المغرب بين 22 و25 دجنبر 2026، واتفق الجانبان على تشكيل مجموعة عمل مشتركة للخبراء في رصد المخاطر والإنذار المبكر وبحث إطار ثنائي للتعاون في الإنقاذ.",
+   "img": "<img src=\"https://mawja7.com/dam-reservoir-illustrative-2026t.jpg\" alt=\"مياه فيضان تغمر طريقا، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|sci-adhd-visuospatial-perception-study-2026.html": {
+   "u": "sci-adhd-visuospatial-perception-study-2026.html",
+   "dek": "بحث على 81 طفلا نشرته مجلة «Life»: اختبار الفرز لا يتأثر بفرط الحركة لكن أداءه يضطرب في النمط الانتباهي، واضطراب تتبع العين أثناء القراءة ظهر في كل الأنماط",
+   "img": "<img src=\"https://mawja7.com/eye-macro-illustrative-2026t.jpg\" alt=\"لقطة قريبة لعين بشرية زرقاء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|sci-moroccan-ai-retinal-disease-model-2026.html": {
+   "u": "sci-moroccan-ai-retinal-disease-model-2026.html",
+   "dek": "النموذج يجمع بين شبكة التفافية ومحوّل بصري عبر انتباه متقاطع، ويصنف صور قاع العين ودرجات شدة الإصابة، وأصحاب الدراسة يشددون على ضرورة اختباره على بيانات مستقلة قبل أي استخدام طبي",
+   "img": "<img src=\"https://mawja7.com/ai-retinal-eye-illustrative-2026t.jpg\" alt=\"صورة مقربة لعين إنسان، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|sci-forensic-police-lab-accreditation-2026.html": {
+   "u": "sci-forensic-police-lab-accreditation-2026.html",
+   "dek": "هيئة اعتماد أمريكية افتحت مختبر المديرية العامة للأمن الوطني بالدار البيضاء وأقرت مطابقة جميع تخصصاته الشرعية، من البيولوجيا إلى الآثار الرقمية",
+   "img": "<img src=\"https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28t.jpg\" alt=\"قوارير وأنابيب اختبار زجاجية في مختبر، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|sci-moroccan-cobra-venom-medulloblastoma-2026.html": {
+   "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
+   "dek": "دراسة قادها باحثون من معهد باستور المغرب ونشرت في مجلة علمية دولية وجدت أن مكونات من السم قلصت خلايا ورم أرومي نخاعي في المختبر، دون أن يعني ذلك علاجا",
+   "img": "<img src=\"https://mawja7.com/cobra-venom-illustrative-2026-12-29t.jpg\" alt=\"كوبرا برأس مرفوع في بيئة صحراوية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|sci-narsa-w18-cards-digital-2027.html": {
+   "u": "sci-narsa-w18-cards-digital-2027.html",
+   "dek": "الوكالة الوطنية للسلامة الطرقية تنقل دراسة الملفات من مصالحها المركزية إلى مديرياتها الجهوية، وتقصر الإيداع على منصتها للخدمات عن بعد، مع بقاء سحب البطاقة في المديرية",
+   "img": "<img src=\"https://mawja7.com/road-crossing-illustrative-2026t.jpg\" alt=\"طريق معبد خال بخطوط بيضاء في فضاء مفتوح\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|sci-google-gemini-intrusion-2026.html": {
+   "u": "sci-google-gemini-intrusion-2026.html",
+   "dek": "بيان الشركة: الهجوم وقع في 24 و25 دجنبر واستهدف بيئة اختبار سحابية معزولة، وطال كود «جيميناي 4 هيدروجين» و«جيميناي 4 كاربون»، دون أثر على النماذج أو على بيانات المستخدمين",
+   "img": "<img src=\"https://mawja7.com/data-centre-aisle-illustrative-2026t.jpg\" alt=\"ممر بين صفوف خزائن خوادم سوداء في مركز بيانات، وعربة عليها شاشة مطفأة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|sci-greece-under-15-social-media-ban-2027.html": {
+   "u": "sci-greece-under-15-social-media-ban-2027.html",
+   "dek": "التشريع دخل حيز التنفيذ مع بداية السنة ويحمّل المنصات مسؤولية تطبيق القيود تحت طائلة غرامات، ويلزمها بالتحقق من الأعمار بدل الاكتفاء بتواريخ الميلاد",
+   "img": "<img src=\"https://mawja7.com/phone-blank-screen-illustrative-2027t.jpg\" alt=\"هاتف ذكي بشاشة بيضاء على سطح داكن قرب نبتة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  }
+ }
+}
