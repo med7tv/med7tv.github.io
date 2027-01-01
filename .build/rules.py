@@ -59,6 +59,9 @@ PRE_PUBLISH_CHECKS = [
     '.build/check_brief.py',
     '.build/check_leads.py',
     '.build/check_variants.py',
+    # main, 1 Jan 2027 (10:52): a story page stamped on or after 2 Jan with no record in
+    # .build/articles/ fails the publish. The old tail stays green; new debt cannot start.
+    '.build/check_record_present.py',
 ]
 # these run against the live host, after the upload
 POST_UPLOAD_CHECKS = ['.build/check_assets.py', '.build/check_missing_assets.py',
