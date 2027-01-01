@@ -90,8 +90,18 @@ def provenance(credits, images, images_by_file, name):
         # outlet-sourced picture. The row says so, and the outlet's name is what is still
         # missing - not a licence we could never obtain. It is its own class, printed with its
         # own count, because a recorded decision is not the same as no trail at all.
+        # 1 Jan 2027 (main, 06:10): an agency picture whose agency the desk could name is the
+        # same shape - a record that says where it came from and that no licence can be printed.
+        if (row.get('provenance') or '').startswith('agency:'):
+            return 'agency-sourced, no printable licence (%s)' % (row.get('provenance') or '')[7:][:24], True
         if (row.get('provenance') or '').startswith('desk:outlet-sourced-28dec'):
             return 'outlet-sourced, 28 Dec decision (outlet not named yet)', True
+        # 1 Jan 2027 (main, 06:10): a frame whose source is a named institution's own page and
+        # whose rights are reserved is recorded and honest - it is not a licence we can print,
+        # and it is not the same as a picture with no trail. Its own class, its own count.
+        if src and OWN_HOST not in src and lic and not OPEN.search(lic):
+            host = re.sub(r'^https?://(www\.)?', '', src).split('/')[0]
+            return 'institutional source, no open licence (%s)' % host[:32], True
         if note and note.lower() not in ('desk', '', 'pexels'):
             return 'a note and nothing checkable «%s»' % note[:36], False
         if lic or src:
