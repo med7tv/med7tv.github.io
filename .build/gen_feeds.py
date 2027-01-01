@@ -9,6 +9,7 @@ A feed is a record of the pages, so it is built from the pages themselves: the t
 URL from the canonical link. rows.json decides which section a page belongs to; a page that is
 in no section row is still eligible for the site-wide feed but never for a section feed.
 """
+import rows_registry
 import glob, html, json, os, re, sys
 from email.utils import format_datetime
 from datetime import datetime, timezone
@@ -78,7 +79,7 @@ def main():
         i = page_info(p)
         if i:
             info[i['file']] = i
-    rows = json.load(open(SITE + '.build/rows.json', encoding='utf8'))['rows']
+    rows = rows_registry.load()['rows']
     member = {}
     for key in rows:
         sec, _, page = key.partition('|')
