@@ -24,7 +24,7 @@ function runSearch(){
 var q=(new URLSearchParams(location.search).get("q")||"").trim(),i=document.getElementById("sq");if(i)i.value=q;
 var out=document.getElementById("sr"),c=document.getElementById("sc");
 if(!q){c.textContent="اكتب كلمة للبحث.";return}
-var ws=q.split(/\s+/),res=(window.IDX||[]).filter(function(a){var s=(a.t+" "+a.d+" "+a.s+" "+a.x);return ws.every(function(w){return s.indexOf(w)>-1})});
+var ws=q.split(/\s+/),res=(window.IDX||[]).filter(function(a){var s=(a.t+" "+a.d+" "+a.s+" "+((window.IDXT&&window.IDXT[a.u])||""));return ws.every(function(w){return s.indexOf(w)>-1})});
 c.textContent=res.length+" نتيجة عن: "+q;
 out.innerHTML=res.map(function(a){return '<a class="row" href="'+a.u+'"><div><span class="k">'+a.s+'</span><h3>'+a.t+'</h3><p>'+a.d+'</p><small>'+a.dt+'</small></div></a>'}).join("");
 }
