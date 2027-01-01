@@ -18,6 +18,7 @@ It writes the registries and then runs gen_rows.py, gen_home.py and gen_picks.py
 command leaves every page consistent. A story that cannot be filled stops the build instead
 of leaving a blank on the page.
 """
+import rows_registry
 import glob
 import json
 import os
@@ -243,7 +244,7 @@ def more_markup(us, reg, arts):
             '<div class="two"><div>%s</div><div>%s</div></div></section>' % (first, second))
 
 def main():
-    reg = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
+    reg = rows_registry.load()
     home = json.load(open(SITE + '.build/home.json', encoding='utf8'))
     picks = json.load(open(SITE + '.build/picks.json', encoding='utf8'))
     arts, cl = articles(), clips()
@@ -553,6 +554,7 @@ def main():
 
     json.dump(reg, open(SITE + '.build/rows.json', 'w', encoding='utf8'),
               ensure_ascii=False, indent=1)
+    rows_registry.split(reg)
     json.dump(home, open(SITE + '.build/home.json', 'w', encoding='utf8'),
               ensure_ascii=False, indent=1)
     json.dump(picks, open(SITE + '.build/picks.json', 'w', encoding='utf8'),
