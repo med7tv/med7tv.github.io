@@ -12,6 +12,7 @@ related.js, which this script rewrites on every publish. Same markup, same class
 Usage:
     python3 gen_related.py
 """
+import rows_registry
 import json
 import os
 
@@ -29,7 +30,7 @@ KEEP = 12
 
 import re
 
-rows = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
+rows = rows_registry.load()
 # the audio registry still feeds the «الأخبار باختصار» brief panel below; it no longer
 # decides which stories the related block can show.
 clips = {c['u']: c for c in json.load(open(SITE + '.build/clips.json', encoding='utf8'))}
