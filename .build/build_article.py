@@ -161,6 +161,12 @@ def build_page(d, date_ar, next_row, rel_rows):
     assert len(title) <= 65, ('headline is %d characters, the limit is 65: %r — shorten it in '
                               'the batch JSON; the slug and the URL do not change'
                               % (len(title), title))
+    # Main, 1 Jan 2027 (10:48): the same rule at the floor. A headline under 48 characters is
+    # refused with its count, the way the ceiling is. The three pages already below it are old
+    # and stay as they are; this only stops new ones arriving.
+    assert len(title) >= 48, ('headline is %d characters, the floor is 48: %r — lengthen it in '
+                              'the batch JSON; the slug and the URL do not change'
+                              % (len(title), title))
     dek = d['dek'].strip()
     summary = d['summary'].strip()
     pic = d.get('image') or {}
