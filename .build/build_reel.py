@@ -107,6 +107,12 @@ def main(argv):
         return 0
     wr(out, page)
     print('wrote %s (%d bytes)' % (os.path.basename(out), len(page.encode())))
+    # 1 Jan 2027: a reel is a page too, and it takes the same drawer as any story.
+    try:
+        import gen_drawer as _drawer
+        _drawer.renew_page(out)
+    except Exception as exc:
+        print('warn: the drawer was not renewed on %s (%s)' % (out, exc))
     return 0
 
 
