@@ -11,13 +11,16 @@ Usage:
     python3 .build/gen_credits.py            # write credits.html
     python3 .build/gen_credits.py --check    # report only, exit 1 when the page is stale
 """
+import glob
 import html
 import json
 import os
 import re
 import sys
+from urllib.parse import unquote
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import outlet_names as ON  # noqa: E402
+import credits_inline as CI  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE) + '/'
@@ -32,6 +35,53 @@ INTRO = ('الصور التي تنشرها موجة 7 تُستعمل استعم�
          'تُستعمل لأي غرض تجاري ولا تُباع ولا تُرخَّص من طرفنا. لا نضع أي توقيع أو عبارة على '
          'الصورة نفسها. كل صورة ننشرها مسجلة في سجلنا الداخلي مع مصدرها وشروط استعمالها، ونرجع '
          'إليه في أي سؤال. ومن كان له سؤال عن صورة منشورة على الموقع، يمكنه مراسلتنا.')
+
+
+ALTS = {}
+
+
+def alt_index():
+    """frame -> the alt text the pages give it, used only when no source carries a title."""
+    if ALTS:
+        return ALTS
+    for path in sorted(glob.glob(SITE + '*.html')):
+        if os.path.basename(path) == 'credits.html':
+            continue
+        s = open(path, encoding='utf8', errors='ignore').read()
+        for m in re.finditer(r'<img[^>]+src="([^"]+)"[^>]*alt="([^"]*)"', s):
+            frame = os.path.basename(m.group(1).split('?')[0])
+            if m.group(2).strip():
+                ALTS.setdefault(frame, m.group(2).strip())
+                # a page shows the -t or -c cut of a frame as often as the frame itself; the
+                # description belongs to the photograph, so it answers for every cut of it
+                ALTS.setdefault(re.sub(r'(-?[tbpc])(-c)?\.jpg$', '.jpg', frame), m.group(2).strip())
+    return ALTS
+
+
+def title_of(row, frame):
+    """The work's own title, taken from the source we recorded for it.
+
+    Main, 1 Jan 2027 (01:06): a row prints four facts - author, title, source, licence - and
+    no row printed a title, because the source link's URL carried it, "which is not the same
+    thing". The title is read out of the recorded source rather than typed: a Commons file
+    name is the work's title there, so it is decoded and printed as it stands. A frame whose
+    source we never recorded gets the description its own page gives it, because a title
+    nobody recorded cannot be invented.
+    """
+    t = (row.get('title') or '').strip()
+    if t:
+        return t
+    src = row.get('source') or ''
+    m = re.search(r'/wiki/(File:[^?#]+)', src) or re.search(r'/wiki/([^?#]+)', src)
+    if m and 'commons.wikimedia.org' in src:
+        name = unquote(m.group(1))
+        name = re.sub(r'^File:', '', name)
+        name = re.sub(r'\.(jpe?g|png|gif|tiff?|webp)$', '', name, flags=re.I)
+        name = re.sub(r'\s+', ' ', name.replace('_', ' ')).strip()
+        if name:
+            return name
+    alts = alt_index()
+    return alts.get(frame) or alts.get(base_frame(frame, set(alts))) or ''
 
 
 def load():
@@ -50,7 +100,8 @@ def load():
         rows.append({'file': name,
                      'photographer': (row.get('photographer') or '').strip(),
                      'licence': (row.get('licence') or '').strip(),
-                     'source': source})
+                     'source': source,
+                     'title': title_of(dict(row, source=source), name)})
     rows = group_by_photograph(rows)
     rows.sort(key=lambda r: (r['photographer'].lower(), r['file']))
     return rows
@@ -117,8 +168,14 @@ def rows_html(rows):
             src = '<a href="%s" rel="nofollow noopener" target="_blank">المصدر</a>' % html.escape(r['source'])
         else:
             src = ''
-        out.append('<li data-file="%s" style="padding:8px 0;border-bottom:1px solid var(--line)">'
-                   '<b>%s</b> — %s %s</li>' % (html.escape(r['file']), who, lic, src))
+        title = html.escape(r['title'] or '')
+        deed = CI.deed(lic_raw) if re.search(r'CC BY', lic_raw, re.I) else None
+        if deed:
+            lic = '<a href="%s" rel="nofollow noopener" target="_blank">%s</a>' % (
+                html.escape(deed), lic)
+        out.append('<li data-file="%s" data-title="%s" style="padding:8px 0;border-bottom:1px solid var(--line)">'
+                   '<b>%s</b> — <span class="ttl">%s</span> — %s %s</li>'
+                   % (html.escape(r['file']), title, who, title, lic, src))
     return '\n'.join(out)
 
 
@@ -134,7 +191,7 @@ def outlet_row(r):
     use. The names come from .build/outlet_names.py, the same list check_content uses, so
     there is one list and not two.
     """
-    text = ((r['photographer'] or '') + ' ' + (r['licence'] or '')).lower()
+    text = ((r['photographer'] or '') + ' ' + (r['licence'] or '') + ' ' + (r.get('title') or '')).lower()
     return any(n.lower() in text for n in list(ON.NAMES) + list(ON.WORDS))
 
 
