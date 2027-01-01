@@ -37,9 +37,18 @@ def base_names(frame):
     """The frame itself, then the base it was cut from, variant suffix stripped."""
     stem = frame[:-4] if frame.lower().endswith('.jpg') else frame
     out = [stem]
-    for suf in VARIANTS:
-        if stem.endswith(suf) and len(stem) > len(suf):
-            out.append(stem[:-len(suf)])
+    # 1 Jan 2027 (main): one photograph, one line. A frame can carry more than one variant
+    # suffix — moroccan-coin-illustrative-2026pt is the -p figure and the -t thumbnail of the
+    # same photo — so the suffixes come off until none is left, and any level may hold the row.
+    cur = stem
+    while True:
+        for suf in VARIANTS:
+            if cur.endswith(suf) and len(cur) > len(suf):
+                cur = cur[:-len(suf)]
+                out.append(cur)
+                break
+        else:
+            break
     return [s + '.jpg' for s in out]
 
 
