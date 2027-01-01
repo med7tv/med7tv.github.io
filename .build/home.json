@@ -6,15 +6,27 @@
    "items": [
     {
      "type": "big",
-     "u": "tan-tanger-asilah-school-return-5384-2026.html",
+     "u": "tan-tangier-global-cities-index-2026.html",
      "wrap": false,
-     "cls": "th ",
+     "cls": "c-tangier ",
+     "img": "<img src=\"https://mawja7.com/tangier-rooftops-illustrative-2026t.jpg\" alt=\"سطوح عمارة مدينة طنجة وأشجار نخيل في المقدمة\" loading=\"lazy\">",
+     "label": "طنجة",
+     "k": "طنجة",
+     "title": "طنجة 622 عالميا في مؤشر المدن وأخيرة مغربيا في الرأسمال البشري",
+     "date": "1 يناير 2027",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "tan-tanger-asilah-school-return-5384-2026.html",
+     "wrap": true,
+     "cls": "th th",
      "img": "<img src=\"https://mawja7.com/classroom-desks-sunlit-illustrative-2026pt.jpg\" alt=\"طنجة-أصيلة: إعادة 5384 تلميذا إلى مقاعد الدراسة\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "طنجة-أصيلة: إعادة 5384 تلميذا إلى مقاعد الدراسة",
      "date": "31 دجنبر 2026",
-     "dek": ""
+     "dek": "حصيلة قافلة التعبئة المجتمعية: 4634 في التعليم العام و750 في مدارس الفرصة الثانية، و291 مؤسسة معنية و13 جماعة محلية"
     },
     {
      "type": "row",
@@ -29,16 +41,16 @@
      "dek": "طاقة المغرب وناريفا تسندان المشروع لتحالف يضم شركة مغربية ومجموعتين صينيتين، مع أنبوب غاز بطول 14 كيلومترا ومحطة تحويل بجهد 400 كيلوفولط"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "tan-cervantes-theatre-equipment-tender-2026.html",
-     "wrap": true,
-     "cls": "c-tangier th",
+     "wrap": false,
+     "cls": "c-tangier ",
      "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026t.jpg\" alt=\"ورش بناء من الجو لبناية بيضاء واسعة قيد الإنجاز\" loading=\"lazy\">",
      "label": "طنجة",
      "k": "طنجة",
      "title": "طلب عروض بـ18 مليون درهم لتجهيز خشبة مسرح سيرفانتيس بطنجة",
      "date": "30 دجنبر 2026",
-     "dek": "الشطر الثالث من تأهيل المسرح الكبير يرصد الصوت والإضاءة والمعدات التقنية، وفتح الأظرفة في 18 يناير 2027، دون الإعلان عن موعد افتتاحه أمام الجمهور"
+     "dek": ""
     },
     {
      "type": "card",
@@ -51,18 +63,6 @@
      "title": "أمانديس تطوي 25 سنة من التدبير المفوض بطنجة وتطوان",
      "date": "30 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "tan-larache-old-courthouse-demolition-2026.html",
-     "wrap": false,
-     "cls": "c-tangier ",
-     "img": "<img src=\"https://mawja7.com/larache-old-courthouse-demolition-2026-12-29t.jpg\" alt=\"بناية المحكمة القديمة بالعرائش أثناء هدمها\" loading=\"lazy\">",
-     "label": "طنجة",
-     "k": "طنجة",
-     "title": "هدم المحكمة القديمة بالعرائش يثير استنكارا ومطالب بالتحقيق",
-     "date": "29 دجنبر 2026",
-     "dek": ""
     }
    ]
   },
@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-electronic-monitoring-alternative-penalties-2027.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/prison-corridor-illustrative-2027t.jpg\" alt=\"ممر طويل فارغ داخل سجن بجدران مبلطة خضراء وبيضاء وبوابة حديدية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "المراقبة الإلكترونية تشمل 67 شخصا بكلفة 70 درهما لكل يوم",
+     "date": "1 يناير 2027",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-moulay-abdellah-commune-public-funds-inquiry-2027.html",
      "wrap": false,
      "cls": "c-politics ",
@@ -104,84 +116,6 @@
      "k": "سياسة",
      "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية",
      "date": "30 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/moroccan-parliament-rabat-2026-12-30t.jpg\" alt=\"مبنى البرلمان بالرباط\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع",
-     "date": "30 دجنبر 2026",
-     "dek": ""
-    }
-   ]
-  },
-  {
-   "sec": "economy.html",
-   "name": "اقتصاد",
-   "items": [
-    {
-     "type": "big",
-     "u": "eco-direct-support-electricity-bills-january-2027.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/light-bulb-warm-illustrative-2027t.jpg\" alt=\"مصباح فتيل قديم مضاء بضوء دافئ قرب جدار خشن\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الدعم الاجتماعي المباشر 600 درهم وتغطية الكهرباء تبدأ مع يناير",
-     "date": "1 يناير 2027",
-     "dek": ""
-    },
-    {
-     "type": "row",
-     "u": "eco-tourism-receipts-142-billion-november-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
-     "img": "<img src=\"https://mawja7.com/riad-courtyard-illustrative-2027t.jpg\" alt=\"فناء رياض ببركة ماء وأقواس ونباتات، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "مداخيل الأسفار تبلغ 142,97 مليار درهم إلى متم نونبر بزيادة 13%",
-     "date": "1 يناير 2027",
-     "dek": "مكتب الصرف: نفقات الأسفار ارتفعت 7,9 في المائة إلى 32,62 مليار درهم، ورصيد الميزان فائض بقيمة 110,34 مليارات، وتحويلات المغاربة المقيمين بالخارج 128,46 مليار درهم"
-    },
-    {
-     "type": "row",
-     "u": "eco-customs-finance-law-2027-meat-imports-exemption.html",
-     "wrap": true,
-     "cls": "c-economy th",
-     "img": "<img src=\"https://mawja7.com/sheep-hillside-illustrative-2027t.jpg\" alt=\"قطيع من الأغنام يرعى على سفح أخضر تحت سماء صافية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "قانون المالية 2027: إعفاء المواشي واللحوم من الرسوم والضريبة",
-     "date": "1 يناير 2027",
-     "dek": "دورية الجمارك 6803/200 تحدد تدابير سنة 2027: الأبقار والأغنام والماعز والجمال المستأنسة ولحومها وأحشاؤها معفاة، والموز برسم 17,5 في المائة داخل حصة، وتمديد النظام التفضيلي لأعلاف الأسماك إلى 2029"
-    },
-    {
-     "type": "card",
-     "u": "eco-spain-gas-fuel-imports-october-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/refinery-plant-illustrative-2027t.jpg\" alt=\"أبراج وأنابيب مصفاة لتكرير النفط تحت سماء صافية، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "غاز ومحروقات إسبانيا نحو المغرب تناهز 20 مليار درهم بكميات أقل",
-     "date": "1 يناير 2027",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-customs-electronic-seals-transit-2027.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/container-doors-illustrative-2027t.jpg\" alt=\"أبواب حاوية شحن برتقالية متآكلة بقضبان إغلاق معدنية ومقبض، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "الجمارك تطلق مرحلة تجريبية لأختام إلكترونية لتأمين عبور البضائع",
-     "date": "1 يناير 2027",
      "dek": ""
     }
    ]
@@ -429,7 +363,7 @@
      "u": "soc-marrakech-camera-network-150-million-2026.html",
      "wrap": false,
      "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg\" alt=\"زقاق مغربي ضيق بين جدران بيضاء ومصباح معدني معلق\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/cctv-unit-monochrome-illustrative-2027t.jpg\" alt=\"كاميرا مراقبة مثبتة على جدار إسمنتي، صورة توضيحية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة",
@@ -444,6 +378,30 @@
    "items": [
     {
      "type": "big",
+     "u": "health-hospital-working-hours-review-2027.html",
+     "wrap": false,
+     "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/clock-face-illustrative-2027t.jpg\" alt=\"قرص ساعة جدارية بيضاء بأرقام بارزة على خلفية صفراء\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "الصحة تدعو النقابات إلى لقاء حول مواقيت العمل في 18 يناير",
+     "date": "1 يناير 2027",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-doctors-regional-disparity-2027.html",
+     "wrap": true,
+     "cls": "c-health th",
+     "img": "<img src=\"https://mawja7.com/mountain-road-illustrative-2027t.jpg\" alt=\"طريق متعرج في واد صخري بين جبال جافة\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "فجوة التغطية الطبية بين الجهات تتسع إلى 4,6 مرات في 2024",
+     "date": "1 يناير 2027",
+     "dek": "تقرير استراتيجي: الكثافة الوطنية ترتفع من 6,5 إلى 8,7 أطباء لكل 10 آلاف نسمة، لكن أربع جهات تستأثر بـ88,9 في المائة من الزيادة في القطاع العام ودرعة تافيلالت تسجل 2,8"
+    },
+    {
+     "type": "card",
      "u": "health-jerada-silicosis-screening-days-2027.html",
      "wrap": false,
      "cls": "c-health ",
@@ -455,39 +413,15 @@
      "dek": ""
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-medicine-imports-12-66-billion-2025.html",
-     "wrap": true,
-     "cls": "th th",
+     "wrap": false,
+     "cls": "th ",
      "img": "<img src=\"https://mawja7.com/forensic-lab-glassware-illustrative-2026-12-28t.jpg\" alt=\"واردات الأدوية تناهز 12,6 مليار درهم و90 في المائة منها مستوردة\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "واردات الأدوية تناهز 12,6 مليار درهم و90 في المائة منها مستوردة",
      "date": "31 دجنبر 2026",
-     "dek": "مكتب الصرف: زيادة 16,5 في المائة عن 2024، وتقرير استراتيجي يقول إن نسبة 75 في المائة من الإنتاج المحلي لا تعني استقلالا دوائيا"
-    },
-    {
-     "type": "card",
-     "u": "health-atropine-promopharm-lot-recall-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/ampoules-glass-illustrative-2026t.jpg\" alt=\"أمبولات زجاجية شفافة ملقاة على رف من الخشب الداكن، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "وكالة الأدوية تسحب دفعات من أتروبين بروموفارم لنتائج غير مطابقة",
-     "date": "31 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-blood-agency-stock-centres-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/blood-bag-transfusion-2026-12-30t.jpg\" alt=\"كيس دم معلق على حاملة محاليل أمام جدار فاتح\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "مخزون كريات الدم يرتفع 92 في المائة ومراكز جهوية جديدة في 2027",
-     "date": "30 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -535,22 +469,27 @@
    "title": "مطار مراكش المنارة يتجاوز 11 مليون مسافر لأول مرة في تاريخه"
   },
   {
-   "u": "bulletin-2027-01-01-07.html",
+   "u": "eco-rice-import-safeguard-duty-2027-reel.html",
    "date": "1 يناير 2027",
-   "title": "دقيقة مع موجة 7 — النشرة الصباحية — 1 يناير 2027"
+   "title": "رسم إضافي على الأرز المستورد: 2,5 درهم على الكيلوغرام فوق حصة 80 ألف طن"
   },
   {
-   "u": "eco-direct-support-electricity-bills-january-2027.html",
+   "u": "health-hospital-working-hours-review-2027.html",
    "date": "1 يناير 2027",
-   "title": "الدعم الاجتماعي المباشر 600 درهم وتغطية الكهرباء تبدأ مع يناير"
+   "title": "الصحة تدعو النقابات إلى لقاء حول مواقيت العمل في 18 يناير"
   },
   {
-   "u": "sci-greece-under-15-social-media-ban-2027.html",
+   "u": "bulletin-2027-01-01-19.html",
    "date": "1 يناير 2027",
-   "title": "اليونان تحظر مواقع التواصل على الأطفال دون الخامسة عشرة"
+   "title": "دقيقة مع موجة 7 — النشرة المسائية — 1 يناير 2027"
   }
  ],
  "ticker": [
+  {
+   "u": "tan-tangier-global-cities-index-2026.html",
+   "date": "1 يناير 2027",
+   "title": "طنجة 622 عالميا في مؤشر المدن وأخيرة مغربيا في الرأسمال البشري"
+  },
   {
    "u": "soc-agadir-spoiled-meat-dcheira-verdict-2027.html",
    "date": "1 يناير 2027",
@@ -567,9 +506,29 @@
    "title": "شكاية بتبديد المال العام ضد برلماني بالجديدة أمام قاضي التحقيق"
   },
   {
+   "u": "pol-electronic-monitoring-alternative-penalties-2027.html",
+   "date": "1 يناير 2027",
+   "title": "المراقبة الإلكترونية تشمل 67 شخصا بكلفة 70 درهما لكل يوم"
+  },
+  {
    "u": "health-jerada-silicosis-screening-days-2027.html",
    "date": "1 يناير 2027",
    "title": "حملات مجانية للكشف عن السيليكوز بجرادة في ستة أيام من يناير"
+  },
+  {
+   "u": "health-hospital-working-hours-review-2027.html",
+   "date": "1 يناير 2027",
+   "title": "الصحة تدعو النقابات إلى لقاء حول مواقيت العمل في 18 يناير"
+  },
+  {
+   "u": "health-doctors-regional-disparity-2027.html",
+   "date": "1 يناير 2027",
+   "title": "فجوة التغطية الطبية بين الجهات تتسع إلى 4,6 مرات في 2024"
+  },
+  {
+   "u": "eco-trade-deficit-413-billion-november-2026.html",
+   "date": "1 يناير 2027",
+   "title": "العجز التجاري يتسع إلى 413,4 مليار درهم وفاتورة الطاقة تقفز"
   },
   {
    "u": "eco-tourism-receipts-142-billion-november-2026.html",
@@ -580,6 +539,26 @@
    "u": "eco-spain-gas-fuel-imports-october-2026.html",
    "date": "1 يناير 2027",
    "title": "غاز ومحروقات إسبانيا نحو المغرب تناهز 20 مليار درهم بكميات أقل"
+  },
+  {
+   "u": "eco-rice-safeguard-duty-2027.html",
+   "date": "1 يناير 2027",
+   "title": "رسم إضافي بـ2,5 درهم للكيلوغرام على الأرز المستورد لثلاث سنوات"
+  },
+  {
+   "u": "eco-rice-import-safeguard-duty-2027-reel.html",
+   "date": "1 يناير 2027",
+   "title": "رسم إضافي على الأرز المستورد: 2,5 درهم على الكيلوغرام فوق حصة 80 ألف طن"
+  },
+  {
+   "u": "eco-real-estate-loans-november-2026.html",
+   "date": "1 يناير 2027",
+   "title": "قروض المنعشين العقاريين تنمو أسرع من قروض السكن مع نهاية نونبر"
+  },
+  {
+   "u": "eco-mauritania-sheep-import-trial-2027.html",
+   "date": "1 يناير 2027",
+   "title": "شحنة أغنام موريتانية تجريبية تمهد لاتفاق لاستيراد المواشي"
   },
   {
    "u": "eco-marrakech-menara-airport-11-million-passengers-2026-reel.html",
@@ -607,6 +586,11 @@
    "title": "تذكرة الطرامواي بالدار البيضاء ترتفع من 8 إلى 9 دراهم في يناير"
   },
   {
+   "u": "bulletin-2027-01-01-19.html",
+   "date": "1 يناير 2027",
+   "title": "دقيقة مع موجة 7 — النشرة المسائية — 1 يناير 2027"
+  },
+  {
    "u": "bulletin-2027-01-01-07.html",
    "date": "1 يناير 2027",
    "title": "دقيقة مع موجة 7 — النشرة الصباحية — 1 يناير 2027"
@@ -620,59 +604,17 @@
    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
    "date": "31 دجنبر 2026",
    "title": "تحالف مغربي صيني يبني وحدتين غازيتين بالتهدارت جنوب طنجة"
-  },
-  {
-   "u": "soc-marrakech-cameras-reel-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "مراكش توسع شبكة المراقبة إلى 1698 كاميرا بـ150 مليون درهم"
-  },
-  {
-   "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين"
-  },
-  {
-   "u": "soc-disabled-pupils-medical-certificate-memo-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة"
-  },
-  {
-   "u": "sci-google-gemini-intrusion-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "جوجل تكشف اختراقا طال نسخا من كود نموذجين من جيميناي"
-  },
-  {
-   "u": "pol-rabat-bar-election-annulled-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "القضاء الإداري يلغي انتخاب الوزاني ويعلن زغلول نقيبا للرباط"
-  },
-  {
-   "u": "health-medicine-imports-12-66-billion-2025.html",
-   "date": "31 دجنبر 2026",
-   "title": "واردات الأدوية تناهز 12,6 مليار درهم و90 في المائة منها مستوردة"
-  },
-  {
-   "u": "health-atropine-promopharm-lot-recall-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "وكالة الأدوية تسحب دفعات من أتروبين بروموفارم لنتائج غير مطابقة"
-  },
-  {
-   "u": "eco-tichka-tunnel-route-abandoned-ouarika-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "بركة يعلن التخلي عن مسار نفق تيشكا واعتماد «أوريكا» بديلا"
-  },
-  {
-   "u": "eco-oncf-seven-extra-caf-trains-150-million-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "أونسف تقتني سبعة قطارات إضافية من «كاف» بنحو 150 مليون أورو"
-  },
-  {
-   "u": "eco-marrakech-menara-airport-11-million-passengers-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "مطار مراكش المنارة يتجاوز 11 مليون مسافر لأول مرة في تاريخه"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "bulletin-2027-01-01-19.html",
+   "au": "438",
+   "img": "",
+   "k": "",
+   "title": "دقيقة مع موجة 7"
+  },
   {
    "cls": "c-society",
    "u": "bulletin-2027-01-01-07.html",
@@ -805,7 +747,7 @@
    "cls": "c-society",
    "u": "soc-marrakech-camera-network-150-million-2026.html",
    "au": "407",
-   "img": "https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg",
+   "img": "https://mawja7.com/cctv-unit-monochrome-illustrative-2027t.jpg",
    "k": "مجتمع",
    "title": "150 مليون درهم لتوسيع شبكة كاميرات مراكش"
   },
@@ -864,14 +806,6 @@
    "img": "https://mawja7.com/moroccan-parliament-rabat-2026-12-30t.jpg",
    "k": "سياسة",
    "title": "المستشارون يمررون وكالة صناعة الدفاع"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-bouchawen-rural-health-centre-closure-2026.html",
-   "au": "386",
-   "img": "https://mawja7.com/bouchawen-health-centre-2026-12-29t.jpg",
-   "k": "صحة",
-   "title": "إغلاق مركز صحي يحرم 16 ألف نسمة"
   }
  ],
  "hero": {
@@ -899,19 +833,9 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/logo-600.png",
-    "u": "bulletin-2027-01-01-07.html",
-    "title": "دقيقة مع موجة 7 — النشرة الصباحية — 1 يناير 2027",
-    "whole": false,
-    "ar": "",
-    "k": "",
-    "d": "1 يناير 2027"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/light-bulb-warm-illustrative-2027.jpg",
-    "u": "eco-direct-support-electricity-bills-january-2027.html",
-    "title": "الدعم الاجتماعي المباشر 600 درهم وتغطية الكهرباء تبدأ مع يناير",
+    "img": "https://mawja7.com/eco-rice-import-safeguard-duty-2027-reel-poster.jpg",
+    "u": "eco-rice-import-safeguard-duty-2027-reel.html",
+    "title": "رسم إضافي على الأرز المستورد: 2,5 درهم على الكيلوغرام فوق حصة 80 ألف طن",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
@@ -919,12 +843,22 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/phone-blank-screen-illustrative-2027.jpg",
-    "u": "sci-greece-under-15-social-media-ban-2027.html",
-    "title": "اليونان تحظر مواقع التواصل على الأطفال دون الخامسة عشرة",
+    "img": "https://mawja7.com/clock-face-illustrative-2027.jpg",
+    "u": "health-hospital-working-hours-review-2027.html",
+    "title": "الصحة تدعو النقابات إلى لقاء حول مواقيت العمل في 18 يناير",
     "whole": false,
     "ar": "",
-    "k": "علوم وتكنولوجيا",
+    "k": "صحة",
+    "d": "1 يناير 2027"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/phone-blank-screen-illustrative-2027.jpg",
+    "u": "bulletin-2027-01-01-19.html",
+    "title": "دقيقة مع موجة 7 — النشرة المسائية — 1 يناير 2027",
+    "whole": false,
+    "ar": "",
+    "k": "",
     "d": "1 يناير 2027"
    }
   ]
