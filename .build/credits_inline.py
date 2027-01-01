@@ -68,60 +68,34 @@ def chip(cred, fname):
     return '<span class="cred">%s</span>' % '، '.join(parts)
 
 
+ALL_CHIP = re.compile(r'<span class="cred">(?:(?!</span>).)*?</span>', re.S)
+
+
 def main(argv):
+    """Retired as a writer: a page carries no credit chip under a picture any more.
+
+    Drissi, 1 Jan 2027 (01:05), relayed by main at 01:06: no credit text under any picture, on
+    any page - not the chip, not the author, not the licence, not a deed link. The chip this
+    script used to add is exactly that text, so the script now only takes chips out, and it is
+    idempotent: a page with no chip is not rewritten.
+
+    deed() is still imported from here by gen_credits.py, which links each row's licence to its
+    deed on credits.html. That page is where the attribution lives now, and the licence
+    obligation is met there rather than under the picture.
+    """
     check = '--check' in argv
-    strip = '--strip' in argv
-    if strip:
-        n = 0
-        for path in sorted(glob.glob(SITE + '*.html')):
-            s0 = open(path, encoding='utf8').read()
-            s1 = CHIP.sub('', s0)
-            if s1 != s0:
-                open(path, 'w', encoding='utf8').write(s1)
-                n += 1
-        print('credit chips stripped from %d page(s)' % n)
-        return 0
-    cred = load()
-    added = pages = placed = noauthor = 0
+    n = 0
     for path in sorted(glob.glob(SITE + '*.html')):
-        s = open(path, encoding='utf8').read()
-        orig = s
-        changed = False
-
-        def fix_fig(fm):
-            return fm.group(0).replace(fm.group(0), PH.sub(fix, fm.group(0)))
-
-        def fix(m):
-            nonlocal added, placed, noauthor
-            cls, inner = m.group(1), m.group(2)
-            im = IMG.search(inner)
-            if not im:
-                return m.group(0)
-            fname = os.path.basename(im.group(1).replace('https://mawja7.com/', ''))
-            if 'class="cred"' in inner:
-                return m.group(0)
-            c = chip(cred, fname)
-            if not c:
-                return m.group(0)
-            placed += 1
-            if '، ويكيميديا' in c and c.index('wikimedia') if 'wikimedia' in c else False:
-                pass
-            if re.match(r'<span class="cred">ويكيميديا', c):
-                noauthor += 1
-            added += 1
-            return '<div class="ph%s">%s%s</div>' % (cls, inner, c)
-
-        # only the page's own figure tonight: a chip inside a front row or a card link breaks the
-        # row parsers, so cards and tiles keep their credits.html entry until that is solved.
-        s = FIG.sub(lambda fm: PH.sub(fix, fm.group(0)), s)
-        if s != orig:
-            pages += 1
-            changed = True
+        if os.path.basename(path) == 'credits.html':
+            continue
+        s0 = open(path, encoding='utf8').read()
+        s1 = ALL_CHIP.sub('', s0)
+        if s1 != s0:
+            n += 1
             if not check:
-                open(path, 'w', encoding='utf8').write(s)
-    print('credit chips %s: %d added over %d page(s); %d placement(s) still without an author in the record'
-          % ('missing' if check else 'written', added, pages, noauthor))
-    return 1 if (check and added) else 0
+                open(path, 'w', encoding='utf8').write(s1)
+    print('credit chips %s: %d page(s)' % ('still present in' if check else 'stripped from', n))
+    return 1 if (check and n) else 0
 
 
 if __name__ == '__main__':
