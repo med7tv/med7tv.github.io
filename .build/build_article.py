@@ -368,6 +368,14 @@ def build_page(d, date_ar, next_row, rel_rows):
     s2, _ = lead_layout.apply(rd(page))
     if s2 != rd(page):
         wr(page, s2)
+    # 1 Jan 2027 (main, 06:19): the drawer is build output. Every page this writes is stamped
+    # with the current strip from idx.js, so no page can be published carrying an older one.
+    try:
+        import gen_drawer as _drawer
+        _drawer.renew_page(page)
+    except Exception as exc:
+        print('warn: the drawer was not renewed on %s (%s); the renewal run will carry it'
+              % (page, exc))
     return page
 
 
@@ -1000,4 +1008,3 @@ def main(argv):
 
 if __name__ == '__main__':
     sys.exit(main(sys.argv))
-
