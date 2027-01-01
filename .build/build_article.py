@@ -915,6 +915,14 @@ def main(argv):
         # story waits for its clip (Drissi, 17 Dec 2026)
         n = 0
 
+    # Main, 1 Jan 2027 (10:52): the record is a product of the build, not a nightly pass. The
+    # validated dict is dumped to .build/articles/<slug>.json before the page is written, so a
+    # publish cannot leave a page without its record and the queue stops growing.
+    rec = SITE + '.build/articles/' + d['slug'] + '.json'
+    os.makedirs(os.path.dirname(rec), exist_ok=True)
+    with open(rec, 'w', encoding='utf8') as fh:
+        json.dump(d, fh, ensure_ascii=False, indent=1)
+
     page = build_page(d, date_ar, next_row, rel_rows)
     print('article  ', page, '| date', date_ar, '| next', next_row['u'])
     # The attribution rides on the picture or is absent: never a caption under it.
