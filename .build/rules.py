@@ -65,4 +65,8 @@ PRE_PUBLISH_CHECKS = [
 ]
 # these run against the live host, after the upload
 POST_UPLOAD_CHECKS = ['.build/check_assets.py', '.build/check_missing_assets.py',
-                       '.build/check_deploy.py', '.build/check_render.py']
+                       '.build/check_deploy.py', '.build/check_render.py',
+                       # main, 1 Jan 2027 (11:24): every image the page names must answer 200
+                       # as an image on the host before the page is called published. Drissi
+                       # found eight pages of broken cards an hour after we pushed them.
+                       '.build/check_page_images.py']
