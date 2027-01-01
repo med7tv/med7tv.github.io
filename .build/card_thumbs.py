@@ -11,6 +11,7 @@ Rules:
   home "big" cards                     -> <name>b.jpg   800x415, so desktop stays sharp
   article figures and homepage hero    -> untouched, they are meant to be full size
 """
+import rows_registry
 import json, os, re
 from PIL import Image
 
@@ -137,7 +138,7 @@ def swap(html, kind):
     return re.sub(r'src="(https://mawja7\.com/[^"]+\.jpg)"', one, html)
 
 
-rows = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
+rows = rows_registry.load()
 for k, r in rows['rows'].items():
     if r.get('img'):
         r['img'] = swap(r['img'], 't')
