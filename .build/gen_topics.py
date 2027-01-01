@@ -11,6 +11,7 @@ list order break a tie. Running it twice changes nothing the second time.
 
 Usage: python3 .build/gen_topics.py [check]
 """
+import rows_registry
 import html, json, os, re, sys
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
@@ -98,7 +99,7 @@ def thumb(url):
 pages = [f for f in sorted(os.listdir(SITE)) if f.endswith('.html') and f not in LIST_PAGES]
 clips = {r['u']: r['n'] for r in json.load(open(SITE + '.build/clips.json', encoding='utf8'))}
 try:
-    order = list(json.load(open(SITE + '.build/rows.json', encoding='utf8'))['rows'].keys())
+    order = list(rows_registry.load()['rows'].keys())
 except Exception:
     order = []
 rank = {}
