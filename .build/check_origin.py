@@ -307,14 +307,31 @@ def main():
 
     if reg_dir:
         import os
-        rows = json.load(open(os.path.join(reg_dir, '.build/rows.json'), encoding='utf8'))
+        import rows_registry as _rr
+        rows = _rr.load()
         picks = json.load(open(os.path.join(reg_dir, '.build/picks.json'), encoding='utf8'))
         home = json.load(open(os.path.join(reg_dir, '.build/home.json'), encoding='utf8'))
         for k in ('rows.json', 'picks.json', 'home.json'):
             META['.build/' + k] = 'local ' + reg_dir
         err1 = err2 = err3 = None
     else:
-        rows, err1 = origin_json('.build/rows.json')
+        # main, 1 Jan 2027 (19:04): rows are one file per section page now, so this guard reads
+        # the nine the way the readers do instead of one registry that had to be replaced.
+        rows, err1 = None, None
+        _parts, _errs = [], []
+        for _pg in ('tangier', 'politics', 'economy', 'sports', 'culture', 'world',
+                    'society', 'health', 'tech'):
+            _d, _e = origin_json('rows-%s.json' % _pg)
+            if _d is None:
+                _errs.append(_e)
+            else:
+                _parts.append(_d)
+        if _parts:
+            rows = {'sections': {}, 'rows': {}}
+            for _d in _parts:
+                rows['sections'].update(_d.get('sections') or {})
+                rows['rows'].update(_d.get('rows') or {})
+        err1 = _errs[0] if _errs else None
         picks, err2 = origin_json('.build/picks.json')
         home, err3 = origin_json('.build/home.json')
     missing = [n for n, v in (('rows.json', rows), ('picks.json', picks), ('home.json', home)) if v is None]
