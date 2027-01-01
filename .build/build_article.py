@@ -480,6 +480,20 @@ def add_section_row(d):
     json.dump(reg, open(path, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 
 
+def regen_search_files():
+    """Keep the served search files current: search reads search-index-*.js and
+    search-text-*.js, so a publish that only grew idx.js would leave a story that the
+    guard sees and the reader cannot find. main, 1 Jan 2027 (14:42)."""
+    import subprocess
+    r = subprocess.run([sys.executable, SITE + '.build/gen_search_index.py'],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        raise SystemExit('gen_search_index.py failed after the index write:\n' + r.stdout + r.stderr)
+    for line in r.stdout.strip().split('\n'):
+        if 'written' in line:
+            print('search file', line)
+
+
 def add_index_entry(d, date_ar):
     page = d['slug'] + '.html'
     idx = rd('idx.js')
@@ -496,8 +510,10 @@ def add_index_entry(d, date_ar):
         arr = [e for e in arr if e.get('u') != page]
         arr.insert(0, entry)
         wr('idx.js', head + json.dumps(arr, ensure_ascii=False)[1:-1] + '];')
+        regen_search_files()
         return
     wr('idx.js', head + json.dumps(entry, ensure_ascii=False) + ',' + idx[len(head):])
+    regen_search_files()
 
 
 def add_sitemap(d, day):
