@@ -1,0 +1,322 @@
+{
+ "sections": {
+  "politics.html": {
+   "groups": [
+    33
+   ],
+   "order": [
+    "pol-electronic-monitoring-alternative-penalties-2027.html",
+    "pol-moulay-abdellah-commune-public-funds-inquiry-2027.html",
+    "pol-rabat-bar-election-annulled-2026.html",
+    "pol-collective-lands-elected-officials-laftit-2026.html",
+    "pol-moroccan-defence-industry-agency-difaa-2026.html",
+    "pol-councillors-bill-committee-75-26-2026.html",
+    "pol-rabat-appeal-court-three-judges-conviction-2026.html",
+    "pol-voter-lists-registration-deadline-31-december-2026.html",
+    "pol-electoral-laws-committee-amendments-2026.html",
+    "pol-dutch-bill-international-family-benefits-morocco-2026.html",
+    "pol-justice-rental-contracts-written-answer-2026.html",
+    "pol-ahrar-party-congress-committee-dissolved-2026.html",
+    "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
+    "pol-rahou-kellaa-competences-decision-2026.html",
+    "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+    "pol-mansouri-fuel-subsidy-58-billion.html",
+    "pol-organic-law-078-26-districts-six-cities-2026.html",
+    "pol-king-seoul-private-visit-2026.html",
+    "pol-pensions-bills-finance-committee-approval.html",
+    "pol-french-greens-melenchon-2027.html",
+    "pol-omdh-youth-parliament-2026.html",
+    "pol-king-congratulates-eisenkot-alquds.html",
+    "pol-bayt-mal-al-quds-oic-coordination.html",
+    "pol-atlantic-dialogues-15th-edition-rabat.html",
+    "pol-government-council-commercial-code-email.html",
+    "pol-morocco-portugal-joint-declaration-2027.html",
+    "pol-military-pension-1700.html",
+    "pol-finance-final-vote.html",
+    "pol-gaza-rafah-deploy.html",
+    "pol-finance-second-reading.html",
+    "pol-minurso.html",
+    "pol-gaza-force.html",
+    "pol-pensions-bill.html",
+    "pol-budget-2027.html"
+   ],
+   "lead": 1,
+   "older": []
+  }
+ },
+ "rows": {
+  "politics.html|pol-atlantic-dialogues-15th-edition-rabat.html": {
+   "u": "pol-atlantic-dialogues-15th-edition-rabat.html",
+   "dek": "الدورة تنعقد من 10 إلى 12 دجنبر، والتكامل بين ضفتي الأطلسي الجنوبيتين محور الجلسة الافتتاحية.",
+   "img": "<img src=\"https://mawja7.com/images/1e95b1f4a4t.jpg\" alt=\"ساحل صخري على المحيط الأطلسي بأمواج متلاطمة\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-government-council-commercial-code-email.html": {
+   "u": "pol-government-council-commercial-code-email.html",
+   "dek": "مشروع قانون 62.26 يقر البريد الإلكتروني بيانا إلزاميا، ونصان آخران حول الصناعة السينمائية والسلامة الطرقية.",
+   "img": "<img src=\"https://mawja7.com/images/1037d12afct.jpg\" alt=\"حاسوب محمول مفتوح على مكتب أبيض\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-morocco-portugal-joint-declaration-2027.html": {
+   "u": "pol-morocco-portugal-joint-declaration-2027.html",
+   "dek": "إعلان مشترك بالرباط يجدد الشراكة الاستراتيجية، واجتماع رفيع المستوى بالمغرب سنة 2027، ومونديال 2030 رافعة اقتصادية.",
+   "img": "<img src=\"https://mawja7.com/images/011ce48730t.jpg\" alt=\"منظر جوي لمدينة لشبونة ومصب نهر تاجة\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-military-pension-1700.html": {
+   "u": "pol-military-pension-1700.html",
+   "dek": "حسب بلاغ الناطق الرسمي باسم الحكومة، يراجع الصندوق المغربي للتقاعد المعاشات تلقائيا دون طلب، ولا أثر مالي عن الفترات السابقة.",
+   "img": "<img src=\"https://mawja7.com/images/19bf955ec9t.jpg\" alt=\"أعمدة من القطع النقدية وساعة رملية على طاولة خشبية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-finance-final-vote.html": {
+   "u": "pol-finance-final-vote.html",
+   "dek": "المشروع حصل على 191 صوتا مقابل 128 معارضا وثمانية ممتنعين، ويتضمن رفع الحد الأدنى للمعاشات ومراجعة الضريبة على الدخل وتحمل الدولة فواتير كهرباء لا تتجاوز 100 درهم، على أساس نمو 3,7 في المائة وعجز 3 في المائة.",
+   "img": "<img src=\"https://mawja7.com/empty-legislative-chamber-pexels-2026t.jpg\" alt=\"قاعة تشريعية فارغة بمقاعد وميكروفونات، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-finance-second-reading.html": {
+   "u": "pol-finance-second-reading.html",
+   "dek": "لجنة المالية تجتمع غداً الاثنين بعد مصادقة مجلس المستشارين بالأغلبية.",
+   "img": "<img src=\"https://mawja7.com/images/c195afac9ct.jpg\" alt=\"قاعة برلمانية فارغة\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th",
+   "title": "قانون المالية 2027 يعود إلى مجلس النواب في قراءة ثانية"
+  },
+  "politics.html|pol-minurso.html": {
+   "u": "pol-minurso.html",
+   "dek": "30 مراقباً من خمسة مواقع غادروا الثلاثاء، والتصفية تتواصل نحو المواقع الأربعة غرب الجدار خلال الأسابيع المقبلة.",
+   "img": "<img src=\"https://mawja7.com/images/f6be138a9ft.jpg\" alt=\"كثبان رملية في الصحراء\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-budget-2027.html": {
+   "u": "pol-budget-2027.html",
+   "dek": "تقرير لجنة المالية يعرض افتراضات الحكومة: نمو 3,7 في المائة وعجز 3 في المائة واستثمار عمومي بـ400 مليار درهم.",
+   "img": "<img src=\"https://mawja7.com/images/1236586177t.jpg\" alt=\"عملات معدنية على طاولة\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-pensions-bill.html": {
+   "u": "pol-pensions-bill.html",
+   "dek": "مشروع القانون 067.26 يعدل نظام المعاشات المدنية ويوحد مدة الخدمة المطلوبة للحد الأدنى للمعاش.",
+   "img": "<img src=\"https://mawja7.com/images/610c68a8fb.jpg\" alt=\"أوراق ووثائق على مكتب\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-gaza-force.html": {
+   "u": "pol-gaza-force.html",
+   "dek": "الجيش الأمريكي: 500 جندي سينتشرون خلال 60 يوماً، والقوة تضم أساساً كوسوفو والمغرب وألبانيا ومصر والأردن.",
+   "img": "<img src=\"https://mawja7.com/images/2ba06cee47t.jpg\" alt=\"كرة أرضية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-king-congratulates-eisenkot-alquds.html": {
+   "u": "pol-king-congratulates-eisenkot-alquds.html",
+   "dek": "برقية تهنئة إلى رئيس الحكومة الإسرائيلي الجديد تستحضر أصوله المغربية وتتمنى مرحلة تهدئة ولمّ الشمل",
+   "img": "<img src=\"https://mawja7.com/images/f06027f5d7t.jpg\" alt=\"سور القدس القديمة وقبة الصخرة من بعيد تحت سماء زرقاء\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-omdh-youth-parliament-2026.html": {
+   "u": "pol-omdh-youth-parliament-2026.html",
+   "dek": "تقرير للمنظمة قدّم السبت بالرباط يقول إن المرشحين الشباب شكلوا 23.7 في المائة من الترشيحات مقابل 9.37 في المائة من المقاعد",
+   "img": "<img src=\"https://mawja7.com/images/2bd540421at.jpg\" alt=\"صورة توضيحية للعلم المغربي مرفوعا في سماء صافية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-french-greens-melenchon-2027.html": {
+   "u": "pol-french-greens-melenchon-2027.html",
+   "dek": "67 في المائة من المصوّتين أيدوا اتفاق التحالف مع «فرنسا المتمردة»، وماري توندولييه تسحب ترشحها.",
+   "img": "<img src=\"https://mawja7.com/images/769671060ct.jpg\" alt=\"علم فرنسا يرفرف على سارية أمام سماء زرقاء صافية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-bayt-mal-al-quds-oic-coordination.html": {
+   "u": "pol-bayt-mal-al-quds-oic-coordination.html",
+   "dek": "الوكالة تدعو إلى تعزيز التنسيق بين برامج ومبادرات منظومة التعاون الإسلامي الموجهة لدعم القدس وأهلها ومؤسساتها، في الجلسة الختامية للاجتماع التنسيقي العاشر بجدة.",
+   "img": "<img src=\"https://mawja7.com/images/ccaaaabd2et.jpg\" alt=\"وكالة بيت مال القدس تدعو إلى تنسيق برامج التعاون الإسلامي الموجهة لدعم القدس\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-gaza-rafah-deploy.html": {
+   "u": "pol-gaza-rafah-deploy.html",
+   "dek": "الوحدة الأولى من القوة، التي يشارك فيها المغرب، تبدأ الانتشار في رفح جنوب قطاع غزة، على أن يصل العدد إلى 500 فرد خلال 60 يوما.",
+   "img": "<img src=\"https://mawja7.com/images/b32c13e8c7t.jpg\" alt=\"قوة الاستقرار الدولية تبدأ انتشارها في رفح بمشاركة مغربية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-pensions-bills-finance-committee-approval.html": {
+   "u": "pol-pensions-bills-finance-committee-approval.html",
+   "dek": "الحد الأدنى للمعاش يرتفع إلى 1700 درهم في أفق 3000 درهم بحلول 2031، ونصيب الأرامل إلى 100 في المائة، بغلاف مالي يناهز 10,6 مليارات درهم.",
+   "img": "<img src=\"https://mawja7.com/parliament-rabat-2026t.jpg\" alt=\"واجهة مبنى البرلمان بالرباط وأعلام المغرب مرفوعة على ساريات أمامه، خلف بوابة حديدية، تحت سماء زرقاء صافية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-king-seoul-private-visit-2026.html": {
+   "u": "pol-king-seoul-private-visit-2026.html",
+   "dek": "جلالة الملك غادر مطار الرباط–سلا مساء الثلاثاء على متن الطائرة الملكية متوجها إلى العاصمة الكورية الجنوبية، في زيارة تحمل أبعادا دبلوماسية واقتصادية بين الرباط وسيول.",
+   "img": "<img src=\"https://mawja7.com/king-official-portrait-2026.jpg\" alt=\"الصورة الرسمية لصاحب الجلالة الملك محمد السادس جالسا على كرسي أمام علم المغرب\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-organic-law-078-26-districts-six-cities-2026.html": {
+   "u": "pol-organic-law-078-26-districts-six-cities-2026.html",
+   "dek": "مشروع القانون التنظيمي 078.26 صادق عليه المجلس الوزاري يوم 14 دجنبر، ويضيف مكناس والقنيطرة ووجدة وأكادير وتطوان وآسفي إلى المدن الست التي يعمل بها النظام؛ ولم يصبح نافذا بعد.",
+   "img": "<img src=\"https://mawja7.com/pol-council-chamber-pexels-2026t.jpg\" alt=\"قاعة مجلس بمقاعد خضراء وطاولات خشبية وميكروفونات، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-mansouri-fuel-subsidy-58-billion.html": {
+   "u": "pol-mansouri-fuel-subsidy-58-billion.html",
+   "dek": "رئيسة الحكومة تعرض بمجلس النواب الخيارات التي درسها المجلس التنفيذي في ملف المحروقات، وتقول إن خيار صندوق المقاصة كان سيفرض التراجع عن برامج الدعم الاجتماعي",
+   "img": "<img src=\"https://mawja7.com/fuel-pump-refueling-pexels-2026t.jpg\" alt=\"خرطوم مضخة وقود يملأ خزان سيارة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-hamouchi-kuwait-state-security-cooperation-2026.html": {
+   "u": "pol-hamouchi-kuwait-state-security-cooperation-2026.html",
+   "dek": "بلاغ مشترك للمديرية العامة للأمن الوطني ومراقبة التراب الوطني يقول إن الوفد الكويتي حضر بتوصية من السلطات العليا لبلاده للاطلاع على النموذج الأمني المغربي وتوسيع المساعدة التقنية في التكوين.",
+   "img": "<img src=\"gov-stairs-illustrative-2026t.jpg\" alt=\"درج خرساني بدرابزين معدني داخل مبنى مؤسسي\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-rahou-kellaa-competences-decision-2026.html": {
+   "u": "pol-rahou-kellaa-competences-decision-2026.html",
+   "dek": "القرار 2994.26 المنشور في الجريدة الرسمية يمنح الوزيرة المنتدبة عائشة الكلاع الإشراف على مديريات الوظيفة العمومية وتنظيم الإدارة وتنمية اللغة الأمازيغية، مع بقاء تبسيط المساطر ورقمنة الإدارة عند الوزير.",
+   "img": "<img src=\"https://mawja7.com/gov-facade-3-illustrative-2026t.jpg\" alt=\"واجهة مبنى أبيض بزوايا هندسية تحت سماء زرقاء\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-israel-embassy-rabat-dakhla-consulate-2027.html": {
+   "u": "pol-israel-embassy-rabat-dakhla-consulate-2027.html",
+   "dek": "وزير الخارجية الإسرائيلي يائير لابيد قال في مقابلة مع صحافة مغربية إن التمثيليتين ستفتتحان مع تولي مائير كوهين مهامه أول سفير لإسرائيل بالمغرب، بعد تعيين الرباط زينب بنتاهيلة سفيرة لها بتل أبيب.",
+   "img": "<img src=\"https://mawja7.com/diplomatic-building-illustrative-2026t.jpg\" alt=\"واجهة مبنى حجري قديم بنوافذ مستطيلة وشرفة مسقوفة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-ahrar-party-congress-committee-dissolved-2026.html": {
+   "u": "pol-ahrar-party-congress-committee-dissolved-2026.html",
+   "dek": "رئاسة حزب التجمع الوطني للأحرار تعلن حل اللجنة التحضيرية للمؤتمر الوطني الثامن ووقف أشغالها ابتداء من 25 دجنبر 2026، استنادا إلى المادة 38 من النظام الأساسي، بسبب تجاوزات واختلالات تنظيمية، وإلى حين البت في المسائل المثارة.",
+   "img": "<img src=\"https://mawja7.com/party-leadership-meeting-room-illustrative-2026t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة بيضاء وكراسي جلدية وجدران زجاجية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-justice-rental-contracts-written-answer-2026.html": {
+   "u": "pol-justice-rental-contracts-written-answer-2026.html",
+   "dek": "جواب كتابي لوزير العدل عبد اللطيف وهبي يرصد ممارسات غير قانونية في التعاقد على الكراء، من بينها «الساروت» وإبرام عقود دون علم المالك، ويعرض ضوابط الزيادة في الوجيبة الكرائية، ويعلن تقييم قانوني الكراء لرصد الحاجة إلى تعديل.",
+   "img": "<img src=\"https://mawja7.com/apartment-building-facade-rental-illustrative-2026t.jpg\" alt=\"واجهة بناية سكنية بشرفات زجاجية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-dutch-bill-international-family-benefits-morocco-2026.html": {
+   "u": "pol-dutch-bill-international-family-benefits-morocco-2026.html",
+   "dek": "النص رقم 37087 أحيل على مجلس النواب في فاتح دجنبر 2026، ويأتي في وقت تتحدث فيه تقارير عن مراجعة التعويضات المرتبطة بالاتفاقية الثنائية لسنة 1972",
+   "img": "<img src=\"https://mawja7.com/adult-child-hands-illustrative-2026t.jpg\" alt=\"يد شخص بالغ تمسك بذراع طفل، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-electoral-laws-committee-amendments-2026.html": {
+   "u": "pol-electoral-laws-committee-amendments-2026.html",
+   "dek": "خمسة نصوص تشريعية تصل إلى لجنة الداخلية في 28 دجنبر 2026، بينها تخفيض التوقيعات الداعمة للترشيحات من 25 إلى 15 في المائة وتجريم التضليل الانتخابي بالذكاء الاصطناعي",
+   "img": "<img src=\"https://mawja7.com/parliament-building-illustrative-2026t.jpg\" alt=\"مبنى برلماني حكومي بالأبيض والأسود ينعكس على الماء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-voter-lists-registration-deadline-31-december-2026.html": {
+   "u": "pol-voter-lists-registration-deadline-31-december-2026.html",
+   "dek": "بلاغان تذكاريان لوزير الداخلية يحددان الخميس 31 دجنبر 2026 آخر موعد لطلبات التسجيل في اللوائح الانتخابية العامة ولوائح الغرف المهنية، مع إمكانية التسجيل عبر الموقع الإلكتروني المخصص أو مكاتب السلطة الإدارية المحلية، ووجوب نقل التسجيل أو تحيين العنوان لمن غيّر محل إقامته",
+   "img": "<img src=\"https://mawja7.com/stone-institution-building-illustrative-2026t.jpg\" alt=\"واجهة مبنى مؤسسي حجري كبير، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-rabat-appeal-court-three-judges-conviction-2026.html": {
+   "u": "pol-rabat-appeal-court-three-judges-conviction-2026.html",
+   "dek": "غرفة جرائم الأموال بمحكمة الاستئناف بالرباط تحكم بثلاث سنوات نافذة على مستشار كان في حالة اعتقال، وبسنة ونصف السنة وسنة واحدة على قاضيين توبعا في حالة سراح، مع غرامات نافذة وتحميل الصائر تضامنا",
+   "img": "<img src=\"https://mawja7.com/gavel-desk-documents-illustrative-2026-12-28t.jpg\" alt=\"مطرقة قاض على قاعدة خشبية وأوراق على طاولة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-councillors-bill-committee-75-26-2026.html": {
+   "u": "pol-councillors-bill-committee-75-26-2026.html",
+   "dek": "لفتيت يتمسك بالأحكام القضائية النهائية أساسا لمانع الأهلية ويرفض تعديلات المعارضة، واللجنة تصادق بالإجماع على أجل ثمانية أيام لإحالة الشغور على المحكمة الدستورية",
+   "img": "<img src=\"https://mawja7.com/laftit-committee-session-2026-12-28t.jpg\" alt=\"وزير الداخلية عبد الوافي لفتيت خلال اجتماع لجنة الداخلية بمجلس النواب\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-moroccan-defence-industry-agency-difaa-2026.html": {
+   "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
+   "dek": "مجلس المستشارين يمرر مشروعي القانون 83.26 و84.26، والوكالة الجديدة تتولى الاستراتيجية والتراخيص والتصدير، مع إمكانية اشتراط أغلبية رأس مال مغربي في المشاريع السيادية",
+   "img": "<img src=\"https://mawja7.com/moroccan-parliament-rabat-2026-12-30t.jpg\" alt=\"مبنى البرلمان بالرباط\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-collective-lands-elected-officials-laftit-2026.html": {
+   "u": "pol-collective-lands-elected-officials-laftit-2026.html",
+   "dek": "وزير الداخلية يدافع أمام لجنة برلمانية عن مشروع قانون يمنع عشر سنوات من القيد في اللوائح الانتخابية كل من أدين ابتدائيا بإلحاق ضرر بأملاك الجماعات السلالية أو الأملاك الوقفية",
+   "img": "<img src=\"https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة طويلة وكراسي جلدية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-rabat-bar-election-annulled-2026.html": {
+   "u": "pol-rabat-bar-election-annulled-2026.html",
+   "dek": "المحكمة الإدارية بالرباط تقضي في حكم قطعي بإلغاء الدور الثاني وإعلان فوز زغلول الذي تصدر الاقتراع الأول بـ460 صوتا مقابل 405",
+   "img": "<img src=\"https://mawja7.com/wooden-gavel-court-desk-illustrative-2026pt.jpg\" alt=\"القضاء الإداري يلغي انتخاب الوزاني ويعلن زغلول نقيبا للرباط\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "th"
+  },
+  "politics.html|pol-moulay-abdellah-commune-public-funds-inquiry-2027.html": {
+   "u": "pol-moulay-abdellah-commune-public-funds-inquiry-2027.html",
+   "dek": "المنظمة تقول إن رئيسها استُدعي كمطالب بالحق المدني وإن الجلسة مرتقبة الثلاثاء المقبل، والمهدي الفاطمي ينفي أن يكون قد استُدعي للمثول يوم فاتح يناير أمام قاضي التحقيق",
+   "img": "<img src=\"https://mawja7.com/plain-facade-illustrative-2027t.jpg\" alt=\"واجهة مبنى حديث بنوافذ مربعة تحت سماء غائمة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  },
+  "politics.html|pol-electronic-monitoring-alternative-penalties-2027.html": {
+   "u": "pol-electronic-monitoring-alternative-penalties-2027.html",
+   "dek": "وزير العدل في جواب كتابي: القانون 43.22 دخل حيز التنفيذ في 22 غشت 2025 ويتيح السوار كعقوبة بديلة في الجنح التي لا تتجاوز عقوبتها خمس سنوات",
+   "img": "<img src=\"https://mawja7.com/prison-corridor-illustrative-2027t.jpg\" alt=\"ممر طويل فارغ داخل سجن بجدران مبلطة خضراء وبيضاء وبوابة حديدية\" loading=\"lazy\">",
+   "chip": "سياسة",
+   "k": "سياسة",
+   "cls": "c-politics th"
+  }
+ }
+}
