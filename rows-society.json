@@ -1,0 +1,809 @@
+{
+ "sections": {
+  "society.html": {
+   "groups": [
+    55,
+    7
+   ],
+   "order": [
+    "soc-agadir-spoiled-meat-dcheira-verdict-2027.html",
+    "soc-marrakech-cameras-reel-2026.html",
+    "soc-disabled-pupils-medical-certificate-memo-2026.html",
+    "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+    "soc-marrakech-camera-network-150-million-2026.html",
+    "soc-youth-houses-psychological-support-24-2026.html",
+    "soc-casablanca-settat-school-reintegration-16165-2026.html",
+    "soc-violent-discipline-children-survey-2026.html",
+    "soc-migrant-deaths-strait-ceuta-report-2026.html",
+    "soc-vocational-training-overhaul-2027-2026.html",
+    "soc-preschool-coverage-82-percent-2026.html",
+    "soc-exam-fraud-sentences-taza-2026.html",
+    "soc-fayed-trial-benslimane-25-january-2026.html",
+    "soc-minor-marriage-controls-ouhbi-house-2026.html",
+    "soc-philosophy-training-seats-territorial-equity-2026.html",
+    "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
+    "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
+    "soc-al-haouz-road-rn7-landslide-risk-2026.html",
+    "soc-casablanca-rotten-hides-seizure-2026.html",
+    "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
+    "society-cndh-ceuta-evidence-denials-2026.html",
+    "soc-agadir-smart-patrols-aman-madar-2026.html",
+    "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
+    "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
+    "soc-pensions-minimum-1700-retirees-demands-2026.html",
+    "society-cndh-ceuta-crossing-report-2026.html",
+    "soc-phd-theses-employees-ministry-2026.html",
+    "soc-morocco-drought-return-periods-study-2026.html",
+    "society-rabat-bar-election-challenge-2026.html",
+    "society-dgsn-bank-fraud-27-million.html",
+    "society-midaoui-student-cost-16000.html",
+    "society-dgsn-annual-results-2026.html",
+    "society-rabat-agdal-signalling-fault.html",
+    "soc-rainfall-readings-24h-2026.html",
+    "soc-dgsn-medals-294-2026.html",
+    "soc-drought-third-driest-season-start-2026.html",
+    "soc-snow-alert-four-provinces-2026.html",
+    "soc-professional-competency-exams-phones-2026.html",
+    "soc-eid-livestock-herd-belfkih-2026.html",
+    "society-internet-age-ban-under-12-2026.html",
+    "soc-social-support-agency-500k-2026.html",
+    "soc-marine-warning-waves-seven-metres-2026.html",
+    "soc-rabat-declaration-disability-2026.html",
+    "soc-youth-support-programmes-review-nador-2026.html",
+    "society-taounate-teacher-pupils-photos-warning-2026.html",
+    "society-autism-children-school-registration-question-2026.html",
+    "society-ouahbi-family-code-children-internet-2026.html",
+    "soc-tinghir-taxi-insult-prosecution.html",
+    "soc-weather-rain-returns-north-thursday.html",
+    "soc-higher-education-strike-december-15-16.html",
+    "soc-lemris-fire-berkane.html",
+    "tangier-school-land-shortage-academy.html",
+    "soc-moroccan-phd-honoured-denmark.html",
+    "soc-ighil-al-haouz-earthquake-explained.html",
+    "tech-ride-hailing-regulation-2030.html",
+    "society-tinhir-cooperatives-ile-saint-denis.html",
+    "soc-ifrane-snow-clearance-plan.html",
+    "soc-education-council-decade-report.html",
+    "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
+    "soc-education-social-dialogue-500-dh.html",
+    "soc-narsa-plates-deadline-2026.html",
+    "soc-preschool-fmps-bilan-2026.html",
+    "soc-housing-new-family-patterns-benmoussa.html"
+   ],
+   "lead": 1,
+   "older": [
+    "soc-rural-self-build-housing-aid-2027.html",
+    "soc-crmef-oral-exams-lists-november-2026.html",
+    "soc-4g-coverage-disparities-cour-des-comptes.html",
+    "soc-rajab-1448-first-day.html",
+    "soc-casa-city-club-verdict-nine-years.html",
+    "soc-dgsn-road-deaths-week-december.html",
+    "soc-fkih-ben-salah-food-poisoning-45.html",
+    "soc-fez-policewomen-suspension.html",
+    "soc-rural-partial-permits-2027.html",
+    "soc-cour-comptes-housing-climate-plan.html",
+    "soc-rural-housing-support.html",
+    "soc-fdt-technical-committee.html",
+    "soc-preschool-teachers-parliament.html",
+    "tan-motorbike-deaths-dec.html",
+    "soc-weather-tuesday-atlas-frost.html",
+    "soc-disability-survey.html",
+    "health-afrobarometer-bribes.html",
+    "health-nurses-parliament-protest.html",
+    "soc-higher-ed-flexible.html",
+    "soc-riyada-union.html",
+    "soc-weather-orange.html",
+    "soc-bus-crash.html",
+    "soc-weather.html",
+    "soc-riyada.html",
+    "tan-transport-2030.html"
+   ]
+  }
+ },
+ "rows": {
+  "society.html|soc-narsa-plates-deadline-2026.html": {
+   "u": "soc-narsa-plates-deadline-2026.html",
+   "dek": "الأجل يخص المركبات المستعملة في السير الدولي فقط، ولوحات السلسلة العادية تبقى صالحة إلى غاية أول نقل للملكية.",
+   "img": "<img src=\"https://mawja7.com/images/cc86993b7ft.jpg\" alt=\"طريق سيار بمدخل مدينة الرباط\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-preschool-fmps-bilan-2026.html": {
+   "u": "soc-preschool-fmps-bilan-2026.html",
+   "dek": "أكثر من 25 ألف قسم وقرابة 400 ألف طفل، ونسبة بلوغ ملف التخرج تجاوزت 86 في المائة.",
+   "img": "<img src=\"https://mawja7.com/images/3cb922fa2at.jpg\" alt=\"أشكال خشبية ملونة داخل صندوق على سجادة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-housing-new-family-patterns-benmoussa.html": {
+   "u": "soc-housing-new-family-patterns-benmoussa.html",
+   "dek": "المندوب السامي للتخطيط: طلب يبقى في حدود 235 ألف وحدة سنويا وتنامي الأسرة النووية وشيخوخة الساكنة.",
+   "img": "<img src=\"https://mawja7.com/images/c33563b0f7t.jpg\" alt=\"مشهد جوي لعمارات سكنية متقاربة في مدينة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-rural-self-build-housing-aid-2027.html": {
+   "u": "soc-rural-self-build-housing-aid-2027.html",
+   "dek": "رخص البناء الممنوحة ابتداء من يناير 2027 تفتح الباب أمام دعم مباشر للبناء الذاتي في العالم القروي، مع مواكبة تقنية مجانية، في انتظار مرسوم يحدد قيمة الإعانة وشروط الاستفادة منها.",
+   "img": "<img src=\"https://mawja7.com/images/84e781cfe1t.jpg\" alt=\"منازل ترابية متدرجة على سفح جبل في قرية مغربية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-crmef-oral-exams-lists-november-2026.html": {
+   "u": "soc-crmef-oral-exams-lists-november-2026.html",
+   "dek": "الوزارة نشرت لوائح المدعوين للشفوية في مباريات سلك تأهيل أطر التدريس دورة نونبر 2026، مع 124,971 منتقى في الانتقاء الأولي للتنافس على 17,953 مقعدا، والشفوية من 14 إلى 23 دجنبر.",
+   "img": "<img src=\"https://mawja7.com/empty-lecture-hall-pexels-2026t.jpg\" alt=\"قاعة محاضرات فارغة بمقاعد خشبية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-4g-coverage-disparities-cour-des-comptes.html": {
+   "u": "soc-4g-coverage-disparities-cour-des-comptes.html",
+   "dek": "فارق 18,52 نقطة بين المعدل الوطني وأدنى نسبة جهوية، والتغطية الجغرافية لا تتجاوز 52 في المائة مقابل 97,84 في المائة من السكان.",
+   "img": "<img src=\"https://mawja7.com/images/8348af341et.jpg\" alt=\"برج اتصالات معدني في حقل أخضر مفتوح تحت سماء زرقاء\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-rajab-1448-first-day.html": {
+   "u": "soc-rajab-1448-first-day.html",
+   "dek": "بعد مراقبة الهلال مساء الأربعاء دون ثبوت الرؤية، استُكمل جمادى الآخرة ثلاثين يوما.",
+   "img": "<img src=\"https://mawja7.com/images/3e8f00b9f6t.jpg\" alt=\"هلال في سماء الغروب فوق أرض داكنة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-casa-city-club-verdict-nine-years.html": {
+   "u": "soc-casa-city-club-verdict-nine-years.html",
+   "dek": "الحكم صدر الثلاثاء 8 دجنبر بعد نحو سنتين وشهرين من التوقيف، والدفاع يعلن الاستئناف.",
+   "img": "<img src=\"https://mawja7.com/images/13d33e4efat.jpg\" alt=\"أثقال حديد في قاعة رياضية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-dgsn-road-deaths-week-december.html": {
+   "u": "soc-dgsn-road-deaths-week-december.html",
+   "dek": "الحصيلة الأسبوعية للأمن الوطني من 30 نونبر إلى 6 دجنبر: 2562 حادثة و126 إصابة بليغة، وغرامات صلحية بنحو 9.6 ملايين درهم.",
+   "img": "<img src=\"https://mawja7.com/images/7ed1c9ffadt.jpg\" alt=\"صورة جوية لتقاطع طرق بسيارات\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-fkih-ben-salah-food-poisoning-45.html": {
+   "u": "soc-fkih-ben-salah-food-poisoning-45.html",
+   "dek": "المندوبية الإقليمية للصحة: عينات من المواد الغذائية أُرسلت إلى المختبر، وترجيح أولي غير مؤكد لارتباط الحالات بالصلصات الجاهزة، والمحل أُغلق فورا.",
+   "img": "<img src=\"https://mawja7.com/images/101ece46e7t.jpg\" alt=\"أطباق صغيرة تحتوي صلصات مختلفة على طاولة خشبية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-fez-policewomen-suspension.html": {
+   "u": "soc-fez-policewomen-suspension.html",
+   "dek": "المديرية العامة للأمن الوطني: إحداهما برتبة مقدم شرطة رئيس بمطار فاس سايس والأخرى برتبة مقدم شرطة بالأمن العمومي، وأحيل المشتبه فيهم على النيابة العامة.",
+   "img": "<img src=\"https://mawja7.com/images/d7fecba30et.jpg\" alt=\"يدان تمسكان زوجا من الأصفاد المعدنية في ضوء خافت\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-rural-partial-permits-2027.html": {
+   "u": "soc-rural-partial-permits-2027.html",
+   "dek": "وزير إعداد التراب الوطني والتعمير والإسكان: نحو 200 ألف طلب رخصة بناء في العالم القروي خلال خمس سنوات، و70 في المائة منها تخص مساحات تقل عن ألف متر مربع.",
+   "img": "<img src=\"https://mawja7.com/images/6749a7a632t.jpg\" alt=\"منازل قرية على سفح جبل تحت سماء صافية، بلا أشخاص\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-cour-comptes-housing-climate-plan.html": {
+   "u": "soc-cour-comptes-housing-climate-plan.html",
+   "dek": "حسب تقريره السنوي، لم ينجز قطاع الإسكان حتى نهاية 2025 سوى إجراء واحد من أصل 34 في المخطط المناخي الترابي.",
+   "img": "<img src=\"https://mawja7.com/images/6245a00f28t.jpg\" alt=\"مبان سكنية في حي بمدينة مغربية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-rural-housing-support.html": {
+   "u": "soc-rural-housing-support.html",
+   "dek": "حسب وزير إعداد التراب الوطني والتعمير والإسكان، يبدأ دعم الأسر الراغبة في بناء مساكنها بالعالم القروي في فاتح يناير 2027.",
+   "img": "<img src=\"https://mawja7.com/images/7722bdfac7t.jpg\" alt=\"ورش بناء منزل بالحجر والإسمنت في منطقة قروية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-fdt-technical-committee.html": {
+   "u": "soc-fdt-technical-committee.html",
+   "dek": "حسب بلاغ الجامعة الحرة للتعليم، ستُعالج ترقية 2025 في أقرب الآجال، وعولجت 1691 حالة من أصل 1737 في ملف الإدماج.",
+   "img": "<img src=\"https://mawja7.com/images/da4ea7a866t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة طويلة وكراسي وشاشة على الجدار\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-preschool-teachers-parliament.html": {
+   "u": "soc-preschool-teachers-parliament.html",
+   "dek": "حسب الأخبار ودايلي 8، يطالب المحتجون بالإدماج في الوظيفة العمومية وإنهاء تدبير القطاع عبر الجمعيات، وتدخلت القوات العمومية لفض المبيت.",
+   "img": "<img src=\"https://mawja7.com/images/a28d897ea7t.jpg\" alt=\"طاولات وكراسي في قاعة دراسة فارغة بالأبيض والأسود\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|tan-motorbike-deaths-dec.html": {
+   "u": "tan-motorbike-deaths-dec.html",
+   "dek": "أحداث بالمنار وكوارت ومرقالة، وفتاة أصيبت بجروح خطيرة في إحداها. وأسباب الحوادث تحددها الجهات المختصة.",
+   "img": "<img src=\"https://mawja7.com/images/427db7ec1b.jpg\" alt=\"دراجة نارية مركونة على جانب الطريق\" loading=\"lazy\">",
+   "chip": "طنجة",
+   "k": "طنجة",
+   "cls": "c-society th"
+  },
+  "society.html|soc-weather-tuesday-atlas-frost.html": {
+   "u": "soc-weather-tuesday-atlas-frost.html",
+   "dek": "صقيع صباحا بمرتفعات الأطلس وثلوج فوق القمم، ورياح معتدلة إلى قوية نسبيا بمنطقة طنجة، حسب المديرية العامة للأرصاد الجوية.",
+   "img": "<img src=\"https://mawja7.com/images/c33a7fb888t.jpg\" alt=\"قمم جبلية مكسوة بالثلوج وطريق ترابي\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-riyada-union.html": {
+   "u": "soc-riyada-union.html",
+   "dek": "بيان للمكتب الوطني في 5 دجنبر ينتقد التنزيل دون تقييم موضوعي كاف ويعلن تعبئة نضالية.",
+   "img": "<img src=\"https://mawja7.com/images/407a6e9a78t.jpg\" alt=\"صورة توضيحية عامة لقسم دراسي\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-higher-ed-flexible.html": {
+   "u": "soc-higher-ed-flexible.html",
+   "dek": "مسؤول بوزارة التعليم العالي: السنة الأولى من التعميم لم تلب كل الطلبات بسبب محدودية الطاقة الاستيعابية، والوزارة تتجه إلى رفع عدد المستفيدين تدريجيا.",
+   "img": "<img src=\"https://mawja7.com/images/d5c728c055t.jpg\" alt=\"قاعة محاضرات جامعية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-disability-survey.html": {
+   "u": "soc-disability-survey.html",
+   "dek": "نتائج البحث الوطني الثالث حول الإعاقة، الأول منذ 12 سنة: 8.6 في المائة من السكان البالغين سنتين فما فوق، و28.4 في المائة من الأسر تضم شخصا في وضعية إعاقة، و57.6 في المائة بلا أي مستوى دراسي.",
+   "img": "<img src=\"https://mawja7.com/wheelchair-symbol-ground-pexels-2026t.jpg\" alt=\"رمز الكرسي المتحرك مرسوم على الرصيف، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|health-afrobarometer-bribes.html": {
+   "u": "health-afrobarometer-bribes.html",
+   "dek": "قال 37 في المائة من مستعملي الخدمات الصحية العمومية إنهم دفعوا رشوة، مقابل 22 في المائة كمتوسط إفريقي، حسب أفروباروميتر.",
+   "img": "<img src=\"https://mawja7.com/images/f2667e4627t.jpg\" alt=\"قاعة انتظار في مركز صحي\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "society.html|health-nurses-parliament-protest.html": {
+   "u": "health-nurses-parliament-protest.html",
+   "dek": "أكثر من 1800 ممرض وتقني في وقفة بالرباط، والنقابة تعلن مقاطعة التقارير باستثناء الاستعجال.",
+   "img": "<img src=\"https://mawja7.com/images/479e419ef4t.jpg\" alt=\"ممرضتان في ممر مستشفى\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "society.html|soc-bus-crash.html": {
+   "u": "soc-bus-crash.html",
+   "dek": "الحادث وقع بعد زوال الأحد قرب دوار إد بلوش، والنيابة العامة تفتح تحقيقا.",
+   "img": "<img src=\"https://mawja7.com/images/1516092676t.jpg\" alt=\"صورة توضيحية عامة لحافلة على طريق\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-weather-orange.html": {
+   "u": "soc-weather-orange.html",
+   "dek": "نشرة برتقالية: أمطار 25-35 ملم بالشمال الاثنين وبرد قارس الثلاثاء والأربعاء.",
+   "img": "<img src=\"https://mawja7.com/images/5d0999dab8t.jpg\" alt=\"أجواء ممطرة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-weather.html": {
+   "u": "soc-weather.html",
+   "dek": "المديرية العامة للأرصاد الجوية تتوقع رياحاً قوية في 12 إقليماً وانخفاضاً في الحرارة في 18 إقليماً.",
+   "img": "<img src=\"https://mawja7.com/images/96640770eft.jpg\" alt=\"بحر هائج تحت سماء ملبدة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|tan-transport-2030.html": {
+   "u": "tan-transport-2030.html",
+   "dek": "توسعة المطار بلغت 18 في المائة، ومشروع القطار الحضري لم تنطلق أشغاله.",
+   "img": "<img src=\"https://mawja7.com/images/23bc9d71ect.jpg\" alt=\"سكة حديد وسط الخضرة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-riyada.html": {
+   "u": "soc-riyada.html",
+   "dek": "الوزارة تريد أيضاً إضافة 500 إعدادية جديدة لبلوغ تغطية 80 في المائة.",
+   "img": "<img src=\"https://mawja7.com/images/987fc5a3e9t.jpg\" alt=\"تلاميذ في قسم دراسي\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-ain-sebaa-hyacinth-macaw-first-hatching.html": {
+   "u": "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
+   "dek": "الفرخ أُطلق عليه اسم «ريو»، والحديقة تولت حضانة البيضة اصطناعيا وتربيته يوميا",
+   "img": "<img src=\"https://mawja7.com/images/6e4570f315t.jpg\" alt=\"ببغاء مكاو أزرق بجناحين مفتوحتين يحلق بين أغصان شجرية خضراء\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-education-council-decade-report.html": {
+   "u": "soc-education-council-decade-report.html",
+   "dek": "تقرير صدر في نونبر الماضي يرصد تحسّن التمدرس والتعليم الأولي، ويبرز تراجع استمرارية تمدرس الأطفال في وضعية إعاقة",
+   "img": "<img src=\"https://mawja7.com/images/1099c47634t.jpg\" alt=\"مقاعد وطاولات دراسية فارغة داخل قسم تحت ضوء الشمس\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-ifrane-snow-clearance-plan.html": {
+   "u": "soc-ifrane-snow-clearance-plan.html",
+   "dek": "اللجنة الإقليمية لليقظة تصادق على مخطط مواجهة التساقطات الثلجية والبرد، والأرصاد تضع 17 إقليما في اليقظة الصفراء بسبب موجة برد.",
+   "img": "<img src=\"https://mawja7.com/images/4873cee933t.jpg\" alt=\"مجرى مائي وثلوج خفيفة بين أشجار إفران، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-moroccan-phd-honoured-denmark.html": {
+   "u": "soc-moroccan-phd-honoured-denmark.html",
+   "dek": "منير بوحوت ناقش أطروحة عن نوازل الأسرة المسلمة في الغرب بالأنموذج الدنماركي، والنادي المغربي بتوستروب نظم حفل تكريم بحضور أفراد من الجالية.",
+   "img": "<img src=\"https://mawja7.com/images/816dfe8017t.jpg\" alt=\"مكتبة قديمة برفوف كتب وطاولات دراسة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-ighil-al-haouz-earthquake-explained.html": {
+   "u": "soc-ighil-al-haouz-earthquake-explained.html",
+   "dek": "هزة بقوة 3.4 درجات صبيحة الخميس 10 دجنبر شعر بها السكان بشكل خفيف، ومدير المعهد يربطها بالنشاط الزلزالي المستمر منذ شتنبر 2023.",
+   "img": "<img src=\"https://mawja7.com/images/3465524125t.jpg\" alt=\"سفوح صخرية جافة في جبال الأطلس تحت سماء بغيوم، بلا مبان ولا أشخاص، صورة توضيحية لطبيعة المنطقة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-tinhir-cooperatives-ile-saint-denis.html": {
+   "u": "society-tinhir-cooperatives-ile-saint-denis.html",
+   "dek": "ثلاث تعاونيات قدمت منتجات الورد العطري والأزياء الأمازيغية والحلويات في إيل سان دوني.",
+   "img": "<img src=\"https://mawja7.com/soc-tinghir-town-2026t.jpg\" alt=\"مدينة تنغير من الأعلى وسط واحة النخيل والبناء الطيني\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-lemris-fire-berkane.html": {
+   "u": "soc-lemris-fire-berkane.html",
+   "dek": "النيران أتت على مطعم بالكامل وامتدت إلى محلات مجاورة وسيارة، دون أن تتضح الأسباب بعد.",
+   "img": "<img src=\"https://mawja7.com/soc-fire-flames-2026t.jpg\" alt=\"لهب متصاعد وجمر متوهج عن قرب\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-higher-education-strike-december-15-16.html": {
+   "u": "soc-higher-education-strike-december-15-16.html",
+   "dek": "إضراب لمدة 48 ساعة يشمل مؤسسات التعليم العالي والأحياء الجامعية، مع وقفة احتجاجية واعتصام مفتوح بالرباط، على خلفية تعثر الحوار القطاعي.",
+   "img": "<img src=\"https://mawja7.com/images/1c9f27b828t.jpg\" alt=\"مبنى رئاسة جامعة محمد الخامس بالرباط بوجهة زجاجية، وعلم المغرب أمامه\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-weather-rain-returns-north-thursday.html": {
+   "u": "soc-weather-rain-returns-north-thursday.html",
+   "dek": "مديرية الأرصاد تتوقع أمطارا وزخات معتدلة بطنجة واللكوس والريف والسايس والسهول الأطلسية، وثلوجا بقمم الأطلس ورياحا قوية أحيانا، مع تركيز التأثيرات يومي الخميس والجمعة.",
+   "img": "<img src=\"https://mawja7.com/raindrops-windscreen-pexels-17340793t.jpg\" alt=\"سماء داكنة ملبدة بغيوم العاصفة فوق تلة، وأمامها ظلال ثلاثة أشخاص يقفون على القمة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-education-social-dialogue-500-dh.html": {
+   "u": "soc-education-social-dialogue-500-dh.html",
+   "dek": "أعلنت وزارة التربية الوطنية مخرجات اللجنة العليا للحوار الاجتماعي القطاعي: زيادة 500 درهم شهريا لفائدة أطر التعليم الأولي، وتعويض تكميلي بـ500 درهم لفئات من أطر التدريس، ومنحة 5000 درهم سنويا للعمل بالمناطق الصعبة، ابتداء من فاتح يناير 2027.",
+   "img": "<img src=\"https://mawja7.com/images/03e4b945eet.jpg\" alt=\"التعليم: زيادة وتعويض بـ500 درهم شهريا لفئات من الأطر ابتداء من يناير\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-tinghir-taxi-insult-prosecution.html": {
+   "u": "soc-tinghir-taxi-insult-prosecution.html",
+   "dek": "شريط فيديو تداوله مستعملو منصات التواصل يوثق احتجاج سيدة رفقة ابنها على تعرضها للإهانة داخل سيارة أجرة، والمصالح المختصة تستمع إليها في محضر رسمي وتواصل التحريات لتحديد هوية باقي المعنيين.",
+   "img": "<img src=\"https://mawja7.com/tinghir-oasis-2026t.jpg\" alt=\"مدينة تنغير من الأعلى: بيوت بلون ترابي وسط واحة كثيفة من النخيل، وخلفها سلسلة جبال جرداء تحت سماء زرقاء تمتد عليها سحابة رقيقة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-ouahbi-family-code-children-internet-2026.html": {
+   "u": "society-ouahbi-family-code-children-internet-2026.html",
+   "dek": "وزير العدل قال إن مراجعة مدونة الأسرة حسمت عددا من القضايا بالتشاور مع المجلس العلمي الأعلى وإن ملفات أخرى تنتظر توجيهات الملك، وكشف عن مشروع يخضع من هم دون السادسة عشرة للإشراف الأسري في استعمال الشبكة.",
+   "img": "<img src=\"https://mawja7.com/ouahbi-tv-still-2026t.jpg\" alt=\"وزير العدل عبد اللطيف وهبي متحدثا أمام مذياعين في برنامج تلفزي\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-taounate-teacher-pupils-photos-warning-2026.html": {
+   "u": "society-taounate-teacher-pupils-photos-warning-2026.html",
+   "dek": "المديرية الإقليمية للتربية أصدرت بلاغا توضيحيا قالت فيه إن المعني نشر صورا ومقاطع لمتعلمين واستعمل صورا أخرى في طلب مساعدات دون موافقات مسبقة، وإنها وجهت إليه إنذارا.",
+   "img": "<img src=\"https://mawja7.com/school-taounate-2026t.jpg\" alt=\"بناية مدرسة قروية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-autism-children-school-registration-question-2026.html": {
+   "u": "society-autism-children-school-registration-question-2026.html",
+   "dek": "النائب محمد الغراس طالب بتدابير عملية تضمن حق الأطفال في وضعية التوحد وفرط الحركة في التسجيل والاستقبال والإدماج، ووضع حد لربط قبولهم بشروط لا تتوفر في عدد من المؤسسات.",
+   "img": "<img src=\"https://mawja7.com/empty-classroom-desks-pexels-2026t.jpg\" alt=\"قسم دراسي فارغ بمقاعد وطاولات خشبية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-social-support-agency-500k-2026.html": {
+   "u": "soc-social-support-agency-500k-2026.html",
+   "dek": "مخطط العمل 2027-2031 يعتمد على برامج التشغيل والتكوين القائمة لدى أنابيك ومكتب التكوين المهني والمبادرة الوطنية للتنمية البشرية، مع رفع الحد الأدنى للإعانة الشهرية من 500 إلى 600 درهم.",
+   "img": "<img src=\"https://mawja7.com/soc-social-support-agency-board-2026t.jpg\" alt=\"اجتماع مجلس إدارة الوكالة الوطنية للدعم الاجتماعي\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-internet-age-ban-under-12-2026.html": {
+   "u": "society-internet-age-ban-under-12-2026.html",
+   "dek": "تصور الحكومة، كما شرحه وزير العدل في «نقطة إلى السطر»، يحدد سن الولوج إلى الشبكة: منع تام تحت 12 سنة، وولوج مراقب بين 12 و16 سنة. النص ما زال في مرحلة التشاور ولم ينشر بعد.",
+   "img": "<img src=\"https://mawja7.com/child-internet-age-2026t.jpg\" alt=\"طفل صغير يحمل هاتفا ذكيا بيديه وأحد والديه جالس إلى جانبه\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-professional-competency-exams-phones-2026.html": {
+   "u": "soc-professional-competency-exams-phones-2026.html",
+   "dek": "مذكرة إلى الأكاديميات تشمل مراقبة المترشحين بآلات كشف عند المداخل وأنظمة رصد أوتوماتيكي وفرقا قارة لمكافحة الغش.",
+   "img": "<img src=\"https://mawja7.com/soc-exams-classroom-2026t.jpg\" alt=\"متدربون داخل قاعة درس، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-eid-livestock-herd-belfkih-2026.html": {
+   "u": "soc-eid-livestock-herd-belfkih-2026.html",
+   "dek": "سمير بلفقيه قال في الندوة الأسبوعية إن معطيات القطيع رُفعت رسميا إلى الملك بمقتضى الفصل 41 من الدستور، وإن القرار في شعيرة عيد الأضحى يعود إليه، وإن أي تقدير آخر لا يُلزم الحكومة",
+   "img": "<img src=\"https://mawja7.com/soc-eid-herd-sheep-aitzer-2026t.jpg\" alt=\"قطيع أغنام يرعى في مرج أخضر، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-drought-third-driest-season-start-2026.html": {
+   "u": "soc-drought-third-driest-season-start-2026.html",
+   "dek": "تقرير أمريكي: التساقطات في المناطق الزراعية الرئيسية بوسط المغرب بلغت 42 في المائة من المعدل الطبيعي إلى 12 دجنبر، بعجز تراكمي 101 مليمتر.",
+   "img": "<img src=\"https://mawja7.com/soc-drought-al-massira-august-2026t.jpg\" alt=\"سد المسيرة في غشت 2026 بمستوى منخفض من الماء وضفة جافة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-marine-warning-waves-seven-metres-2026.html": {
+   "u": "soc-marine-warning-waves-seven-metres-2026.html",
+   "dek": "وزارة التجهيز والماء تقول إن الأمواج ستتراوح بين أربعة وسبعة أمتار قادمة من القطاع الشمالي الغربي، من ليلة السبت 19 إلى الأحد 20 دجنبر، مع مد عال يصل إلى 3.20 مترا.",
+   "img": "<img src=\"https://mawja7.com/soc-marine-oualidia-swell-2026t.jpg\" alt=\"موجة تتحطم على صخور ساحل الوليدية على المحيط الأطلسي\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-rabat-declaration-disability-2026.html": {
+   "u": "soc-rabat-declaration-disability-2026.html",
+   "dek": "ممثلو جمعيات من 35 بلدا إفريقيا وقعوا الإعلان على هامش المنتدى الإفريقي للطفولة في وضعية إعاقة ذهنية، الذي احتضنته جامعة محمد السادس متعددة التخصصات التقنية بالرباط.",
+   "img": "<img src=\"https://mawja7.com/rabat-disability-parking-symbol-pexels-2026t.jpg\" alt=\"رمز المقعد المخصص لذوي الاحتياجات على الإسفلت\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-snow-alert-four-provinces-2026.html": {
+   "u": "soc-snow-alert-four-provinces-2026.html",
+   "dek": "المديرية العامة للأرصاد الجوية تتوقع الثلوج فوق مرتفعات 2000 متر في ميدلت وبني ملال وأزيلال والحوز، من السادسة مساء الخميس إلى السادسة صباح الجمعة",
+   "img": "<img src=\"https://mawja7.com/soc-snow-azilal-2026t.jpg\" alt=\"قرية جبلية مغطاة بالثلوج\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-youth-support-programmes-review-nador-2026.html": {
+   "u": "soc-youth-support-programmes-review-nador-2026.html",
+   "dek": "الوزير المنتدب المكلف بالشباب قال إن المرحلة المقبلة ستشهد مراجعة البرامج التي لم تحقق نتائجها، والانتقال من البرامج الموحدة إلى مسارات تراعي مؤهلات كل شاب.",
+   "img": "<img src=\"https://mawja7.com/nador-youth-training-table-pexels-2026t.jpg\" alt=\"طاولة نقاش حول برامج دعم الشباب، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-dgsn-medals-294-2026.html": {
+   "u": "soc-dgsn-medals-294-2026.html",
+   "dek": "المدير العام للأمن الوطني عبد اللطيف حموشي أشرف بالرباط على مراسم تسليم أوسمة ملكية سامية أنعم بها الملك محمد السادس على 294 من أطر وموظفي ومتقاعدي المديرية العامة، في حفل احتضنه مقرها الجديد.",
+   "img": "<img src=\"https://mawja7.com/morocco-flag-pexels-2026t.jpg\" alt=\"علم أحمر يرفرف على سارية فوق جدار في سماء صافية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-rainfall-readings-24h-2026.html": {
+   "u": "soc-rainfall-readings-24h-2026.html",
+   "dek": "معطيات المديرية العامة للأرصاد الجوية تضع طنجة الميناء والحاجب في الصدارة بـ24 مليمترا خلال الأربع والعشرين ساعة الماضية، تليهما رباط الخير وتاونات والقصر الكبير بـ22 مليمترا، ومكناس 18 مليمترا وطنجة 17",
+   "img": "<img src=\"https://mawja7.com/rain-on-window-pexels-2026t.jpg\" alt=\"قطرات مطر على زجاج نافذة وأضواء باهتة خلفها، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-rabat-agdal-signalling-fault.html": {
+   "u": "society-rabat-agdal-signalling-fault.html",
+   "dek": "المكتب الوطني للسكك الحديدية يقول إن العطب وقع بين الثامنة والتاسعة صباحا وأثر على مركز التشوير بالمحطة، وإن فرقه أعادت الحركة إلى طبيعتها، فيما اشتكى مسافرون من التأخر بين القنيطرة والدار البيضاء",
+   "img": "<img src=\"https://mawja7.com/society-rabat-agdal-signalling-fault-pexels-35825580t.jpg\" alt=\"سكة حديد وحصى البالاست عن قرب، بلا أي كتابة أو لافتة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-dgsn-annual-results-2026.html": {
+   "u": "society-dgsn-annual-results-2026.html",
+   "dek": "المديرية العامة للأمن الوطني تنشر حصيلتها السنوية في سنة تزامنت مع الذكرى السبعين لتأسيسها، وتتحدث عن 790 ألف قضية معالجة ونسبة استجلاء 94.5 في المائة وافتتاح مقرها الجديد بالرباط",
+   "img": "<img src=\"https://mawja7.com/dgsn-security-camera-pexels-2026t.jpg\" alt=\"كاميرا مراقبة على واجهة مبنى، صورة بالأبيض والأسود\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-midaoui-student-cost-16000.html": {
+   "u": "society-midaoui-student-cost-16000.html",
+   "dek": "وزير التعليم العالي يوضح أمام لجنة برلمانية أن الكلفة تناهز 10 آلاف درهم دون الخدمات الاجتماعية و16 ألفا معها، مقابل 300 ألف درهم في الجامعات الأوروبية، ويتحدث عن توجه للتخلي عن التكوين المستمر",
+   "img": "<img src=\"https://mawja7.com/society-midaoui-student-cost-16000-pexels-8199165t.jpg\" alt=\"طلبة في قاعة درس بطاولات وحواسيب محمولة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-dgsn-bank-fraud-27-million.html": {
+   "u": "society-dgsn-bank-fraud-27-million.html",
+   "dek": "التصيد الرقمي والصوتي أسلوبان رئيسيان في الاحتيال البنكي، والمشتبه فيهم يقبلون على العملات المشفرة لتمويه مسار الأموال، مع 995 قضية احتيال بنكي ورقمي و161 قضية تزييف للعملة خلال 2026",
+   "img": "<img src=\"https://mawja7.com/society-dgsn-bank-fraud-27-million-pexels-15256343t.jpg\" alt=\"قاعة قديمة بسقف مقبب وثريا معدنية ونافذة مقوسة بزجاج ملون، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-rabat-bar-election-challenge-2026.html": {
+   "u": "society-rabat-bar-election-challenge-2026.html",
+   "dek": "الوكيل العام للملك لدى محكمة الاستئناف بالرباط يطعن أمام القضاء الإداري في نتائج انتخاب النقيب برسم الولاية 2027-2029، ويعتبر أن اللجوء إلى دور ثان بعد تحقق النصاب في الدور الأول يثير إشكالا قانونيا",
+   "img": "<img src=\"https://mawja7.com/courtroom-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمقاعد خشبية ومنصة القاضي\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-morocco-drought-return-periods-study-2026.html": {
+   "u": "soc-morocco-drought-return-periods-study-2026.html",
+   "dek": "بحث منشور في Scientific Reports خلص إلى أن فترات العودة المقدَّرة تاريخيا قد تنقص بنحو 66 إلى 72 في المائة بحلول نهاية القرن في سيناريو انبعاثات مرتفعة، واعتمد ثلاث محاكاة مناخية إقليمية",
+   "img": "<img src=\"https://mawja7.com/morocco-drought-cracked-soil-pexels-2026t.jpg\" alt=\"أرض طينية متشققة وجافة عن قرب، صورة توضيحية عن الجفاف\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-phd-theses-employees-ministry-2026.html": {
+   "u": "soc-phd-theses-employees-ministry-2026.html",
+   "dek": "وزارة التعليم العالي قدمت الأرقام أمام لجنة التعليم والثقافة والاتصال بمجلس النواب، ودافعت عن شبكة رسوم التوقيت الميسر (5000 درهم للإجازة و15000 للماستر و20000 للدكتوراه) مع تأكيد أن التكوين العادي يبقى مجانيا",
+   "img": "<img src=\"https://mawja7.com/phd-thesis-library-pexels-2026t.jpg\" alt=\"متخرجة بقبعة وروب تحمل شهادة مطوية بشريط أحمر أمام رفوف كتب\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-cndh-ceuta-crossing-report-2026.html": {
+   "u": "society-cndh-ceuta-crossing-report-2026.html",
+   "dek": "المجلس الوطني لحقوق الإنسان يقول إن الفترة الممتدة من غشت إلى أكتوبر شهدت انتهاكات طالت مهاجرين، ويطالب بتحقيقات في الوفيات والاعتداءات وبآلية مشتركة بين الرباط ومدريد.",
+   "img": "<img src=\"https://mawja7.com/ceuta-report-fence-illustrative-2026t.jpg\" alt=\"شبكة سياج معدني صدئ على خلفية خضراء ضبابية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|tech-ride-hailing-regulation-2030.html": {
+   "u": "tech-ride-hailing-regulation-2030.html",
+   "dek": "سؤال إلى وزير الداخلية يسائل غياب إطار قانوني لقطاع يشهد إقبالا متزايدا من المواطنين والسياح.",
+   "img": "<img src=\"https://mawja7.com/city-street-dusk-pexels-2026t.jpg\" alt=\"طريق مدينة عند الغسق بخطوط ضوء من حركة السير ومبان مضاءة في الخلفية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-pensions-minimum-1700-retirees-demands-2026.html": {
+   "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
+   "dek": "البرلمان صادق نهائيا على ثلاثة مشاريع قوانين ترفع الحد الأدنى للمعاش إلى ألف وسبعمائة درهم من فاتح يناير، مع رفع نصيب الأرمل إلى مائة في المائة، والحكومة تعبئ عشرة مليارات وستمائة مليون درهم إضافية، وهيئات المتقاعدين ترحب وتطالب بالمعاش المتحرك.",
+   "img": "<img src=\"https://mawja7.com/elderly-hands-pension-illustrative-2026t.jpg\" alt=\"يدان متجعدتان متشابكتان في ضوء دافئ، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html": {
+   "u": "soc-ibn-rushd-sit-in-cherqab-casablanca-2026.html",
+   "dek": "وقفة دعا إليها الاتحاد الديمقراطي المغربي للشغل وهيئات حقوقية أمام المركز الاستشفائي الجامعي ابن رشد تضامنا مع طبيب التخدير رشيد شرقاب والتقني عبد اللطيف صدار، منعتها السلطات صباح الجمعة، فنقلها المشاركون إلى زقاق مجاور وطالبوا بالإفراج عنهما وبمحاكمة عادلة وبلجنة تحقيق في اختلالات المؤسسة التي يتحدثون عنها.",
+   "img": "<img src=\"https://mawja7.com/hospital-waiting-benches-empty-illustrative-2026t.jpg\" alt=\"مقاعد انتظار بيضاء فارغة في بهو خال، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html": {
+   "u": "soc-khwarizmi-school-violence-moulay-idriss-zerhoun-2026.html",
+   "dek": "المديرية الإقليمية للتربية الوطنية بمكناس تقول في بيان إن العنف الذي أصاب ثلاثة تلاميذ بالثانوية التأهيلية الخوارزمي ليس مرتبطا بالحياة المدرسية ولا بخلافات بين التلاميذ، بل بخلافات متراكمة بين قبيلتين، وتنفي تسجيل أي وفاة.",
+   "img": "<img src=\"https://mawja7.com/school-corridor-empty-illustrative-2026t.jpg\" alt=\"ممر داخلي فارغ بمبنى تعليمي ومعاطف معلقة على الجدار، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-agadir-smart-patrols-aman-madar-2026.html": {
+   "u": "soc-agadir-smart-patrols-aman-madar-2026.html",
+   "dek": "ولاية أمن أكادير تعتمد دوريتي «أمان» و«مدار» ضمن منظومتها الميدانية، بمراقبة بصرية شاملة وقراءة آلية للوحات الترقيم والتعرف على الوجوه، في إطار استراتيجية المديرية العامة للأمن الوطني لتوظيف الذكاء الاصطناعي.",
+   "img": "<img src=\"https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg\" alt=\"زقاق بين جدران بيضاء ومبان تقليدية في ضوء النهار مع فانوس معدني معلق، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|society-cndh-ceuta-evidence-denials-2026.html": {
+   "u": "society-cndh-ceuta-evidence-denials-2026.html",
+   "dek": "المجلس الوطني لحقوق الإنسان أورد تسجيلات صوتية نسبت إلى عسكريين وتقريرا طبيا من مستشفى سبتة وخمسة مقاطع مصورة، وأحصى أربعمائة وخمسة وخمسين منشورا عدائيا، فيما نفت تمثيليات مهنية إسبانية خلاصاته الأولية.",
+   "img": "<img src=\"https://mawja7.com/hospital-ward-drip-stands-illustrative-2026t.jpg\" alt=\"عنبر مستشفى فارغ وحوامل محاليل، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-agadir-spoiled-meat-inezgane-prosecution-2026.html": {
+   "u": "soc-agadir-spoiled-meat-inezgane-prosecution-2026.html",
+   "dek": "وكيل الملك لدى المحكمة الابتدائية بإنزكان يتابع ستة أشخاص في حالة اعتقال ويأمر بإيداعهم السجن المحلي بأيت ملول، في قضية اللحوم الفاسدة بأكادير، بتهم الغش في منتجات موجهة للاستهلاك البشري وحيازة مواد غذائية فاسدة من أصل حيواني.",
+   "img": "<img src=\"https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg\" alt=\"لقطة قريبة لسطح لحم أحمر طازج بملمس ليفي، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-casablanca-rotten-hides-seizure-2026.html": {
+   "u": "soc-casablanca-rotten-hides-seizure-2026.html",
+   "dek": "السلطات المحلية داهمت محلا بجنان اللوز في عمالة الحي الحسني يوم 25 دجنبر 2026 وحجزت جلود أبقار كانت موجهة لإعداد الوجبات ودجاجا فاسدا ومجمدين، في واقعة تعيد ملف المراقبة الغذائية إلى الواجهة.",
+   "img": "<img src=\"https://mawja7.com/raw-chicken-illustrative-2026t.jpg\" alt=\"لحوم معروضة في واجهة محل، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-al-haouz-road-rn7-landslide-risk-2026.html": {
+   "u": "soc-al-haouz-road-rn7-landslide-risk-2026.html",
+   "dek": "جواب كتابي لوزير التجهيز والماء والغابات يكشف جرد المقاطع المعرضة للانهيارات بعد الأمطار والفيضانات، ويتحدث عن إزالة 9318 مترا مكعبا من الانهيارات على الطريق الوطنية رقم 9 وتحرير 13 كيلومترا منها.",
+   "img": "<img src=\"https://mawja7.com/mountain-road-slope-illustrative-2026t.jpg\" alt=\"طريق جبلي متعرج في منطقة جبلية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-morocco-consumer-groups-fake-new-year-discounts-2026.html": {
+   "u": "soc-morocco-consumer-groups-fake-new-year-discounts-2026.html",
+   "dek": "رئيسا جامعتين مغربيتين يدعوان إلى التحقق من هوية البائع ومن السعر الحقيقي، ويسجلان فراغا قانونيا في التخفيضات المعروضة رقميا",
+   "img": "<img src=\"https://mawja7.com/shopping-bags-wallet-illustrative-2026t.jpg\" alt=\"أكياس تسوق ومحفظة على طاولة خشبية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html": {
+   "u": "soc-unaccompanied-minors-ceuta-canarias-relocation-2026.html",
+   "dek": "سبتة تتكفل بـ3985 قاصرا في مقابل 29 مكانا، وجزر الكناري بـ3713 في مقابل 782، وأكثر من 600 طعن قضائي يعرقل عمليات النقل، ومفاوضات اليمين قد تُسقط نظام التوزيع الإلزامي",
+   "img": "<img src=\"https://mawja7.com/sea-sunset-illustrative-2026t.jpg\" alt=\"أفق بحري عند الغروب مع ظل سفينة بعيدة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-philosophy-training-seats-territorial-equity-2026.html": {
+   "u": "soc-philosophy-training-seats-territorial-equity-2026.html",
+   "dek": "رئيس شعبة علوم التربية والفلسفة بالمركز الجهوي بطنجة-تطوان-الحسيمة يقول إن 500 مقعد خصصت للفلسفة موزعة على خمسة مقرات ولم تحصل سبع جهات على أي مقعد، وإن التأهيلي بالجهة لم يستفد سوى من ثلاثين مقعدا كلها للعربية",
+   "img": "<img src=\"https://mawja7.com/lecture-hall-empty-illustrative-2026t.jpg\" alt=\"مدرج جامعي فارغ بمقاعد خشبية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-fayed-trial-benslimane-25-january-2026.html": {
+   "u": "soc-fayed-trial-benslimane-25-january-2026.html",
+   "dek": "المحكمة الابتدائية ببنسليمان ترفض منح مهلة جديدة وتعتبر المهلة الممنوحة للدفاع الأخيرة، وتحدد الخامس والعشرين من يناير لمناقشة ملف يتضمن تهما تتعلق بإهانة موظف عمومي والسب والقذف والتحريض على الكراهية والإساءة إلى الدين الإسلامي، بناء على شكايات أحد عشر شخصا",
+   "img": "<img src=\"https://mawja7.com/corridor-arches-illustrative-2027t.jpg\" alt=\"ممر بأقواس خضراء وباب خشبي مغلق في نهايته، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-minor-marriage-controls-ouhbi-house-2026.html": {
+   "u": "soc-minor-marriage-controls-ouhbi-house-2026.html",
+   "dek": "وزير العدل يعرض في جلسة الأسئلة الشفوية توجهات لمنع زواج القاصر في حالة التعدد، وإلزام الخبرة الطبية، وتحديد اختصاص قاضي الأسرة، ومنع الأذون التي لا تحمل اسم الفتاة",
+   "img": "<img src=\"https://mawja7.com/empty-boardroom-table-illustrative-2026-12-28t.jpg\" alt=\"قاعة اجتماعات فارغة بطاولة طويلة وكراسي جلدية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-exam-fraud-sentences-taza-2026.html": {
+   "u": "soc-exam-fraud-sentences-taza-2026.html",
+   "dek": "المحكمة الابتدائية بتازة تدين 12 متهما بعقوبات تتراوح بين ثلاث سنوات حبسا نافذا وشهر موقوف التنفيذ، وغرامات بين خمسة وعشرة آلاف درهم، في ملف التلاعب بنتائج مباريات ولوج مراكز تكوين الأطر التربوية",
+   "img": "<img src=\"https://mawja7.com/courtroom-session-illustrative-2026-12-29t.jpg\" alt=\"قاعة محكمة أثناء جلسة، حاسوب محمول وميكروفونات وملفات على طاولة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-preschool-coverage-82-percent-2026.html": {
+   "u": "soc-preschool-coverage-82-percent-2026.html",
+   "dek": "الوزير المنتدب كمال الهشومي يقول إن 17.7 في المائة المتبقية هي التحدي الأكبر لتمركزها في المناطق القروية والجبلية، ويؤكد أن ملف أوضاع المربيات والمربين مطروح وقيد الدراسة",
+   "img": "<img src=\"https://mawja7.com/education-minister-parliament-2026-12-29t.jpg\" alt=\"الوزير كمال الهشومي يتحدث في جلسة بمجلس النواب\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-vocational-training-overhaul-2027-2026.html": {
+   "u": "soc-vocational-training-overhaul-2027-2026.html",
+   "dek": "بنعبد الله يقول إن الورش ينطلق في الأسابيع الأولى من 2027 مع إحداث 14 معهدا بتدبير مفوض للمهنيين وتحيين 322 برنامجا و27 ألف مكون",
+   "img": "<img src=\"https://mawja7.com/vocational-training-workshop-2026-12-29t.jpg\" alt=\"متدربون في ورشة تكوين مهني\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|tangier-school-land-shortage-academy.html": {
+   "u": "tangier-school-land-shortage-academy.html",
+   "dek": "المجلس الإداري للأكاديمية الجهوية ناقش الخصاص، مع تدفق نحو عشرين ألف تلميذ جديد على مدارس المدينة كل سنة.",
+   "img": "<img src=\"https://mawja7.com/images/99a3297013t.jpg\" alt=\"مدرسة قروية صغيرة بجدران ملونة وسقف قرميدي وعلم مغربي أمامها\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-migrant-deaths-strait-ceuta-report-2026.html": {
+   "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
+   "dek": "منظمة إسبانية توثق نحو ثلاثة أضعاف حصيلة السنة الماضية في المضيق، و68 وفاة على سياج سبتة، وأكثر من 5730 على امتداد الحدود الإسبانية، معظمها على المسار الأطلسي نحو جزر الكناري",
+   "img": "<img src=\"https://mawja7.com/border-wire-ceuta-report-2026-12-30t.jpg\" alt=\"سلك شائك أمام خلفية نباتية ضبابية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-violent-discipline-children-survey-2026.html": {
+   "u": "soc-violent-discipline-children-survey-2026.html",
+   "dek": "النتائج الأولية للبحث الوطني السابع حول السكان وصحة الأسرة: 83 في المائة تعرضوا للعنف النفسي، وأكثر من النصف للعقاب البدني، و11 في المائة لعقاب شديد، و12 في المائة فقط تربوا بأساليب غير عنيفة حصرا",
+   "img": "<img src=\"https://mawja7.com/morocco-rural-school-2026-12-30t.jpg\" alt=\"مدرسة قروية بجدران صفراء وسقف قرميدي أمام تلال\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-casablanca-settat-school-reintegration-16165-2026.html": {
+   "u": "soc-casablanca-settat-school-reintegration-16165-2026.html",
+   "dek": "حصيلة قافلة التعبئة المجتمعية لمحاربة الهدر المدرسي بالجهة: 16165 تلميذا وتلميذة أعيدوا إلى المؤسسات التعليمية، بينهم 6329 فتاة و5510 من الوسط القروي، في 1933 مؤسسة تعليمية",
+   "img": "<img src=\"https://mawja7.com/morocco-school-yard-2026-12-30t.jpg\" alt=\"ساحة مدرسة مغربية وتلاميذ يدخلونها\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-youth-houses-psychological-support-24-2026.html": {
+   "u": "soc-youth-houses-psychological-support-24-2026.html",
+   "dek": "الوزير المنتدب المكلف بالشباب يعلن بمجلس المستشارين إطلاق خدمات الإنصات والمواكبة النفسية ومحاربة الإدمان في 24 دار شباب كمرحلة تجريبية، وبرمجة تأهيل 35 دارا سنويا",
+   "img": "<img src=\"https://mawja7.com/casablanca-cultural-foundation-2026-12-30t.jpg\" alt=\"بناية مؤسسة ثقافية عمومية بالدار البيضاء\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-marrakech-camera-network-150-million-2026.html": {
+   "u": "soc-marrakech-camera-network-150-million-2026.html",
+   "dek": "اتفاقية شراكة صادق عليها مجلس الجماعة تمتد على 2027 و2028 وتضيف 927 كاميرا في 243 موقعا، وتربط المنظومة بمركز قيادة وتنسيق تابع للولاية",
+   "img": "<img src=\"https://mawja7.com/cctv-unit-monochrome-illustrative-2027t.jpg\" alt=\"كاميرا مراقبة مثبتة على جدار إسمنتي، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-ibn-ahmed-mosque-killer-life-sentence-2026.html": {
+   "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
+   "dek": "غرفة الجنايات الابتدائية بمحكمة الاستئناف بسطات تصدر الحكم مساء الأربعاء، بعد خبرة طبية عقلية خلصت إلى تمتعه بالوعي والإدراك",
+   "img": "<img src=\"https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمنصة قضاة ومقاعد خشبية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-disabled-pupils-medical-certificate-memo-2026.html": {
+   "u": "soc-disabled-pupils-medical-certificate-memo-2026.html",
+   "dek": "مذكرة لوزارة التربية الوطنية تلغي التجديد السنوي للملفات الطبية وتقر التسجيل الفوري ومنح الأسرة ثلاثين يوما لاستكمال الوثائق",
+   "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مغلق وقلم على سطح بنفسجي\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  },
+  "society.html|soc-marrakech-cameras-reel-2026.html": {
+   "u": "soc-marrakech-cameras-reel-2026.html",
+   "dek": "مجلس جماعة مراكش يصادق على اتفاقية شراكة تمتد على سنتي 2027 و2028، تضيف 927 كاميرا موزعة على 243 موقعا وتربط المنظومة بمركز قيادة الولاية",
+   "img": "<img src=\"https://mawja7.com/soc-marrakech-cameras-reel-2026-herot.jpg\" alt=\"مراكش توسع شبكة المراقبة إلى 1698 كاميرا بـ150 مليون درهم\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "th"
+  },
+  "society.html|soc-agadir-spoiled-meat-dcheira-verdict-2027.html": {
+   "u": "soc-agadir-spoiled-meat-dcheira-verdict-2027.html",
+   "dek": "المحكمة الابتدائية قضت أيضا بثمانية عشر شهرا وغرامة عشرة آلاف درهم لكل واحد من أربعة متهمين آخرين، وأمرت بإرجاع سيارة محجوزة إلى صاحبها",
+   "img": "<img src=\"https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg\" alt=\"سطح قطعة لحم أحمر نيئة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "c-society th"
+  }
+ }
+}
