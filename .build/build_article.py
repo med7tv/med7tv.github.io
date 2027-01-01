@@ -628,6 +628,10 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
     # everyone believed it was there. Take whichever is present; the note is not optional
     # for an illustrative frame.
     _note = (d.get('fignote') or '').strip() or ((d.get('image') or {}).get('note') or '').strip()
+    # main, 1 Jan 2027 (13:35): the note no longer renders on any page, and "none" means
+    # there is none. The chip carries the honesty; the alt carries the description.
+    if _note.strip().lower() == 'none':
+        _note = ''
     # The desk's notes carry production asides meant for us, not for a reader: a local file
     # path ('نسخة محلية: /downloads/lib/...') and the reel line ('أفقية ولا تحمل 1080x1920').
     # They must never reach the page, so drop those clauses and keep the reader's words.
@@ -668,11 +672,17 @@ def figure_html(d, sec_cls, img, credit, alt=None, sec_name=None):
         _note = re.sub(r'\s*[،,]?\s*[^،]*1080x1920[^،]*', '', _note)
     _note = re.sub(r'^\s*\d{3,4}\s*[x×]\s*\d{3,4}\s*[،,]\s*', '', _note).strip()
     note = FIGNOTE % _note if _note else ''
+    # main, 1 Jan 2027 (13:35): the chip on the picture is what tells a reader the frame is
+    # illustrative, now that no note is printed under it. On an illustrative frame the chip
+    # reads «صورة توضيحية»; the section still shows above the headline.
+    _ill = (((_img.get('kind') or '').strip().lower() == 'illustrative')
+            or '-illustrative-' in (_img.get('url') or ''))
+    _chiptxt = 'صورة توضيحية' if _ill else (sec_name if sec_name is not None else d['section'])
     return ('<figure class="fig">'
             '<div class="ph %s big"%s><img src="%s" alt="%s" loading="lazy"%s>%s<span%s>%s</span></div>%s</figure>'
             % (sec_cls, ph_style, img,
                alt if alt is not None else d.get('alt', ''), img_style, cred, bstyle,
-               sec_name if sec_name is not None else d['section'],
+               _chiptxt,
                note))
 
 
@@ -779,6 +789,10 @@ def main(argv):
     # the data file ("fignote": "none"), and that is the only way past this.
     _img = (d.get('image') or {}).get('url') or ''
     _note = (d.get('fignote') or '').strip() or ((d.get('image') or {}).get('note') or '').strip()
+    # main, 1 Jan 2027 (13:35): the note no longer renders. "none" now means no note at all,
+    # and the honesty job it did moves to the chip «صورة توضيحية», which the page prints.
+    if _note.strip().lower() == 'none':
+        _note = ''
     if _img and not _note and (d.get('fignote') or '').strip().lower() != 'none':
         errors.append('fignote: the page carries a picture and no note under it; write one, '
                       'or set "fignote": "none" if this frame genuinely needs none')
@@ -798,30 +812,34 @@ def main(argv):
                           'the desk supplied and can account for. Send the item back to the desk '
                           'rather than filling it in at publish time.')
     _kind = ((d.get('image') or {}).get('kind') or '').strip().lower()
-    if _img and (_kind == 'illustrative' or '-illustrative-' in _img) and _note:
+    if _img and (_kind == 'illustrative' or '-illustrative-' in _img):
         if ((d.get('image') or {}).get('credit') or '').strip():
             errors.append('image.credit: an illustrative frame keeps its credit empty; the '
                           'licence and the photo page live in credits.json')
         if not (d.get('alt') or '').strip():
             errors.append('alt: an illustrative frame still needs an alt that describes what '
                           'is actually in the picture')
+        if not _note:
+            # main, 1 Jan 2027 (13:35): no note, so the chip is what tells the reader the
+            # picture is illustrative. Without it the frame is unprotected, and that fails.
+            _chip_needed = True
         # Main, 24 Dec 2026: an illustrative frame must also carry a negation clause naming
         # what it is not ("وليست للبرلمان الأوروبي"), not just a description.
-        if not re.search(r'ليست|ليس|و?لا\s|غير|دون', _note):
+        if _note and not re.search(r'ليست|ليس|و?لا\s|غير|دون', _note):
             errors.append('fignote: an illustrative frame must say what it is not '
                           '("وليست ...") as well as what is in the frame')
         # ...and a note that is only a label is not a note (main, 24 Dec).
         _bare = _note
         for _lab in ('صورة توضيحية', 'صورة أرشيفية', 'صورة من الأرشيف', 'صورة تعبيرية'):
             _bare = _bare.replace(_lab, '')
-        if len(re.sub(r'[\s.,،؛:—–\-()]+', '', _bare)) < 8:
+        if _note and len(re.sub(r'[\s.,،؛:—–\-()]+', '', _bare)) < 8:
             errors.append('fignote: the note is only a label; it must say what is actually in '
                           'the frame')
         # A frame may not be captioned as a place or an institution it does not show. A
         # mention is allowed only when it is denied ("وليست للبرلمان"), so the check looks
         # for a negation just before the word rather than banning the word outright.
-        for _w in ('الرباط', 'الدار البيضاء', 'طنجة', 'فنيدق', 'سبتة', 'وزارة', 'عمالة',
-                   'ولاية', 'البرلمان', 'مقر', 'قصر'):
+        for _w in (('الرباط', 'الدار البيضاء', 'طنجة', 'فنيدق', 'سبتة', 'وزارة', 'عمالة',
+                    'ولاية', 'البرلمان', 'مقر', 'قصر') if _note else ()):
             _start = 0
             while True:
                 _i = _note.find(_w, _start)
@@ -928,6 +946,12 @@ def main(argv):
     # The attribution rides on the picture or is absent: never a caption under it.
     built = rd(page)
     assert '<figcaption>' not in built, 'the figure still carries a caption under the picture'
+    # main, 1 Jan 2027 (13:35): with no note under the picture, the chip «صورة توضيحية» is what
+    # tells a reader the frame is illustrative. An illustrative frame without it is unprotected.
+    if _img and (_kind == 'illustrative' or '-illustrative-' in _img) and not _note:
+        assert '>صورة توضيحية<' in built, (
+            'the page carries an illustrative frame with no note and no chip: the chip '
+            '«صورة توضيحية» is what tells the reader the picture is illustrative')
     _cred = credit_line(d['image']) if d.get('image') else ''
     if _cred:
         assert '<b class="cred"' in built and ('>%s</b>' % _cred) in built, \
