@@ -20,6 +20,7 @@ cannot classify (no section chip, no date) is a stop, not a pass.
     python3 .build/check_searchable.py            # exit 1 and list the pages that are not findable
     python3 .build/check_searchable.py --quiet    # the count line only
 """
+import rows_registry
 import glob
 import json
 import os
@@ -49,7 +50,7 @@ def main():
         in_idx |= {e.get('u') for e in _items if e.get('u')}
     sm = rd('sitemap.xml')
     in_sm = set(re.findall(r'<loc>https://mawja7\.com/([^<]+)</loc>', sm))
-    reg = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
+    reg = rows_registry.load()
     in_order = set()
     for page, spec in reg['sections'].items():
         in_order |= set(spec['order'])
