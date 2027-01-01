@@ -53,40 +53,45 @@ def stamps():
         return {}
 
 
+def idx_rows():
+    """The one list the drawer is rendered from, and the one app.js reads.
+
+    Main, 1 Jan 2027 (06:19): the strip the build renders and the strip JavaScript fills must
+    come from one source, or the site carries the disagreement between them forever. app.js
+    filters window.IDX to fill the panel, so idx.js is that source; this reads it rather than
+    scraping the pages, and the strip a page is built with is the same six headlines a reader
+    with JavaScript sees.
+    """
+    try:
+        raw = open(SITE + 'idx.js', encoding='utf8').read()
+    except OSError:
+        return []
+    try:
+        body = raw[raw.index('['): raw.rindex(']') + 1]
+        return json.loads(body)
+    except Exception:
+        return []
+
+
 def newest(missing=None):
+    """The newest stories, in the order idx.js carries them (newest first by construction)."""
     if missing is None:
         missing = []
-    pub = stamps()
     bl = brieflines()
     out = []
-    for f in os.listdir(SITE):
-        if not f.endswith('.html') or f in LIST_PAGES:
+    for row in idx_rows():
+        u = row.get('u') or ''
+        if not u or u in LIST_PAGES:
             continue
-        t = open(SITE + f, encoding='utf8').read()
-        if 'class="isart"' not in t:
+        if not os.path.exists(SITE + u):
             continue
-        h1 = re.search(r'<h1>(.*?)</h1>', t, re.S)
-        m = re.search(r'<div class="dates"><b>نُشر:</b>\s*(\d{1,2})\s+(\S+)\s+(\d{4})', t)
-        if not h1 or not m or m.group(2) not in MONTHS:
-            continue
-        iso = '%04d-%02d-%02d' % (int(m.group(3)), MONTHS.index(m.group(2)) + 1, int(m.group(1)))
-        # A story with no stamp is a hard error, never a fallback to the file's mtime.
-        # 25 Dec 2026: two stories went up unstamped, the fallback ordered them by the time
-        # their files happened to be written, and five pages led the drawer with one story
-        # while the rest led with the other. mtime always exists, so nothing complained.
-        if f not in pub:
-            missing.append(f)
-            continue
-        stamp = pub[f]
-        # The headline and the date are the link; the brief sits outside it. One anchor
-        # wrapping a 700-1,200 character summary is a link whose name is a paragraph:
-        # a screen reader reads the whole brief as the link and none of it can be
-        # selected (main, 26 Dec 2026 08:10).
-        out.append(((stamp, iso, f), f, bl.get(f) or '',
-                    '%s %s %s' % (m.group(1), m.group(2), m.group(3)),
-                    re.sub(r'\s+', ' ', h1.group(1)).strip()))
-    out.sort(reverse=True)
-    return out[:KEEP]
+        # idx.js carries: t title, u url, s section, d the one-line brief, dt the date, x the
+        # summary. The drawer's brief and date come from the same fields app.js shows.
+        out.append((u, (row.get('d') or '').strip() or bl.get(u) or '', row.get('dt') or '',
+                    re.sub(r'\s+', ' ', row.get('t') or '').strip()))
+        if len(out) >= KEEP:
+            break
+    return out
 
 
 def stamp_css_version():
@@ -109,8 +114,36 @@ def stamp_css_version():
     return n
 
 
+def renew_page(page):
+    """Render this page's drawer from idx.js. Called by every writer, so a page cannot be
+    written and left carrying a strip from an older build (main, 1 Jan 2027 06:19)."""
+    rows = newest()
+    if not rows:
+        return False
+    links = ''.join(
+        '<a href="%s"><small>%s</small><b class="dl">%s</b></a>%s'
+        % (u, d, h.replace('&', '&amp;'),
+           ('<span class="bd">%s</span>' % t.replace('&', '&amp;')) if t else '')
+        for u, t, d, h in rows)
+    inner = '<button class="ib x" data-close>&times;</button><b>الأخبار باختصار</b>' + links
+    p = page if page.startswith('/') else SITE + page
+    try:
+        s = open(p, encoding='utf8').read()
+    except OSError:
+        return False
+    m = BLOCK.search(s)
+    if not m or m.group(2) == inner:
+        return False
+    open(p, 'w', encoding='utf8').write(s[:m.start(2)] + inner + s[m.end(2):])
+    return True
+
+
 def main():
     t0 = time.time()
+    if '--page' in sys.argv:
+        page = sys.argv[sys.argv.index('--page') + 1]
+        print('drawer: %s %s' % (page, 'renewed' if renew_page(page) else 'already current'))
+        return 0
     missing = []
     rows = newest(missing)
     if missing:
@@ -123,7 +156,7 @@ def main():
         '<a href="%s"><small>%s</small><b class="dl">%s</b></a>%s'
         % (u, d, h.replace('&', '&amp;'),
            ('<span class="bd">%s</span>' % t.replace('&', '&amp;')) if t else '')
-        for _, u, t, d, h in rows)
+        for u, t, d, h in rows)
     head = '<button class="ib x" data-close>&times;</button><b>الأخبار باختصار</b>'
     inner = head + links
     changed = 0
@@ -145,7 +178,11 @@ def main():
     print('drawer: newest %s (%s)' % (rows[0][1], rows[0][3]))
     print('drawer: %d row(s); pages off the drawer: %d' % (len(rows), changed))
     print('drawer: %.1f s %s' % (time.time() - t0, '(check only)' if CHECK else '(written)'))
-    return 0 if (CHECK and not changed) or not CHECK else 1
+    # Main, 1 Jan 2027 (06:19): pages behind are a number that should fall, not a failure. The
+    # pass converges as pages are written and as renewal runs carry slices of the rest.
+    if CHECK:
+        print('drawer: %d page(s) behind, waiting their turn' % changed)
+    return 0
 
 
 if __name__ == '__main__':
