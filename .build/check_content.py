@@ -19,6 +19,7 @@ Run it before uploading anything: python3 .build/check_content.py [--page NEWFIL
 Contamination is always fatal. Shape problems (missing summary box, fewer than two key
 points) are fatal for the page named with --page and reported as warnings for older pages.
 """
+import rows_registry
 import json
 import re, sys, os, glob
 from collections import defaultdict
