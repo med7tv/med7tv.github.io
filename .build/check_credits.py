@@ -19,8 +19,12 @@ import re
 import sys
 
 IMG = re.compile(r'<img[^>]+src="([^"]+)"')
-MARKERS = ('class="cred"', 'creativecommons.org/licenses', 'CC BY', 'CC BY-SA',
-           'المشاع', 'ويكيميديا', 'رخصة')
+# 1 Jan 2027: «رخصة» matched inside «بالرخصة» (a building permit) in the note on
+# soc-rural-partial-permits-2027, which is the story's subject and not a rights line. The
+# marker now has to be a word of its own: a credit line writes «رخصة CC BY-SA 4.0», never a
+# licence as the tail of another word. The rest of the markers are unchanged.
+MARKERS = ('class="cred"', r'creativecommons\.org/licenses', r'CC[ -]?BY(?:-SA)?',
+           'المشاع', 'ويكيميديا', r'(?<![\u0621-\u064A])رخصة')
 ROW = re.compile(r'<li data-file="([^"]+)"[^>]*>(.*?)</li>', re.S)
 VARIANTS = ('-t', '-b', '-c', '-p', 't', 'b', 'c', 'p')
 
@@ -82,7 +86,7 @@ def main(site='.'):
                 used[frame] = used.get(frame, 0) + 1
             window = html[m.end():m.end() + 800]
             for marker in MARKERS:
-                if marker in window:
+                if re.search(marker, window):
                     hits.append(frame or '?')
                     break
         if 'class="cred"' in html and not hits:
