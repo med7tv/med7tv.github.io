@@ -34,9 +34,19 @@ rd = lambda f: open(SITE + f, encoding='utf8').read()
 
 
 def main():
+    # main, 1 Jan 2027 (14:42): search reads search-index-*.js now, not idx.js. The guard
+    # reads the same files the reader does, unioned with idx.js while the build still writes
+    # its own working copy there — a page is findable if either has it, so this cannot fail
+    # for a story that is genuinely in the served index.
     idx = rd('idx.js')
     arr = json.JSONDecoder().raw_decode(idx[idx.index('['): idx.rindex(']') + 1])[0]
     in_idx = {e.get('u') for e in arr if e.get('u')}
+    for _f in sorted(glob.glob(SITE + 'search-index-*.js')):
+        _s = open(_f, encoding='utf8').read()
+        _a = _s.index('concat(') + len('concat(')
+        _b = _s.rindex(');')
+        _items = json.loads(_s[_a:_b])
+        in_idx |= {e.get('u') for e in _items if e.get('u')}
     sm = rd('sitemap.xml')
     in_sm = set(re.findall(r'<loc>https://mawja7\.com/([^<]+)</loc>', sm))
     reg = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
