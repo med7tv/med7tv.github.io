@@ -14,6 +14,7 @@ driver reads the number instead of deciding it. Exit status is 0 unless a file i
 The size limit per call is empirical: 90 KB of base64 per piece is what the browser takes
 reliably; 170 KB pieces silently lose one now and then.
 """
+import rows_registry
 import base64
 import os
 import sys
