@@ -1,0 +1,378 @@
+{
+ "sections": {
+  "sports.html": {
+   "groups": [
+    23,
+    16
+   ],
+   "order": [
+    "sport-uefa-caf-coach-training-rabat-2027.html",
+    "sport-botola-league-2026-governance-record.html",
+    "sport-hakimi-globe-soccer-best-defender-2026.html",
+    "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
+    "sport-mohamed-zaman-sports-commentator-death-2026.html",
+    "sport-botola-transfer-restrictions-2026.html",
+    "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
+    "sport-raja-wydad-derby-result-2026.html",
+    "sport-hakimi-top100-ranking-fifteenth-2026.html",
+    "sport-raja-wydad-derby-2026.html",
+    "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+    "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
+    "sport-ouzale-obituary-2026.html",
+    "sport-rades-mca-fans-stadium-2026.html",
+    "sport-irt-tangier-general-assembly-2026.html",
+    "sport-moroccan-clubs-caf-wins-2026.html",
+    "sport-fifa-council-2030-world-cup-slots-2026.html",
+    "sport-regragui-rennes-december.html",
+    "sport-frmf-lekjaa-reelected.html",
+    "sport-zabiri-third-top-scorer-la-liga.html",
+    "sport-khbabez-glory-title-arnhem.html",
+    "sport-botola-r10-kawkab-tetouan.html",
+    "sport-womens-world-cup-2027-draw-morocco.html",
+    "sport-futsal-fifa-ranking-fifth.html",
+    "sport-regragui-rennes-coach.html",
+    "sport-wahbi-attacking-philosophy.html",
+    "sport-futsal-morocco-kuwait.html",
+    "sport-fifa-2030-inspection.html",
+    "sport-betis-atletico.html",
+    "sport-globe-soccer-2026.html",
+    "sport-beach-final-result.html",
+    "sport-irt-fus-draw.html",
+    "sport-wydad-zemamra.html",
+    "sport-botola-r9.html",
+    "sport-raja-agosto.html",
+    "sport-beach-final.html",
+    "sport-botola-pause.html",
+    "sport-caf-award.html",
+    "sport-botola-r8.html",
+    "sport-dwarf-final.html"
+   ],
+   "lead": 1,
+   "older": []
+  }
+ },
+ "rows": {
+  "sports.html|sport-womens-world-cup-2027-draw-morocco.html": {
+   "u": "sport-womens-world-cup-2027-draw-morocco.html",
+   "dek": "القرعة تضع المغرب مع إنجلترا وكولومبيا والدنمارك، والنهائي يوم 25 يوليوز 2027 بملعب ماراكانا.",
+   "img": "<img src=\"https://mawja7.com/images/2bfe455461t.jpg\" alt=\"مدرجات ملعب فارغة بمقاعد برتقالية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sport th"
+  },
+  "sports.html|sport-futsal-fifa-ranking-fifth.html": {
+   "u": "sport-futsal-fifa-ranking-fifth.html",
+   "dek": "المنتخب المغربي خامس عالميا برصيد 1517,20 نقطة بعدما كان سادسا، ويتصدر الترتيب الإفريقي والعربي.",
+   "img": "<img src=\"https://mawja7.com/images/1b1b1d60c1t.jpg\" alt=\"قاعة رياضية مغطاة فارغة بإضاءة علوية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-regragui-rennes-coach.html": {
+   "u": "sport-regragui-rennes-coach.html",
+   "dek": "تقارير تتحدث عن عقد لسنة ونصف ووصول يوم الاثنين، من دون إعلان رسمي من النادي.",
+   "img": "<img src=\"https://mawja7.com/images/7bf4b4ac88t.jpg\" alt=\"ثلاث كرات قدم على عشب ملعب تدريب، بلا أشخاص\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-wahbi-attacking-philosophy.html": {
+   "u": "sport-wahbi-attacking-philosophy.html",
+   "dek": "مدرب المنتخب المغربي محمد وهبي شرح في حوار صحفي اختياراته الهجومية: صيباري مهاجم وهمي، وزابيري يدخل المنافسة بعد مباراتي النيجر، مع رحيمي والكعبي والنصيري في الحسابات.",
+   "img": "<img src=\"https://mawja7.com/small-goal-net-pitch-pexels-2026t.jpg\" alt=\"شبكة مرمى كرة قدم صغيرة على عشب أخضر، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-futsal-morocco-kuwait.html": {
+   "u": "sport-futsal-morocco-kuwait.html",
+   "dek": "حسب ميدمار ميديا، سجل ستة لاعبين الأهداف، ومباراة ودية ثانية مقررة الأربعاء 9 دجنبر في الكويت.",
+   "img": "<img src=\"https://mawja7.com/images/61e459bf83t.jpg\" alt=\"قاعة رياضية مغطاة فارغة بأرضية خشبية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-fifa-2030-inspection.html": {
+   "u": "sport-fifa-2030-inspection.html",
+   "dek": "الجولة شملت الدار البيضاء والرباط وطنجة وفاس وأكادير ومراكش، ولم يعلن الفيفا بعد قراره بشأن ملعب النهائي.",
+   "img": "<img src=\"https://mawja7.com/images/9b96857b9ct.jpg\" alt=\"ملعب كرة قدم بمرمى وشباك من الأعلى\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-beach-final-result.html": {
+   "u": "sport-beach-final-result.html",
+   "dek": "«أسود الشاطئية» يكتفون بالوصافة في أول نهائي في تاريخهم.",
+   "img": "<img src=\"https://mawja7.com/images/76ce99e965t.jpg\" alt=\"مرمى على شاطئ بالأبيض والأسود\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-globe-soccer-2026.html": {
+   "u": "sport-globe-soccer-2026.html",
+   "dek": "حكيمي في فئتي أفضل لاعب وأفضل مدافع، وبونو والرحيمي يتنافسان على جائزة أفضل لاعب في الشرق الأوسط، والنتائج يوم 28 دجنبر في دبي.",
+   "img": "<img src=\"https://mawja7.com/images/fc79d38d3at.jpg\" alt=\"ملعب كرة قدم ليلاً\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-betis-atletico.html": {
+   "u": "sport-betis-atletico.html",
+   "dek": "مباراة بـ11 هدفا في المرحلة 15 من الليغا؛ ريال مدريد يتعثر أمام بلباو وبرشلونة يعزز الصدارة.",
+   "img": "<img src=\"https://mawja7.com/images/472f38a367t.jpg\" alt=\"ملعب كرة قدم\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-irt-fus-draw.html": {
+   "u": "sport-irt-fus-draw.html",
+   "dek": "اتحاد طنجة رابعا ب14 نقطة والفتح حادي عشر بتسع نقاط.",
+   "img": "<img src=\"https://mawja7.com/images/8ec8691f19t.jpg\" alt=\"مرمى كرة قدم على أرضية ملعب\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-wydad-zemamra.html": {
+   "u": "sport-wydad-zemamra.html",
+   "dek": "الزمراوي وغانفولا وعطية الله يسجلون والزمامرة بعشرة لاعبين.",
+   "img": "<img src=\"https://mawja7.com/images/676e33a9d0t.jpg\" alt=\"ملعب كرة قدم من الأعلى\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-botola-r9.html": {
+   "u": "sport-botola-r9.html",
+   "dek": "اتحاد طنجة يحل على الفتح، وحسنية أكادير فاز على وداد تمارة.",
+   "img": "<img src=\"https://mawja7.com/images/193f0d5d80t.jpg\" alt=\"أبراج إضاءة ملعب\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th",
+   "title": "البطولة الاحترافية: الدورة التاسعة تختتم بثلاث مباريات"
+  },
+  "sports.html|sport-raja-agosto.html": {
+   "u": "sport-raja-agosto.html",
+   "dek": "هزيمة 1-2 في لواندا ضمن الجولة الثانية: بولكسوت افتتح التسجيل للرجاء (د15) وفيرناندينيو خطف الفوز لأصحاب الأرض (د92).",
+   "img": "<img src=\"https://mawja7.com/images/46ed5f8beat.jpg\" alt=\"ملعب مصغر من الأعلى\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-beach-final.html": {
+   "u": "sport-beach-final.html",
+   "dek": "فوز مثير على موزمبيق 5-4 بعد التمديد في سالي، وموعد الأحد مع السنغال المضيفة وحاملة اللقب.",
+   "img": "<img src=\"https://mawja7.com/images/54a3312aa3t.jpg\" alt=\"مرمى على شاطئ مشمس\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th",
+   "title": "«أسود الشاطئية»: الطريق إلى النهائي وضمان مونديال 2027"
+  },
+  "sports.html|sport-botola-pause.html": {
+   "u": "sport-botola-pause.html",
+   "dek": "توقف وحيد مبرمج في مارس لإفساح المجال للمنتخبين الوطني والأولمبي.",
+   "img": "<img src=\"https://mawja7.com/images/070e35c0e9t.jpg\" alt=\"خط ركنية على عشب ملعب\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-caf-award.html": {
+   "u": "sport-caf-award.html",
+   "dek": "الكاف يمنح أسود الأطلس جائزة أفضل منتخب للرجال في حفل بلاغوس، بعد سنة بلغوا فيها نهائي الكان وربع نهائي المونديال.",
+   "img": "<img src=\"https://mawja7.com/images/f4bb901cb3t.jpg\" alt=\"كأس وميداليات على طاولة\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-botola-r8.html": {
+   "u": "sport-botola-r8.html",
+   "dek": "الكوكب المراكشي يخسر أمام اتحاد تواركة بهدفين دون رد ويتراجع إلى المركز الثاني.",
+   "img": "<img src=\"https://mawja7.com/images/b25fb99aaat.jpg\" alt=\"ملعب كرة قدم بمرمى من الأعلى\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-dwarf-final.html": {
+   "u": "sport-dwarf-final.html",
+   "dek": "خسر المنتخب المغربي النهائي أمام الباراغواي بنتيجة 7-2 في تمارة، بعد مسار دون هزيمة حتى المباراة الأخيرة.",
+   "img": "<img src=\"https://mawja7.com/images/6bc1a8c0c2t.jpg\" alt=\"مرمى بشباك على عشب\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-khbabez-glory-title-arnhem.html": {
+   "u": "sport-khbabez-glory-title-arnhem.html",
+   "dek": "المقاتل المغربي يفوز على مواطنه محمد توشاسي بعد خمس جولات في «غلوري كوليزيون 10» بقاعة غيلر دوم بأرنهام الهولندية",
+   "img": "<img src=\"https://mawja7.com/images/228b84da5dt.jpg\" alt=\"حلبة ملاكمة فارغة داخل قاعة رياضية مضاءة، صورة توضيحية وليست لقاعة غيلر دوم\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-zabiri-third-top-scorer-la-liga.html": {
+   "u": "sport-zabiri-third-top-scorer-la-liga.html",
+   "dek": "مهاجم راسينغ سانتاندير المغربي، 21 عاما، يواصل التهديف في أول موسم له بالدوري الإسباني.",
+   "img": "<img src=\"https://mawja7.com/zabiri-racing-2026t.jpg\" alt=\"ياسر زابيري بقميص راسينغ سانتاندير\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-frmf-lekjaa-reelected.html": {
+   "u": "sport-frmf-lekjaa-reelected.html",
+   "dek": "الجمع العام الانتخابي انعقد السبت بالمعمورة، وصادق بالإجماع على التقريرين الأدبي والمالي وعلى تحيين أنظمة الجامعة.",
+   "img": "<img src=\"https://mawja7.com/frmf-assembly-2026t.jpg\" alt=\"فوزي لقجع يتحدث خلف منصة الجمع العام الانتخابي، وإلى جانبه علم المغرب وصورة الملك محمد السادس\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-regragui-rennes-december.html": {
+   "u": "sport-regragui-rennes-december.html",
+   "dek": "النادي أعلن في بلاغ رسمي يوم الاثنين 14 دجنبر تعيين المدرب المغربي خلفا للمدرب المؤقت سيباستيان تامبوريت، على أن يتولى مهامه في اليوم نفسه.",
+   "img": "<img src=\"https://mawja7.com/images/ff0bfeadf3t.jpg\" alt=\"صورة قريبة للمدرب وليد الركراكي بقميص أسود، وخلفه جمهور باللونين الأحمر والأخضر\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-botola-r10-kawkab-tetouan.html": {
+   "u": "sport-botola-r10-kawkab-tetouan.html",
+   "dek": "الكوكب المراكشي يفوز على المغرب التطواني بهدف دون رد في افتتاح الدورة العاشرة، ويرفع رصيده إلى 19 نقطة في صدارة مؤقتة بانتظار مباراة المكناسي والرجاء.",
+   "img": "<img src=\"https://mawja7.com/images/1bf9f1be8ft.jpg\" alt=\"البطولة: الكوكب المراكشي يعتلي الصدارة مؤقتا بفوزه على المغرب التطواني\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-fifa-council-2030-world-cup-slots-2026.html": {
+   "u": "sport-fifa-council-2030-world-cup-slots-2026.html",
+   "dek": "مجلس الاتحاد الدولي لكرة القدم صادق في الدوحة على توزيع مقاعد نسخة 2030، بتأهل تلقائي للبلدان الستة المستضيفة و46 مقعدا مباشرا وثمانية مقاعد في الملحق.",
+   "img": "<img src=\"https://mawja7.com/fifa-council-doha-2030-2026t.jpg\" alt=\"جاني إنفانتينو يتحدث خلال الاجتماع الثامن والثلاثين لمجلس الفيفا في الدوحة إلى جانب الشيخ سلمان بن إبراهيم آل خليفة ومسؤول آخر\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-moroccan-clubs-caf-wins-2026.html": {
+   "u": "sport-moroccan-clubs-caf-wins-2026.html",
+   "dek": "المغرب الفاسي اكتسح حوريا كوناكري برباعية في دوري الأبطال، ونهضة بركان فاز على سيمبا بهدف من ركلة جزاء، والجيش الملكي على عزام بهدف خالد آيت ورخان في الوقت بدل الضائع.",
+   "img": "<img src=\"https://mawja7.com/soccer-pitch-lines-pexels-2026t.jpg\" alt=\"تركيب لصور لاعبين من نهضة بركان والمغرب الفاسي والجيش الملكي\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-irt-tangier-general-assembly-2026.html": {
+   "u": "sport-irt-tangier-general-assembly-2026.html",
+   "dek": "الجمع العام العادي للاتحاد انعقد السبت في فندق خارج المدينة، ووجه المنخرطون وأعضاء المكتب انتقادات مباشرة للرئيس نصر الله كرطيط بسبب انفراده بالقرار وعدم إطلاعهم على تفاصيل مالية النادي وأموال الدعم العمومي.",
+   "img": "<img src=\"https://mawja7.com/sport-irt-tangier-general-assembly-2026t.jpg\" alt=\"أعضاء مكتب اتحاد طنجة حول طاولة الجمع العام أمام شاشة تحمل عنوان الاجتماع\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-rades-mca-fans-stadium-2026.html": {
+   "u": "sport-rades-mca-fans-stadium-2026.html",
+   "dek": "آلاف من أنصار مولودية الجزائر دخلوا ملعب حمادي العقربي برادس صباح السبت قبل ساعات من مواجهة النادي الإفريقي، دون تذاكر ولا تفتيش، ما دفع السلطات التونسية إلى تعزيز حضورها الأمني ومطالبتهم بالخروج، وأجّل الاتحاد الإفريقي انطلاق المباراة التي انتهت بفوز المولودية بهدف.",
+   "img": "<img src=\"https://mawja7.com/stadium-seats-pexels-2026t.jpg\" alt=\"مقاعد مدرجات حمراء فارغة في ملعب، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-ouzale-obituary-2026.html": {
+   "u": "sport-ouzale-obituary-2026.html",
+   "dek": "توفي اليوم الأحد عن أربعة وثمانين سنة بعد مسار بدأ داخل مكتب الرجاء سنة 1972 وقاده إلى رئاسة النادي بين 1989 و1992، ثم إلى رئاسة الجامعة الملكية لألعاب القوى بين 2000 و2006",
+   "img": "<img src=\"https://mawja7.com/sport-ouzale-obituary-2026t.jpg\" alt=\"رجل مسن بشعر رمادي ونظارة يتحدث في ميكروفون وهو يرتدي معطفا أسود ووشاحا داكنا، وخلفه خلفية بيضاء\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-raja-wydad-derby-2026.html": {
+   "u": "sport-raja-wydad-derby-2026.html",
+   "dek": "العصبة الوطنية لكرة القدم الاحترافية قررت تخصيص تذاكر ديربي البيضاء لأنصار الفريق المستضيف، على أن يحضر جمهور الوداد لقاء الإياب، والرجاء يطالب بحضور الجماهيرين معا",
+   "img": "<img src=\"https://mawja7.com/sport-seats-yellow-pexels-2026t.jpg\" alt=\"مقاعد صفراء مرقّمة فارغة في مدرجات ملعب\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-irt-tanger-spokesperson-hachoumi-2026.html": {
+   "u": "sport-irt-tanger-spokesperson-hachoumi-2026.html",
+   "dek": "بلاغ النادي يقول إن التعيين يأتي في إطار إعادة الهيكلة الإدارية وتعزيز التواصل المؤسساتي، بعد أسابيع من الاستقالة والتراجع عنها في الجمع العام العادي.",
+   "img": "<img src=\"https://mawja7.com/sport-dugout-empty-pexels-2026t.jpg\" alt=\"مقعد بديل فارغ تحت مظلة صفراء على حافة ملعب كرة قدم\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html": {
+   "u": "sport-womens-world-cup-2027-playoff-rabat-hosting-2026.html",
+   "dek": "مركب محمد السادس لكرة القدم يستقبل يوم 26 فبراير 2027 ثلاث مباريات في يوم واحد تحدد المنتخبات الثلاثة الأخيرة المتأهلة إلى نهائيات البرازيل، بينها فنزويلا وجنوب إفريقيا والنمسا وغانا.",
+   "img": "<img src=\"https://mawja7.com/stadium-bowl-illustrative-2026t.jpg\" alt=\"مدرجات ملعب كرة قدم فارغة باللون الأزرق وعشب أخضر في يوم غائم\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-hakimi-top100-ranking-fifteenth-2026.html": {
+   "u": "sport-hakimi-top100-ranking-fifteenth-2026.html",
+   "dek": "قائمة سنوية تصدرها صحيفة بريطانية وضعت ظهير باريس سان جيرمان وقائد المنتخب المغربي في المرتبة الخامسة عشرة، بعد هاري كين ولامين يامال وكيليان مبابي في المراكز الثلاثة الأولى.",
+   "img": "<img src=\"https://mawja7.com/football-pitch-night-illustrative-2026t.jpg\" alt=\"ملعب كرة قدم بالعشب الطبيعي ليلا مع مرمى في الخلفية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-raja-wydad-derby-result-2026.html": {
+   "u": "sport-raja-wydad-derby-result-2026.html",
+   "dek": "أيوب العملود سجل هدف الفوز من ضربة جزاء في الدقيقة الأولى من الوقت بدل الضائع، بعد مباراة شهدت خمسة أهداف وثلاث ضربات جزاء، وجرت في غياب لافت لأنصار الفريق الضيف.",
+   "img": "<img src=\"https://mawja7.com/football-goal-net-illustrative-2026t.jpg\" alt=\"شبكة مرمى كرة قدم في المقدمة ومدرجات ملعب غير واضحة في الخلفية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-pro-league-club-licence-classification-transfer-ban-2026.html": {
+   "u": "sport-pro-league-club-licence-classification-transfer-ban-2026.html",
+   "dek": "العصبة الوطنية لكرة القدم الاحترافية تصنف أندية القسم الأول إلى ثلاث فئات حسب وضعها المالي والتدبيري قبل سوق الانتقالات الشتوية: ستة أندية دون قيود إضافية، وأندية تخضع لسقف مالي والتزام نموذجي، وأربعة أندية ممنوعة من الانتداب.",
+   "img": "<img src=\"https://mawja7.com/football-goal-net-stadium-illustrative-2026t.jpg\" alt=\"شبكة مرمى كرة قدم عن قرب ومدرجات ملعب في الخلفية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-botola-transfer-restrictions-2026.html": {
+   "u": "sport-botola-transfer-restrictions-2026.html",
+   "dek": "لجنة مراقبة التدبير أنهت دراسة ملفات الأندية: 22 ناديا في الفئة الثانية بقيود مالية والتزام بتسوية الملاحظات، وأربعة أندية من القسم الثاني ممنوعة من انتقالات يناير 2027.",
+   "img": "<img src=\"https://mawja7.com/football-pitch-ball-illustrative-2026t.jpg\" alt=\"ملعب كرة قدم من المدرجات، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-mohamed-zaman-sports-commentator-death-2026.html": {
+   "u": "sport-mohamed-zaman-sports-commentator-death-2026.html",
+   "dek": "ارتبط اسمه ببرنامج «العالم الرياضي» وبالتعليق على مباريات وطنية ودولية قبل مغادرته القناة الأولى سنة 2012، وتوفي صباح الأحد 27 دجنبر 2026",
+   "img": "<img src=\"https://mawja7.com/microphone-studio-illustrative-2026t.jpg\" alt=\"لقطة قريبة لميكروفون استوديو فضي على خلفية داكنة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html": {
+   "u": "sport-hicham-dguig-futsal-world-coach-award-nomination-2026.html",
+   "dek": "الجهة المانحة تعلن النتائج يوم 7 يناير 2027، والمدرب المغربي نال الجائزة سنة 2023، وترشيحه هذه السنة هو الرابع على التوالي حسب أحد التقارير",
+   "img": "<img src=\"https://mawja7.com/futsal-court-illustrative-2026t.jpg\" alt=\"مرمى أبيض على جدار أزرق في ملعب صغير فارغ، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-hakimi-globe-soccer-best-defender-2026.html": {
+   "u": "sport-hakimi-globe-soccer-best-defender-2026.html",
+   "dek": "قائد المنتخب المغربي ومدافع باريس سان جيرمان يتفوق على خمسة منافسين، في تتويج يأتي بعد أسابيع من فوزه بالكرة الذهبية الإفريقية",
+   "img": "<img src=\"https://mawja7.com/footballs-training-illustrative-2026-12-28t.jpg\" alt=\"ثلاث كرات قدم على عشب الملعب، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-botola-league-2026-governance-record.html": {
+   "u": "sport-botola-league-2026-governance-record.html",
+   "dek": "محلل رياضي يرى أن البرمجة المعلنة جولة بجولة والبطء في الملفات التأديبية وتصنيف الأندية ماليّا وتدبيريّا تطرح أسئلة عن الحكامة، ويتساءل عن خضوع العصبة نفسها لمعايير التقييم ذاتها",
+   "img": "<img src=\"https://mawja7.com/botola-match-players-2026-12-29t.jpg\" alt=\"لاعبان خلال مباراة في البطولة الاحترافية\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
+  "sports.html|sport-uefa-caf-coach-training-rabat-2027.html": {
+   "u": "sport-uefa-caf-coach-training-rabat-2027.html",
+   "dek": "الجامعة الملكية المغربية لكرة القدم تجمع الاتحادين الأوروبي والإفريقي في الرباط من 4 إلى 7 يناير 2027 لملاءمة برامج تكوين المدربين، والمغرب يحتضن الدورة التجريبية المرجع",
+   "img": "<img src=\"https://mawja7.com/football-pitch-ball-illustrative-2026t.jpg\" alt=\"كرة قدم على عشب ملعب أخضر داخل خطوط الملعب\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  }
+ }
+}
