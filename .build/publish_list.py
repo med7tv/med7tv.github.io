@@ -83,9 +83,21 @@ def videos():
     article scan; without this block a video page would be published and unlisted.
     27 Dec 2026: the first one went up, so the list had to learn the word."""
     try:
-        return json.load(open('.build/videos.json', encoding='utf8')).get('videos', [])
+        listed = json.load(open('.build/videos.json', encoding='utf8')).get('videos', [])
     except Exception:
         return []
+    # 1 Jan 2027: the list carried eight entries whose page is not on the site — six reels from
+    # the video section that was withdrawn on 31 Dec, and two planned reels that are stamped and
+    # not built. A list of published things may only name published things, so an entry without
+    # its page is skipped here and said out loud rather than linked to a 404.
+    keep = []
+    for v in listed:
+        page = v.get('page')
+        if page and os.path.exists(page):
+            keep.append(v)
+        else:
+            print('skip video entry with no page: %s' % page)
+    return keep
 
 
 def build():
