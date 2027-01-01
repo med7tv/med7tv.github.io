@@ -1,0 +1,1255 @@
+{
+ "sections": {
+  "economy.html": {
+   "groups": [
+    75
+   ],
+   "order": [
+    "eco-rice-safeguard-duty-2027.html",
+    "eco-trade-deficit-413-billion-november-2026.html",
+    "eco-mauritania-sheep-import-trial-2027.html",
+    "eco-real-estate-loans-november-2026.html",
+    "eco-direct-support-electricity-bills-january-2027.html",
+    "eco-tourism-receipts-142-billion-november-2026.html",
+    "eco-customs-finance-law-2027-meat-imports-exemption.html",
+    "eco-spain-gas-fuel-imports-october-2026.html",
+    "eco-customs-electronic-seals-transit-2027.html",
+    "eco-marrakech-menara-airport-11-million-passengers-2026.html",
+    "eco-casablanca-tramway-busway-fares-2027.html",
+    "eco-tichka-tunnel-route-abandoned-ouarika-2026.html",
+    "eco-oncf-seven-extra-caf-trains-150-million-2026.html",
+    "eco-gdp-growth-q3-2026-agriculture-2026.html",
+    "eco-arms-ammunition-imports-2025-wits-2026.html",
+    "eco-remittances-116-billion-october-2026.html",
+    "eco-dam-reserves-two-years-drinking-water-2026.html",
+    "eco-roads-maintenance-budget-baraka-parliament-2026.html",
+    "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
+    "eco-electricity-demand-imports-2026.html",
+    "eco-lekjaa-maroc-telecom-board-chair-2026.html",
+    "eco-potato-seed-unlicensed-shops-federation-2026.html",
+    "eco-dirham-import-bill-reserves-2026.html",
+    "eco-domestic-tourism-prices-house-2026.html",
+    "eco-cmc-audit-cities-trades-skills-tender-2026.html",
+    "eco-housing-stock-vacancy-deficit-2026.html",
+    "eco-tichka-tunnel-studies-cost-2026.html",
+    "eco-onee-jerada-coal-tender-2027.html",
+    "eco-srm-oriental-oujda-headquarters-competition-2026.html",
+    "eco-morocco-2027-income-tax-reform-2026.html",
+    "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
+    "eco-morocco-eu-agrifood-surplus-216m-2026.html",
+    "eco-morocco-china-trade-near-ten-billion-2026.html",
+    "eco-fish-export-suspension-sardine-price-cap-2026.html",
+    "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
+    "eco-income-tax-2027-dgi-note-brackets-2026.html",
+    "eco-watec-ipo-casablanca-bourse-2026.html",
+    "eco-bam-defence-cybersecurity-agreement-2026.html",
+    "eco-exchange-office-cfc-investment-ceiling-2026.html",
+    "eco-gid-fournisseurs-outage-contractors-2026.html",
+    "eco-olive-oil-eu-petition-2026.html",
+    "eco-housing-direct-support-137709-beneficiaries-2026.html",
+    "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+    "eco-grand-stade-marrakech-elevators-tender-2027.html",
+    "eco-afd-water-southern-provinces-50-million-2026.html",
+    "eco-casablanca-airport-12-million-passengers-2026.html",
+    "eco-ancfcc-record-revenue-2026.html",
+    "eco-igf-audit-abandoned-project-studies.html",
+    "eco-kenya-morocco-tax-treaty-consultation.html",
+    "eco-treasury-debt-external-share-69.html",
+    "eco-umt-wage-demand-25-30.html",
+    "eco-cereals-december-rain-deficit.html",
+    "eco-inflation-november-2026-tangier-tetouan.html",
+    "eco-agri-inputs-payment-180-days-2026.html",
+    "eco-pm-questioning-purchasing-power-2026.html",
+    "eco-algeciras-tanger-med-trucks-500k-2026.html",
+    "eco-ouarzazate-ambassadors-tourism-2026.html",
+    "eco-morocco-india-trade-surplus-2026.html",
+    "eco-newyear-hotels-north-2026.html",
+    "eco-holdings-tax-groups-lekjaa-2026.html",
+    "eco-cndp-ai-procurement-data-2026.html",
+    "eco-made-in-europe-cars-morocco-2026.html",
+    "eco-waste-nonferrous-list-exclusion-2026.html",
+    "eco-scrap-iron-steel-export-list-2026.html",
+    "eco-dates-import-spec-2027-2026.html",
+    "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
+    "eco-amf-loan-agreement-563-million-2026.html",
+    "eco-tanger-med-marsa-maroc-stake-2026.html",
+    "eco-tourism-21-8-million-visitors-2027.html",
+    "eco-mandarins-russia-imports-23k-tonnes-2026.html",
+    "eco-bam-jawahri-financial-resilience-2026.html",
+    "eco-diesel-price-cut-52-centimes-2026.html",
+    "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
+    "eco-parliament-car-rental-tender-december.html",
+    "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "eco-crypto-half-value-slide.html"
+   ],
+   "lead": 1,
+   "older": [
+    "eco-afdb-morocco-2026-financing-940-million.html",
+    "eco-cour-des-comptes-public-revenues-84.html",
+    "eco-government-council-customs-2030-film-support-2026.html",
+    "eco-bkam-inflation-targeting-delay-2028.html",
+    "eco-mauritania-livestock-export-morocco-2026.html",
+    "eco-morocco-kuwait-nine-agreements-2026.html",
+    "eco-oncf-51-million-passengers-2026.html",
+    "eco-customs-parcels-circular.html",
+    "eco-morocco-germany-kfw-501-million.html",
+    "eco-marrakech-public-transport-court-of-accounts.html",
+    "eco-tax-expenditures-report-2024-2025.html",
+    "eco-lekjaa-oral-questions-support-pensions.html",
+    "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
+    "eco-royal-message-industry-day-fez.html",
+    "eco-casablanca-water-reservoir-15k-households.html",
+    "eco-interior-circular-3365-unbuilt-land-tax.html",
+    "eco-parliament-car-rental-tender-december.html",
+    "eco-cement-price-rise-december.html",
+    "eco-casablanca-bourse-red-week-december.html",
+    "tech-euro-digital-bam-2026.html",
+    "eco-crypto-half-value-slide.html",
+    "eco-morocco-inspectors-marpol-annex-vi.html",
+    "eco-uk-goods-exports-morocco-october.html",
+    "eco-unbuilt-land-tax-increase-cap.html",
+    "eco-investment-commission-12th-session.html",
+    "eco-morocco-guest-of-honour-mali-investment-forum.html",
+    "eco-aok-missour-onshore-review.html",
+    "eco-pelagic-fishing-pause-december.html",
+    "eco-cni-24-billion-projects-december.html",
+    "eco-iea-oil-market-report-december.html",
+    "eco-ammc-campus-marche-capitaux.html",
+    "eco-daam-sakane-135143-beneficiaries.html",
+    "eco-panafrican-chamber-addis-2027-plan.html",
+    "eco-siam-2027-19th-edition-meknes.html",
+    "eco-watec-ipo-casablanca-december.html",
+    "eco-ocp-perpetual-bond-issue-december.html",
+    "eco-afdb-loan-434-million-third-tranche.html",
+    "eco-social-support-minimum-600-dh.html",
+    "eco-spain-rail-link-cadiz-tunnel.html",
+    "eco-sport-economy-40-billion-2025.html",
+    "eco-sardine-export-licences-halt.html",
+    "eco-hangyu-tangier-tech-1150-mad.html",
+    "eco-aliyoutis-2027-national-dialogue.html",
+    "eco-transport-subsidy-december.html",
+    "eco-wheat-fao-morocco-imports.html",
+    "eco-ibn-battouta-airport-expansion.html",
+    "eco-tanger-med-tenth-container-port.html",
+    "eco-renault-tangier-voluntary-departure.html",
+    "eco-seafarers-compensation.html",
+    "eco-bam-deposits-loans-oct.html",
+    "eco-livestock-registration-bill.html",
+    "eco-dams-farmers.html",
+    "eco-tourism-french-bookings.html",
+    "eco-forex-reserves.html",
+    "eco-dams-fill.html",
+    "eco-oecd-global-growth.html",
+    "eco-boujmil-wind-farm.html",
+    "eco-dirham-dollar.html",
+    "eco-oecd-outlook.html",
+    "eco-cash.html",
+    "eco-renewables.html",
+    "eco-trade-deficit.html",
+    "eco-growth-2027.html",
+    "eco-ocp.html",
+    "eco-tourism.html"
+   ]
+  }
+ },
+ "rows": {
+  "economy.html|eco-investment-commission-12th-session.html": {
+   "u": "eco-investment-commission-12th-session.html",
+   "dek": "صادقت اللجنة الوطنية للاستثمارات في دورتها الثانية عشرة، برئاسة رئيسة الحكومة فاطمة الزهراء المنصوري، على ثمانية مشاريع استثمارية ومشروعي ملحقين: ست اتفاقيات وملحق واحد في إطار الدعم الأساسي بقيمة تناهز ثلاثة عشر مليار درهم، ومشروعان بصفة الاستثمار الاستراتيجي بقيمة تناهز أحد عشر مليارا وخمسمائة مليون درهم.",
+   "img": "<img src=\"https://mawja7.com/images/036e9186b0t.jpg\" alt=\"قاعة صناعية واسعة بمعدات وأنابيب معدنية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-aok-missour-onshore-review.html": {
+   "u": "eco-aok-missour-onshore-review.html",
+   "dek": "المراجعة الأولية للمعطيات التقنية أكدت صخور مصدر وخزانات وغطاء ملحيا سميكا، دون التزام ببرنامج حفر ولا تقدير للاحتياطي.",
+   "img": "<img src=\"https://mawja7.com/images/279012c510t.jpg\" alt=\"تلال داكنة على الأفق عند غروب الشمس في منطقة تيدارين بميسور\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-pelagic-fishing-pause-december.html": {
+   "u": "eco-pelagic-fishing-pause-december.html",
+   "dek": "مقرر وزاري عدد PP-09/26 يحدد فترات المنع ومجالات تطبيقه في عدد من المجالات البحرية على طول الساحل الوطني، بناء على رأي المعهد الوطني للبحث في الصيد البحري.",
+   "img": "<img src=\"https://mawja7.com/fishing-gear-pexels-2026t.jpg\" alt=\"شباك صيد وعوامات صفراء على رصيف، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-cni-24-billion-projects-december.html": {
+   "u": "eco-cni-24-billion-projects-december.html",
+   "dek": "ثمانية مشاريع ومشروعان ملحقان بقيمة 24,5 مليار درهم، والتعليم العالي والصحة يتصدران المناصب المرتقبة.",
+   "img": "<img src=\"https://mawja7.com/images/afa11c978dt.jpg\" alt=\"ممر داخلي في وحدة صناعية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-iea-oil-market-report-december.html": {
+   "u": "eco-iea-oil-market-report-december.html",
+   "dek": "التقرير الشهري يتوقع فائضا في 2027، مع تراجع الطلب نحو 2,7 مليون برميل يوميا في 2026 ومخاطر مرتبطة بالمخزونات.",
+   "img": "<img src=\"https://mawja7.com/images/2d3ebf1fd1t.jpg\" alt=\"مصفاة بترول مضاءة ليلا\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-ammc-campus-marche-capitaux.html": {
+   "u": "eco-ammc-campus-marche-capitaux.html",
+   "dek": "أربع محاضرات وأروقة إخبارية جمعت الطلبة والمهنيين، والهيئة تتحدث عن موعد مرشح لأن يصبح سنويا.",
+   "img": "<img src=\"https://mawja7.com/images/116033024ct.jpg\" alt=\"قاعة محاضرات فارغة بمقاعد خشبية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-daam-sakane-135143-beneficiaries.html": {
+   "u": "eco-daam-sakane-135143-beneficiaries.html",
+   "dek": "الوزير قال في افتتاح اليوم الوطني للعقار بالرباط إن مساهمة الدولة بلغت 11,11 مليار درهم، وإن الخصاص السكني تراجع من أكثر من مليون وحدة سنة 2000 إلى أقل من 300 ألف.",
+   "img": "<img src=\"https://mawja7.com/images/ac584f512ft.jpg\" alt=\"عمارة سكنية قيد البناء بهيكل خرساني وجدران من الآجر\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-panafrican-chamber-addis-2027-plan.html": {
+   "u": "eco-panafrican-chamber-addis-2027-plan.html",
+   "dek": "بعد اجتماع لجنتها التنفيذية بأديس أبابا، أعلنت الغرفة عن منصة مخصصة لمقاولات القارة وخطة عمل لسنة 2027، مع مواكبة تنفيذ منطقة التجارة الحرة القارية الإفريقية.",
+   "img": "<img src=\"https://mawja7.com/images/ae6483c809t.jpg\" alt=\"سفينة حاويات محملة في عرض البحر\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-siam-2027-19th-edition-meknes.html": {
+   "u": "eco-siam-2027-19th-edition-meknes.html",
+   "dek": "تسعة أيام بمكناس تحت شعار «الاستثمار في الشباب من أجل فلاحة الغد»، مع ثلاثة أيام للمهنيين وفتح للعموم من 22 أبريل.",
+   "img": "<img src=\"https://mawja7.com/wheat-ears-pexels-2026t.jpg\" alt=\"سنابل قمح عن قرب، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-watec-ipo-casablanca-december.html": {
+   "u": "eco-watec-ipo-casablanca-december.html",
+   "dek": "الهيئة المغربية لسوق الرساميل تأشر على نشرة إدراج «واتيك» بسعر اكتتاب 255 درهما للسهم، والاكتتاب من 15 إلى 18 دجنبر وأول تداول مرتقب في 24 دجنبر.",
+   "img": "<img src=\"https://mawja7.com/images/8196bf23d9t.jpg\" alt=\"منظر جوي لمحطة معالجة مياه بأحواضها الدائرية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-ocp-perpetual-bond-issue-december.html": {
+   "u": "eco-ocp-perpetual-bond-issue-december.html",
+   "dek": "ثلاث شرائح غير مدرجة بالبورصة بحد أقصى 50 ألف سند، واكتتاب من 17 إلى 21 دجنبر 2026.",
+   "img": "<img src=\"https://mawja7.com/images/85f610e7d7t.jpg\" alt=\"محطة المكتب الشريف للفوسفاط بالجرف الأصفر من محطة الفضاء الدولية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-afdb-loan-434-million-third-tranche.html": {
+   "u": "eco-afdb-loan-434-million-third-tranche.html",
+   "dek": "اتفاق قرض مبرم في 13 نوفمبر 2026 لتمويل الشطر الثالث من برنامج الحكامة الاقتصادية والصمود أمام تغير المناخ.",
+   "img": "<img src=\"https://mawja7.com/images/d460481a4ft.jpg\" alt=\"توربينات رياح على تلال عارية تحت سماء صافية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-social-support-minimum-600-dh.html": {
+   "u": "eco-social-support-minimum-600-dh.html",
+   "dek": "المرسوم 2.26.838 يعدل المادة الثانية ويحدد الإعانة الجزافية في 600 درهم، بلا تحديد تاريخ للسريان في نصه.",
+   "img": "<img src=\"https://mawja7.com/images/54a6e55c45t.jpg\" alt=\"واحة نخيل في فجيج عند الغروب وجبل في الخلفية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-spain-rail-link-cadiz-tunnel.html": {
+   "u": "eco-spain-rail-link-cadiz-tunnel.html",
+   "dek": "دراسة جدوى بغلاف يتجاوز 552 ألف يورو ومدة أولية 18 شهرا، وخط مزدوج بسرعة 220 كيلومترا في الساعة، دون أن تُنشر الخلاصات بعد.",
+   "img": "<img src=\"https://mawja7.com/images/58fb29e848t.jpg\" alt=\"سكتان حديديتان متوازيتان في مسار سككي\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-sport-economy-40-billion-2025.html": {
+   "u": "eco-sport-economy-40-billion-2025.html",
+   "dek": "عرض بالرباط: 40.7 مليار درهم سنة 2025 مقابل 23.5 مليارا سنة 2022، والقطاع العام والمؤسسات يستأثران بنصف الأنشطة.",
+   "img": "<img src=\"https://mawja7.com/images/e7eac05708t.jpg\" alt=\"صورة جوية لملعب كرة قدم\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-sardine-export-licences-halt.html": {
+   "u": "eco-sardine-export-licences-halt.html",
+   "dek": "الوزير المنتدب المكلف بالصيد البحري: لا تراخيص لتصدير السردين ابتداء من 9 دجنبر، ومبادرة لرمضان بأسعار أقل من «الحوت بثمن معقول»، دون قرار مكتوب منشور.",
+   "img": "<img src=\"https://mawja7.com/images/8584f3d85ct.jpg\" alt=\"كمية كبيرة من السردين الطازج\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-hangyu-tangier-tech-1150-mad.html": {
+   "u": "eco-hangyu-tangier-tech-1150-mad.html",
+   "dek": "استثمار بسقف 105 ملايين يورو لإحداث قاعدة صناعية للطرق المعدني بمدينة محمد السادس طنجة تيك، بعد أن تخلى المشروع عن وجهته الأصلية بسلوفاكيا.",
+   "img": "<img src=\"https://mawja7.com/images/61015f5cbct.jpg\" alt=\"دوارة توربين معدنية من الأعلى\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-aliyoutis-2027-national-dialogue.html": {
+   "u": "eco-aliyoutis-2027-national-dialogue.html",
+   "dek": "الوزير المنتدب المكلف بالصيد البحري: الحوار الوطني سيجميع مختلف مكونات المنظومة، والدورة الثامنة للمعرض بأكادير تستقبل 585 عارضا من 59 دولة.",
+   "img": "<img src=\"https://mawja7.com/images/d5e7756859t.jpg\" alt=\"صناديق حمراء مملوءة بأسماك السردين الطازجة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-transport-subsidy-december.html": {
+   "u": "eco-transport-subsidy-december.html",
+   "dek": "رئاسة الحكومة: التسجيل يفتح يوم 9 دجنبر والصرف يبدأ يوم 11 منه، وفق الكيفيات التي تحددها وزارة النقل واللوجيستيك عبر منصتها الإلكترونية.",
+   "img": "<img src=\"https://mawja7.com/images/ae1b303ce6t.jpg\" alt=\"شاحنة على طريق في منطقة جبلية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-wheat-fao-morocco-imports.html": {
+   "u": "eco-wheat-fao-morocco-imports.html",
+   "dek": "حسب الفاو، تتوقع حاجيات استيراد المغرب من القمح 3.5 ملايين طن في 2026/2027، أي نحو 40 في المائة أقل من المتوسط.",
+   "img": "<img src=\"https://mawja7.com/images/90cc9855cet.jpg\" alt=\"كومة من حبوب القمح عن قرب\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-ibn-battouta-airport-expansion.html": {
+   "u": "eco-ibn-battouta-airport-expansion.html",
+   "dek": "يدخل مشروع توسعة مطار ابن بطوطة بطنجة مرحلة جديدة باستثمارات تتجاوز 3.27 مليار درهم، حسب وثائق المشروع.",
+   "img": "<img src=\"https://mawja7.com/images/ae42d7dcfdt.jpg\" alt=\"طائرة تقلع عند غروب الشمس فوق مدرج مطار\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-tanger-med-tenth-container-port.html": {
+   "u": "eco-tanger-med-tenth-container-port.html",
+   "dek": "حسب منصة إيكوندب، عالج ميناء طنجة المتوسط في آخر اثني عشر شهرا نحو 11.9 مليون حاوية، ما يضعه في المركز العاشر عالميا.",
+   "img": "<img src=\"https://mawja7.com/images/38ae9759b4t.jpg\" alt=\"منظر جوي لرصيف حاويات ملونة في ميناء\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-renault-tangier-voluntary-departure.html": {
+   "u": "eco-renault-tangier-voluntary-departure.html",
+   "dek": "حسب جريدة لوبينيون، أُغلق ملف المغادرة الطوعية بمصنع رونو بطنجة باتفاق يشمل تعويضات ومنحا تفوق ما يفرضه القانون، حسب المكتب النقابي.",
+   "img": "<img src=\"https://mawja7.com/images/a27febb953t.jpg\" alt=\"روبوتات صناعية تركب هيكل سيارة داخل مصنع\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-seafarers-compensation.html": {
+   "u": "eco-seafarers-compensation.html",
+   "dek": "حسب مغارب، قال الوزير المنتدب المكلف بالصيد البحري إن المشاورات حول التعويض بلغت نحو 50 في المائة.",
+   "img": "<img src=\"https://mawja7.com/images/f1cd40b20et.jpg\" alt=\"قوارب صيد ورصيف في ميناء صغير عند الغروب\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-bam-deposits-loans-oct.html": {
+   "u": "eco-bam-deposits-loans-oct.html",
+   "dek": "ودائع الأسر 1054.7 مليار درهم (+10%)، والحد الأدنى لفائدة حسابات الادخار 1.82% للنصف الثاني من 2026.",
+   "img": "<img src=\"https://mawja7.com/images/42e62b1b4dt.jpg\" alt=\"خنزير ادخار وقطع نقدية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-livestock-registration-bill.html": {
+   "u": "eco-livestock-registration-bill.html",
+   "dek": "مشروع قانون تربية المواشي المنشور على موقع الأمانة العامة للحكومة يفرض تسجيل كل مستغلة في السجل الوطني الفلاحي وتعريف كل رأس وخلية نحل برقم وطني، مع غرامات تصل إلى 100 ألف درهم وأجل 36 شهرا للامتثال. وهو مشروع وليس قانونا نافذا.",
+   "img": "<img src=\"https://mawja7.com/sheep-hillside-pexels-2026t.jpg\" alt=\"قطيع أغنام يرعى على مرتفع عشبي أخضر، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-dams-farmers.html": {
+   "u": "eco-dams-farmers.html",
+   "dek": "الفلاحون ينتظرون أمطارا منتظمة لإنقاذ الزراعات الخريفية، والتقدم متفاوت بين الجهات.",
+   "img": "<img src=\"https://mawja7.com/images/1cd34b24bb.jpg\" alt=\"جرار يحرث حقلا\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-tourism-french-bookings.html": {
+   "u": "eco-tourism-french-bookings.html",
+   "dek": "مراكش بزيادة 34,6 في المائة وأكادير 28,7 في المائة، حسب مرصد العطل الفرنسي.",
+   "img": "<img src=\"https://mawja7.com/images/66ed5f10ect.jpg\" alt=\"سوق في مدينة مراكش\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-forex-reserves.html": {
+   "u": "eco-forex-reserves.html",
+   "dek": "ارتفاع سنوي 21 في المائة وفق بيانات بنك المغرب.",
+   "img": "<img src=\"https://mawja7.com/images/0f7214b3fct.jpg\" alt=\"أوراق نقدية أجنبية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-oecd-global-growth.html": {
+   "u": "eco-oecd-global-growth.html",
+   "dek": "رُفع توقع النمو العالمي في 2026 إلى 3,2 في المائة بدل 2,9، مع تحذير من تضيّق هامش مواجهة الصدمات.",
+   "img": "<img src=\"https://mawja7.com/images/64c0b9a6fct.jpg\" alt=\"رافعات وسفن حاويات في ميناء\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-boujmil-wind-farm.html": {
+   "u": "eco-boujmil-wind-farm.html",
+   "dek": "12 توربينا بقدرة 8 ميغاواط، أي 96 ميغاواط في المرحلة الأولى، باستثمار يناهز 1,3 مليار درهم.",
+   "img": "<img src=\"https://mawja7.com/images/3b369574b8t.jpg\" alt=\"توربينات رياح في حقل عند الغروب\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-dirham-dollar.html": {
+   "u": "eco-dirham-dollar.html",
+   "dek": "عجز تجاري بنحو 37 مليار دولار في عشرة أشهر.",
+   "img": "<img src=\"https://mawja7.com/images/3f4068847ct.jpg\" alt=\"أوراق نقدية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th",
+   "title": "الدرهم يتراجع 0,8 في المائة أمام الدولار"
+  },
+  "economy.html|eco-oecd-outlook.html": {
+   "u": "eco-oecd-outlook.html",
+   "dek": "تباطؤ مرتقب في 2027 وفرصة للأسمدة المغربية مع أزمة هرمز.",
+   "img": "<img src=\"https://mawja7.com/images/14bae4d38et.jpg\" alt=\"مخطط أعمدة وعملات\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th",
+   "title": "منظمة التعاون والتنمية: نمو المغرب 4,7 في المائة في 2026"
+  },
+  "economy.html|eco-cash.html": {
+   "u": "eco-cash.html",
+   "dek": "إحصائيات بنك المغرب: النقد خارج صناديق البنوك أضاف 81,6 مليار درهم في سنة ويشكل 24,9 في المائة من الكتلة النقدية.",
+   "img": "<img src=\"https://mawja7.com/images/496687dd8b.jpg\" alt=\"قطع وأوراق نقدية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-renewables.html": {
+   "u": "eco-renewables.html",
+   "dek": "وزيرة الطاقة: النسبة تبلغ اليوم 46,7 في المائة من القدرة المركبة، مع احتساب التخزين بالبطاريات.",
+   "img": "<img src=\"https://mawja7.com/images/888b62c313t.jpg\" alt=\"توربينات رياح\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-trade-deficit.html": {
+   "u": "eco-trade-deficit.html",
+   "dek": "مكتب الصرف: الواردات ارتفعت أسرع من الصادرات، وفاتورة الطاقة قفزت بـ43,5 في المائة.",
+   "img": "<img src=\"https://mawja7.com/images/b2dfa056fet.jpg\" alt=\"حاويات شحن في ميناء\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-growth-2027.html": {
+   "u": "eco-growth-2027.html",
+   "dek": "شركة BMI التابعة لفيتش تتوقع 4 في المائة، أعلى من توقعات الحكومة وبنك المغرب والمندوبية السامية للتخطيط.",
+   "img": "<img src=\"https://mawja7.com/images/0813507aa7t.jpg\" alt=\"نبتة فوق أعمدة من العملات\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-ocp.html": {
+   "u": "eco-ocp.html",
+   "dek": "الأرباح قبل الفوائد والضرائب تراجعت إلى 15,2 مليار درهم، فيما ارتفعت حصة المغرب في السوق العالمية إلى 32 في المائة.",
+   "img": "<img src=\"https://mawja7.com/images/cc39a63e01t.jpg\" alt=\"محجرة برمال فاتحة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-tourism.html": {
+   "u": "eco-tourism.html",
+   "dek": "ارتفاع بنسبة 5 في المائة، ومداخيل السفر 115,3 مليار درهم في تسعة أشهر.",
+   "img": "<img src=\"https://mawja7.com/images/6f8b53aac5t.jpg\" alt=\"أفق مراكش ومئذنة الكتبية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-unbuilt-land-tax-increase-cap.html": {
+   "u": "eco-unbuilt-land-tax-increase-cap.html",
+   "dek": "دورية للفتيت تدعو الجماعات إلى دورات استثنائية قبل متم السنة، والأسعار الجديدة تبدأ في فاتح يناير 2027",
+   "img": "<img src=\"https://mawja7.com/images/a6fedc004ct.jpg\" alt=\"صورة جوية لأرض خالية مكسوة بالإسمنت وسط مساحة حضرية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-uk-goods-exports-morocco-october.html": {
+   "u": "eco-uk-goods-exports-morocco-october.html",
+   "dek": "ثلاثة أضعاف ما سجلته في شتنبر، في شهر تراجعت فيه الصادرات السلعية البريطانية الإجمالية بنسبة 1,5 في المائة.",
+   "img": "<img src=\"https://mawja7.com/images/d24dd61fbdt.jpg\" alt=\"سفينتا شحن في عرض البحر تحت سماء فاتحة، بلا أشخاص ولا نصوص، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-inspectors-marpol-annex-vi.html": {
+   "u": "eco-morocco-inspectors-marpol-annex-vi.html",
+   "dek": "اثنان وعشرون مفتشا من عشر دول متوسطية تابعوا تكوينا على الملحق السادس من اتفاقية ماربول بين أكتوبر ودجنبر.",
+   "img": "<img src=\"https://mawja7.com/emsa-marpol-trainingt.jpg\" alt=\"مشاركون في تدريب لبرنامج SAFEMED التابع للوكالة الأوروبية للسلامة البحرية أمام شعار الوكالة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-casablanca-bourse-red-week-december.html": {
+   "u": "eco-casablanca-bourse-red-week-december.html",
+   "dek": "المؤشر الرئيسي خسر 3,29 في المائة خلال الأسبوع ليستقر عند 16.185,95 نقطة، وتراجع 56 قيمة من أصل 67.",
+   "img": "<img src=\"https://mawja7.com/market-chart-pexels-2026t.jpg\" alt=\"شاشة تداول بمخطط شموع حمراء وخضراء وأعمدة حجم أسفلها\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-crypto-half-value-slide.html": {
+   "u": "eco-crypto-half-value-slide.html",
+   "dek": "بيتكوين عند نحو 48 ألف دولار بعد تراجعها دون 50 ألفا، وإيثريوم وريبل تخسران 70 و78 في المائة من قممهما.",
+   "img": "<img src=\"https://mawja7.com/images/df8c077036t.jpg\" alt=\"قطع نقدية ذهبية تحمل شعار بيتكوين مصفوفة على سطح لامع، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-cement-price-rise-december.html": {
+   "u": "eco-cement-price-rise-december.html",
+   "dek": "فاعلون في قطاع البناء يقولون إن الزيادة تعادل 60 درهما للطن، وينفون ما تردد عن زيادات تصل إلى 20 درهما للكيس.",
+   "img": "<img src=\"https://mawja7.com/eco-cement-plant-2026t.jpg\" alt=\"مصنع للإسمنت ليلا على سفح جبل، وأضواؤه مضاءة وسط الظلام\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-parliament-car-rental-tender-december.html": {
+   "u": "eco-parliament-car-rental-tender-december.html",
+   "dek": "دفتر التحملات يشمل حافلات صغيرة من 17 مقعدا وسيارات فاخرة لاستقبال الشخصيات ومركبات من ستة مقاعد، مع الوقود ورسوم الطرق السيارة وأجور السائقين.",
+   "img": "<img src=\"https://mawja7.com/images/53ce225ba8t.jpg\" alt=\"واجهة مبنى البرلمان بالرباط بأعمدة حجرية ونوافذ، وأعلام مغربية أمامه\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-interior-circular-3365-unbuilt-land-tax.html": {
+   "u": "eco-interior-circular-3365-unbuilt-land-tax.html",
+   "dek": "دورية لوزير الداخلية تحمل الرقم 3365 وتاريخ 5 مارس 2026 تحدد أسعار الرسم بين 15 و30 درهما للمتر المربع في المناطق المجهزة، وتُلزم الجماعات بإعداد خرائط وبطاقات تقنية لكل حي أو دوار قبل تحديد الأسعار.",
+   "img": "<img src=\"https://mawja7.com/images/8759b85527t.jpg\" alt=\"واجهة مقر جماعة بركان خلف سياج حديدي، مع علم مغربي فوق المبنى\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-casablanca-water-reservoir-15k-households.html": {
+   "u": "eco-casablanca-water-reservoir-15k-households.html",
+   "dek": "الشركة الجهوية متعددة الخدمات الدار البيضاء-سطات تقول إن تشغيل خزان «المجاطية أولاد طالب» بكلفة 54 مليون درهم أنهى ضعف الضغط في المكانسة الشمالية وشارع طاح بعين الشق.",
+   "img": "<img src=\"https://mawja7.com/images/704abcf052t.jpg\" alt=\"عامل بزي أزرق يفتح غطاء قناة للماء في شارع بالدار البيضاء، وخلفه صومعة مسجد الحسن الثاني ونخيل\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-royal-message-industry-day-fez.html": {
+   "u": "eco-royal-message-industry-day-fez.html",
+   "dek": "في رسالة إلى الدورة الرابعة لليوم الوطني للصناعة بفاس، أشار الملك محمد السادس إلى تصدر المغرب مؤشر التصنيع الإفريقي لسنة 2025 الصادر عن البنك الإفريقي للتنمية.",
+   "img": "<img src=\"https://mawja7.com/images/5341473da2t.jpg\" alt=\"وزير الصناعة يقرأ الرسالة الملكية من منصة، وخلفه شاشة حمراء كبيرة تحمل نص الرسالة وشعار المملكة وعلم المغرب\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-wheat-harvest-forecast-7-5-million-tonnes.html": {
+   "u": "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
+   "dek": "التقرير الشهري لوزارة الزراعة الأمريكية يتوقع تراجع واردات المغرب من القمح بنحو 44 في المائة خلال الموسم التسويقي 2026-2027.",
+   "img": "<img src=\"https://mawja7.com/images/db813da2cbt.jpg\" alt=\"سنابل قمح ناضجة في حقل تحت سماء صافية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-lekjaa-oral-questions-support-pensions.html": {
+   "u": "eco-lekjaa-oral-questions-support-pensions.html",
+   "dek": "وزير الاقتصاد والمالية أعلن في جلسة الأسئلة الشفوية بمجلس النواب أن رفع المعاشات سيهم 557 ألف مستفيد سنة 2027، وأن معاشات الأرامل سترتفع من 50 إلى 100 في المائة.",
+   "img": "<img src=\"https://mawja7.com/eco-lekjaa-pensions-2026t.jpg\" alt=\"عملة معدنية من فئة خمسة دراهم مضاءة بضوء برتقالي على خلفية داكنة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-tax-expenditures-report-2024-2025.html": {
+   "u": "eco-tax-expenditures-report-2024-2025.html",
+   "dek": "في التقرير حول النفقات الجبائية الصادر مع مشروع قانون المالية لسنة 2026: الضريبة على القيمة المضافة تمثل نحو نصف التكلفة، وأغلب التدابير الاستثنائية اتُخذ قبل سنة 2020.",
+   "img": "<img src=\"https://mawja7.com/images/1f889cfdcct.jpg\" alt=\"أوراق نقدية مغربية من فئتي 200 و100 و50 درهما وقطع نقدية موضوعة على سطح داكن\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-marrakech-public-transport-court-of-accounts.html": {
+   "u": "eco-marrakech-public-transport-court-of-accounts.html",
+   "dek": "المجلس الأعلى للحسابات، في تقريره السنوي 2025-2026، يسجل ارتفاع حظيرة المركبات بالعمالة من 234 ألف وحدة سنة 2019 إلى 323 ألفا سنة 2024، وبقاء تصميم التهيئة العمرانية لسنة 1995.",
+   "img": "<img src=\"https://mawja7.com/images/591a1ad6d2t.jpg\" alt=\"ساحة جامع الفنا بمراكش ليلا، بأكشاك الطعام والمارة والمارة والدراجات النارية المتوقفة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-germany-kfw-501-million.html": {
+   "u": "eco-morocco-germany-kfw-501-million.html",
+   "dek": "توقيع بمقر وزارة الاقتصاد والمالية بين الوزير فوزي لقجع وعضوة مجلس إدارة بنك التنمية الألماني، يشمل أربعة مجالات ذات أولوية وطنية.",
+   "img": "<img src=\"https://mawja7.com/ouad-rmel-dam-2026t.jpg\" alt=\"سد مائي شمال المغرب، بحيرة مياه محاطة بمرتفعات وتلال جرداء\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-customs-parcels-circular.html": {
+   "u": "eco-customs-parcels-circular.html",
+   "dek": "دورية جديدة لإدارة الجمارك والضرائب غير المباشرة تقسم الواردات إلى أربعة أصناف وتقلص آجال المعالجة، مع قواعد جديدة لإرجاع الشحنات والتخلي عنها.",
+   "img": "<img src=\"https://mawja7.com/customs-parcels-2026t.jpg\" alt=\"شخص يحمل بين يديه كومة من علب كرتونية مغلفة وكيسا ورقيا، بخلفية داكنة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-dams-fill.html": {
+   "u": "eco-dams-fill.html",
+   "dek": "الحقينة تناهز 11,14 مليار متر مكعب إلى حدود الاثنين، بارتفاع 110,4 في المائة عن الفترة نفسها من 2025.",
+   "img": "<img src=\"https://mawja7.com/images/e66660d21dt.jpg\" alt=\"نسبة ملء السدود تبلغ 65,43 في المائة، أزيد من ضعف مستواها قبل سنة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-guest-of-honour-mali-investment-forum.html": {
+   "u": "eco-morocco-guest-of-honour-mali-investment-forum.html",
+   "dek": "افتتحت بباماكو أشغال المنتدى الدولي للاستثمار في مالي «مالي كورا» بمشاركة المغرب ضيف شرف، بوفد يقوده الوزير المنتدب المكلف بالتجارة الخارجية عمر حجيرة، ويعرض المنتدى أكثر من 200 مشروع استثماري ويجمع 1500 مشارك.",
+   "img": "<img src=\"https://mawja7.com/images/28ef9bba40t.jpg\" alt=\"المغرب ضيف شرف المنتدى الدولي للاستثمار في مالي\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-oncf-51-million-passengers-2026.html": {
+   "u": "eco-oncf-51-million-passengers-2026.html",
+   "dek": "رقم معاملات نشاط نقل المسافرين بلغ 2,7 مليار درهم حتى نهاية نونبر، والمكتب يتوقع 56,3 مليون مسافر عند متم السنة، مع تقدم أشغال الخط فائق السرعة بين القنيطرة ومراكش إلى 50 في المائة.",
+   "img": "<img src=\"https://mawja7.com/boraq-tanger-ville-2026t.jpg\" alt=\"قطار البراق التابع للمكتب الوطني للسكك الحديدية واقفا على رصيف محطة طنجة المدينة عند المغرب تحت سماء صافية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-kuwait-nine-agreements-2026.html": {
+   "u": "eco-morocco-kuwait-nine-agreements-2026.html",
+   "dek": "بوريطة ووزير الخارجية الكويتي الشيخ جراح جابر الأحمد الصباح وقعا نصوصا تشمل التعاون الاقتصادي والفني والسياحة والثقافة والصناعة والتشغيل وحماية المستهلك.",
+   "img": "<img src=\"https://mawja7.com/kw-signing-rabat-2026t.jpg\" alt=\"ناصر بوريطة ووزير الخارجية الكويتي يوقعان اتفاقيات أمام شاشة تحمل علمي البلدين وعنوان الدورة العاشرة للجنة العليا المشتركة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-mauritania-livestock-export-morocco-2026.html": {
+   "u": "eco-mauritania-livestock-export-morocco-2026.html",
+   "dek": "مصدّرون ومستوردون يتحدثون عن قرب جغرافي وأسعار مناسبة قبل أقل من خمسة أشهر من عيد الأضحى، والمكتب الوطني للسلامة الصحية يذكّر بشروط المراقبة البيطرية.",
+   "img": "<img src=\"https://mawja7.com/mauritania-livestock-market-2026t.jpg\" alt=\"أغنام وماعز في سوق للمواشي في نواكشوط بموريتانيا\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-bkam-inflation-targeting-delay-2028.html": {
+   "u": "eco-bkam-inflation-targeting-delay-2028.html",
+   "dek": "والي البنك عبد اللطيف الجواهري قال إن الورش جاهز بما في ذلك إعداد كتاب أبيض، لكن التفعيل أُجل سنة إضافية لإشراك الحكومة الجديدة وتعقد الظرفية الدولية، مع الإبقاء على نظام الصرف الحالي.",
+   "img": "<img src=\"https://mawja7.com/bkam-rabat-2026t.jpg\" alt=\"واجهة مبنى بنك المغرب بالرباط بزخارف ونقوش كتابية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-bam-jawahri-financial-resilience-2026.html": {
+   "u": "eco-bam-jawahri-financial-resilience-2026.html",
+   "dek": "والي بنك المغرب افتتح الاجتماع الحادي والعشرين رفيع المستوى حول الاستقرار المالي بالرباط بثلاثة متطلبات: استباق مواطن الهشاشة، وتعزيز قدرة السلطات على التحرك، وتعميق التعاون.",
+   "img": "<img src=\"https://mawja7.com/bam-rabat-facade-2026t.jpg\" alt=\"الواجهة الكاملة لمبنى بنك المغرب بالرباط\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-diesel-price-cut-52-centimes-2026.html": {
+   "u": "eco-diesel-price-cut-52-centimes-2026.html",
+   "dek": "السعر استقر في حدود 15,20 درهما للتر صباح الأربعاء، والبنزين حافظ على نحو 14,10 دراهم، في تراجع تراكمي يتجاوز 1,7 درهم في نحو شهر ونصف.",
+   "img": "<img src=\"https://mawja7.com/eco-diesel-afriquia-bouznika-2026t.jpg\" alt=\"محطة وقود أفريقيا ببوزنيقة ليلا تحت مظلتها المضاءة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-first-vegetable-fruit-supplier-spain-2026.html": {
+   "u": "eco-morocco-first-vegetable-fruit-supplier-spain-2026.html",
+   "dek": "أرقام الفيدرالية الإسبانية FEPEX تظهر ارتفاع القيمة 5 في المائة في تسعة أشهر رغم تراجع الكميات 7 في المائة، بمتوسط 2.59 أورو للكيلوغرام مقابل 1.23 عموما.",
+   "img": "<img src=\"https://mawja7.com/eco-morocco-exports-tanger-med-2026t.jpg\" alt=\"رافعات الحاويات في ميناء طنجة المتوسط فوق صفوف من الحاويات\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-dates-import-spec-2027-2026.html": {
+   "u": "eco-dates-import-spec-2027-2026.html",
+   "dek": "الفيدرالية البيمهنية للتمور أعدت مشروع دفتر تحملات يشترط مهنيا نشيطا في القطاع ومستودعا مرخصا، ووزارة الفلاحة لم تصادق عليه بعد في صيغة ملزمة",
+   "img": "<img src=\"https://mawja7.com/dates-import-spec-2027-2026t.jpg\" alt=\"حبات تمر بنية اللون متقاربة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-waste-nonferrous-list-exclusion-2026.html": {
+   "u": "eco-waste-nonferrous-list-exclusion-2026.html",
+   "dek": "وثيقة مؤرخة في 15 دجنبر وتحت مرجع SWD(2026) 367 final تشير إلى نقائص في قدرات المعالجة ومراقبة التلوث، مع موافقة مبدئية على ثلاثة أصناف أخرى من النفايات",
+   "img": "<img src=\"https://mawja7.com/eco-waste-mooring-tanger-med-2026t.jpg\" alt=\"حاويات شحن في ميناء\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-mandarins-russia-imports-23k-tonnes-2026.html": {
+   "u": "eco-mandarins-russia-imports-23k-tonnes-2026.html",
+   "dek": "أرقام جمعتها «إنترفاكس» من الهيئة الفيدرالية الروسية للرقابة البيطرية والصحة النباتية تظهر ارتفاع واردات اليوسفي 10 في المائة إلى أزيد من 797 ألف طن، وتركيا في المقدمة.",
+   "img": "<img src=\"https://mawja7.com/eco-mandarins-russia-market-2026t.jpg\" alt=\"يوسفي معروض للبيع في سوق\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-scrap-iron-steel-export-list-2026.html": {
+   "u": "eco-scrap-iron-steel-export-list-2026.html",
+   "dek": "النص التنظيمي C(2026) 9161 المعتمد في 15 دجنبر يراجع التوجه الأولي، ويشترط إجراءات إخطار وموافقة مسبقة على الشحنات الموجهة إلى المغرب",
+   "img": "<img src=\"https://mawja7.com/eco-scrap-exports-morocco-2026t.jpg\" alt=\"كومة كبيرة من الخردة المعدنية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-tourism-21-8-million-visitors-2027.html": {
+   "u": "eco-tourism-21-8-million-visitors-2027.html",
+   "dek": "المجلس الإداري للمكتب انعقد أمس برئاسة الوزير جلال شرف، وأعلن أن المغرب استقبل 17.38 مليون سائح إلى متم أكتوبر ومداخيل بـ131.8 مليار درهم.",
+   "img": "<img src=\"https://mawja7.com/eco-tourism-jemaa-el-fna-2026t.jpg\" alt=\"ساحة جامع الفنا بمراكش\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-tanger-med-marsa-maroc-stake-2026.html": {
+   "u": "eco-tanger-med-marsa-maroc-stake-2026.html",
+   "dek": "الوكالة الخاصة طنجة المتوسط اقتنت 11 مليونا و9 آلاف و341 سهما من أسهم الدولة في مرسى المغرب، أي أزيد من 15 في المائة من الرأسمال وحقوق التصويت.",
+   "img": "<img src=\"https://mawja7.com/eco-tanger-med-marsa-maroc-stake-2026t.jpg\" alt=\"قارب قطر في ميناء طنجة المتوسط\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-amf-loan-agreement-563-million-2026.html": {
+   "u": "eco-amf-loan-agreement-563-million-2026.html",
+   "dek": "الاتفاقية وُقعت الجمعة 18 دجنبر بمقر وزارة الاقتصاد والمالية بالرباط بمبلغ يناهز 567 مليون دولار حسب بلاغ الوزارة، وتوجه لدعم إصلاحات المالية العامة والقطاع المالي ومناخ الاستثمار؛ وبيان الصندوق كما نقلته «وام» قدّر المبلغ في 563 مليون دولار.",
+   "img": "<img src=\"https://mawja7.com/eco-amf-loan-2026t.jpg\" alt=\"وزير الاقتصاد والمالية فوزي لقجع والمدير العام لصندوق النقد العربي فهد بن محمد التركي يحملان اتفاقية القرض الموقعة بالرباط\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-afdb-morocco-2026-financing-940-million.html": {
+   "u": "eco-afdb-morocco-2026-financing-940-million.html",
+   "dek": "الممثل المقيم للبنك يقول إن الالتزامات تجاوزت 5 مليارات أورو في خمس سنوات، وإن 2026 تكرّس مستوى يقترب من مليار أورو سنويا.",
+   "img": "<img src=\"https://mawja7.com/afdb-financing-works-pexels-2026t.jpg\" alt=\"ورش بناء فوق الماء بعمال\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-cour-des-comptes-public-revenues-84.html": {
+   "u": "eco-cour-des-comptes-public-revenues-84.html",
+   "dek": "التقرير السنوي للمجلس برسم 2025-2026 يسجل ارتفاع هذه العائدات من 9,6 مليارات درهم سنة 2020 إلى 20,6 مليارات درهم سنة 2025، مع تحفظ على ارتباطها بأداء عدد محدود من المؤسسات.",
+   "img": "<img src=\"https://mawja7.com/audit-calculator-documents-pexels-2026t.jpg\" alt=\"آلة حاسبة وملفات على مكتب\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-government-council-customs-2030-film-support-2026.html": {
+   "u": "eco-government-council-customs-2030-film-support-2026.html",
+   "dek": "خمسة مشاريع مراسيم صادق عليها المجلس برئاسة فاطمة الزهراء المنصوري، من بينها إعفاء واردات مرتبطة بالمونديال إلى غاية 2032، ورفع الدعم السينمائي من 30 إلى 40 في المائة.",
+   "img": "<img src=\"https://mawja7.com/eco-council-meeting-rabat-2026t.jpg\" alt=\"اجتماع مجلس الحكومة برئاسة رئيسة الحكومة بالرباط يوم الخميس 17 دجنبر 2026\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-ouarzazate-ambassadors-tourism-2026.html": {
+   "u": "eco-ouarzazate-ambassadors-tourism-2026.html",
+   "dek": "وفد دبلوماسي يضم سفراء وقائمين بالأعمال اطلع على مؤهلات الإقليم الطبيعية والثقافية والسينمائية، في لقاء خصص لتنويع الأسواق السياحية وفتح آفاق الشراكات والاستثمار",
+   "img": "<img src=\"https://mawja7.com/eco-ouarzazate-ambassadors-tourism-2026t.jpg\" alt=\"قصبة طينية قديمة وسط منظر صحراوي\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-made-in-europe-cars-morocco-2026.html": {
+   "u": "eco-made-in-europe-cars-morocco-2026.html",
+   "dek": "البرلمان الأوروبي يتبنى صيغة تشترط تجميع المركبات في أوروبا وخمسة وسبعين في المائة من المكونات، ورابطة المصنعين الأوروبيين تحذر من تعريض الاستثمارات للخطر، ووزير الصناعة يقول إن أثر القيود لن يتجاوز خمسة في المائة من القدرات",
+   "img": "<img src=\"https://mawja7.com/industrial-welder-pexels-2026t.jpg\" alt=\"لحّام بقناع واق وشرر يتطاير داخل ورشة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-cndp-ai-procurement-data-2026.html": {
+   "u": "eco-cndp-ai-procurement-data-2026.html",
+   "dek": "مسؤول باللجنة الوطنية لمراقبة حماية المعطيات يكشف في ملتقى مهنيي المشتريات بالدار البيضاء عن مخاطر جمع المعطيات بشكل مفرط وإعادة استعمالها ونقلها إلى الخارج دون ضمانات قانونية",
+   "img": "<img src=\"https://mawja7.com/cndp-panel-discussion-pexels-2026t.jpg\" alt=\"متحدثون جالسون على منصة، إحداهم تتحدث في ميكروفون، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-holdings-tax-groups-lekjaa-2026.html": {
+   "u": "eco-holdings-tax-groups-lekjaa-2026.html",
+   "dek": "عرض وزير الاقتصاد والمالية أمام الاتحاد العام لمقاولات المغرب مراجعة النظام الضريبي للشركات القابضة والمجموعات الاقتصادية ضمن التحضير لقانون المالية لسنة 2028",
+   "img": "<img src=\"https://mawja7.com/holdings-tax-calculator-pexels-2026t.jpg\" alt=\"آلة حاسبة بيضاء على مكتب بجانب أوراق مالية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-newyear-hotels-north-2026.html": {
+   "u": "eco-newyear-hotels-north-2026.html",
+   "dek": "المجلس الإقليمي للسياحة بتطوان يقول إن المؤسسات الفندقية أعدت حزما عائلية وعروض إقامة طويلة وسهرات فنية وجولات سياحية تشمل مدن الجهة، في وقت يتنافس فيه المهنيون على جودة الخدمة لا على السعر وحده",
+   "img": "<img src=\"https://mawja7.com/hotel-lounge-pexels-2026t.jpg\" alt=\"سقف قاعة بإضاءة دائرية حديثة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-india-trade-surplus-2026.html": {
+   "u": "eco-morocco-india-trade-surplus-2026.html",
+   "dek": "المكتب الإعلامي الحكومي الهندي يقول إن المبادلات بلغت 3.96 مليارات دولار في السنة المالية المنتهية، بصادرات هندية بنحو 1.07 مليار وواردات من المغرب بنحو 2.9 مليار، غالبيتها فوسفاط وأسمدة",
+   "img": "<img src=\"https://mawja7.com/eco-morocco-india-trade-surplus-2026t.jpg\" alt=\"مسؤولان في بدلتين يتصافحان بحرارة خلال لقاء بنيودلهي، وبينهما مسؤول هندي بقميص أبيض وسترة رمادية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-agri-inputs-payment-180-days-2026.html": {
+   "u": "eco-agri-inputs-payment-180-days-2026.html",
+   "dek": "رئيسة الحكومة فاطمة الزهراء المنصوري أحالت مشروع مرسوم يحدد أجلا استثنائيا للأداء لا يتجاوز 180 يوما لمهنيي استيراد وتوزيع وبيع المدخلات الفلاحية على مجلس المنافسة لإبداء الرأي، قبل إحالته على المصادقة",
+   "img": "<img src=\"https://mawja7.com/eco-agri-inputs-payment-180-days-2026t.jpg\" alt=\"جرار أخضر يوزع الأسمدة على أرض فلاحية محروثة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-inflation-november-2026-tangier-tetouan.html": {
+   "u": "eco-inflation-november-2026-tangier-tetouan.html",
+   "dek": "مذكرة المندوبية السامية للتخطيط تسجل ارتفاعا شهريا بنسبة 0.4 في المائة مدفوعا بالخضر، ومتوسط سنة كاملة يبلغ 1.5 في المائة بتطوان و1 في المائة بطنجة مقابل 0.7 في المائة وطنيا",
+   "img": "<img src=\"https://mawja7.com/eco-inflation-november-2026-tangier-tetouant.jpg\" alt=\"خضر متنوعة معروضة في سوق شعبي\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-algeciras-tanger-med-trucks-500k-2026.html": {
+   "u": "eco-algeciras-tanger-med-trucks-500k-2026.html",
+   "dek": "إحصائيات نونبر لسلطة ميناء خليج الجزيرة الخضراء تسجل 460 ألفا و219 شاحنة على الخط منذ يناير بزيادة 1.8 في المائة، وتتوقع تجاوز الحاجز في الأيام المقبلة، مع ثلاث شركات وتسع سفن وأكثر من عشرين رحلة يومية في الشتاء",
+   "img": "<img src=\"https://mawja7.com/eco-algeciras-tanger-med-trucks-500k-2026t.jpg\" alt=\"رصيف ميناء وعبارة زرقاء وخضراء مفتوحة من مؤخرتها، وشاحنة بيضاء بمقطورة تدخل إليها عبر منحدر، تحت سماء زرقاء بغيوم\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-pm-questioning-purchasing-power-2026.html": {
+   "u": "eco-pm-questioning-purchasing-power-2026.html",
+   "dek": "رئيسة الحكومة تعرض في مجلس النواب مقاربة على محورين، التحكم في الأسعار وتحسين المداخيل، وتعلن إجراءات استعجالية وثلاثة أوراش هيكلية، وتقول إن الوسطاء يستحوذون على 45 في المائة من السعر النهائي وإن تسقيف المحروقات سيكلف 58 مليار درهم",
+   "img": "<img src=\"pol-market-illustrative-2026t.jpg\" alt=\"صورة رسمية لرئيسة الحكومة فاطمة الزهراء المنصوري، امرأة بنظارات ذات إطار أحمر وسترة سوداء، أمام خلفية زرقاء داكنة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-cereals-december-rain-deficit.html": {
+   "u": "eco-cereals-december-rain-deficit.html",
+   "dek": "عجز التساقطات بلغ 58 في المائة بوسط المملكة منذ فاتح شتنبر، ولم تتلق المنطقة سوى 42 في المائة من معدلها المعتاد بعجز تراكمي قدره 101 مليمتر، في بداية موسم تعد من بين الأجف منذ نحو ثلاثة عقود، بينما تجاوز مخزون السدود 11 مليار متر مكعب بنسبة ملء تفوق 64 في المائة",
+   "img": "<img src=\"https://mawja7.com/tangier-cereal-field-2026bt.jpg\" alt=\"أرض فلاحية جافة في منطقة شمال المغرب\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-umt-wage-demand-25-30.html": {
+   "u": "eco-umt-wage-demand-25-30.html",
+   "dek": "النقابة تطالب بزيادة عامة في القطاعين العام والخاص، وبربط الأجور بالأسعار، ورفع المعاشات والحد الأدنى إلى نحو خمسة آلاف درهم، في دورة مجلسها الوطني ببوزنيقة",
+   "img": "<img src=\"https://mawja7.com/eco-umt-wage-demand-2026t.jpg\" alt=\"متحدث نقابي في ندوة صحفية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-treasury-debt-external-share-69.html": {
+   "u": "eco-treasury-debt-external-share-69.html",
+   "dek": "معطيات مديرية الخزينة والمالية الخارجية برسم نونبر تظهر ارتفاع الدين الخارجي بـ13.7 في المائة مقابل 2.2 في المائة للدين الداخلي، وبلوغ رصيد مديونية الخزينة 1204 مليارات و500 مليون درهم",
+   "img": "<img src=\"https://mawja7.com/eco-treasury-debt-external-share-69-pexels-38808615t.jpg\" alt=\"واجهة مبنى إسمنتي حديث بنوافذ مستطيلة، بلا أي كتابة أو لافتة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-kenya-morocco-tax-treaty-consultation.html": {
+   "u": "eco-kenya-morocco-tax-treaty-consultation.html",
+   "dek": "الخزانة الكينية تدعو الشركات والمستثمرين والمهنيين إلى تقديم ملاحظاتهم حول مشروع اتفاقية لتجنب الازدواج الضريبي حتى 8 فبراير 2027، والاتفاقية لم تدخل حيز التنفيذ بعد",
+   "img": "<img src=\"https://mawja7.com/eco-kenya-morocco-tax-treaty-consultation-pexels-8730969t.jpg\" alt=\"ثلاثة أشخاص حول طاولة يتفحصون وثائق في قاعة اجتماعات\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-igf-audit-abandoned-project-studies.html": {
+   "u": "eco-igf-audit-abandoned-project-studies.html",
+   "dek": "هسبريس نقلت عن مصادر وصفتها بالمطلعة أن المفتشية العامة للمالية تدقق في إدراج تكاليف دراسات تقنية وهندسية ضمن أصول مشاريع تخلت عنها مؤسسات ومقاولات عمومية، بقيمة تقديرية تناهز 73 مليون درهم في عينة من تسع مؤسسات، ولم تنشر المفتشية أي تقرير بهذه المعطيات",
+   "img": "<img src=\"https://mawja7.com/eco-igf-audit-abandoned-project-studies-pexels-8296970t.jpg\" alt=\"أيد تعمل على وثائق وآلة حاسبة وملفات على مكتب\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-ancfcc-record-revenue-2026.html": {
+   "u": "eco-ancfcc-record-revenue-2026.html",
+   "dek": "المجلس الإداري للوكالة الوطنية للمحافظة العقارية والمسح العقاري والخرائطية صادق على حصيلة 2026: نمو رقم المعاملات بـ12 في المائة، وتحفيظ 1,2 مليون هكتار، وإحداث 453 ألف رسم عقاري، مع 165 ألف رسم بالعالم القروي",
+   "img": "<img src=\"https://mawja7.com/ancfcc-land-parcels-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لطريق سريع يقطع حقولا وأراضي غير مبنية ومبان صناعية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-casablanca-airport-12-million-passengers-2026.html": {
+   "u": "eco-casablanca-airport-12-million-passengers-2026.html",
+   "dek": "مطارات المغرب تقول إن المطار تجاوز حجره كامل حركة سنة 2025 التي بلغت 11,4 مليون مسافر، بنمو يزيد على 14 في المائة في سنتين، في إطار استراتيجية «مطارات 2030»",
+   "img": "<img src=\"https://mawja7.com/casablanca-airport-terminal1-2026t.jpg\" alt=\"ممر داخل المحطة الأولى بمطار محمد الخامس بالدار البيضاء\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-afd-water-southern-provinces-50-million-2026.html": {
+   "u": "eco-afd-water-southern-provinces-50-million-2026.html",
+   "dek": "برنامج بكلفة إجمالية 68,5 مليون أورو يستهدف أزيد من 580 ألف شخص في جهتي العيون الساقية الحمراء والداخلة وادي الذهب، بتمويل من قرضين ومنحتين ومساهمة ذاتية محلية.",
+   "img": "<img src=\"https://mawja7.com/images/9fb2150412t.jpg\" alt=\"صورة جوية لسد وبحيرة بين تلال وأشجار\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-grand-stade-marrakech-elevators-tender-2027.html": {
+   "u": "eco-grand-stade-marrakech-elevators-tender-2027.html",
+   "dek": "القطاع الخامس في أشغال التأهيل يشمل 28 مصعدا و10 رافعات حمولة و4 منصات، وفتح الأظرفة يوم 20 يناير 2027 استعدادا لمونديال 2030.",
+   "img": "<img src=\"https://mawja7.com/empty-stadium-pexels-2026t.jpg\" alt=\"مدرجات وملعب كرة قدم فارغان، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html": {
+   "u": "eco-searulea-aquaculture-farm-nador-ras-el-ma-2026.html",
+   "dek": "ثمانية أقفاص قطرها 29 مترا على مساحة بحرية تبلغ 375 هكتارا، وطاقة إنتاج مرتقبة تبلغ 2,790 طنا سنويا مع أول حصاد في مارس 2028، وشركة تقول إن رأسمالها مغربي بالكامل",
+   "img": "<img src=\"https://mawja7.com/sea-fish-farms-aerial-pexels-2026t.jpg\" alt=\"صورة جوية لأقفاص استزراع سمكي عائمة في البحر، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-housing-direct-support-137709-beneficiaries-2026.html": {
+   "u": "eco-housing-direct-support-137709-beneficiaries-2026.html",
+   "dek": "الوزيرة المكلفة بالإسكان قالت بمجلس المستشارين إن الطلبات بلغت 276 ألفا و844، وإن النساء شكلن 48 في المائة من المستفيدين والشباب دون الأربعين 52 في المائة.",
+   "img": "<img src=\"eco-housing-illustrative-2026t.jpg\" alt=\"سقالات وقوالب خشبية في بناء تحت الإنشاء\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-olive-oil-eu-petition-2026.html": {
+   "u": "eco-olive-oil-eu-petition-2026.html",
+   "dek": "محام إسباني تقدم بعريضة في غشت تطالب بالتحقيق في واردات الزيتون وزيت الزيتون من المغرب على مدى عشر سنوات، ولجنة العرائض تحدد لها جلسة في الثامن والعشرين من يناير، في وقت تقول أرقام التجارة الإسبانية إن الواردات من المغرب انتقلت إلى أكثر من اثنين وعشرين ألف طن.",
+   "img": "<img src=\"https://mawja7.com/gov-stairs-illustrative-2026t.jpg\" alt=\"درج خرساني فارغ بمقبض معدني وضوء عصر، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-gid-fournisseurs-outage-contractors-2026.html": {
+   "u": "eco-gid-fournisseurs-outage-contractors-2026.html",
+   "dek": "مصادر من المقاولات تقول إن منصة «جيد الموردين» التابعة للخزينة العامة متوقفة عن العمل منذ أكثر من خمسة أيام، ما يمنع إيداع حوالات الأداء والفواتير ومعالجتها، في وقت تستعد فيه الشركات لإقفال السنة المالية، من دون توضيح رسمي للأسباب أو لموعد عودة الخدمة.",
+   "img": "<img src=\"https://mawja7.com/gid-fournisseurs-desk-illustrative-2026t.jpg\" alt=\"مكتب خال عليه حاسوب محمول شاشته مطفأة وأكواب زجاجية مقابل نافذة كبيرة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-exchange-office-cfc-investment-ceiling-2026.html": {
+   "u": "eco-exchange-office-cfc-investment-ceiling-2026.html",
+   "dek": "الدورية الجديدة رقم أربع لسنة ألفين وستة وعشرين تلغي التمييز بين إفريقيا وباقي الوجهات، وتتيح استعمال الأرصدة بالعملات الأجنبية والدرهم القابل للتحويل دون سقف، بدل الدورية السارية منذ مارس ألفين وثمانية عشر.",
+   "img": "<img src=\"https://mawja7.com/glass-tower-illustrative-2026t.jpg\" alt=\"واجهة زجاجية زرقاء لمبنى إداري حديث بشبكة من الفواصل المعدنية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-bam-defence-cybersecurity-agreement-2026.html": {
+   "u": "eco-bam-defence-cybersecurity-agreement-2026.html",
+   "dek": "الاتفاقية ترسي إطارا رسميا لتبادل المعلومات عن التهديدات السيبرانية وتنسيق التدابير الوقائية والتصحيحية، وتشمل دورات تكوينية وأنشطة تحسيسية لفائدة مؤسسات الائتمان وزبنائها، ودراسات لتقييم وضع القطاع.",
+   "img": "<img src=\"https://mawja7.com/bam-cyber-illustrative-2026t.jpg\" alt=\"وحدة خادم معدنية بإضاءة زرقاء داخل رف تقني، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|tech-euro-digital-bam-2026.html": {
+   "u": "tech-euro-digital-bam-2026.html",
+   "dek": "البنك المركزي الأوروبي يحضّر تجربة في النصف الثاني من 2027 مع 36 مؤسسة أداء، والإصدار ما زال رهينا بالمسار التشريعي.",
+   "img": "<img src=\"https://mawja7.com/euro-coins-pexels-2026t.jpg\" alt=\"أوراق يورو ملفوفة على شكل أسطوانات بين قطع نقدية متناثرة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-watec-ipo-casablanca-bourse-2026.html": {
+   "u": "eco-watec-ipo-casablanca-bourse-2026.html",
+   "dek": "خامس إدراج في سنة ألفين وستة وعشرين يرفع عدد الشركات المدرجة إلى أربع وثمانين: ثلاثة ملايين وتسعة وستين ألفا وأربعمائة واثنان من الأسهم بمائتين وخمسة وخمسين درهما للسهم، وقيمة سوقية تناهز مليارا وأربعمائة وأربعين مليون درهم، ومعاملات على السهم تناهز مائة وستة وسبعين مليونا في أول جلسة.",
+   "img": "<img src=\"https://mawja7.com/water-pipe-flow-illustrative-2026t.jpg\" alt=\"ماسورة معدنية يتدفق منها الماء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-income-tax-2027-dgi-note-brackets-2026.html": {
+   "u": "eco-income-tax-2027-dgi-note-brackets-2026.html",
+   "dek": "مذكرة تركيبية للمديرية العامة للضرائب تعرض تدابير قانون المالية برسم سنة ألفين وسبعة وعشرين: الشريحة المعفاة من الضريبة على الدخل ترتفع من أربعين ألف درهم إلى ستين ألف درهم، والسعر الهامشي ينزل تدريجيا إلى ثلاثين في المائة سنة ألفين وثلاثين، والخصم برسم الأعباء العائلية من ستمائة إلى سبعمائة درهم عن كل شخص.",
+   "img": "<img src=\"https://mawja7.com/notebook-blank-pages-illustrative-2026t.jpg\" alt=\"دفتر مفتوح بصفحات بيضاء وقلم على سطح فاتح، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-ain-aouda-oued-zem-motorway-sections-2026.html": {
+   "u": "eco-ain-aouda-oued-zem-motorway-sections-2026.html",
+   "dek": "وزير التجهيز والماء والغابات نزار بركة يعطي انطلاقة الأشغال في محور يمتد على مائة وستة وعشرين كيلومترا بكلفة تناهز مليارا وتسعمائة مليون درهم، ضمن مشروع تثنية الطريق بمسارين في كل اتجاه.",
+   "img": "<img src=\"https://mawja7.com/highway-empty-daylight-illustrative-2026t.jpg\" alt=\"طريق معبد خال يمتد في فضاء مفتوح نهارا نحو جبال بعيدة تحت سماء زرقاء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-fish-export-suspension-sardine-price-cap-2026.html": {
+   "u": "eco-fish-export-suspension-sardine-price-cap-2026.html",
+   "dek": "وزير الصيد البحري أحمد المهدي مزواري يقول إن تعليق تصدير الأسماك البيضاء يبدأ الأسبوع المقبل، وإن السردين سيُباع بخمسة دراهم عند مغادرة موانئ الجنوب وسبعة في أسواق الجملة، فيما يشكك مهنيون في قابلية التسقيف للتنفيذ.",
+   "img": "<img src=\"https://mawja7.com/fish-market-trays-illustrative-2026t.jpg\" alt=\"صواني معدنية تعرض أسماكا صغيرة على الثلج في واجهة بيع داخل سوق للسمك، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-china-trade-near-ten-billion-2026.html": {
+   "u": "eco-morocco-china-trade-near-ten-billion-2026.html",
+   "dek": "في ندوة بالرباط يوم 25 دجنبر 2026، قالت السفيرة يو جينسونغ إن المبادلات بين البلدين بلغت 9,95 مليار دولار في الأشهر التسعة الأولى من 2026، وإن الاستثمارات الصينية المباشرة بلغت 118 مليون دولار.",
+   "img": "<img src=\"https://mawja7.com/port-cranes-dusk-trade-illustrative-2026t.jpg\" alt=\"رافعات ميناء تجاري عند الغروب، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-eu-agrifood-surplus-216m-2026.html": {
+   "u": "eco-morocco-eu-agrifood-surplus-216m-2026.html",
+   "dek": "معطيات المفوضية الأوروبية للأشهر العشرة الأولى من سنة 2026 تظهر انتقالا من عجز 137 مليون أورو إلى فائض 216 مليون أورو، بعد تراجع الواردات الأوروبية بنسبة تسعة في المائة وارتفاع الصادرات المغربية بنسبة اثنين في المائة.",
+   "img": "<img src=\"https://mawja7.com/orange-grove-citrus-illustrative-2026t.jpg\" alt=\"برتقال على شجرة في بستان حمضيات، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-aircraft-parts-exports-arab-leader-2026.html": {
+   "u": "eco-morocco-aircraft-parts-exports-arab-leader-2026.html",
+   "dek": "المغرب حادي عشر عالميا سنة 2025 بصادرات من أجزاء الطائرات بلغت 1.9 مليار دولار، وصادرات قطاع الطيران بمختلف مكوناته 29.93 مليار درهم بزيادة 9.8 في المائة، وفق مكتب الصرف.",
+   "img": "<img src=\"https://mawja7.com/precision-machined-parts-illustrative-2026t.jpg\" alt=\"قطع معدنية مصنعة بدقة في ورشة صناعية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-morocco-2027-income-tax-reform-2026.html": {
+   "u": "eco-morocco-2027-income-tax-reform-2026.html",
+   "dek": "مذكرة المديرية العامة للضرائب عن قانون المالية 60.26 تشرح رفع الإعفاء من 40 إلى 60 ألف درهم، وتخفيض السعر الهامشي تدريجيا إلى 30 في المائة بحلول 2030، وخصما جزافيا للمصاريف المهنية بنسبة 45 في المائة.",
+   "img": "<img src=\"https://mawja7.com/piggy-bank-coins-illustrative-2026t.jpg\" alt=\"يد تضع قطعة نقدية في حصالة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-srm-oriental-oujda-headquarters-competition-2026.html": {
+   "u": "eco-srm-oriental-oujda-headquarters-competition-2026.html",
+   "dek": "وثائق المباراة المعمارية تحدد 99 مليونا و48 ألف درهم باحتساب الرسوم للأشغال، وتخصص جناحا بمساحة 100 متر مربع للمدير العام، وفتح ملفات المهندسين المعماريين في رابع فبراير 2027",
+   "img": "<img src=\"https://mawja7.com/aerial-construction-site-illustrative-2026t.jpg\" alt=\"صورة جوية لورش بناء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-onee-jerada-coal-tender-2027.html": {
+   "u": "eco-onee-jerada-coal-tender-2027.html",
+   "dek": "الشحنات الإحدى عشرة تسلم بميناء الناظور بني أنصار من مارس إلى دجنبر 2027، وآخر أجل لإيداع العروض هو سابع يناير 2027، مع خيار بديل بكمية أقل وسعر ثابت",
+   "img": "<img src=\"https://mawja7.com/thermal-power-station-illustrative-2026t.jpg\" alt=\"محطة حرارية ببرج تبريد ومدخنة وسط تلال وأشجار، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-tichka-tunnel-studies-cost-2026.html": {
+   "u": "eco-tichka-tunnel-studies-cost-2026.html",
+   "dek": "وزير التجهيز والماء والغابات قال في جواب كتابي إن أربعة وثلاثين مليون درهم خصصت للدراسات الجيوتقنية دون أن تتمكن آليات الحفر من الوصول إلى الموقع، وإن الوزارة تراهن على خبرات دولية لاستكمال الدراسات في 2027",
+   "img": "<img src=\"https://mawja7.com/mountain-road-tichka-illustrative-2026t.jpg\" alt=\"طريق جبلي منعطف بمنحدرات مدرجة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-housing-stock-vacancy-deficit-2026.html": {
+   "u": "eco-housing-stock-vacancy-deficit-2026.html",
+   "dek": "مذكرة للمندوبية السامية للتخطيط تقول إن المساكن الشاغرة تمثل 13,4 في المائة من الرصيد الحضري والمساكن الثانوية والموسمية 15,5 في المائة، فيما يقدر المهنيون العجز السكني بنحو 334 ألف وحدة ويعدون ميثاقا جديدا لقطاعهم",
+   "img": "<img src=\"https://mawja7.com/apartment-building-balconies-illustrative-2026t.jpg\" alt=\"واجهة عمارة سكنية حديثة بشرفات زجاجية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-dirham-import-bill-reserves-2026.html": {
+   "u": "eco-dirham-import-bill-reserves-2026.html",
+   "dek": "جواب كتابي لوزير الاقتصاد والمالية عن سؤال برلماني يقول إن الدرهم تراجع بنسبة 11,2 في المائة أمام الدولار و2,8 في المائة أمام الأورو بين فاتح يناير و7 دجنبر، وإن الاحتياطيات بلغت 525,5 مليار درهم في 27 نونبر، مع استمرار الدعم ومراقبة الأسواق",
+   "img": "<img src=\"https://mawja7.com/abacus-counting-illustrative-2027t.jpg\" alt=\"عداد خشبي قديم بخرزات زرقاء على قضبان معدنية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-cmc-audit-cities-trades-skills-tender-2026.html": {
+   "u": "eco-cmc-audit-cities-trades-skills-tender-2026.html",
+   "dek": "الشركة العقارية المشتركة بين مكتب التكوين المهني وصندوق الحسن الثاني تفتح منافسة دولية لتدقيق مالي وتقني وتدبيري لبرنامج إحداث اثنتي عشرة مدينة للمهن والكفاءات، بغلاف تقديري لمهمة الافتحاص يبلغ مليونا و700 ألف درهم وفتح الأظرفة في 30 دجنبر",
+   "img": "<img src=\"https://mawja7.com/concrete-frame-construction-illustrative-2026t.jpg\" alt=\"إطار خرساني عارٍ بأعمدة وعوارض في ورش بناء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-domestic-tourism-prices-house-2026.html": {
+   "u": "eco-domestic-tourism-prices-house-2026.html",
+   "dek": "جلسة الأسئلة الشفهية بمجلس النواب: شكاوى من تضاعف ثمن المبيت على المغربي وتشتت معايير التراخيص، والوزير جلال شرف يعرض مكوني برنامج وطني للسياحة الداخلية",
+   "img": "<img src=\"https://mawja7.com/hotel-room-illustrative-2026-12-28t.jpg\" alt=\"غرفة فندقية بسرير وأباجورتين ونافذة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-potato-seed-unlicensed-shops-federation-2026.html": {
+   "u": "eco-potato-seed-unlicensed-shops-federation-2026.html",
+   "dek": "فيدرالية بائعي المدخلات الفلاحية تقول إن محلات غير مرخصة تحتكر البذور وتبيعها بأرباح تصل إلى عشرة دراهم في الكيلوغرام، وتطالب بحصر البيع في المحلات المعتمدة",
+   "img": "<img src=\"https://mawja7.com/potato-field-illustrative-2026-12-29t.jpg\" alt=\"حقل بطاطس بأحواض خضراء، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-lekjaa-maroc-telecom-board-chair-2026.html": {
+   "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
+   "dek": "وزير الاقتصاد والمالية يتولى رئاسة مجلس الإدارة بعد انتقال الشركة إلى نظام حكامة موحد، والزعابي نائبا للرئيس ممثلا للجانب الإماراتي",
+   "img": "<img src=\"https://mawja7.com/lekjaa-portrait-2026-12-29t.jpg\" alt=\"فوزي لقجع في سياق حكومي\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-electricity-demand-imports-2026.html": {
+   "u": "eco-electricity-demand-imports-2026.html",
+   "dek": "مذكرة الظرفية الاقتصادية لشهر دجنبر: الاستهلاك ارتفع 8,5 في المائة إلى متم أكتوبر والإنتاج الوطني 2,4 في المائة، وكلفة واردات الطاقة تجاوزت 130 مليار درهم",
+   "img": "<img src=\"https://mawja7.com/power-pylons-dusk-2026-12-29t.jpg\" alt=\"أبراج نقل الكهرباء عند الغروب\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-zakoura-watermelon-cleared-17-hectares-2026.html": {
+   "u": "eco-zakoura-watermelon-cleared-17-hectares-2026.html",
+   "dek": "عمالة الإقليم ترفع حصيلة الإزالة بتافراوت من 12 إلى نحو 17 هكتارا، في إطار تفعيل قرار عاملي صادر في 14 أكتوبر 2026 وتشديد المراقبة على الزراعات المستهلكة للمياه",
+   "img": "<img src=\"https://mawja7.com/zakoura-watermelon-clearance-2026-12-30t.jpg\" alt=\"جرافتان في حقل أُتلفت فيه زراعة البطيخ بزاكورة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-roads-maintenance-budget-baraka-parliament-2026.html": {
+   "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
+   "dek": "وزير التجهيز والماء والغابات يدافع أمام مجلس المستشارين عن تخصيص أكثر من 45 في المائة من ميزانية الطرق للصيانة، ومستشارون يطالبون ببرنامج استعجالي لفك العزلة",
+   "img": "<img src=\"https://mawja7.com/road-maintenance-works-2026-12-30t.jpg\" alt=\"أشغال تعبيد طريق جديدة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-dam-reserves-two-years-drinking-water-2026.html": {
+   "u": "eco-dam-reserves-two-years-drinking-water-2026.html",
+   "dek": "وزير التجهيز والماء والغابات يقول بمجلس المستشارين إن المخزون الحالي يكفي سنتين من الماء الصالح للشرب في المتوسط، بنسبة ملء 64,5 في المائة تتراوح بين 41 في المائة بدرعة-واد نون و82 في المائة بتانسيفت",
+   "img": "<img src=\"https://mawja7.com/massira-reservoir-2026-12-30t.jpg\" alt=\"ماء سد المسيرة عند ضفة جرفها الانحسار\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-remittances-116-billion-october-2026.html": {
+   "u": "eco-remittances-116-billion-october-2026.html",
+   "dek": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر",
+   "img": "<img src=\"https://mawja7.com/piggy-bank-coins-illustrative-2026pt.jpg\" alt=\"يد تضع قطعة نقدية في حصالة شفافة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-arms-ammunition-imports-2025-wits-2026.html": {
+   "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
+   "dek": "بيانات الأمم المتحدة للتجارة: من 119.8 مليون دولار سنة 2024 إلى 43.2 مليونا سنة 2025، فيما ارتفعت إسبانيا نحو النصف والتشيك بأكثر من أربعة أضعاف",
+   "img": "<img src=\"https://mawja7.com/port-crane-illustrative-2026t.jpg\" alt=\"رافعات حاويات في ميناء مع صناديق مصفاة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-gdp-growth-q3-2026-agriculture-2026.html": {
+   "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
+   "dek": "إغلاق الحسابات الوطنية للفصل الثالث: القيمة المضافة الفلاحية زادت 21,5 في المائة والقطاع الثانوي انكمش 1,2 في المائة",
+   "img": "<img src=\"https://mawja7.com/olive-mill-intake-illustrative-2026t.jpg\" alt=\"زيتون أخضر وأسود مجمّع في حاوية استقبال داخل منشأة تحويل\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-tichka-tunnel-route-abandoned-ouarika-2026.html": {
+   "u": "eco-tichka-tunnel-route-abandoned-ouarika-2026.html",
+   "dek": "جواب الوزير في مجلس المستشارين كما نقلته الصحافة: كلفة تقارب اثني عشر مليار درهم لعشرة كيلومترات وصعوبات جيوتقنية دفعا إلى مسار بديل، وطلب عروض موحد مبرمج في 2027",
+   "img": "<img src=\"https://mawja7.com/road-gallery-illustrative-2026t.jpg\" alt=\"ممر طرقي مسقوف بين صفوف أعمدة خرسانية وطريق خال، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-casablanca-tramway-busway-fares-2027.html": {
+   "u": "eco-casablanca-tramway-busway-fares-2027.html",
+   "dek": "تعريفة جديدة بعد 15 سنة من استقرار الأسعار: الاشتراك الشهري من 230 إلى 250 درهما والبطاقة من 15 إلى 30 درهما، وجواز مدينة بـ50 درهما ليوم واحد",
+   "img": "<img src=\"https://mawja7.com/moroccan-coin-illustrative-2026pt.jpg\" alt=\"تذكرة الطرامواي بالدار البيضاء ترتفع من 8 إلى 9 دراهم في يناير\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "th"
+  },
+  "economy.html|eco-marrakech-menara-airport-11-million-passengers-2026.html": {
+   "u": "eco-marrakech-menara-airport-11-million-passengers-2026.html",
+   "dek": "بلاغ لمطارات المغرب: العتبة تحققت الخميس 31 دجنبر، بعد أيام من تجاوز مطار الدار البيضاء 12 مليون مسافر، و75 شركة طيران تعمل بالمملكة",
+   "img": "<img src=\"https://mawja7.com/airport-terminal-illustrative-2026pt.jpg\" alt=\"مطار مراكش المنارة يتجاوز 11 مليون مسافر لأول مرة في تاريخه\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "th"
+  },
+  "economy.html|eco-customs-electronic-seals-transit-2027.html": {
+   "u": "eco-customs-electronic-seals-transit-2027.html",
+   "dek": "دورية جمركية دخلت حيز التنفيذ في 14 دجنبر وتستخدم الأختام الجديدة إلى جانب الأختام الميكانيكية على عينة من عمليات العبور قبل تعميمها تدريجيا",
+   "img": "<img src=\"https://mawja7.com/container-doors-illustrative-2027t.jpg\" alt=\"أبواب حاوية شحن برتقالية متآكلة بقضبان إغلاق معدنية ومقبض، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-oncf-seven-extra-caf-trains-150-million-2026.html": {
+   "u": "eco-oncf-seven-extra-caf-trains-150-million-2026.html",
+   "dek": "خيار شراء في عقد مطلع 2025 يرفع الطلبية من 30 إلى 37 قطارا للنقل بين المدن، بسرعة 200 كيلومتر في الساعة وعشر عربات لكل وحدة",
+   "img": "<img src=\"https://mawja7.com/railway-line-illustrative-2026t.jpg\" alt=\"سكة حديد واحدة تنعطف بين تلال جافة وأشجار، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-spain-gas-fuel-imports-october-2026.html": {
+   "u": "eco-spain-gas-fuel-imports-october-2026.html",
+   "dek": "معطيات يوروستات: قيمة الصادرات الإسبانية بلغت مليارا و792 مليون أورو في اثني عشر شهرا حتى أكتوبر، والغازوال أزيد من 71 في المائة منها بمتوسط سعر للطن ارتفع نحو 40 في المائة",
+   "img": "<img src=\"https://mawja7.com/refinery-plant-illustrative-2027t.jpg\" alt=\"أبراج وأنابيب مصفاة لتكرير النفط تحت سماء صافية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-customs-finance-law-2027-meat-imports-exemption.html": {
+   "u": "eco-customs-finance-law-2027-meat-imports-exemption.html",
+   "dek": "دورية الجمارك 6803/200 تحدد تدابير سنة 2027: الأبقار والأغنام والماعز والجمال المستأنسة ولحومها وأحشاؤها معفاة، والموز برسم 17,5 في المائة داخل حصة، وتمديد النظام التفضيلي لأعلاف الأسماك إلى 2029",
+   "img": "<img src=\"https://mawja7.com/sheep-hillside-illustrative-2027t.jpg\" alt=\"قطيع من الأغنام يرعى على سفح أخضر تحت سماء صافية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-tourism-receipts-142-billion-november-2026.html": {
+   "u": "eco-tourism-receipts-142-billion-november-2026.html",
+   "dek": "مكتب الصرف: نفقات الأسفار ارتفعت 7,9 في المائة إلى 32,62 مليار درهم، ورصيد الميزان فائض بقيمة 110,34 مليارات، وتحويلات المغاربة المقيمين بالخارج 128,46 مليار درهم",
+   "img": "<img src=\"https://mawja7.com/riad-courtyard-illustrative-2027t.jpg\" alt=\"فناء رياض ببركة ماء وأقواس ونباتات، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-direct-support-electricity-bills-january-2027.html": {
+   "u": "eco-direct-support-electricity-bills-january-2027.html",
+   "dek": "مرسوم منشور في الجريدة الرسمية يرفع الحد الأدنى للدعم من 500 إلى 600 درهم، وتتحمل الدولة هذا الشهر فواتير الكهرباء التي تقل عن 100 درهم شهريا",
+   "img": "<img src=\"https://mawja7.com/light-bulb-warm-illustrative-2027t.jpg\" alt=\"مصباح فتيل قديم مضاء بضوء دافئ قرب جدار خشن\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-real-estate-loans-november-2026.html": {
+   "u": "eco-real-estate-loans-november-2026.html",
+   "dek": "معطيات بنك المغرب عند متم نونبر: تمويل المنعشين يرتفع 10,1 في المائة إلى 65,8 مليار درهم، وقروض السكن 2,8 في المائة فقط إلى 262,9 مليار درهم",
+   "img": "<img src=\"https://mawja7.com/construction-scaffolding-illustrative-2027t.jpg\" alt=\"بناء كبير مغطى بشباك خضراء وسقالات ورافعة\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-mauritania-sheep-import-trial-2027.html": {
+   "u": "eco-mauritania-sheep-import-trial-2027.html",
+   "dek": "نحو 250 رأسا عبر معبر الكركرات يوم الأحد، ومصدر حكومي يتوقع اتفاقا مع نواكشوط ينعش العرض الوطني، دون أن يعلن أي اتفاق موقّع",
+   "img": "<img src=\"https://mawja7.com/desert-fence-illustrative-2027t.jpg\" alt=\"أرض جافة بشجيرات خلف سياج من الأسلاك الشائكة وطريق\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-trade-deficit-413-billion-november-2026.html": {
+   "u": "eco-trade-deficit-413-billion-november-2026.html",
+   "dek": "مكتب الصرف: الواردات ترتفع 19,1 في المائة إلى 895,6 مليار درهم والصادرات 13,4 في المائة إلى 482,2 مليار، وتغطية الواردات تفقد 2,7 نقطة",
+   "img": "<img src=\"https://mawja7.com/fuel-tanks-illustrative-2027t.jpg\" alt=\"خزانات وقود بيضاء كبيرة على شاطئ بحري وأمامها جبال\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-rice-safeguard-duty-2027.html": {
+   "u": "eco-rice-safeguard-duty-2027.html",
+   "dek": "إعلان رسمي لوزارة التجارة الخارجية: الرسم يسري خارج حصة سنوية من 80 ألف طن، بعدما تضاعفت الواردات من 54.980 إلى 115.928 طنا بين 2022 و2025",
+   "img": "<img src=\"https://mawja7.com/rice-bowl-illustrative-2027t.jpg\" alt=\"أرز أبيض في صحن خزفي رمادي\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  }
+ }
+}
