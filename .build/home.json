@@ -75,7 +75,7 @@
      "u": "pol-moulay-abdellah-commune-public-funds-inquiry-2027.html",
      "wrap": false,
      "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/plain-facade-illustrative-2027.jpg\" alt=\"واجهة مبنى حديث بنوافذ مربعة تحت سماء غائمة، صورة توضيحية\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/plain-facade-illustrative-2027t.jpg\" alt=\"واجهة مبنى حديث بنوافذ مربعة تحت سماء غائمة، صورة توضيحية\" loading=\"lazy\">",
      "label": "سياسة",
      "k": "سياسة",
      "title": "شكاية بتبديد المال العام ضد برلماني بالجديدة أمام قاضي التحقيق",
@@ -126,6 +126,42 @@
    "items": [
     {
      "type": "big",
+     "u": "eco-tourism-receipts-142-billion-november-2026.html",
+     "wrap": false,
+     "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/riad-courtyard-illustrative-2027t.jpg\" alt=\"فناء رياض ببركة ماء وأقواس ونباتات، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "مداخيل الأسفار تبلغ 142,97 مليار درهم إلى متم نونبر بزيادة 13%",
+     "date": "1 يناير 2027",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-customs-finance-law-2027-meat-imports-exemption.html",
+     "wrap": true,
+     "cls": "c-economy th",
+     "img": "<img src=\"https://mawja7.com/sheep-hillside-illustrative-2027t.jpg\" alt=\"قطيع من الأغنام يرعى على سفح أخضر تحت سماء صافية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "قانون المالية 2027: إعفاء المواشي واللحوم من الرسوم والضريبة",
+     "date": "1 يناير 2027",
+     "dek": "دورية الجمارك 6803/200 تحدد تدابير سنة 2027: الأبقار والأغنام والماعز والجمال المستأنسة ولحومها وأحشاؤها معفاة، والموز برسم 17,5 في المائة داخل حصة، وتمديد النظام التفضيلي لأعلاف الأسماك إلى 2029"
+    },
+    {
+     "type": "row",
+     "u": "eco-spain-gas-fuel-imports-october-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
+     "img": "<img src=\"https://mawja7.com/refinery-plant-illustrative-2027t.jpg\" alt=\"أبراج وأنابيب مصفاة لتكرير النفط تحت سماء صافية، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "غاز ومحروقات إسبانيا نحو المغرب تناهز 20 مليار درهم بكميات أقل",
+     "date": "1 يناير 2027",
+     "dek": "معطيات يوروستات: قيمة الصادرات الإسبانية بلغت مليارا و792 مليون أورو في اثني عشر شهرا حتى أكتوبر، والغازوال أزيد من 71 في المائة منها بمتوسط سعر للطن ارتفع نحو 40 في المائة"
+    },
+    {
+     "type": "card",
      "u": "eco-customs-electronic-seals-transit-2027.html",
      "wrap": false,
      "cls": "c-economy ",
@@ -137,50 +173,14 @@
      "dek": ""
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-marrakech-menara-airport-11-million-passengers-2026.html",
-     "wrap": true,
-     "cls": "th th",
+     "wrap": false,
+     "cls": "th ",
      "img": "<img src=\"https://mawja7.com/airport-terminal-illustrative-2026pt.jpg\" alt=\"مطار مراكش المنارة يتجاوز 11 مليون مسافر لأول مرة في تاريخه\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "مطار مراكش المنارة يتجاوز 11 مليون مسافر لأول مرة في تاريخه",
-     "date": "31 دجنبر 2026",
-     "dek": "بلاغ لمطارات المغرب: العتبة تحققت الخميس 31 دجنبر، بعد أيام من تجاوز مطار الدار البيضاء 12 مليون مسافر، و75 شركة طيران تعمل بالمملكة"
-    },
-    {
-     "type": "row",
-     "u": "eco-casablanca-tramway-busway-fares-2027.html",
-     "wrap": true,
-     "cls": "th th",
-     "img": "<img src=\"https://mawja7.com/moroccan-coin-illustrative-2026pt.jpg\" alt=\"تذكرة الطرامواي بالدار البيضاء ترتفع من 8 إلى 9 دراهم في يناير\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "تذكرة الطرامواي بالدار البيضاء ترتفع من 8 إلى 9 دراهم في يناير",
-     "date": "31 دجنبر 2026",
-     "dek": "تعريفة جديدة بعد 15 سنة من استقرار الأسعار: الاشتراك الشهري من 230 إلى 250 درهما والبطاقة من 15 إلى 30 درهما، وجواز مدينة بـ50 درهما ليوم واحد"
-    },
-    {
-     "type": "card",
-     "u": "eco-tichka-tunnel-route-abandoned-ouarika-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/road-gallery-illustrative-2026t.jpg\" alt=\"ممر طرقي مسقوف بين صفوف أعمدة خرسانية وطريق خال، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "بركة يعلن التخلي عن مسار نفق تيشكا واعتماد «أوريكا» بديلا",
-     "date": "31 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-oncf-seven-extra-caf-trains-150-million-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/railway-line-illustrative-2026t.jpg\" alt=\"سكة حديد واحدة تنعطف بين تلال جافة وأشجار، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "أونسف تقتني سبعة قطارات إضافية من «كاف» بنحو 150 مليون أورو",
      "date": "31 دجنبر 2026",
      "dek": ""
     }
@@ -378,15 +378,27 @@
    "items": [
     {
      "type": "big",
-     "u": "soc-marrakech-cameras-reel-2026.html",
+     "u": "soc-agadir-spoiled-meat-dcheira-verdict-2027.html",
      "wrap": false,
-     "cls": "th ",
+     "cls": "c-society ",
+     "img": "<img src=\"https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg\" alt=\"سطح قطعة لحم أحمر نيئة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "مجتمع",
+     "k": "مجتمع",
+     "title": "اللحوم الفاسدة: خمسون شهرا حبسا نافذا للمتهم الرئيسي في إنزكان",
+     "date": "1 يناير 2027",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "soc-marrakech-cameras-reel-2026.html",
+     "wrap": true,
+     "cls": "th th",
      "img": "<img src=\"https://mawja7.com/soc-marrakech-cameras-reel-2026-herot.jpg\" alt=\"مراكش توسع شبكة المراقبة إلى 1698 كاميرا بـ150 مليون درهم\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "مراكش توسع شبكة المراقبة إلى 1698 كاميرا بـ150 مليون درهم",
      "date": "31 دجنبر 2026",
-     "dek": ""
+     "dek": "مجلس جماعة مراكش يصادق على اتفاقية شراكة تمتد على سنتي 2027 و2028، تضيف 927 كاميرا موزعة على 243 موقعا وتربط المنظومة بمركز قيادة الولاية"
     },
     {
      "type": "row",
@@ -401,16 +413,16 @@
      "dek": "مذكرة لوزارة التربية الوطنية تلغي التجديد السنوي للملفات الطبية وتقر التسجيل الفوري ومنح الأسرة ثلاثين يوما لاستكمال الوثائق"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "soc-ibn-ahmed-mosque-killer-life-sentence-2026.html",
-     "wrap": true,
-     "cls": "c-society th",
+     "wrap": false,
+     "cls": "c-society ",
      "img": "<img src=\"https://mawja7.com/courtroom-chamber-empty-illustrative-2026t.jpg\" alt=\"قاعة محكمة فارغة بمنصة قضاة ومقاعد خشبية\" loading=\"lazy\">",
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "المؤبد في قضية ابن أحمد بعد إدانة المتهم بقتل شخصين",
      "date": "31 دجنبر 2026",
-     "dek": "غرفة الجنايات الابتدائية بمحكمة الاستئناف بسطات تصدر الحكم مساء الأربعاء، بعد خبرة طبية عقلية خلصت إلى تمتعه بالوعي والإدراك"
+     "dek": ""
     },
     {
      "type": "card",
@@ -421,18 +433,6 @@
      "label": "مجتمع",
      "k": "مجتمع",
      "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة",
-     "date": "30 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "soc-youth-houses-psychological-support-24-2026.html",
-     "wrap": false,
-     "cls": "c-society ",
-     "img": "<img src=\"https://mawja7.com/casablanca-cultural-foundation-2026-12-30t.jpg\" alt=\"بناية مؤسسة ثقافية عمومية بالدار البيضاء\" loading=\"lazy\">",
-     "label": "مجتمع",
-     "k": "مجتمع",
-     "title": "مواكبة نفسية في 24 دار شباب وتأهيل 175 دارا بنهاية الولاية",
      "date": "30 دجنبر 2026",
      "dek": ""
     }
@@ -498,6 +498,18 @@
    "items": [
     {
      "type": "big",
+     "u": "sci-greece-under-15-social-media-ban-2027.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/phone-blank-screen-illustrative-2027b.jpg\" alt=\"هاتف ذكي بشاشة بيضاء على سطح داكن قرب نبتة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "اليونان تحظر مواقع التواصل على الأطفال دون الخامسة عشرة",
+     "date": "1 يناير 2027",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "sci-google-gemini-intrusion-2026.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -506,18 +518,6 @@
      "k": "علوم وتكنولوجيا",
      "title": "جوجل تكشف اختراقا طال نسخا من كود نموذجين من جيميناي",
      "date": "31 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "sci-narsa-w18-cards-digital-2027.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/road-crossing-illustrative-2026t.jpg\" alt=\"طريق معبد خال بخطوط بيضاء في فضاء مفتوح\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "نارسا ترقمن طلب وتجديد بطاقات W18 ابتداء من يناير 2027",
-     "date": "30 دجنبر 2026",
      "dek": ""
     }
    ]
@@ -540,17 +540,27 @@
    "title": "دقيقة مع موجة 7 — النشرة الصباحية — 1 يناير 2027"
   },
   {
-   "u": "pol-moulay-abdellah-commune-public-funds-inquiry-2027.html",
+   "u": "sci-greece-under-15-social-media-ban-2027.html",
    "date": "1 يناير 2027",
-   "title": "شكاية بتبديد المال العام ضد برلماني بالجديدة أمام قاضي التحقيق"
+   "title": "اليونان تحظر مواقع التواصل على الأطفال دون الخامسة عشرة"
   },
   {
-   "u": "eco-customs-electronic-seals-transit-2027.html",
+   "u": "eco-tourism-receipts-142-billion-november-2026.html",
    "date": "1 يناير 2027",
-   "title": "الجمارك تطلق مرحلة تجريبية لأختام إلكترونية لتأمين عبور البضائع"
+   "title": "مداخيل الأسفار تبلغ 142,97 مليار درهم إلى متم نونبر بزيادة 13%"
   }
  ],
  "ticker": [
+  {
+   "u": "soc-agadir-spoiled-meat-dcheira-verdict-2027.html",
+   "date": "1 يناير 2027",
+   "title": "اللحوم الفاسدة: خمسون شهرا حبسا نافذا للمتهم الرئيسي في إنزكان"
+  },
+  {
+   "u": "sci-greece-under-15-social-media-ban-2027.html",
+   "date": "1 يناير 2027",
+   "title": "اليونان تحظر مواقع التواصل على الأطفال دون الخامسة عشرة"
+  },
   {
    "u": "pol-moulay-abdellah-commune-public-funds-inquiry-2027.html",
    "date": "1 يناير 2027",
@@ -562,9 +572,24 @@
    "title": "حملات مجانية للكشف عن السيليكوز بجرادة في ستة أيام من يناير"
   },
   {
+   "u": "eco-tourism-receipts-142-billion-november-2026.html",
+   "date": "1 يناير 2027",
+   "title": "مداخيل الأسفار تبلغ 142,97 مليار درهم إلى متم نونبر بزيادة 13%"
+  },
+  {
+   "u": "eco-spain-gas-fuel-imports-october-2026.html",
+   "date": "1 يناير 2027",
+   "title": "غاز ومحروقات إسبانيا نحو المغرب تناهز 20 مليار درهم بكميات أقل"
+  },
+  {
    "u": "eco-marrakech-menara-airport-11-million-passengers-2026-reel.html",
    "date": "1 يناير 2027",
    "title": "مطار مراكش المنارة يتجاوز 11 مليون مسافر لأول مرة في تاريخه"
+  },
+  {
+   "u": "eco-customs-finance-law-2027-meat-imports-exemption.html",
+   "date": "1 يناير 2027",
+   "title": "قانون المالية 2027: إعفاء المواشي واللحوم من الرسوم والضريبة"
   },
   {
    "u": "eco-customs-electronic-seals-transit-2027.html",
@@ -645,31 +670,6 @@
    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
    "date": "31 دجنبر 2026",
    "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
-  },
-  {
-   "u": "eco-casablanca-tramway-busway-fares-2027.html",
-   "date": "31 دجنبر 2026",
-   "title": "تذكرة الطرامواي بالدار البيضاء ترتفع من 8 إلى 9 دراهم في يناير"
-  },
-  {
-   "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة"
-  },
-  {
-   "u": "culture-lami-darija-improvisation-rabat-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "لامي دارجة: ارتجال مسرحي كامل بالدارجة أمام جمهور الرباط"
-  },
-  {
-   "u": "bulletin-2026-12-31-19.html",
-   "date": "31 دجنبر 2026",
-   "title": "دقيقة مع موجة 7 — النشرة المسائية — 31 دجنبر 2026"
-  },
-  {
-   "u": "bulletin-2026-12-31-07.html",
-   "date": "31 دجنبر 2026",
-   "title": "دقيقة مع موجة 7 — النشرة الصباحية — 31 دجنبر 2026"
   }
  ],
  "stories": [
@@ -680,6 +680,46 @@
    "img": "",
    "k": "",
    "title": "دقيقة مع موجة 7"
+  },
+  {
+   "cls": "c-tech",
+   "u": "sci-greece-under-15-social-media-ban-2027.html",
+   "au": "437",
+   "img": "https://mawja7.com/phone-blank-screen-illustrative-2027.jpg",
+   "k": "علوم وتكنولوجيا",
+   "title": "اليونان تحظر مواقع التواصل على الأطفال دون الخامسة عشرة"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-tourism-receipts-142-billion-november-2026.html",
+   "au": "436",
+   "img": "https://mawja7.com/riad-courtyard-illustrative-2027t.jpg",
+   "k": "اقتصاد",
+   "title": "مداخيل الأسفار 142,97 مليار درهم وتحويلات المغاربة 128,46 مليارا"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-customs-finance-law-2027-meat-imports-exemption.html",
+   "au": "434",
+   "img": "https://mawja7.com/sheep-hillside-illustrative-2027t.jpg",
+   "k": "اقتصاد",
+   "title": "إعفاء واردات المواشي واللحوم من الرسوم والضريبة على القيمة المضافة"
+  },
+  {
+   "cls": "c-society",
+   "u": "soc-agadir-spoiled-meat-dcheira-verdict-2027.html",
+   "au": "435",
+   "img": "https://mawja7.com/meat-distribution-raw-beef-illustrative-2026t.jpg",
+   "k": "مجتمع",
+   "title": "أحكام حبس نافذ في الشطر المتعلق بمجموعة الدشيرة بقضية اللحوم الفاسدة"
+  },
+  {
+   "cls": "c-economy",
+   "u": "eco-spain-gas-fuel-imports-october-2026.html",
+   "au": "432",
+   "img": "https://mawja7.com/refinery-plant-illustrative-2027t.jpg",
+   "k": "اقتصاد",
+   "title": "غاز ومحروقات إسبانيا نحو المغرب تقترب من 20 مليار درهم"
   },
   {
    "cls": "c-society",
@@ -832,46 +872,6 @@
    "img": "https://mawja7.com/bouchawen-health-centre-2026-12-29t.jpg",
    "k": "صحة",
    "title": "إغلاق مركز صحي يحرم 16 ألف نسمة"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-electricity-demand-imports-2026.html",
-   "au": "385",
-   "img": "https://mawja7.com/power-pylons-dusk-2026-12-29t.jpg",
-   "k": "اقتصاد",
-   "title": "واردات الكهرباء ترتفع بأكثر من 31 في المائة"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-larache-old-courthouse-demolition-2026.html",
-   "au": "384",
-   "img": "https://mawja7.com/larache-old-courthouse-demolition-2026-12-29t.jpg",
-   "k": "طنجة",
-   "title": "جدل بعد هدم المحكمة القديمة بالعرائش"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-hague-court-moroccan-asylum-spain-2026.html",
-   "au": "383",
-   "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026t.jpg",
-   "k": "حول العالم",
-   "title": "لاهاي تلغي قرارا بنقل طالب لجوء مغربي"
-  },
-  {
-   "cls": "c-health",
-   "u": "health-food-chemical-residues-monitoring-2026.html",
-   "au": "381",
-   "img": "https://mawja7.com/packed-peppers-market-2026-12-29t.jpg",
-   "k": "صحة",
-   "title": "مراقبة 8,2 ملايين طن من الأغذية"
-  },
-  {
-   "cls": "c-society",
-   "u": "bulletin-2026-12-29-19.html",
-   "au": "382",
-   "img": "",
-   "k": "",
-   "title": "دقيقة مع موجة 7"
   }
  ],
  "hero": {
@@ -909,19 +909,19 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/plain-facade-illustrative-2027.jpg",
-    "u": "pol-moulay-abdellah-commune-public-funds-inquiry-2027.html",
-    "title": "شكاية بتبديد المال العام ضد برلماني بالجديدة أمام قاضي التحقيق",
+    "img": "https://mawja7.com/phone-blank-screen-illustrative-2027.jpg",
+    "u": "sci-greece-under-15-social-media-ban-2027.html",
+    "title": "اليونان تحظر مواقع التواصل على الأطفال دون الخامسة عشرة",
     "whole": false,
     "ar": "",
-    "k": "سياسة",
+    "k": "علوم وتكنولوجيا",
     "d": "1 يناير 2027"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/container-doors-illustrative-2027.jpg",
-    "u": "eco-customs-electronic-seals-transit-2027.html",
-    "title": "الجمارك تطلق مرحلة تجريبية لأختام إلكترونية لتأمين عبور البضائع",
+    "img": "https://mawja7.com/riad-courtyard-illustrative-2027.jpg",
+    "u": "eco-tourism-receipts-142-billion-november-2026.html",
+    "title": "مداخيل الأسفار تبلغ 142,97 مليار درهم إلى متم نونبر بزيادة 13%",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
