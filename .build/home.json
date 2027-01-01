@@ -126,15 +126,27 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
+     "u": "eco-tichka-tunnel-route-abandoned-ouarika-2026.html",
      "wrap": false,
      "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/road-gallery-illustrative-2026t.jpg\" alt=\"ممر طرقي مسقوف بين صفوف أعمدة خرسانية وطريق خال، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "بركة يعلن التخلي عن مسار نفق تيشكا واعتماد «أوريكا» بديلا",
+     "date": "31 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
+     "wrap": true,
+     "cls": "c-economy th",
      "img": "<img src=\"https://mawja7.com/olive-mill-intake-illustrative-2026t.jpg\" alt=\"زيتون أخضر وأسود مجمّع في حاوية استقبال داخل منشأة تحويل\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع",
      "date": "31 دجنبر 2026",
-     "dek": ""
+     "dek": "إغلاق الحسابات الوطنية للفصل الثالث: القيمة المضافة الفلاحية زادت 21,5 في المائة والقطاع الثانوي انكمش 1,2 في المائة"
     },
     {
      "type": "row",
@@ -149,16 +161,16 @@
      "dek": "بيانات الأمم المتحدة للتجارة: من 119.8 مليون دولار سنة 2024 إلى 43.2 مليونا سنة 2025، فيما ارتفعت إسبانيا نحو النصف والتشيك بأكثر من أربعة أضعاف"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "eco-remittances-116-billion-october-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
+     "wrap": false,
+     "cls": "c-economy ",
      "img": "<img src=\"https://mawja7.com/piggy-bank-coins-illustrative-2026pt.jpg\" alt=\"يد تضع قطعة نقدية في حصالة شفافة\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر",
      "date": "30 دجنبر 2026",
-     "dek": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر"
+     "dek": ""
     },
     {
      "type": "card",
@@ -169,18 +181,6 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "بركة: مخزون السدود يضمن سنتين من ماء الشرب بملء 64,5 في المائة",
-     "date": "30 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "eco-roads-maintenance-budget-baraka-parliament-2026.html",
-     "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/road-maintenance-works-2026-12-30t.jpg\" alt=\"أشغال تعبيد طريق جديدة\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "بركة: 3 ملايير درهم سنويا لصيانة الطرق و2781 كيلومترا قيد الأشغال",
      "date": "30 دجنبر 2026",
      "dek": ""
     }
@@ -444,27 +444,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-blood-agency-stock-centres-2026.html",
+     "u": "health-atropine-promopharm-lot-recall-2026.html",
      "wrap": false,
      "cls": "c-health ",
+     "img": "<img src=\"https://mawja7.com/ampoules-glass-illustrative-2026t.jpg\" alt=\"أمبولات زجاجية شفافة ملقاة على رف من الخشب الداكن، صورة توضيحية\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "وكالة الأدوية تسحب دفعات من أتروبين بروموفارم لنتائج غير مطابقة",
+     "date": "31 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-blood-agency-stock-centres-2026.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/blood-bag-transfusion-2026-12-30t.jpg\" alt=\"كيس دم معلق على حاملة محاليل أمام جدار فاتح\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "مخزون كريات الدم يرتفع 92 في المائة ومراكز جهوية جديدة في 2027",
      "date": "30 دجنبر 2026",
-     "dek": ""
+     "dek": "الوكالة المغربية للدم ومشتقاته تعرض حصيلة 2026: المخزون من 6.445 إلى 12.372 كيسا، ونسبة التبرع من 0,76 إلى 1,06 في المائة، وبرنامج بنيات تحتية في 2027 يشمل مراكز جهوية جديدة"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-hospital-upgrade-tenders-701-million-2026.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/tangier-chu-hospital-2026-12-30t.jpg\" alt=\"مبنى المركز الاستشفائي الجامعي بطنجة خلف سياجه الأبيض وأشجار صغيرة\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "الصحة تطلق 65 طلب عروض بـ701.9 مليون درهم في 16 يوما",
      "date": "30 دجنبر 2026",
-     "dek": "رصد للبوابة الرسمية للصفقات العمومية بين 15 و30 دجنبر 2026: 216 حصة ضمن 17 طلبا، و477 مليون درهم منها في تأهيل أربعة مستشفيات، ثلاثة من إعلاناتها في ربع ساعة صباح 30 دجنبر"
+     "dek": ""
     },
     {
      "type": "card",
@@ -477,18 +489,6 @@
      "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة",
      "date": "30 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-bouchawen-rural-health-centre-closure-2026.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/bouchawen-health-centre-2026-12-29t.jpg\" alt=\"مدخل المركز الصحي القروي ببوشاون\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "إغلاق مركز صحي قروي بفجيج يحرم 16 ألف نسمة من الخدمات",
-     "date": "29 دجنبر 2026",
-     "dek": ""
     }
    ]
   },
@@ -498,6 +498,18 @@
    "items": [
     {
      "type": "big",
+     "u": "sci-google-gemini-intrusion-2026.html",
+     "wrap": false,
+     "cls": "c-tech ",
+     "img": "<img src=\"https://mawja7.com/data-centre-aisle-illustrative-2026t.jpg\" alt=\"ممر بين صفوف خزائن خوادم سوداء في مركز بيانات، وعربة عليها شاشة مطفأة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "علوم وتكنولوجيا",
+     "k": "علوم وتكنولوجيا",
+     "title": "جوجل تكشف اختراقا طال نسخا من كود نموذجين من جيميناي",
+     "date": "31 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "sci-narsa-w18-cards-digital-2027.html",
      "wrap": false,
      "cls": "c-tech ",
@@ -507,32 +519,20 @@
      "title": "نارسا ترقمن طلب وتجديد بطاقات W18 ابتداء من يناير 2027",
      "date": "30 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "sci-moroccan-cobra-venom-medulloblastoma-2026.html",
-     "wrap": false,
-     "cls": "c-tech ",
-     "img": "<img src=\"https://mawja7.com/cobra-venom-illustrative-2026-12-29t.jpg\" alt=\"كوبرا برأس مرفوع في بيئة صحراوية\" loading=\"lazy\">",
-     "label": "علوم وتكنولوجيا",
-     "k": "علوم وتكنولوجيا",
-     "title": "سم الكوبرا المغربية يظهر فعالية مخبرية ضد خلايا سرطانية",
-     "date": "29 دجنبر 2026",
-     "dek": ""
     }
    ]
   }
  ],
  "tline": [
   {
-   "u": "eco-gdp-growth-q3-2026-reel.html",
+   "u": "eco-casablanca-tramway-busway-fares-2027-reel.html",
    "date": "1 يناير 2027",
-   "title": "بالأرقام: الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+   "title": "تذكرة الطرامواي بالدار البيضاء ترتفع من 8 إلى 9 دراهم في فاتح يناير"
   },
   {
-   "u": "soc-education-medical-file-permanent-disability-reel.html",
+   "u": "eco-marrakech-menara-airport-11-million-passengers-2026-reel.html",
    "date": "1 يناير 2027",
-   "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة دائمة"
+   "title": "مطار مراكش المنارة يتجاوز 11 مليون مسافر لأول مرة في تاريخه"
   },
   {
    "u": "soc-marrakech-cameras-reel-2026.html",
@@ -540,26 +540,31 @@
    "title": "مراكش توسع شبكة المراقبة إلى 1698 كاميرا بـ150 مليون درهم"
   },
   {
-   "u": "soc-disabled-pupils-medical-certificate-memo-2026.html",
+   "u": "bulletin-2026-12-31-19.html",
    "date": "31 دجنبر 2026",
-   "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة"
+   "title": "دقيقة مع موجة 7 — النشرة المسائية — 31 دجنبر 2026"
   },
   {
-   "u": "culture-lami-darija-improvisation-rabat-2026.html",
+   "u": "pol-rabat-bar-election-annulled-2026.html",
    "date": "31 دجنبر 2026",
-   "title": "لامي دارجة: ارتجال مسرحي كامل بالدارجة أمام جمهور الرباط"
+   "title": "القضاء الإداري يلغي انتخاب الوزاني ويعلن زغلول نقيبا للرباط"
   }
  ],
  "ticker": [
   {
-   "u": "soc-education-medical-file-permanent-disability-reel.html",
+   "u": "eco-marrakech-menara-airport-11-million-passengers-2026-reel.html",
    "date": "1 يناير 2027",
-   "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة دائمة"
+   "title": "مطار مراكش المنارة يتجاوز 11 مليون مسافر لأول مرة في تاريخه"
   },
   {
-   "u": "eco-gdp-growth-q3-2026-reel.html",
+   "u": "eco-casablanca-tramway-busway-fares-2027-reel.html",
    "date": "1 يناير 2027",
-   "title": "بالأرقام: الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+   "title": "تذكرة الطرامواي بالدار البيضاء ترتفع من 8 إلى 9 دراهم في فاتح يناير"
+  },
+  {
+   "u": "tan-tanger-asilah-school-return-5384-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "طنجة-أصيلة: إعادة 5384 تلميذا إلى مقاعد الدراسة"
   },
   {
    "u": "tan-tahaddart-two-units-chinese-consortium-2026.html",
@@ -582,9 +587,44 @@
    "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة"
   },
   {
+   "u": "sci-google-gemini-intrusion-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "جوجل تكشف اختراقا طال نسخا من كود نموذجين من جيميناي"
+  },
+  {
+   "u": "pol-rabat-bar-election-annulled-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "القضاء الإداري يلغي انتخاب الوزاني ويعلن زغلول نقيبا للرباط"
+  },
+  {
+   "u": "health-medicine-imports-12-66-billion-2025.html",
+   "date": "31 دجنبر 2026",
+   "title": "واردات الأدوية تناهز 12,6 مليار درهم و90 في المائة منها مستوردة"
+  },
+  {
+   "u": "health-atropine-promopharm-lot-recall-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "وكالة الأدوية تسحب دفعات من أتروبين بروموفارم لنتائج غير مطابقة"
+  },
+  {
+   "u": "eco-tichka-tunnel-route-abandoned-ouarika-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "بركة يعلن التخلي عن مسار نفق تيشكا واعتماد «أوريكا» بديلا"
+  },
+  {
+   "u": "eco-marrakech-menara-airport-11-million-passengers-2026.html",
+   "date": "31 دجنبر 2026",
+   "title": "مطار مراكش المنارة يتجاوز 11 مليون مسافر لأول مرة في تاريخه"
+  },
+  {
    "u": "eco-gdp-growth-q3-2026-agriculture-2026.html",
    "date": "31 دجنبر 2026",
    "title": "الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع"
+  },
+  {
+   "u": "eco-casablanca-tramway-busway-fares-2027.html",
+   "date": "31 دجنبر 2026",
+   "title": "تذكرة الطرامواي بالدار البيضاء ترتفع من 8 إلى 9 دراهم في يناير"
   },
   {
    "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
@@ -595,6 +635,16 @@
    "u": "culture-lami-darija-improvisation-rabat-2026.html",
    "date": "31 دجنبر 2026",
    "title": "لامي دارجة: ارتجال مسرحي كامل بالدارجة أمام جمهور الرباط"
+  },
+  {
+   "u": "bulletin-2026-12-31-19.html",
+   "date": "31 دجنبر 2026",
+   "title": "دقيقة مع موجة 7 — النشرة المسائية — 31 دجنبر 2026"
+  },
+  {
+   "u": "bulletin-2026-12-31-07.html",
+   "date": "31 دجنبر 2026",
+   "title": "دقيقة مع موجة 7 — النشرة الصباحية — 31 دجنبر 2026"
   },
   {
    "u": "world-nile-reservoirs-satellite-decline-2026.html",
@@ -620,59 +670,17 @@
    "u": "soc-youth-houses-psychological-support-24-2026.html",
    "date": "30 دجنبر 2026",
    "title": "مواكبة نفسية في 24 دار شباب وتأهيل 175 دارا بنهاية الولاية"
-  },
-  {
-   "u": "soc-violent-discipline-children-survey-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "84 في المائة من أطفال المغرب تعرضوا للتأديب العنيف خلال شهر"
-  },
-  {
-   "u": "soc-migrant-deaths-strait-ceuta-report-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "تقرير حقوقي: 443 وفاة في مضيق جبل طارق خلال 2026"
-  },
-  {
-   "u": "soc-marrakech-camera-network-150-million-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "مراكش ترصد 150 مليون درهم لتوسيع شبكة كاميرات المراقبة"
-  },
-  {
-   "u": "soc-casablanca-settat-school-reintegration-16165-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "الدار البيضاء-سطات: إعادة إدماج 16165 تلميذا والأولى وطنيا"
-  },
-  {
-   "u": "sci-narsa-w18-cards-digital-2027.html",
-   "date": "30 دجنبر 2026",
-   "title": "نارسا ترقمن طلب وتجديد بطاقات W18 ابتداء من يناير 2027"
-  },
-  {
-   "u": "pol-moroccan-defence-industry-agency-difaa-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع"
-  },
-  {
-   "u": "pol-collective-lands-elected-officials-laftit-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "لفتيت: منتخبون متورطون في الاعتداء على الأراضي السلالية"
-  },
-  {
-   "u": "health-rural-health-services-four-levels-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "بجيجو: 2221 مؤسسة صحية أولية بالقرى و100 وحدة طبية متنقلة"
-  },
-  {
-   "u": "health-hospital-upgrade-tenders-701-million-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "الصحة تطلق 65 طلب عروض بـ701.9 مليون درهم في 16 يوما"
-  },
-  {
-   "u": "health-blood-agency-stock-centres-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "مخزون كريات الدم يرتفع 92 في المائة ومراكز جهوية جديدة في 2027"
   }
  ],
  "stories": [
+  {
+   "cls": "c-society",
+   "u": "bulletin-2026-12-31-19.html",
+   "au": "418",
+   "img": "",
+   "k": "",
+   "title": "دقيقة مع موجة 7"
+  },
   {
    "cls": "c-culture",
    "u": "culture-lami-darija-improvisation-rabat-2026.html",
@@ -704,6 +712,14 @@
    "img": "https://mawja7.com/port-crane-illustrative-2026t.jpg",
    "k": "اقتصاد",
    "title": "الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين"
+  },
+  {
+   "cls": "c-society",
+   "u": "bulletin-2026-12-31-07.html",
+   "au": "412",
+   "img": "",
+   "k": "",
+   "title": "دقيقة مع موجة 7"
   },
   {
    "cls": "c-tangier",
@@ -744,6 +760,14 @@
    "img": "https://mawja7.com/moroccan-street-daylight-illustrative-2026t.jpg",
    "k": "مجتمع",
    "title": "150 مليون درهم لتوسيع شبكة كاميرات مراكش"
+  },
+  {
+   "cls": "c-society",
+   "u": "bulletin-2026-12-30-19.html",
+   "au": "393",
+   "img": "",
+   "k": "",
+   "title": "دقيقة مع موجة 7"
   },
   {
    "cls": "c-economy",
@@ -835,43 +859,19 @@
   },
   {
    "cls": "c-society",
+   "u": "bulletin-2026-12-29-19.html",
+   "au": "382",
+   "img": "",
+   "k": "",
+   "title": "دقيقة مع موجة 7"
+  },
+  {
+   "cls": "c-society",
    "u": "soc-vocational-training-overhaul-2027-2026.html",
    "au": "380",
    "img": "https://mawja7.com/vocational-training-workshop-2026-12-29t.jpg",
    "k": "مجتمع",
    "title": "مراجعة جذرية للتكوين المهني في 2027"
-  },
-  {
-   "cls": "c-economy",
-   "u": "eco-lekjaa-maroc-telecom-board-chair-2026.html",
-   "au": "379",
-   "img": "https://mawja7.com/lekjaa-portrait-2026-12-29t.jpg",
-   "k": "اقتصاد",
-   "title": "لقجع يرأس مجلس إدارة اتصالات المغرب"
-  },
-  {
-   "cls": "c-world",
-   "u": "world-spain-king-tasks-feijoo-government-2026.html",
-   "au": "378",
-   "img": "https://mawja7.com/spain-king-feijoo-zarzuela-2026-12-29t.jpg",
-   "k": "حول العالم",
-   "title": "ملك إسبانيا يكلّف فييخو بتشكيل الحكومة"
-  },
-  {
-   "cls": "c-tangier",
-   "u": "tan-larache-asilah-light-earthquakes-2026.html",
-   "au": "377",
-   "img": "https://mawja7.com/larache-coast-2026-12-29t.jpg",
-   "k": "طنجة",
-   "title": "هزات خفيفة قبالة العرائش وأصيلة"
-  },
-  {
-   "cls": "c-sports",
-   "u": "sport-botola-league-2026-governance-record.html",
-   "au": "376",
-   "img": "https://mawja7.com/botola-match-players-2026-12-29t.jpg",
-   "k": "رياضة",
-   "title": "نقاش حول حكامة العصبة الاحترافية"
   }
  ],
  "hero": {
@@ -879,9 +879,9 @@
   "layers": [
    {
     "on": true,
-    "img": "https://mawja7.com/eco-gdp-growth-q3-2026-reel-poster.jpg",
-    "u": "eco-gdp-growth-q3-2026-reel.html",
-    "title": "بالأرقام: الفلاحة ترفع نمو الاقتصاد إلى 4,3 في المائة والصناعة تتراجع",
+    "img": "https://mawja7.com/eco-casablanca-tramway-busway-fares-2027-reel-og.jpg",
+    "u": "eco-casablanca-tramway-busway-fares-2027-reel.html",
+    "title": "تذكرة الطرامواي بالدار البيضاء ترتفع من 8 إلى 9 دراهم في فاتح يناير",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
@@ -889,12 +889,12 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/soc-education-medical-file-permanent-disability-reel-poster.jpg",
-    "u": "soc-education-medical-file-permanent-disability-reel.html",
-    "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة دائمة",
+    "img": "https://mawja7.com/eco-marrakech-menara-airport-11-million-passengers-2026-reel-og.jpg",
+    "u": "eco-marrakech-menara-airport-11-million-passengers-2026-reel.html",
+    "title": "مطار مراكش المنارة يتجاوز 11 مليون مسافر لأول مرة في تاريخه",
     "whole": false,
     "ar": "",
-    "k": "مجتمع",
+    "k": "اقتصاد",
     "d": "1 يناير 2027"
    },
    {
@@ -909,22 +909,22 @@
    },
    {
     "on": false,
-    "img": "https://mawja7.com/notebook-blank-pages-illustrative-2026.jpg",
-    "u": "soc-disabled-pupils-medical-certificate-memo-2026.html",
-    "title": "شهادة طبية واحدة طيلة المسار الدراسي للتلاميذ في وضعية إعاقة",
+    "img": "https://mawja7.com/logo-600.png",
+    "u": "bulletin-2026-12-31-19.html",
+    "title": "دقيقة مع موجة 7 — النشرة المسائية — 31 دجنبر 2026",
     "whole": false,
     "ar": "",
-    "k": "مجتمع",
+    "k": "",
     "d": "31 دجنبر 2026"
    },
    {
     "on": false,
-    "img": "https://mawja7.com/lecture-hall-seats-empty-illustrative-2026.jpg",
-    "u": "culture-lami-darija-improvisation-rabat-2026.html",
-    "title": "لامي دارجة: ارتجال مسرحي كامل بالدارجة أمام جمهور الرباط",
+    "img": "https://mawja7.com/wooden-gavel-court-desk-illustrative-2026p.jpg",
+    "u": "pol-rabat-bar-election-annulled-2026.html",
+    "title": "القضاء الإداري يلغي انتخاب الوزاني ويعلن زغلول نقيبا للرباط",
     "whole": false,
     "ar": "",
-    "k": "ثقافة وفن",
+    "k": "سياسة",
     "d": "31 دجنبر 2026"
    }
   ]
