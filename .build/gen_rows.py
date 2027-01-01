@@ -12,6 +12,11 @@ never printed twice on one page. Title and date come from the article page unles
 overrides them. The script refuses to write a row it cannot fill completely, rather than
 leaving a blank in the page.
 """
+# main, 31 Dec 2026: a page enters picks.json, home.json, rows.json or any other list only
+# when its URL answers 200 on the served site - never when the item is built, approved or
+# scheduled. Every dead link on the site came from that one habit. The guard for it is a
+# check that every URL in these registries answers 200 before a push; this comment is the why.
+
 import re, json, os, sys
 
 REG = '.build/rows.json'
