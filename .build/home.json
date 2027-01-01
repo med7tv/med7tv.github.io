@@ -72,6 +72,18 @@
    "items": [
     {
      "type": "big",
+     "u": "pol-moulay-abdellah-commune-public-funds-inquiry-2027.html",
+     "wrap": false,
+     "cls": "c-politics ",
+     "img": "<img src=\"https://mawja7.com/plain-facade-illustrative-2027.jpg\" alt=\"واجهة مبنى حديث بنوافذ مربعة تحت سماء غائمة، صورة توضيحية\" loading=\"lazy\">",
+     "label": "سياسة",
+     "k": "سياسة",
+     "title": "شكاية بتبديد المال العام ضد برلماني بالجديدة أمام قاضي التحقيق",
+     "date": "1 يناير 2027",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "pol-rabat-bar-election-annulled-2026.html",
      "wrap": false,
      "cls": "th ",
@@ -105,18 +117,6 @@
      "title": "المستشارون يصادقون بالإجماع على إحداث وكالة لصناعة الدفاع",
      "date": "30 دجنبر 2026",
      "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "pol-councillors-bill-committee-75-26-2026.html",
-     "wrap": false,
-     "cls": "c-politics ",
-     "img": "<img src=\"https://mawja7.com/laftit-committee-session-2026-12-28t.jpg\" alt=\"وزير الداخلية عبد الوافي لفتيت خلال اجتماع لجنة الداخلية بمجلس النواب\" loading=\"lazy\">",
-     "label": "سياسة",
-     "k": "سياسة",
-     "title": "لجنة الداخلية تمرر قانون المستشارين بموافقة 32 نائبا",
-     "date": "29 دجنبر 2026",
-     "dek": ""
     }
    ]
   },
@@ -138,18 +138,6 @@
     },
     {
      "type": "row",
-     "u": "eco-oncf-seven-extra-caf-trains-150-million-2026.html",
-     "wrap": true,
-     "cls": "c-economy th",
-     "img": "<img src=\"https://mawja7.com/railway-line-illustrative-2026t.jpg\" alt=\"سكة حديد واحدة تنعطف بين تلال جافة وأشجار، صورة توضيحية\" loading=\"lazy\">",
-     "label": "اقتصاد",
-     "k": "اقتصاد",
-     "title": "أونسف تقتني سبعة قطارات إضافية من «كاف» بنحو 150 مليون أورو",
-     "date": "31 دجنبر 2026",
-     "dek": "خيار شراء في عقد مطلع 2025 يرفع الطلبية من 30 إلى 37 قطارا للنقل بين المدن، بسرعة 200 كيلومتر في الساعة وعشر عربات لكل وحدة"
-    },
-    {
-     "type": "row",
      "u": "eco-marrakech-menara-airport-11-million-passengers-2026.html",
      "wrap": true,
      "cls": "th th",
@@ -161,16 +149,16 @@
      "dek": "بلاغ لمطارات المغرب: العتبة تحققت الخميس 31 دجنبر، بعد أيام من تجاوز مطار الدار البيضاء 12 مليون مسافر، و75 شركة طيران تعمل بالمملكة"
     },
     {
-     "type": "card",
+     "type": "row",
      "u": "eco-casablanca-tramway-busway-fares-2027.html",
-     "wrap": false,
-     "cls": "th ",
+     "wrap": true,
+     "cls": "th th",
      "img": "<img src=\"https://mawja7.com/moroccan-coin-illustrative-2026pt.jpg\" alt=\"تذكرة الطرامواي بالدار البيضاء ترتفع من 8 إلى 9 دراهم في يناير\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "تذكرة الطرامواي بالدار البيضاء ترتفع من 8 إلى 9 دراهم في يناير",
      "date": "31 دجنبر 2026",
-     "dek": ""
+     "dek": "تعريفة جديدة بعد 15 سنة من استقرار الأسعار: الاشتراك الشهري من 230 إلى 250 درهما والبطاقة من 15 إلى 30 درهما، وجواز مدينة بـ50 درهما ليوم واحد"
     },
     {
      "type": "card",
@@ -181,6 +169,18 @@
      "label": "اقتصاد",
      "k": "اقتصاد",
      "title": "بركة يعلن التخلي عن مسار نفق تيشكا واعتماد «أوريكا» بديلا",
+     "date": "31 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "eco-oncf-seven-extra-caf-trains-150-million-2026.html",
+     "wrap": false,
+     "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/railway-line-illustrative-2026t.jpg\" alt=\"سكة حديد واحدة تنعطف بين تلال جافة وأشجار، صورة توضيحية\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "أونسف تقتني سبعة قطارات إضافية من «كاف» بنحو 150 مليون أورو",
      "date": "31 دجنبر 2026",
      "dek": ""
     }
@@ -540,17 +540,22 @@
    "title": "دقيقة مع موجة 7 — النشرة الصباحية — 1 يناير 2027"
   },
   {
+   "u": "pol-moulay-abdellah-commune-public-funds-inquiry-2027.html",
+   "date": "1 يناير 2027",
+   "title": "شكاية بتبديد المال العام ضد برلماني بالجديدة أمام قاضي التحقيق"
+  },
+  {
    "u": "eco-customs-electronic-seals-transit-2027.html",
    "date": "1 يناير 2027",
    "title": "الجمارك تطلق مرحلة تجريبية لأختام إلكترونية لتأمين عبور البضائع"
-  },
-  {
-   "u": "health-jerada-silicosis-screening-days-2027.html",
-   "date": "1 يناير 2027",
-   "title": "حملات مجانية للكشف عن السيليكوز بجرادة في ستة أيام من يناير"
   }
  ],
  "ticker": [
+  {
+   "u": "pol-moulay-abdellah-commune-public-funds-inquiry-2027.html",
+   "date": "1 يناير 2027",
+   "title": "شكاية بتبديد المال العام ضد برلماني بالجديدة أمام قاضي التحقيق"
+  },
   {
    "u": "health-jerada-silicosis-screening-days-2027.html",
    "date": "1 يناير 2027",
@@ -665,11 +670,6 @@
    "u": "bulletin-2026-12-31-07.html",
    "date": "31 دجنبر 2026",
    "title": "دقيقة مع موجة 7 — النشرة الصباحية — 31 دجنبر 2026"
-  },
-  {
-   "u": "world-nile-reservoirs-satellite-decline-2026.html",
-   "date": "30 دجنبر 2026",
-   "title": "الأقمار الصناعية ترصد تراجع مخزون بحيرتي سد النهضة وناصر"
   }
  ],
  "stories": [
@@ -909,22 +909,22 @@
    },
    {
     "on": false,
+    "img": "https://mawja7.com/plain-facade-illustrative-2027.jpg",
+    "u": "pol-moulay-abdellah-commune-public-funds-inquiry-2027.html",
+    "title": "شكاية بتبديد المال العام ضد برلماني بالجديدة أمام قاضي التحقيق",
+    "whole": false,
+    "ar": "",
+    "k": "سياسة",
+    "d": "1 يناير 2027"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/container-doors-illustrative-2027.jpg",
     "u": "eco-customs-electronic-seals-transit-2027.html",
     "title": "الجمارك تطلق مرحلة تجريبية لأختام إلكترونية لتأمين عبور البضائع",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
-    "d": "1 يناير 2027"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/mine-tunnel-illustrative-2026.jpg",
-    "u": "health-jerada-silicosis-screening-days-2027.html",
-    "title": "حملات مجانية للكشف عن السيليكوز بجرادة في ستة أيام من يناير",
-    "whole": false,
-    "ar": "",
-    "k": "صحة",
     "d": "1 يناير 2027"
    }
   ]
