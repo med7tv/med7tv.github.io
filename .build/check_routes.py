@@ -10,10 +10,11 @@ article page must be in the sitemap, in the search index and in a section list.
 Usage:
     python3 .build/check_routes.py      # exit 1 and name what is unreachable
 """
+import rows_registry
 import glob, json, os, re, sys
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
-reg = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
+reg = rows_registry.load()
 
 published = set()
 for f in sorted(glob.glob(SITE + '*.html')):
