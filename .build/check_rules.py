@@ -79,7 +79,10 @@ slugs = {os.path.basename(x)[:-5] for x in glob.glob(SITE + '.build/articles/*.j
 # this check fails on two things: a credit printed under a picture, and a picture whose licence
 # needs attribution that is not listed on credits.html. Older figures with no credits.json entry
 # are the known backlog and are counted, not blocked.
-LICENCE = re.compile(r'CC[ -]?BY|BY-SA|BY-NC|BY-ND|رخصة|Wikimedia|ويكيميديا|©', re.I)
+# 1 Jan 2027: «رخصة» matched inside «بالرخصة» (a building permit) in the note on
+# soc-rural-partial-permits-2027, where the story is about permits. A credit line writes
+# «رخصة CC BY-SA 4.0», so the word has to stand on its own.
+LICENCE = re.compile(r'CC[ -]?BY|BY-SA|BY-NC|BY-ND|(?<![\u0621-\u064A])رخصة|Wikimedia|ويكيميديا|©', re.I)
 CREDITNOTE = re.compile(r'\(\s*صورة\s*:|صورة\s*:|\(\s*خريطة\s*:|خريطة\s*:')
 upscaled, captioned, credited, creditnote, label, label_legacy, pages = [], [], [], [], [], [], 0
 # 31 Dec 2026: a licence that REQUIRES attribution (CC BY-SA and the like) must be visible to the
