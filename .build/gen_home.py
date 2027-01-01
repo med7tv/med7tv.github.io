@@ -14,6 +14,7 @@ the build rather than leaving a blank on the front page.
 # scheduled. Every dead link on the site came from that one habit. The guard for it is a
 # check that every URL in these registries answers 200 before a push; this comment is the why.
 
+import rows_registry
 import re, json, sys
 
 REG = '.build/home.json'
