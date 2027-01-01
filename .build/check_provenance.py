@@ -92,6 +92,22 @@ def provenance(credits, images, images_by_file, name):
         # own count, because a recorded decision is not the same as no trail at all.
         # 1 Jan 2027 (main, 06:10): an agency picture whose agency the desk could name is the
         # same shape - a record that says where it came from and that no licence can be printed.
+        # main, 1 Jan 2027 (18:21): a site that makes its own graphics has to be able to say
+        # so. An own-production frame names the file it was cut from (or the Pexels ids of the
+        # stills it was composed from), and every one of those sources must itself carry a class
+        # this guard accepts. A frame with no stated source, or a source that is uncredited,
+        # still fails: the class records a chain, it does not stand in for one.
+        if (row.get('provenance') or '').startswith('own:'):
+            _srcs = [t.strip() for t in re.split(r'[+,]', row.get('provenance')[4:].strip()) if t.strip()]
+            _ok = bool(_srcs)
+            for _t in _srcs:
+                if re.fullmatch(r'pexels:\d{4,}', _t, re.I):
+                    continue
+                _sub = provenance(credits, images, images_by_file, _t)
+                if not (_sub and _sub[1]):
+                    _ok = False
+                    break
+            return 'own production (%s)' % (row.get('provenance') or '')[4:][:32], _ok
         if (row.get('provenance') or '').startswith('agency:'):
             return 'agency-sourced, no printable licence (%s)' % (row.get('provenance') or '')[7:][:24], True
         if (row.get('provenance') or '').startswith('desk:outlet-sourced-28dec'):
