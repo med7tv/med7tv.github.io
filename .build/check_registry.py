@@ -15,6 +15,7 @@ a story in no list.
 Usage:
     python3 .build/check_registry.py     # exit 1 and name the stories that are adrift
 """
+import rows_registry
 import glob
 import json
 import os
@@ -24,7 +25,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE) + '/'
 
-reg = json.load(open(SITE + '.build/rows.json', encoding='utf8'))
+reg = rows_registry.load()
 inorder = set()
 for page, spec in reg['sections'].items():
     inorder |= set(spec['order'])
