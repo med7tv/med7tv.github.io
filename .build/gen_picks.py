@@ -9,6 +9,11 @@ Which five stories are picked is an editorial choice and lives in the registry a
 of ids. Only the markup is generated, so a pick can no longer be five blocks of copied
 HTML. A pick that cannot be filled stops the build.
 """
+# main, 31 Dec 2026: a page enters picks.json, home.json, rows.json or any other list only
+# when its URL answers 200 on the served site - never when the item is built, approved or
+# scheduled. Every dead link on the site came from that one habit. The guard for it is a
+# check that every URL in these registries answers 200 before a push; this comment is the why.
+
 import re, json, sys
 
 REG = '.build/picks.json'
