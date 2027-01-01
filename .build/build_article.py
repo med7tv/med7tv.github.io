@@ -129,7 +129,13 @@ def newest_article():
     rows = json.load(open(SITE + '.build/clips.json', encoding='utf8'))
     for r in sorted(rows, key=lambda r: -r['n']):
         page = r['u']
-        if os.path.isfile(SITE + page) and '<figure class="fig">' in rd(page):
+        if not os.path.isfile(SITE + page):
+            continue
+        t = rd(page)
+        # 1 Jan 2027: the newest sixteen pages carry the g3c related grid, whose block this
+        # builder does not know how to cut; a template has to be a page it can cut, or every
+        # build stops at «related cards not found».
+        if '<figure class="fig">' in t and '<div class="g3">' in t:
             return page
     return max(rows, key=lambda r: r['n'])['u']
 
@@ -951,7 +957,10 @@ def main(argv):
                 ['.build/apply_structured.py', '--changed'], ['.build/check_structured.py'],
                 ['.build/check_audio_map.py'], ['.build/check_clips_agree.py'], ['.build/check_audio_fresh.py', '--warn'],
                 ['.build/check_rules.py'],
-                ['.build/check_topics.py'], ['.build/check_safe.py']):
+                ['.build/check_topics.py'], ['.build/check_safe.py'],
+                # 1 Jan 2027 (main, 07:27): a page a reader can open and search cannot find is
+                # the fault that cost us eleven pages this morning. The guard has the last word.
+                ['.build/check_searchable.py']):
         rc = subprocess.run([sys.executable, SITE + cmd[0]] + cmd[1:]).returncode
         print('%-24s exit %d' % (cmd[0], rc))
         if rc != 0:
