@@ -2,9 +2,10 @@
  "sections": {
   "health.html": {
    "groups": [
-    59
+    60
    ],
    "order": [
+    "health-shellfish-harvest-ban-dakhla-2027.html",
     "health-hospital-working-hours-review-2027.html",
     "health-doctors-regional-disparity-2027.html",
     "health-jerada-silicosis-screening-days-2027.html",
@@ -576,6 +577,14 @@
    "u": "health-hospital-working-hours-review-2027.html",
    "dek": "مديرية الموارد البشرية تدعو إلى اجتماع تقني لبلورة تصور جديد لزمن العمل وتعويضات الحراسة والمداومة، في أفق مرسوم تطبيقي للمادة 13 من القانون 09.22",
    "img": "<img src=\"https://mawja7.com/clock-face-illustrative-2027t.jpg\" alt=\"قرص ساعة جدارية بيضاء بأرقام بارزة على خلفية صفراء\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
+  },
+  "health.html|health-shellfish-harvest-ban-dakhla-2027.html": {
+   "u": "health-shellfish-harvest-ban-dakhla-2027.html",
+   "dek": "الوزارة المكلفة بالصيد البحري أعلنت المنع بعد رصد مواد بيولوجية بحرية سامة بكميات غير طبيعية، ودعت المستهلكين إلى عدم اقتناء الصدفيات إلا معبأة وبملصقات صحية",
+   "img": "<img src=\"https://mawja7.com/oyster-shells-illustrative-2027.jpg\" alt=\"كومة أصداف محار طازجة\" loading=\"lazy\">",
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
