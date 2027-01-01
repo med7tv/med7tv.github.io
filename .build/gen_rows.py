@@ -17,6 +17,7 @@ leaving a blank in the page.
 # scheduled. Every dead link on the site came from that one habit. The guard for it is a
 # check that every URL in these registries answers 200 before a push; this comment is the why.
 
+import rows_registry
 import re, json, os, sys
 
 REG = '.build/rows.json'
@@ -88,7 +89,7 @@ def row_html(u, r):
 
 
 def main():
-    reg = json.load(open(REG, encoding='utf8'))
+    reg = rows_registry.load()
     problems, changed = [], 0
     for page, spec in reg['sections'].items():
         if not os.path.exists(page):
