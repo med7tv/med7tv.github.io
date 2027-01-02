@@ -78,7 +78,9 @@ def rows_of(site):
 def main(site='.'):
     site = site.rstrip('/') + '/'
     pages = sorted(f for f in os.listdir(site) if f.endswith('.html'))
-    credits = json.load(open(os.path.join(site, '.build/credits.json'), encoding='utf8'))
+    sys.path.insert(0, os.path.join(site, '.build'))
+    import credits_registry
+    credits = credits_registry.load(site)
     cc = {f: v for f, v in credits.items() if re.search(r'CC BY', v.get('licence') or '', re.I)}
     rows = rows_of(site)
 
