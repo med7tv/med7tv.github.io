@@ -1044,6 +1044,30 @@ def main(argv):
             if _rc != 0:
                 print('STOPPED: repair_registry failed; the page would stay half-published')
                 return 1
+            # 2 Jan 2027 (main): gen_picks rewrites the «اختيارات التحرير» box on all nine
+            # section fronts, and a publish that pushes only the story's own section leaves the
+            # other eight carrying the previous picks. That is the half-published shape one
+            # level up, so the picks are regenerated here, before the fronts go up, and the
+            # push list is written out for the publisher to use verbatim.
+            for _g in ('.build/gen_picks.py', '.build/gen_fresh.py'):
+                _rc = subprocess.run([sys.executable, SITE + _g]).returncode
+                print('%-24s exit %d' % (_g, _rc))
+                if _rc != 0:
+                    print('STOPPED: %s failed; the fronts would carry stale picks' % _g)
+                    return 1
+            _fronts = ['tangier.html', 'politics.html', 'economy.html', 'sports.html',
+                       'culture.html', 'world.html', 'society.html', 'health.html', 'tech.html']
+            _sec_page = SITE + '.build/rows-' + schema.SECTIONS[d['section']][0].replace('.html', '') + '.json'
+            _rows_name = '.build/rows-' + schema.SECTIONS[d['section']][0].replace('.html', '') + '.json'
+            _list = [page] + _fronts + [_rows_name, 'published.html', 'brief.html', 'sitemap.xml',
+                                        'feed.xml', 'search-index-1.js', 'search-index-2.js',
+                                        'search-text-1.js', 'search-text-2.js', 'search-text-3.js',
+                                        'search-text-4.js', 'search-text-5.js', 'search-text-6.js',
+                                        'search-text-7.js']
+            with open('/tmp/push_after_build.txt', 'w', encoding='utf8') as _fh:
+                _fh.write('\n'.join(_list) + '\n')
+            print('push list written    /tmp/push_after_build.txt (%d files, incl. all nine fronts)'
+                  % len(_list))
         elif _wait:
             print('DEPLOY NOT SEEN: %s did not answer 200 within %ds; nothing was repaired and this'
                   ' page is NOT published' % (_url, _wait))
