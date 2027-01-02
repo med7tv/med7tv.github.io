@@ -2,9 +2,10 @@
  "sections": {
   "economy.html": {
    "groups": [
-    80
+    81
    ],
    "order": [
+    "eco-mandarin-prices-citrus-production-drop-2027.html",
     "health-amo-financing-report-private-sector-2027-reel.html",
     "eco-onee-kontrolmatik-contract-termination-2027.html",
     "eco-rice-safeguard-duty-2027.html",
@@ -1298,6 +1299,14 @@
    "title": "تقرير: 91 في المائة من نفقات التأمين المفوترة تؤول إلى القطاع الخاص",
    "date": "2 يناير 2027",
    "label": "اقتصاد"
+  },
+  "economy.html|eco-mandarin-prices-citrus-production-drop-2027.html": {
+   "u": "eco-mandarin-prices-citrus-production-drop-2027.html",
+   "dek": "تقرير للمكتب الأمريكي للشؤون الفلاحية يتوقع تراجع إنتاج الحوامض بنحو 19 في المائة هذا الموسم، والمندرين بنسبة 20 في المائة إلى 920 ألف طن",
+   "img": "<img src=\"https://mawja7.com/mandarins-pile-illustrative-2027.jpg\" alt=\"سعر المندرين يبلغ 12 درهما للكيلوغرام مع تراجع إنتاج الحوامض\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "th"
   }
  }
 }
