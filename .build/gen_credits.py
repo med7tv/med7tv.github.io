@@ -98,7 +98,9 @@ def title_of(row, frame):
 
 
 def load():
-    credits = json.load(open(SITE + '.build/credits.json', encoding='utf8'))
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import credits_registry
+    credits = credits_registry.load(SITE)
     images = json.load(open(SITE + '.build/images.json', encoding='utf8'))
     by_file = {}
     for key, row in images.items():
