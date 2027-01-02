@@ -2,9 +2,10 @@
  "sections": {
   "economy.html": {
    "groups": [
-    81
+    82
    ],
    "order": [
+    "eco-mandarin-prices-citrus-production-drop-2027-reel.html",
     "eco-mandarin-prices-citrus-production-drop-2027.html",
     "health-amo-financing-report-private-sector-2027-reel.html",
     "eco-onee-kontrolmatik-contract-termination-2027.html",
@@ -1307,6 +1308,16 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "th"
+  },
+  "economy.html|eco-mandarin-prices-citrus-production-drop-2027-reel.html": {
+   "u": "eco-mandarin-prices-citrus-production-drop-2027-reel.html",
+   "dek": "تقرير للمكتب الأمريكي للشؤون الفلاحية بالرباط، صادر في 18 دجنبر 2026، يتوقع تراجع إنتاج الحوامض بنحو 19 في المائة هذا الموسم، والمندرين واليوسفي بنسبة 20 في المائة إلى 920 ألف طن، بعد موجات حر بلغت 46 درجة وفقدان 12 في المائة من المساحات المزروعة",
+   "img": "<img src=\"https://mawja7.com/eco-mandarin-prices-citrus-production-drop-2027-reel-poster.jpg\" alt=\"لقطة من شريط موجة 7 عن تراجع إنتاج الحوامض\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "th",
+   "title": "تقرير رسمي أمريكي يتوقع تراجع إنتاج الحوامض 19 في المائة والمندرين واليوسفي إلى 920 ألف طن",
+   "date": "2 يناير 2027"
   }
  }
 }
