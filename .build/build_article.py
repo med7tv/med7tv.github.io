@@ -201,18 +201,20 @@ def build_page(d, date_ar, next_row, rel_rows):
                     return x
         return ''
 
-    _srcs, _held = [], []
-    for _s in (d.get('sources') or []):
-        _nm = (_s.get('name') or '').strip()
-        if (_s.get('url') or '').strip() or not _nm:
+    # 2 Jan 2027 (main): the printed source line is a FIELD in the record, not something the
+    # builder derives from whether a source happens to carry a URL. A record says what its page
+    # prints; the builder prints that and nothing else, so a rebuild cannot silently delete an
+    # attribution. An outlet's name in the field is refused loudly, never dropped quietly.
+    _srcs = []
+    for _nm in (d.get('printed_sources') or []):
+        _nm = (_nm or '').strip()
+        if not _nm:
             continue
         _hit = _names_an_outlet(_nm)
         if _hit:
-            _held.append((_nm, _hit))
-            continue
+            raise SystemExit('printed_sources: a line the record asks the page to print names %s: %s'
+                             % (_hit, _nm[:70]))
         _srcs.append(_nm)
-    for _nm, _hit in _held:
-        print('source held back    ', 'names %s: %s' % (_hit, _nm[:60]))
     srcs = ''.join(
         '<p class="srcs" dir="auto" style="font-size:15px;color:#666;padding:8px 0 0">'
         'المصدر: %s</p>' % html.escape(_nm) for _nm in _srcs)
