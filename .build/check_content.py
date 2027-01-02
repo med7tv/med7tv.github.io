@@ -486,7 +486,10 @@ def check_hygiene(problems, warnings, page=None):
             i = max(0, m.start() - 25)
             problems.append(f'hygiene: {f}: raw URL printed {body[i:m.start() + 45]!r}')
 
-        if f != 'credits.html':
+        # 2 Jan 2027: credits.html became the way in to credits-1.html..credits-4.html, and
+        # those pages ARE the credits list, so they carry the same licence links the single
+        # page always did. Exempt the whole family, not just the old name.
+        if not (f == 'credits.html' or re.match(r'credits-\d+\.html$', f)):
             out = OUTBOUND.findall(s)
             if out:
                 problems.append(f'hygiene: {f}: {len(out)} outbound link(s) to another site, '
@@ -661,6 +664,14 @@ def check_body_figure(problems, warnings):
             if 'class="bplayer"' not in s:
                 problems.append(f'bodyfig: {f}: a bulletin edition with no player - nothing to listen to')
             continue
+        # 2 Jan 2027 (main): a reel page carries its picture as a film, not a figure - the
+        # stills are the video's frames and the page deliberately has no figure at all. Its
+        # "picture" is the <video> with a poster, so that is what this rule asks a reel for.
+        if f.endswith('-reel.html'):
+            if re.search(r'<video[^>]*poster="[^"]+"', s):
+                continue
+            problems.append(f'bodyfig: {f}: a reel page with no poster on its player')
+            continue
         i = s.find('</h1>')
         body = s[i:] if i > 0 else s
         m = re.search(r'<figure class="fig">(.*?)</figure>', body, re.S)
@@ -727,7 +738,17 @@ def check_credit_registry(problems, warnings):
                     'our own copy, so the photo page was never recorded' % (f, name))
             warnings.append(note)
             print(note)
+        # 2 Jan 2027 (main): 143 frames pre-date the rule and nobody can attribute them now.
+        # They are named one by one in .build/legacy_credit_pool.json and the guard accepts
+        # THAT LIST and nothing else: a frame that is not on it and has no credits row still
+        # fails, so no new picture can slip in behind the exemption.
+        _legacy_pool = set()
+        _lp = '.build/legacy_credit_pool.json'
+        if os.path.exists(_lp):
+            _legacy_pool = set(json.load(open(_lp, encoding='utf8')).get('files') or [])
         missing = []
+        if not row and name in _legacy_pool:
+            continue
         if not row:
             missing.append('no credit entry')
         elif not (row.get('source') or '').strip():
