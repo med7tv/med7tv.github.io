@@ -2,9 +2,10 @@
  "sections": {
   "tech.html": {
    "groups": [
-    32
+    33
    ],
    "order": [
+    "sci-chaabi-bank-netherlands-data-breach-2027.html",
     "sci-oncorad-robotic-horseshoe-kidney-tangier-2027.html",
     "sci-greece-under-15-social-media-ban-2027.html",
     "sci-google-gemini-intrusion-2026.html",
@@ -307,6 +308,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "tech.html|sci-chaabi-bank-netherlands-data-breach-2027.html": {
+   "u": "sci-chaabi-bank-netherlands-data-breach-2027.html",
+   "dek": "البنك أعلن على موقعه تعرض منصته لاختراق بيانات شخصية يومي 27 و28 دجنبر وإغلاقها مؤقتا، ودعا زبناءه إلى الحذر من الرسائل المزيفة",
+   "img": "<img src=\"https://mawja7.com/closed-door-handle-illustrative-2027t.jpg\" alt=\"اختراق منصة البنك الشعبي بهولندا واحتمال نسخ ملف الزبناء كاملا\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "th"
   }
  }
 }
