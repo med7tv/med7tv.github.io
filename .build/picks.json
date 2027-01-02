@@ -142,22 +142,22 @@
   ],
   "health.html": [
    {
-    "u": "health-shellfish-harvest-ban-dakhla-2027.html",
+    "u": "health-amo-financing-report-private-sector-2027-reel.html",
     "n": 1,
+    "k": "صحة",
+    "title": "تقرير: 91 في المائة من نفقات التأمين المفوترة تؤول إلى القطاع الخاص"
+   },
+   {
+    "u": "health-shellfish-harvest-ban-dakhla-2027.html",
+    "n": 2,
     "k": "صحة",
     "title": "منع جمع وتسويق الصدفيات بثلاث مناطق مصنفة بالداخلة"
    },
    {
     "u": "health-hospital-working-hours-review-2027.html",
-    "n": 2,
-    "k": "صحة",
-    "title": "الصحة تدعو النقابات إلى لقاء حول مواقيت العمل في 18 يناير"
-   },
-   {
-    "u": "health-doctors-regional-disparity-2027.html",
     "n": 3,
     "k": "صحة",
-    "title": "فجوة التغطية الطبية بين الجهات تتسع إلى 4,6 مرات في 2024"
+    "title": "الصحة تدعو النقابات إلى لقاء حول مواقيت العمل في 18 يناير"
    }
   ],
   "tech.html": [
