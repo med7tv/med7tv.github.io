@@ -2,7 +2,7 @@
  "sections": {
   "economy.html": {
    "groups": [
-    76
+    77
    ],
    "order": [
     "eco-onee-kontrolmatik-contract-termination-2027.html",
@@ -82,7 +82,9 @@
     "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
     "eco-parliament-car-rental-tender-december.html",
     "eco-interior-circular-3365-unbuilt-land-tax.html",
-    "eco-crypto-half-value-slide.html"
+    "eco-crypto-half-value-slide.html",
+    "eco-casablanca-tramway-busway-fares-2027-reel.html",
+    "eco-marrakech-menara-airport-11-million-passengers-2026-reel.html"
    ],
    "lead": 1,
    "older": [
@@ -1265,6 +1267,22 @@
    "u": "eco-rice-import-safeguard-duty-2027-reel.html",
    "dek": "إعلان عمومي لوزارة التجارة الخارجية صادر بالرباط في 31 دجنبر 2026 يفرض الرسم مدة ثلاث سنوات، بحصة سنوية تبدأ بـ80 ألف طن وترتفع إلى 88,200 طن في السنة الثالثة، بعد تحقيق فُتح في أبريل 2026 وأُغلق في د",
    "img": "<img src=\"https://mawja7.com/eco-rice-import-safeguard-duty-2027-reel-postert.jpg\" alt=\"حقل أرز عند الغروب، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-casablanca-tramway-busway-fares-2027-reel.html": {
+   "u": "eco-casablanca-tramway-busway-fares-2027-reel.html",
+   "dek": "تعتمد شبكتا كازا طرامواي وكازا باصواي بالدار البيضاء تعريفة جديدة ابتداء من فاتح يناير 2027، بعد 15 سنة من استقرار الأسعار، ترتفع بموجبها تذكرة الرحلة الواحدة من 8 إلى 9 دراهم والاشتراك الشهري من 230 ",
+   "img": "<img src=\"https://mawja7.com/eco-casablanca-tramway-busway-fares-2027-reel-poster.jpg\" alt=\"إطار توضيحي من الفيديو\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "c-economy th"
+  },
+  "economy.html|eco-marrakech-menara-airport-11-million-passengers-2026-reel.html": {
+   "u": "eco-marrakech-menara-airport-11-million-passengers-2026-reel.html",
+   "dek": "أعلنت مطارات المغرب أن مطار مراكش المنارة تجاوز، لأول مرة في تاريخه، عتبة 11 مليون مسافر يوم الخميس 31 دجنبر 2026، بعد أيام قليلة من تجاوز مطار محمد الخامس بالدار البيضاء عتبة 12 مليون مسافر، وهو رقم ",
+   "img": "<img src=\"https://mawja7.com/eco-marrakech-menara-airport-11-million-passengers-2026-reel-poster.jpg\" alt=\"إطار توضيحي من الفيديو\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
