@@ -126,38 +126,38 @@
    "items": [
     {
      "type": "big",
-     "u": "eco-marrakech-menara-airport-11-million-passengers-2026.html",
+     "u": "eco-mandarin-prices-citrus-production-drop-2027.html",
      "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/airport-terminal-illustrative-2026t.jpg\" alt=\"واجهة مبنى مطار حديث بسقف معدني منحن\" loading=\"lazy\">",
+     "cls": "th ",
+     "img": "<img src=\"https://mawja7.com/mandarins-pile-illustrative-2027.jpg\" alt=\"سعر المندرين يبلغ 12 درهما للكيلوغرام مع تراجع إنتاج الحوامض\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
-     "title": "مطار مراكش المنارة يتجاوز 11 مليون مسافر لأول مرة في تاريخه",
-     "date": "31 دجنبر 2026",
+     "title": "سعر المندرين يبلغ 12 درهما للكيلوغرام مع تراجع إنتاج الحوامض",
+     "date": "2 يناير 2027",
      "dek": ""
     },
     {
      "type": "card",
-     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
+     "u": "health-amo-financing-report-private-sector-2027-reel.html",
      "wrap": false,
-     "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/port-crane-illustrative-2026t.jpg\" alt=\"رافعات حاويات في ميناء مع صناديق مصفاة\" loading=\"lazy\">",
+     "cls": "th ",
+     "img": "<img src=\"https://mawja7.com/health-amo-financing-report-private-sector-2027-reel-poster.jpg\" alt=\"لقطة من شريط موجة 7 عن التأمين الصحي والقطاع الخاص\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
-     "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة",
-     "date": "31 دجنبر 2026",
+     "title": "تقرير: 91 في المائة من نفقات التأمين المفوترة تؤول إلى القطاع الخاص",
+     "date": "2 يناير 2027",
      "dek": ""
     },
     {
      "type": "card",
-     "u": "eco-remittances-116-billion-october-2026.html",
+     "u": "eco-onee-kontrolmatik-contract-termination-2027.html",
      "wrap": false,
      "cls": "c-economy ",
-     "img": "<img src=\"https://mawja7.com/piggy-bank-coins-illustrative-2026pt.jpg\" alt=\"يد تضع قطعة نقدية في حصالة شفافة\" loading=\"lazy\">",
+     "img": "<img src=\"https://mawja7.com/substation-illustrative-2027t.jpg\" alt=\"أبراج ومعدات محطة كهربائية عالية التوتر تحت سماء صافية\" loading=\"lazy\">",
      "label": "اقتصاد",
      "k": "اقتصاد",
-     "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر",
-     "date": "30 دجنبر 2026",
+     "title": "المكتب الوطني للكهرباء يفسخ عقدين مع شركة كونترولماتيك التركية",
+     "date": "1 يناير 2027",
      "dek": ""
     }
    ]
@@ -501,6 +501,16 @@
  ],
  "tline": [
   {
+   "u": "health-amo-financing-report-private-sector-2027-reel.html",
+   "date": "2 يناير 2027",
+   "title": "تقرير: 91 في المائة من نفقات التأمين المفوترة تؤول إلى القطاع الخاص"
+  },
+  {
+   "u": "eco-mandarin-prices-citrus-production-drop-2027.html",
+   "date": "2 يناير 2027",
+   "title": "سعر المندرين يبلغ 12 درهما للكيلوغرام مع تراجع إنتاج الحوامض"
+  },
+  {
    "u": "world-iran-strikes-arab-states-missile-threats-2027.html",
    "date": "2 يناير 2027",
    "title": "هجمات صاروخية تطال ثماني دول عربية بعد ضربات أمريكية على إيران"
@@ -514,16 +524,6 @@
    "u": "sci-oncorad-robotic-horseshoe-kidney-tangier-2027.html",
    "date": "1 يناير 2027",
    "title": "أونكوراد تعلن أول استئصال روبوتي لكلية حدوة الحصان بطنجة"
-  },
-  {
-   "u": "eco-customs-finance-law-2027-meat-imports-exemption.html",
-   "date": "1 يناير 2027",
-   "title": "قانون المالية 2027: إعفاء المواشي واللحوم من الرسوم والضريبة"
-  },
-  {
-   "u": "eco-direct-support-electricity-bills-january-2027.html",
-   "date": "1 يناير 2027",
-   "title": "الدعم الاجتماعي المباشر 600 درهم وتغطية الكهرباء تبدأ مع يناير"
   }
  ],
  "ticker": [
@@ -536,6 +536,16 @@
    "u": "health-amo-financing-report-private-sector-2027.html",
    "date": "2 يناير 2027",
    "title": "تقرير: 91 في المائة من نفقات التأمين تؤول إلى القطاع الخاص"
+  },
+  {
+   "u": "health-amo-financing-report-private-sector-2027-reel.html",
+   "date": "2 يناير 2027",
+   "title": "تقرير: 91 في المائة من نفقات التأمين المفوترة تؤول إلى القطاع الخاص"
+  },
+  {
+   "u": "eco-mandarin-prices-citrus-production-drop-2027.html",
+   "date": "2 يناير 2027",
+   "title": "سعر المندرين يبلغ 12 درهما للكيلوغرام مع تراجع إنتاج الحوامض"
   },
   {
    "u": "tan-tangier-global-cities-index-2026.html",
@@ -636,16 +646,6 @@
    "u": "eco-direct-support-electricity-bills-january-2027.html",
    "date": "1 يناير 2027",
    "title": "الدعم الاجتماعي المباشر 600 درهم وتغطية الكهرباء تبدأ مع يناير"
-  },
-  {
-   "u": "eco-customs-finance-law-2027-meat-imports-exemption.html",
-   "date": "1 يناير 2027",
-   "title": "قانون المالية 2027: إعفاء المواشي واللحوم من الرسوم والضريبة"
-  },
-  {
-   "u": "eco-customs-electronic-seals-transit-2027.html",
-   "date": "1 يناير 2027",
-   "title": "الجمارك تطلق مرحلة تجريبية لأختام إلكترونية لتأمين عبور البضائع"
   }
  ],
  "stories": [
@@ -855,6 +855,26 @@
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/health-amo-financing-report-private-sector-2027-reel-poster.jpg",
+    "u": "health-amo-financing-report-private-sector-2027-reel.html",
+    "title": "تقرير: 91 في المائة من نفقات التأمين المفوترة تؤول إلى القطاع الخاص",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "2 يناير 2027"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/mandarins-pile-illustrative-2027.jpg",
+    "u": "eco-mandarin-prices-citrus-production-drop-2027.html",
+    "title": "سعر المندرين يبلغ 12 درهما للكيلوغرام مع تراجع إنتاج الحوامض",
+    "whole": false,
+    "ar": "",
+    "k": "اقتصاد",
+    "d": "2 يناير 2027"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/city-night-illustrative-2027.jpg",
     "u": "world-iran-strikes-arab-states-missile-threats-2027.html",
     "title": "هجمات صاروخية تطال ثماني دول عربية بعد ضربات أمريكية على إيران",
@@ -881,26 +901,6 @@
     "whole": false,
     "ar": "",
     "k": "علوم وتكنولوجيا",
-    "d": "1 يناير 2027"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/sheep-hillside-illustrative-2027.jpg",
-    "u": "eco-customs-finance-law-2027-meat-imports-exemption.html",
-    "title": "قانون المالية 2027: إعفاء المواشي واللحوم من الرسوم والضريبة",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "1 يناير 2027"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/light-bulb-warm-illustrative-2027.jpg",
-    "u": "eco-direct-support-electricity-bills-january-2027.html",
-    "title": "الدعم الاجتماعي المباشر 600 درهم وتغطية الكهرباء تبدأ مع يناير",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
     "d": "1 يناير 2027"
    }
   ]
