@@ -2,9 +2,10 @@
  "sections": {
   "economy.html": {
    "groups": [
-    82
+    83
    ],
    "order": [
+    "eco-textile-leather-exports-decline-ten-months-2026.html",
     "eco-mandarin-prices-citrus-production-drop-2027-reel.html",
     "eco-mandarin-prices-citrus-production-drop-2027.html",
     "health-amo-financing-report-private-sector-2027-reel.html",
@@ -1318,6 +1319,14 @@
    "cls": "th",
    "title": "تقرير رسمي أمريكي يتوقع تراجع إنتاج الحوامض 19 في المائة والمندرين واليوسفي إلى 920 ألف طن",
    "date": "2 يناير 2027"
+  },
+  "economy.html|eco-textile-leather-exports-decline-ten-months-2026.html": {
+   "u": "eco-textile-leather-exports-decline-ten-months-2026.html",
+   "dek": "مذكرة الظرفية الاقتصادية لشهر دجنبر تسجل انخفاض صادرات القطاع إلى 36,2 مليار درهم في عشرة أشهر وتراجع حصتها إلى 8,4 في المائة",
+   "img": "<img src=\"https://mawja7.com/knit-fabric-roll-illustrative-2027t.jpg\" alt=\"صادرات النسيج والجلد تتراجع 4,1 في المائة وحدها بين القطاعات\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "th"
   }
  }
 }
