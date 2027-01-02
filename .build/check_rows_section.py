@@ -71,6 +71,25 @@ def main():
         elif CITY not in secs and said not in secs:
             problems.append('%s: its page says %s but it is listed only in %s'
                             % (u, said, ', '.join(sorted(secs))))
+    # 2 Jan 2027 (main): repair_registry wrote a row with no image and the home page showed a
+    # card with an empty picture slot. A row whose page carries a figure must carry that figure,
+    # or the list that draws it renders a blank box - so it fails here, at build time.
+    for f in sorted(glob.glob(SITE + 'rows-*.json')):
+        try:
+            reg = json.load(open(f, encoding='utf8'))
+        except Exception:
+            continue
+        for key, row in (reg.get('rows') or {}).items():
+            u = row.get('u') or key.split('|')[-1]
+            page = SITE + u
+            if not os.path.exists(page):
+                continue
+            html = open(page, encoding='utf8').read()
+            # a reel carries its picture as a video poster, an article as a <figure>: either
+            # way the card must show it
+            has_fig = '<figure' in html or 'poster=' in html
+            if has_fig and not (row.get('img') or '').strip():
+                problems.append('%s: its page carries a figure but its row has no picture' % u)
     if problems:
         for p in problems:
             print('FAIL', p)
