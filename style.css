@@ -256,3 +256,4 @@ body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
 /* 2 Jan 2027 (Drissi, final): no mark on any picture. The chip inside an article figure is hidden;
    the section chip above the headline (.chip) is a different element and is untouched. */
 .fig .ph span{display:none}
+.ar-d{display:block;font-size:13px;color:var(--mut);font-weight:400;margin-top:2px}
