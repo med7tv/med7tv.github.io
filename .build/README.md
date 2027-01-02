@@ -718,3 +718,23 @@ Two things stop it, and both are in the path now:
 Files over about 100 KB wedge the editor (the page never goes idle and the fill times out with
 "tab 1 is busy running the page's own JavaScript"). Those go by the upload route, `up.sh`,
 which also takes an explicit commit message. clips.json and idx.js both went that way.
+
+## When a picture needs a note under it
+
+Main, 2 Jan 2027 (12:07). A note goes under a picture only when a reader could take that
+picture for the event itself: a stock corridor standing in for a named prison, an ochre
+building standing in for a ministry, bare earth standing in for a specific field. A picture
+that illustrates a subject without claiming a place — a roll of fabric, a pile of mandarins, a
+tunnel — needs no note, because there is nothing for the reader to get wrong.
+
+That is why the count in check_fignote is not a backlog to burn down. It reports pages whose
+figure carries no note; most of them do not owe one. The pages that owe one are the frames that
+impersonate something, and they are found by looking at the frame, not by counting pages.
+
+Two rules the note itself follows when it is owed: it describes what is in the frame and denies
+the story subject ("صورة توضيحية وليست…"), it never asserts a place the frame does not show, and
+it never prints a dimension, a byte count, a hash or an outlet's name.
+
+And read the URL the page names before calling a frame broken: most frames sit at the site root
+(`https://mawja7.com/<name>.jpg`) and only the older Commons files sit under `/images/`.
+Prefixing every frame with `/images/` reports false 404s.
