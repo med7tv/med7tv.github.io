@@ -8868,10 +8868,14 @@
  },
  "tangier-rooftops-illustrative-2026.jpg": {
   "file": "tangier-rooftops-illustrative-2026.jpg",
-  "photographer": "Issam Hajar",
   "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/20890428/",
-  "provenance": "pexels:20890428 — Issam Hajri, Pexels License، الأصل 4000x6000 مقتصة عند x1200-3600 وy3300-4650 إلى 2400x1350 بلا تصغير ولا تكبير، md5 9c601b191c8d65b26fed7f82b3bb6b4d (889395 bytes as served; the desk re-exported the same crop today at 933853 bytes and md5 b8eca5a779d5754a97e8c58500034a9b, pixel difference 0.9/255 — the served file is the one two live pages already use, so the served bytes win)"
+  "pages": [
+   "tan-amendis-tangier-tetouan-25-years-2026.html"
+  ],
+  "photographer": "Issam Hajar",
+  "provenance": "pexels:20890428",
+  "served": "/tangier-rooftops-illustrative-2026.jpg",
+  "source": "https://www.pexels.com/photo/20890428/"
  },
  "tangier-rooftops-illustrative-2026p.jpg": {
   "file": "tangier-rooftops-illustrative-2026p.jpg",
@@ -9931,89 +9935,40 @@
   "source": "https://mawja7.com/phone-blank-screen-illustrative-2027.jpg",
   "provenance": "pexels:8490078 — A Cellphone with White Screen Near Succulent Plant and Heart Shaped Stone، PNW Production، رخصة Pexels، الأصل 4000x6000 مقتصة عند y1575-3825 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 55c448bd966958a71aad4d1a5a5feda5"
  },
- "light-bulb-warm-illustrative-2027.jpg": {
-  "file": "light-bulb-warm-illustrative-2027.jpg",
-  "photographer": "Arunodhai V",
-  "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/672082/",
-  "provenance": "pexels:672082 — Close-up Photography of a Lightbulb، Arunodhai V، رخصة Pexels، الأصل 2404x3200 مقتصة عند y776-2128 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 39f319bf98d6fadf29cdab5655eee247"
- },
- "light-bulb-warm-illustrative-2027t.jpg": {
-  "file": "light-bulb-warm-illustrative-2027t.jpg",
-  "photographer": "Arunodhai V",
-  "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/672082/",
-  "provenance": "pexels:672082 — Close-up Photography of a Lightbulb، Arunodhai V، رخصة Pexels، الأصل 2404x3200 مقتصة عند y776-2128 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 39f319bf98d6fadf29cdab5655eee247"
- },
- "light-bulb-warm-illustrative-2027b.jpg": {
-  "file": "light-bulb-warm-illustrative-2027b.jpg",
-  "photographer": "Arunodhai V",
-  "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/672082/",
-  "provenance": "pexels:672082 — Close-up Photography of a Lightbulb، Arunodhai V، رخصة Pexels، الأصل 2404x3200 مقتصة عند y776-2128 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 39f319bf98d6fadf29cdab5655eee247"
- },
- "construction-scaffolding-illustrative-2027.jpg": {
-  "file": "construction-scaffolding-illustrative-2027.jpg",
-  "photographer": "Mohammed Alnaily",
-  "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/41195804/",
-  "provenance": "pexels:41195804 — Mohammed Alnaily، رخصة Pexels، الأصل 6767x3806 مقصوص x1150-كامل و y0-3160 إلى 2400x1350، بلا تكبير، md5 865c41ce3fd1623b422149347c36fe79"
- },
- "construction-scaffolding-illustrative-2027t.jpg": {
-  "file": "construction-scaffolding-illustrative-2027t.jpg",
-  "photographer": "Mohammed Alnaily",
-  "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/41195804/",
-  "provenance": "pexels:41195804 — Mohammed Alnaily، رخصة Pexels، الأصل 6767x3806 مقصوص x1150-كامل و y0-3160 إلى 2400x1350، بلا تكبير، md5 865c41ce3fd1623b422149347c36fe79"
- },
- "construction-scaffolding-illustrative-2027b.jpg": {
-  "file": "construction-scaffolding-illustrative-2027b.jpg",
-  "photographer": "Mohammed Alnaily",
-  "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/41195804/",
-  "provenance": "pexels:41195804 — Mohammed Alnaily، رخصة Pexels، الأصل 6767x3806 مقصوص x1150-كامل و y0-3160 إلى 2400x1350، بلا تكبير، md5 865c41ce3fd1623b422149347c36fe79"
- },
- "desert-fence-illustrative-2027.jpg": {
-  "file": "desert-fence-illustrative-2027.jpg",
+ "oyster-shells-illustrative-2027.jpg": {
+  "file": "oyster-shells-illustrative-2027.jpg",
   "photographer": "",
   "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/7894871/",
-  "provenance": "pexels:7894871 — رخصة Pexels، الأصل 6720x4480 مقصوص y315-4095 إلى 2400x1350، بلا تكبير، md5 c3d7959069b4d70512379f92317e1cf5"
+  "source": "https://mawja7.com/oyster-shells-illustrative-2027.jpg",
+  "provenance": "pexels:12974408 — \"Photograph of a Pile of Oysters\", Pexels License، الأصل 4000x6000 مقتصة إلى 2400x1350، بلا تكبير، md5 6b3f743e9d19a793da77ff0d20ebd569"
  },
- "desert-fence-illustrative-2027t.jpg": {
-  "file": "desert-fence-illustrative-2027t.jpg",
+ "oyster-shells-illustrative-2027t.jpg": {
+  "file": "oyster-shells-illustrative-2027t.jpg",
   "photographer": "",
   "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/7894871/",
-  "provenance": "pexels:7894871 — رخصة Pexels، الأصل 6720x4480 مقصوص y315-4095 إلى 2400x1350، بلا تكبير، md5 c3d7959069b4d70512379f92317e1cf5"
+  "source": "https://mawja7.com/oyster-shells-illustrative-2027.jpg",
+  "provenance": "pexels:12974408 — \"Photograph of a Pile of Oysters\", Pexels License، الأصل 4000x6000 مقتصة إلى 2400x1350، بلا تكبير، md5 6b3f743e9d19a793da77ff0d20ebd569"
  },
- "desert-fence-illustrative-2027b.jpg": {
-  "file": "desert-fence-illustrative-2027b.jpg",
+ "stray-dog-walkway-illustrative-2027.jpg": {
+  "file": "stray-dog-walkway-illustrative-2027.jpg",
   "photographer": "",
   "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/7894871/",
-  "provenance": "pexels:7894871 — رخصة Pexels، الأصل 6720x4480 مقصوص y315-4095 إلى 2400x1350، بلا تكبير، md5 c3d7959069b4d70512379f92317e1cf5"
+  "source": "https://mawja7.com/stray-dog-walkway-illustrative-2027.jpg",
+  "provenance": "pexels:32969418 — \"Stray Dog on Paved Sidewalk\", Pexels License، الأصل 3328x4160 مقتصة عند y1144-3016 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 d0c2a4b31838394b6a663df6c4ffeab4"
  },
- "fuel-tanks-illustrative-2027.jpg": {
-  "file": "fuel-tanks-illustrative-2027.jpg",
+ "stray-dog-walkway-illustrative-2027t.jpg": {
+  "file": "stray-dog-walkway-illustrative-2027t.jpg",
   "photographer": "",
   "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/38601979/",
-  "provenance": "pexels:38601979 — رخصة Pexels، الأصل 5972x3981 مقصوص y310-3670 إلى 2400x1350، بلا تكبير، md5 da1f393014940851367a09f6d053a289"
+  "source": "https://mawja7.com/stray-dog-walkway-illustrative-2027.jpg",
+  "provenance": "pexels:32969418 — \"Stray Dog on Paved Sidewalk\", Pexels License، الأصل 3328x4160 مقتصة عند y1144-3016 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 d0c2a4b31838394b6a663df6c4ffeab4"
  },
- "fuel-tanks-illustrative-2027t.jpg": {
-  "file": "fuel-tanks-illustrative-2027t.jpg",
+ "surgical-microscope-illustrative-2027.jpg": {
+  "file": "surgical-microscope-illustrative-2027.jpg",
   "photographer": "",
   "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/38601979/",
-  "provenance": "pexels:38601979 — رخصة Pexels، الأصل 5972x3981 مقصوص y310-3670 إلى 2400x1350، بلا تكبير، md5 da1f393014940851367a09f6d053a289"
- },
- "fuel-tanks-illustrative-2027b.jpg": {
-  "file": "fuel-tanks-illustrative-2027b.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://www.pexels.com/photo/38601979/",
-  "provenance": "pexels:38601979 — رخصة Pexels، الأصل 5972x3981 مقصوص y310-3670 إلى 2400x1350، بلا تكبير، md5 da1f393014940851367a09f6d053a289"
+  "source": "https://mawja7.com/surgical-microscope-illustrative-2027.jpg",
+  "provenance": "pexels:36101262 — \"Advanced Operating Room Surgical Equipment\", Pexels License، الأصل 4591x6886 مقتصة عند y1074-3657 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 20a4f58f0f37f18b244793b5b769f280"
  },
  "tangier-rooftops-illustrative-2026p-c.jpg": {
   "file": "tangier-rooftops-illustrative-2026p-c.jpg",
@@ -10026,6 +9981,293 @@
   "served": "/tangier-rooftops-illustrative-2026p.jpg",
   "source": "https://www.pexels.com/photo/20890428/"
  },
+ "oyster-shells-illustrative-2027-c.jpg": {
+  "file": "oyster-shells-illustrative-2027-c.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/oyster-shells-illustrative-2027.jpg",
+  "provenance": "pexels:12974408 — \"Photograph of a Pile of Oysters\", Pexels License، الأصل 4000x6000 مقتصة إلى 2400x1350، بلا تكبير، md5 6b3f743e9d19a793da77ff0d20ebd569"
+ },
+ "substation-illustrative-2027.jpg": {
+  "file": "substation-illustrative-2027.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/substation-illustrative-2027.jpg",
+  "provenance": "pexels:18468536 — \"Power Distribution Substation\", Pexels License، الأصل 6000x3694 مقتصة عند y159-3534 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 57b76e59e6726f81bf84fe819a5a3875"
+ },
+ "film-reel-illustrative-2027-v2.jpg": {
+  "file": "film-reel-illustrative-2027-v2.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/film-reel-illustrative-2027-v2.jpg",
+  "provenance": "pexels:34084909 — close-up-of-vintage-film-reel-in-soft-light-34084909، الأصل مصغرة إلى 2400x1350 بلا تكبير"
+ },
+ "light-bulb-warm-illustrative-2027-v2.jpg": {
+  "file": "light-bulb-warm-illustrative-2027-v2.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/light-bulb-warm-illustrative-2027-v2.jpg",
+  "provenance": "pexels:14882029 — close-up-of-vintage-edison-light-bulb-glowing-14882029، الأصل مصغرة إلى 2400x1350 بلا تكبير"
+ },
+ "abacus-counting-illustrative-2027-v2.jpg": {
+  "file": "abacus-counting-illustrative-2027-v2.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/abacus-counting-illustrative-2027-v2.jpg",
+  "provenance": "pexels:36566922 — traditional-wooden-abacus-against-white-wall-36566922، الأصل مصغرة إلى 2400x1350 بلا تكبير"
+ },
+ "desert-fence-illustrative-2027-v2.jpg": {
+  "file": "desert-fence-illustrative-2027-v2.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/desert-fence-illustrative-2027-v2.jpg",
+  "provenance": "pexels:38613466 — scenic-sand-dune-with-weathered-fence-posts-38613466، الأصل مصغرة إلى 2400x1350 بلا تكبير"
+ },
+ "construction-scaffolding-illustrative-2027-v2.jpg": {
+  "file": "construction-scaffolding-illustrative-2027-v2.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/construction-scaffolding-illustrative-2027-v2.jpg",
+  "provenance": "pexels:35757191 — scaffolded-building-under-construction-against-blue-sky-35757191، مصغرة إلى 2400x1350 بلا تكبير"
+ },
+ "rice-bowl-illustrative-2027-v2.jpg": {
+  "file": "rice-bowl-illustrative-2027-v2.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/rice-bowl-illustrative-2027-v2.jpg",
+  "provenance": "pexels:8923092 — a-bowl-of-cooked-rice-8923092، مصغرة إلى 2400x1350 بلا تكبير"
+ },
+ "mountain-road-illustrative-2027-v2.jpg": {
+  "file": "mountain-road-illustrative-2027-v2.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/mountain-road-illustrative-2027-v2.jpg",
+  "provenance": "pexels:17593049 — winding-road-along-mountain-17593049، مصغرة إلى 2400x1350 بلا تكبير"
+ },
+ "clock-face-illustrative-2027-v2.jpg": {
+  "file": "clock-face-illustrative-2027-v2.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/clock-face-illustrative-2027-v2.jpg",
+  "provenance": "pexels:39425428 — close-up-of-a-modern-wall-clock-face-39425428، مصغرة إلى 2400x1350 بلا تكبير"
+ },
+ "corridor-arches-illustrative-2027-v2.jpg": {
+  "file": "corridor-arches-illustrative-2027-v2.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/corridor-arches-illustrative-2027-v2.jpg",
+  "provenance": "pexels:33794350 — historic-stone-archway-corridor-in-sunlight-33794350، مصغرة إلى 2400x1350 بلا تكبير"
+ },
+ "eco-rice-import-safeguard-duty-2027-reel-hero.jpg": {
+  "file": "eco-rice-import-safeguard-duty-2027-reel-hero.jpg",
+  "photographer": "موجة 7",
+  "licence": "desk",
+  "source": "https://mawja7.com/eco-rice-import-safeguard-duty-2027-reel-hero.jpg",
+  "provenance": "desk — إطار من فيديو موجة 7 نفسه (بطل صفحة الريل)، لا صورة خارجية"
+ },
+ "fuel-tanks-illustrative-2027-v2.jpg": {
+  "photographer": "Esma Nur Büyükgüçlü",
+  "licence": "Pexels",
+  "source": "https://www.pexels.com/photo/industrial-storage-tanks-in-lush-environment-31034643/",
+  "provenance": "pexels:31034643",
+  "served": "/fuel-tanks-illustrative-2027-v2.jpg",
+  "pages": [
+   "eco-trade-deficit-413-billion-november-2026.html"
+  ],
+  "replaces": "fuel-tanks-illustrative-2027.jpg"
+ },
+ "prison-corridor-illustrative-2027-v2.jpg": {
+  "photographer": "Maia Fotografia",
+  "licence": "Pexels",
+  "source": "https://www.pexels.com/photo/empty-prison-corridor-16131778/",
+  "provenance": "pexels:16131778",
+  "served": "/prison-corridor-illustrative-2027-v2.jpg",
+  "pages": [
+   "pol-electronic-monitoring-alternative-penalties-2027.html"
+  ],
+  "replaces": "prison-corridor-illustrative-2027.jpg"
+ },
+ "cctv-camera-wall-illustrative-2027-v2.jpg": {
+  "photographer": "Atypeek Dgn",
+  "licence": "Pexels",
+  "source": "https://www.pexels.com/photo/modern-security-camera-on-urban-brick-wall-39600226/",
+  "provenance": "pexels:39600226",
+  "served": "/cctv-camera-wall-illustrative-2027-v2.jpg",
+  "pages": [
+   "soc-marrakech-camera-network-150-million-2026.html"
+  ],
+  "replaces": "cctv-unit-monochrome-illustrative-2027.jpg"
+ },
+ "stethoscope-white-illustrative-2027-v2.jpg": {
+  "photographer": "Pavel Danilyuk",
+  "licence": "Pexels",
+  "source": "https://www.pexels.com/photo/stethoscope-on-white-surface-6753427/",
+  "provenance": "pexels:6753427",
+  "served": "/stethoscope-white-illustrative-2027-v2.jpg",
+  "pages": [
+   "health-saudi-cardiac-mission-tangier-december.html"
+  ],
+  "replaces": "stethoscope-white-illustrative-2027.jpg"
+ },
+ "eco-casablanca-tramway-busway-fares-2027-reel-poster.jpg": {
+  "photographer": "موجة 7",
+  "licence": "desk",
+  "source": "https://mawja7.com/eco-casablanca-tramway-busway-fares-2027-reel-poster.jpg",
+  "provenance": "desk — بطاقة مشاركة مصممة من فيلم موجة 7 نفسه، لا صورة خارجية",
+  "served": "/eco-casablanca-tramway-busway-fares-2027-reel-poster.jpg"
+ },
+ "eco-rice-import-safeguard-duty-2027-reel-poster.jpg": {
+  "photographer": "موجة 7",
+  "licence": "desk",
+  "source": "https://mawja7.com/eco-rice-import-safeguard-duty-2027-reel-poster.jpg",
+  "provenance": "desk — بطاقة مشاركة مصممة من فيلم موجة 7 نفسه، لا صورة خارجية",
+  "served": "/eco-rice-import-safeguard-duty-2027-reel-poster.jpg"
+ },
+ "eco-casablanca-tramway-busway-fares-2027-reel-postert.jpg": {
+  "photographer": "موجة 7",
+  "licence": "desk",
+  "source": "https://mawja7.com/eco-casablanca-tramway-busway-fares-2027-reel-poster.jpg",
+  "provenance": "desk — بطاقة مشاركة مصممة من فيلم موجة 7 نفسه، لا صورة خارجية",
+  "served": "/eco-casablanca-tramway-busway-fares-2027-reel-poster.jpg",
+  "file": "eco-casablanca-tramway-busway-fares-2027-reel-postert.jpg"
+ },
+ "eco-marrakech-menara-airport-11-million-passengers-2026-reel-postert.jpg": {
+  "file": "eco-marrakech-menara-airport-11-million-passengers-2026-reel-postert.jpg",
+  "licence": "Pexels License",
+  "pages": [
+   "eco-marrakech-menara-airport-11-million-passengers-2026-reel.html"
+  ],
+  "photographer": "",
+  "provenance": "designed share card for the reel, delivered by the video agent",
+  "served": "/eco-marrakech-menara-airport-11-million-passengers-2026-reel-poster.jpg",
+  "source": "https://mawja7.com/eco-marrakech-menara-airport-11-million-passengers-2026-reel-poster.jpg"
+ },
+ "surgical-microscope-illustrative-2027t.jpg": {
+  "file": "surgical-microscope-illustrative-2027t.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/surgical-microscope-illustrative-2027.jpg",
+  "provenance": "pexels:36101262 — \"Advanced Operating Room Surgical Equipment\", Pexels License، الأصل 4591x6886 مقتصة عند y1074-3657 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 20a4f58f0f37f18b244793b5b769f280"
+ },
+ "stray-dog-walkway-illustrative-2027b.jpg": {
+  "file": "stray-dog-walkway-illustrative-2027b.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/stray-dog-walkway-illustrative-2027.jpg",
+  "provenance": "pexels:32969418 — \"Stray Dog on Paved Sidewalk\", Pexels License، الأصل 3328x4160 مقتصة عند y1144-3016 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 d0c2a4b31838394b6a663df6c4ffeab4"
+ },
+ "oyster-shells-illustrative-2027b.jpg": {
+  "file": "oyster-shells-illustrative-2027b.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/oyster-shells-illustrative-2027.jpg",
+  "provenance": "pexels:12974408 — \"Photograph of a Pile of Oysters\", Pexels License، الأصل 4000x6000 مقتصة إلى 2400x1350، بلا تكبير، md5 6b3f743e9d19a793da77ff0d20ebd569"
+ },
+ "surgical-microscope-illustrative-2027b.jpg": {
+  "file": "surgical-microscope-illustrative-2027b.jpg",
+  "photographer": "",
+  "licence": "Pexels License",
+  "source": "https://mawja7.com/surgical-microscope-illustrative-2027.jpg",
+  "provenance": "pexels:36101262 — \"Advanced Operating Room Surgical Equipment\", Pexels License، الأصل 4591x6886 مقتصة عند y1074-3657 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 20a4f58f0f37f18b244793b5b769f280"
+ },
+ "lectern-empty-hall-illustrative-2027-c.jpg": {
+  "file": "lectern-empty-hall-illustrative-2027-c.jpg",
+  "photographer": "RDNE Stock project",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/lectern-in-an-empty-hall-37012314/",
+  "provenance": "pexels:37012314 — \"Empty Conference Room with Podium and Chairs\", Pexels License، الأصل 6000x4000 مقتصة عند y563-3437 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 5f16fd072bca902ca6d9048cbd480c24"
+ },
+ "prison-corridor-illustrative-2027-v2-c.jpg": {
+  "photographer": "Maia Fotografia",
+  "licence": "Pexels",
+  "source": "https://www.pexels.com/photo/empty-prison-corridor-16131778/",
+  "provenance": "pexels:16131778",
+  "served": "/prison-corridor-illustrative-2027-v2.jpg",
+  "pages": [
+   "pol-electronic-monitoring-alternative-penalties-2027.html"
+  ],
+  "replaces": "prison-corridor-illustrative-2027.jpg",
+  "file": "prison-corridor-illustrative-2027-v2-c.jpg"
+ },
+ "pill-blisters-illustrative-2027.jpg": {
+  "file": "pill-blisters-illustrative-2027.jpg",
+  "photographer": "Tara Winstead",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/pill-blisters-on-orange-background-13105348/",
+  "provenance": "pexels:13105348 — \"A Close-Up Shot of Pills\", Pexels License، الأصل 5863x3909 مقتصة عند y306-3603 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 cf39c15d87252136ce4823d9f13a1538"
+ },
+ "pill-blisters-illustrative-2027-c.jpg": {
+  "file": "pill-blisters-illustrative-2027-c.jpg",
+  "photographer": "Tara Winstead",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/pill-blisters-on-orange-background-13105348/",
+  "provenance": "pexels:13105348 — \"A Close-Up Shot of Pills\", Pexels License، الأصل 5863x3909 مقتصة عند y306-3603 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 cf39c15d87252136ce4823d9f13a1538"
+ },
+ "city-night-illustrative-2027.jpg": {
+  "file": "city-night-illustrative-2027.jpg",
+  "photographer": "Aleksandar Pasaric",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/city-lights-at-night-12193723/",
+  "provenance": "pexels:12193723 — \"Aerial Photography of City Lights during Nighttime\", Pexels License، الأصل 6240x4160 مقتصة عند y325-3835 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 bec8e5770a428152bd66798ba15baf61"
+ },
+ "city-night-illustrative-2027-c.jpg": {
+  "file": "city-night-illustrative-2027-c.jpg",
+  "photographer": "Aleksandar Pasaric",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/city-lights-at-night-12193723/",
+  "provenance": "pexels:12193723 — \"Aerial Photography of City Lights during Nighttime\", Pexels License، الأصل 6240x4160 مقتصة عند y325-3835 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 bec8e5770a428152bd66798ba15baf61"
+ },
+ "pill-blisters-illustrative-2027t.jpg": {
+  "file": "pill-blisters-illustrative-2027t.jpg",
+  "photographer": "Tara Winstead",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/pill-blisters-on-orange-background-13105348/",
+  "provenance": "pexels:13105348 — \"A Close-Up Shot of Pills\", Pexels License، الأصل 5863x3909 مقتصة عند y306-3603 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 cf39c15d87252136ce4823d9f13a1538"
+ },
+ "city-night-illustrative-2027t.jpg": {
+  "file": "city-night-illustrative-2027t.jpg",
+  "photographer": "Aleksandar Pasaric",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/city-lights-at-night-12193723/",
+  "provenance": "pexels:12193723 — \"Aerial Photography of City Lights during Nighttime\", Pexels License، الأصل 6240x4160 مقتصة عند y325-3835 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 bec8e5770a428152bd66798ba15baf61"
+ },
+ "health-amo-financing-report-private-sector-2027-reel-poster.jpg": {
+  "photographer": "موجة 7",
+  "licence": "desk",
+  "source": "https://mawja7.com/health-amo-financing-report-private-sector-2027-reel-poster.jpg",
+  "provenance": "desk — بطاقة مشاركة مصممة من فيلم موجة 7 نفسه، لا صورة خارجية",
+  "served": "/health-amo-financing-report-private-sector-2027-reel-poster.jpg"
+ },
+ "health-amo-financing-report-private-sector-2027-reel-postert.jpg": {
+  "photographer": "موجة 7",
+  "licence": "desk",
+  "source": "https://mawja7.com/health-amo-financing-report-private-sector-2027-reel-poster.jpg",
+  "provenance": "desk — بطاقة مشاركة مصممة من فيلم موجة 7 نفسه، لا صورة خارجية",
+  "served": "/health-amo-financing-report-private-sector-2027-reel-poster.jpg",
+  "file": "health-amo-financing-report-private-sector-2027-reel-postert.jpg"
+ },
+ "health-amo-financing-report-private-sector-2027-reel-posterb.jpg": {
+  "photographer": "موجة 7",
+  "licence": "desk",
+  "source": "https://mawja7.com/health-amo-financing-report-private-sector-2027-reel-poster.jpg",
+  "provenance": "desk — بطاقة مشاركة مصممة من فيلم موجة 7 نفسه، لا صورة خارجية",
+  "served": "/health-amo-financing-report-private-sector-2027-reel-poster.jpg",
+  "file": "health-amo-financing-report-private-sector-2027-reel-posterb.jpg"
+ },
+ "city-night-illustrative-2027b.jpg": {
+  "file": "city-night-illustrative-2027b.jpg",
+  "photographer": "Aleksandar Pasaric",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/city-lights-at-night-12193723/",
+  "provenance": "pexels:12193723 — \"Aerial Photography of City Lights during Nighttime\", Pexels License، الأصل 6240x4160 مقتصة عند y325-3835 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 bec8e5770a428152bd66798ba15baf61"
+ },
+ "pill-blisters-illustrative-2027b.jpg": {
+  "file": "pill-blisters-illustrative-2027b.jpg",
+  "photographer": "Tara Winstead",
+  "licence": "Pexels License",
+  "source": "https://www.pexels.com/photo/pill-blisters-on-orange-background-13105348/",
+  "provenance": "pexels:13105348 — \"A Close-Up Shot of Pills\", Pexels License، الأصل 5863x3909 مقتصة عند y306-3603 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 cf39c15d87252136ce4823d9f13a1538"
+ },
  "mountain-road-illustrative-2027.jpg": {
   "file": "mountain-road-illustrative-2027.jpg",
   "photographer": "",
@@ -10033,213 +10275,97 @@
   "source": "https://mawja7.com/mountain-road-illustrative-2027.jpg",
   "provenance": "pexels:20718583 — \"Winding Road in Mountain Valley\", Pexels License، الأصل 6240x4160 مقتصة عند y325-3835 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 ec290e923feb03f1f4ebb97edeb62c40"
  },
- "mountain-road-illustrative-2027-c.jpg": {
-  "file": "mountain-road-illustrative-2027-c.jpg",
-  "photographer": "",
+ "mandarins-pile-illustrative-2027.jpg": {
+  "file": "mandarins-pile-illustrative-2027.jpg",
+  "photographer": "Agung Pratama",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/mountain-road-illustrative-2027.jpg",
-  "provenance": "pexels:20718583 — \"Winding Road in Mountain Valley\", Pexels License، الأصل 6240x4160 مقتصة عند y325-3835 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 ec290e923feb03f1f4ebb97edeb62c40"
+  "source": "https://www.pexels.com/photo/a-pile-of-mandarin-oranges-7585959/",
+  "provenance": "pexels:7585959 — \"A Pile of Mandarin Oranges\", Pexels License، الأصل 5168x3448 مقتصة عند y270-3177 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 890a41ff3ce7e430649820c05d020461"
  },
- "mountain-road-illustrative-2027t.jpg": {
-  "file": "mountain-road-illustrative-2027t.jpg",
-  "photographer": "",
+ "mandarins-pile-illustrative-2027-c.jpg": {
+  "file": "mandarins-pile-illustrative-2027-c.jpg",
+  "photographer": "Agung Pratama",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/mountain-road-illustrative-2027.jpg",
-  "provenance": "pexels:20718583 — \"Winding Road in Mountain Valley\", Pexels License، الأصل 6240x4160 مقتصة عند y325-3835 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 ec290e923feb03f1f4ebb97edeb62c40"
+  "source": "https://www.pexels.com/photo/a-pile-of-mandarin-oranges-7585959/",
+  "provenance": "pexels:7585959 — \"A Pile of Mandarin Oranges\", Pexels License، الأصل 5168x3448 مقتصة عند y270-3177 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 890a41ff3ce7e430649820c05d020461"
  },
- "mountain-road-illustrative-2027b.jpg": {
-  "file": "mountain-road-illustrative-2027b.jpg",
-  "photographer": "",
+ "mandarins-pile-illustrative-2027b.jpg": {
+  "file": "mandarins-pile-illustrative-2027b.jpg",
+  "photographer": "Agung Pratama",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/mountain-road-illustrative-2027.jpg",
-  "provenance": "pexels:20718583 — \"Winding Road in Mountain Valley\", Pexels License، الأصل 6240x4160 مقتصة عند y325-3835 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 ec290e923feb03f1f4ebb97edeb62c40"
+  "source": "https://www.pexels.com/photo/a-pile-of-mandarin-oranges-7585959/",
+  "provenance": "pexels:7585959 — \"A Pile of Mandarin Oranges\", Pexels License، الأصل 5168x3448 مقتصة عند y270-3177 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 890a41ff3ce7e430649820c05d020461"
  },
- "rice-bowl-illustrative-2027.jpg": {
-  "file": "rice-bowl-illustrative-2027.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/rice-bowl-illustrative-2027.jpg",
-  "provenance": "pexels:31555431 — \"Close-up of White Rice in Ceramic Bowl\", Pexels License، الأصل 5701x3801 مقتصة عند y297-3503 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 0501873e960be5b59a7399cde62f841c"
+ "eco-mandarin-prices-citrus-production-drop-2027-reel-poster.jpg": {
+  "photographer": "موجة 7",
+  "licence": "desk",
+  "source": "https://mawja7.com/eco-mandarin-prices-citrus-production-drop-2027-reel-poster.jpg",
+  "provenance": "desk — بطاقة مشاركة مصممة من فيلم موجة 7 نفسه، لا صورة خارجية",
+  "served": "/eco-mandarin-prices-citrus-production-drop-2027-reel-poster.jpg"
  },
- "rice-bowl-illustrative-2027t.jpg": {
-  "file": "rice-bowl-illustrative-2027t.jpg",
-  "photographer": "",
+ "closed-door-handle-illustrative-2027.jpg": {
+  "file": "closed-door-handle-illustrative-2027.jpg",
+  "photographer": "Anna Zaykina",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/rice-bowl-illustrative-2027.jpg",
-  "provenance": "pexels:31555431 — \"Close-up of White Rice in Ceramic Bowl\", Pexels License، الأصل 5701x3801 مقتصة عند y297-3503 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 0501873e960be5b59a7399cde62f841c"
+  "source": "https://www.pexels.com/photo/close-up-of-metal-door-handle-8467492/",
+  "provenance": "pexels:8467492 — \"Close Up of Metal Door Handle\", Pexels License، الأصل 5779x3853 مقتصة عند y301-3551 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 e634de0e5c0f6a9008090e3cc9a3cb38"
  },
- "prison-corridor-illustrative-2027.jpg": {
-  "file": "prison-corridor-illustrative-2027.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/prison-corridor-illustrative-2027.jpg",
-  "provenance": "pexels:16131778 — \"Empty Prison Corridor\", Pexels License، الأصل 5184x3456 مقتصة عند y455-3371 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 87550d8a6a8a65bb1a7ee25cd163fb05"
+ "eco-mandarin-prices-citrus-production-drop-2027-reel-postert.jpg": {
+  "photographer": "موجة 7",
+  "licence": "desk",
+  "source": "https://mawja7.com/eco-mandarin-prices-citrus-production-drop-2027-reel-poster.jpg",
+  "provenance": "desk — بطاقة مشاركة مصممة من فيلم موجة 7 نفسه، لا صورة خارجية",
+  "served": "/eco-mandarin-prices-citrus-production-drop-2027-reel-poster.jpg",
+  "file": "eco-mandarin-prices-citrus-production-drop-2027-reel-postert.jpg"
  },
- "prison-corridor-illustrative-2027-c.jpg": {
-  "file": "prison-corridor-illustrative-2027-c.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/prison-corridor-illustrative-2027.jpg",
-  "provenance": "pexels:16131778 — \"Empty Prison Corridor\", Pexels License، الأصل 5184x3456 مقتصة عند y455-3371 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 87550d8a6a8a65bb1a7ee25cd163fb05"
+ "eco-mandarin-prices-citrus-production-drop-2027-reel-posterb.jpg": {
+  "photographer": "موجة 7",
+  "licence": "desk",
+  "source": "https://mawja7.com/eco-mandarin-prices-citrus-production-drop-2027-reel-poster.jpg",
+  "provenance": "desk — بطاقة مشاركة مصممة من فيلم موجة 7 نفسه، لا صورة خارجية",
+  "served": "/eco-mandarin-prices-citrus-production-drop-2027-reel-poster.jpg",
+  "file": "eco-mandarin-prices-citrus-production-drop-2027-reel-posterb.jpg"
  },
- "prison-corridor-illustrative-2027t.jpg": {
-  "file": "prison-corridor-illustrative-2027t.jpg",
-  "photographer": "",
+ "closed-door-handle-illustrative-2027t.jpg": {
+  "file": "closed-door-handle-illustrative-2027t.jpg",
+  "photographer": "Anna Zaykina",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/prison-corridor-illustrative-2027.jpg",
-  "provenance": "pexels:16131778 — \"Empty Prison Corridor\", Pexels License، الأصل 5184x3456 مقتصة عند y455-3371 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 87550d8a6a8a65bb1a7ee25cd163fb05"
+  "source": "https://www.pexels.com/photo/close-up-of-metal-door-handle-8467492/",
+  "provenance": "pexels:8467492 — \"Close Up of Metal Door Handle\", Pexels License، الأصل 5779x3853 مقتصة عند y301-3551 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 e634de0e5c0f6a9008090e3cc9a3cb38"
  },
- "prison-corridor-illustrative-2027b.jpg": {
-  "file": "prison-corridor-illustrative-2027b.jpg",
-  "photographer": "",
+ "closed-door-handle-illustrative-2027b.jpg": {
+  "file": "closed-door-handle-illustrative-2027b.jpg",
+  "photographer": "Anna Zaykina",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/prison-corridor-illustrative-2027.jpg",
-  "provenance": "pexels:16131778 — \"Empty Prison Corridor\", Pexels License، الأصل 5184x3456 مقتصة عند y455-3371 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 87550d8a6a8a65bb1a7ee25cd163fb05"
+  "source": "https://www.pexels.com/photo/close-up-of-metal-door-handle-8467492/",
+  "provenance": "pexels:8467492 — \"Close Up of Metal Door Handle\", Pexels License، الأصل 5779x3853 مقتصة عند y301-3551 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 e634de0e5c0f6a9008090e3cc9a3cb38"
  },
- "eco-rice-import-safeguard-duty-2027-reel-poster.jpg": {
-  "file": "eco-rice-import-safeguard-duty-2027-reel-poster.jpg",
+ "knit-fabric-roll-illustrative-2027.jpg": {
+  "file": "knit-fabric-roll-illustrative-2027.jpg",
+  "photographer": "Teona Swift",
   "licence": "Pexels License",
-  "photographer": "",
-  "provenance": "own:pexels:7232901+pexels:38781904+pexels:17563535+pexels:18358661+pexels:13362298+pexels:4207707",
-  "served": "/eco-rice-import-safeguard-duty-2027-reel-poster.jpg",
-  "source": "https://mawja7.com/eco-rice-import-safeguard-duty-2027-reel-poster.jpg",
-  "pages": [
-   "eco-rice-import-safeguard-duty-2027-reel.html"
-  ]
+  "source": "https://www.pexels.com/photo/6850493/",
+  "provenance": "pexels:6850493 — \"Rolled Textile in Light Workshop\", Pexels License، الأصل 3000x2000 مقتصة من y200 بارتفاع 1687 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 e7ece6c889c3ef2788e365d5a0d153b8"
  },
- "eco-rice-import-safeguard-duty-2027-reel-hero.jpg": {
-  "file": "eco-rice-import-safeguard-duty-2027-reel-hero.jpg",
+ "knit-fabric-roll-illustrative-2027-c.jpg": {
+  "file": "knit-fabric-roll-illustrative-2027-c.jpg",
+  "photographer": "Teona Swift",
   "licence": "Pexels License",
-  "photographer": "",
-  "provenance": "own:eco-rice-import-safeguard-duty-2027-reel-poster.jpg",
-  "served": "/eco-rice-import-safeguard-duty-2027-reel-hero.jpg",
-  "source": "https://mawja7.com/eco-rice-import-safeguard-duty-2027-reel-hero.jpg",
-  "pages": [
-   "eco-rice-import-safeguard-duty-2027-reel.html"
-  ]
+  "source": "https://www.pexels.com/photo/6850493/",
+  "provenance": "pexels:6850493 — \"Rolled Textile in Light Workshop\", Pexels License، الأصل 3000x2000 مقتصة من y200 بارتفاع 1687 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 e7ece6c889c3ef2788e365d5a0d153b8"
  },
- "stethoscope-white-illustrative-2027.jpg": {
-  "file": "stethoscope-white-illustrative-2027.jpg",
-  "photographer": "Johnathon Horner",
+ "knit-fabric-roll-illustrative-2027t.jpg": {
+  "file": "knit-fabric-roll-illustrative-2027t.jpg",
+  "photographer": "Teona Swift",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/stethoscope-white-illustrative-2027.jpg",
-  "provenance": "pexels:14906846 — Johnathon Horner، Pexels License، الأصل 8576x5696 مقتصة عند x0-8576 y348-5172 إلى 2400x1350 بلا تكبير، md5 b8be6cbb65c21c3c0f9ffe24dcb4242f"
+  "source": "https://www.pexels.com/photo/6850493/",
+  "provenance": "pexels:6850493 — \"Rolled Textile in Light Workshop\", Pexels License، الأصل 3000x2000 مقتصة من y200 بارتفاع 1687 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 e7ece6c889c3ef2788e365d5a0d153b8"
  },
- "stethoscope-white-illustrative-2027t.jpg": {
-  "file": "stethoscope-white-illustrative-2027t.jpg",
-  "photographer": "",
+ "knit-fabric-roll-illustrative-2027b.jpg": {
+  "file": "knit-fabric-roll-illustrative-2027b.jpg",
+  "photographer": "Teona Swift",
   "licence": "Pexels License",
-  "source": "https://mawja7.com/stethoscope-white-illustrative-2027.jpg",
-  "provenance": "pexels:14906846 — Johnathon Horner، Pexels License، الأصل 8576x5696 مقتصة عند x0-8576 y348-5172 إلى 2400x1350 بلا تكبير، md5 b8be6cbb65c21c3c0f9ffe24dcb4242f"
- },
- "corridor-arches-illustrative-2027.jpg": {
-  "file": "corridor-arches-illustrative-2027.jpg",
-  "licence": "Pexels License",
-  "pages": [
-   "soc-fayed-trial-benslimane-25-january-2026.html"
-  ],
-  "photographer": "Max Avans",
-  "provenance": "pexels:5066423",
-  "served": "/corridor-arches-illustrative-2027.jpg",
-  "source": "https://mawja7.com/corridor-arches-illustrative-2027.jpg"
- },
- "corridor-arches-illustrative-2027t.jpg": {
-  "file": "corridor-arches-illustrative-2027t.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/corridor-arches-illustrative-2027.jpg",
-  "provenance": "pexels:5066423 — Max Avans، Pexels License، الأصل 3491x5236 مقتصة عند x0-3491 y1472-3436 إلى 2400x1350 بلا تكبير، md5 8b28fcd8050220506631dcd6c0a8d794"
- },
- "cctv-unit-monochrome-illustrative-2027.jpg": {
-  "file": "cctv-unit-monochrome-illustrative-2027.jpg",
-  "licence": "Pexels License",
-  "pages": [
-   "soc-marrakech-camera-network-150-million-2026.html"
-  ],
-  "photographer": "Brett Sayles",
-  "provenance": "pexels:20783671",
-  "served": "/cctv-unit-monochrome-illustrative-2027.jpg",
-  "source": "https://mawja7.com/cctv-unit-monochrome-illustrative-2027.jpg"
- },
- "cctv-unit-monochrome-illustrative-2027t.jpg": {
-  "file": "cctv-unit-monochrome-illustrative-2027t.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/cctv-unit-monochrome-illustrative-2027.jpg",
-  "provenance": "pexels:20783671 — Brett Sayles، Pexels License، الأصل 4896x3264 مقتصة عند x0-4896 y178-2932 إلى 2400x1350 بلا تكبير، md5 e15bae276bb414db5c268bfb108b547e"
- },
- "abacus-counting-illustrative-2027.jpg": {
-  "file": "abacus-counting-illustrative-2027.jpg",
-  "licence": "Pexels License",
-  "pages": [
-   "eco-dirham-import-bill-reserves-2026.html"
-  ],
-  "photographer": "kublizz",
-  "provenance": "pexels:19856732",
-  "served": "/abacus-counting-illustrative-2027.jpg",
-  "source": "https://mawja7.com/abacus-counting-illustrative-2027.jpg"
- },
- "abacus-counting-illustrative-2027t.jpg": {
-  "file": "abacus-counting-illustrative-2027t.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/abacus-counting-illustrative-2027.jpg",
-  "provenance": "pexels:19856732 — kublizz، Pexels License، الأصل 3496x6000 مقتصة عند x0-3496 y1411-3377 إلى 2400x1350 بلا تكبير، md5 efb7a2bad3d1e728298f0a26c7a62ae4"
- },
- "film-reel-illustrative-2027.jpg": {
-  "file": "film-reel-illustrative-2027.jpg",
-  "photographer": "Sami Türk",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/film-reel-illustrative-2027.jpg",
-  "provenance": "pexels:34084909 — Sami Türk، Pexels License، الأصل 7728x5152 مقتصة عند x0-7728 y322-4669 إلى 2400x1350 بلا تكبير، md5 20f21165cd714742752fcee480756faf"
- },
- "clock-face-illustrative-2027.jpg": {
-  "file": "clock-face-illustrative-2027.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/clock-face-illustrative-2027.jpg",
-  "provenance": "pexels:6616845 — \"White Round Analog Wall Clock\", Pexels License، الأصل 5440x3616 مقتصة عند y308-3372 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 2164eacf132e7e804d53d41f59a2b202"
- },
- "clock-face-illustrative-2027-c.jpg": {
-  "file": "clock-face-illustrative-2027-c.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/clock-face-illustrative-2027.jpg",
-  "provenance": "pexels:6616845 — \"White Round Analog Wall Clock\", Pexels License، الأصل 5440x3616 مقتصة عند y308-3372 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 2164eacf132e7e804d53d41f59a2b202"
- },
- "clock-face-illustrative-2027t.jpg": {
-  "file": "clock-face-illustrative-2027t.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/clock-face-illustrative-2027.jpg",
-  "provenance": "pexels:6616845 — \"White Round Analog Wall Clock\", Pexels License، الأصل 5440x3616 مقتصة عند y308-3372 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 2164eacf132e7e804d53d41f59a2b202"
- },
- "clock-face-illustrative-2027b.jpg": {
-  "file": "clock-face-illustrative-2027b.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/clock-face-illustrative-2027.jpg",
-  "provenance": "pexels:6616845 — \"White Round Analog Wall Clock\", Pexels License، الأصل 5440x3616 مقتصة عند y308-3372 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 2164eacf132e7e804d53d41f59a2b202"
- },
- "substation-illustrative-2027.jpg": {
-  "file": "substation-illustrative-2027.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/substation-illustrative-2027.jpg",
-  "provenance": "pexels:18468536 — \"Power Distribution Substation\", Pexels License، الأصل 6000x3694 مقتصة عند y159-3534 ثم مصغرة إلى 2400x1350 مع حذف الشريط السفلي، بلا تكبير، md5 57b76e59e6726f81bf84fe819a5a3875"
- },
- "substation-illustrative-2027t.jpg": {
-  "file": "substation-illustrative-2027t.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/substation-illustrative-2027.jpg",
-  "provenance": "pexels:18468536 — \"Power Distribution Substation\", Pexels License، الأصل 6000x3694 مقتصة عند y159-3534 ثم مصغرة إلى 2400x1350 مع حذف الشريط السفلي، بلا تكبير، md5 57b76e59e6726f81bf84fe819a5a3875"
- },
- "stray-dog-walkway-illustrative-2027.jpg": {
-  "file": "stray-dog-walkway-illustrative-2027.jpg",
-  "photographer": "",
-  "licence": "Pexels License",
-  "source": "https://mawja7.com/stray-dog-walkway-illustrative-2027.jpg",
-  "provenance": "pexels:32969418 — \"Stray Dog on Paved Sidewalk\", Pexels License، الأصل 3328x4160 مقتصة عند y1144-3016 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 d0c2a4b31838394b6a663df6c4ffeab4"
+  "source": "https://www.pexels.com/photo/6850493/",
+  "provenance": "pexels:6850493 — \"Rolled Textile in Light Workshop\", Pexels License، الأصل 3000x2000 مقتصة من y200 بارتفاع 1687 ثم مصغرة إلى 2400x1350، بلا تكبير، md5 e7ece6c889c3ef2788e365d5a0d153b8"
  }
 }
