@@ -3373,15 +3373,6 @@
   "hidden": false
  },
  {
-  "n": 382,
-  "u": "bulletin-2026-12-29-19.html",
-  "t": "دقيقة مع موجة 7",
-  "d": "29 دجنبر 2026",
-  "img": "",
-  "imgstyle": "",
-  "hidden": false
- },
- {
   "n": 383,
   "u": "world-hague-court-moroccan-asylum-spain-2026.html",
   "t": "لاهاي تلغي قرارا بنقل طالب لجوء مغربي",
@@ -3472,15 +3463,6 @@
   "hidden": false
  },
  {
-  "n": 393,
-  "u": "bulletin-2026-12-30-19.html",
-  "t": "دقيقة مع موجة 7",
-  "d": "30 دجنبر 2026",
-  "img": "",
-  "imgstyle": "",
-  "hidden": false
- },
- {
   "n": 407,
   "u": "soc-marrakech-camera-network-150-million-2026.html",
   "t": "150 مليون درهم لتوسيع شبكة كاميرات مراكش",
@@ -3526,15 +3508,6 @@
   "hidden": false
  },
  {
-  "n": 412,
-  "u": "bulletin-2026-12-31-07.html",
-  "t": "دقيقة مع موجة 7",
-  "d": "31 دجنبر 2026",
-  "img": "",
-  "imgstyle": "",
-  "hidden": false
- },
- {
   "n": 413,
   "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
   "t": "الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين",
@@ -3571,18 +3544,45 @@
   "hidden": false
  },
  {
-  "n": 418,
-  "u": "bulletin-2026-12-31-19.html",
-  "t": "دقيقة مع موجة 7",
-  "d": "31 دجنبر 2026",
+  "n": 437,
+  "u": "sci-greece-under-15-social-media-ban-2027.html",
+  "t": "اليونان تحظر مواقع التواصل على الأطفال دون الخامسة عشرة",
+  "d": "1 يناير 2027",
   "img": "",
   "imgstyle": "",
   "hidden": false
  },
  {
-  "n": 419,
-  "u": "bulletin-2027-01-01-07.html",
-  "t": "دقيقة مع موجة 7",
+  "n": 436,
+  "u": "eco-tourism-receipts-142-billion-november-2026.html",
+  "t": "مداخيل الأسفار 142,97 مليار درهم وتحويلات المغاربة 128,46 مليارا",
+  "d": "1 يناير 2027",
+  "img": "",
+  "imgstyle": "",
+  "hidden": false
+ },
+ {
+  "n": 435,
+  "u": "soc-agadir-spoiled-meat-dcheira-verdict-2027.html",
+  "t": "أحكام حبس نافذ في الشطر المتعلق بمجموعة الدشيرة بقضية اللحوم الفاسدة",
+  "d": "1 يناير 2027",
+  "img": "",
+  "imgstyle": "",
+  "hidden": false
+ },
+ {
+  "n": 434,
+  "u": "eco-customs-finance-law-2027-meat-imports-exemption.html",
+  "t": "إعفاء واردات المواشي واللحوم من الرسوم والضريبة على القيمة المضافة",
+  "d": "1 يناير 2027",
+  "img": "",
+  "imgstyle": "",
+  "hidden": false
+ },
+ {
+  "n": 432,
+  "u": "eco-spain-gas-fuel-imports-october-2026.html",
+  "t": "غاز ومحروقات إسبانيا نحو المغرب تقترب من 20 مليار درهم",
   "d": "1 يناير 2027",
   "img": "",
   "imgstyle": "",
