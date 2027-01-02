@@ -577,10 +577,17 @@ def check_sources(problems, pending=None):
         # that carries another outlet's name.
         html = open(page, encoding='utf8').read()
         got = [txt(m.group(1)) for m in SRC_BLOCK.finditer(html)]
+        # 2 Jan 2027 (main): the rule was written to stop a page sending a reader to another
+        # OUTLET, and it was firing at a ministry's own communiqué. What is refused is a printed
+        # line that names an outlet; what is allowed is the institution that authored the
+        # document - a government domain, an agency publishing its own report, a company
+        # publishing its own figures - whether or not the record also carries its URL. Deleting
+        # a printed «المصدر: مكتب الصرف» to satisfy the old rule would have cost us the strongest
+        # attribution on the page.
         want = []
         for _s in (d.get('sources') or []):
             _nm = (_s.get('name') or '').strip()
-            if (_s.get('url') or '').strip() or not _nm:
+            if not _nm:
                 continue
             if outlet_in_text(_nm):
                 continue
