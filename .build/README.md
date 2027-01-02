@@ -667,6 +667,28 @@ The route that works for a file larger than the 262,145-byte editor value cap:
 Delete-then-upload is the wrong shape for a name the uploader has seen: it leaves a window with
 no file and may still rename. A rename is a tree operation and cannot fail that way.
 
+### It renames any file, not just the big ones (2 Jan 2027, 13:46)
+
+The cap is what forces the editor route, but the rename is not about size. The uploader renames a
+name it has seen **whatever the file is**: a page, a script, an index — and an audio part.
+
+That night `audio459c.js` went up as `audio459c (2).js`. The clip's first two parts played and the
+third 404'd, so the player would have stopped two thirds of the way through the narration. Nothing
+in the build was wrong, the page was 200, and the guard that counts a page's parts was happy
+because the manifest counts the files the build wrote, not the names the host answers.
+
+So after any upload of a clip, fetch **every** part by the name the player asks for:
+
+    for u in audio459.js audio459b.js audio459c.js; do
+      curl -s -o /dev/null -w "$u %{http_code}\n" https://mawja7.com/$u
+    done
+
+A 404 on one part is the fault this note exists for. Fix it with the rename route above — the file
+is a text file, so the editor's **File name** field takes it — and then check the served name again.
+
+The general rule, since this has now cost a page, a script and an audio part: never trust the
+uploader's "OK". Prove the name the site asks for, at the host, with a cache-busted fetch.
+
 ## A guard that reads the host must say whether it saw origin or the cache
 
 Main, 2 Jan 2027 (10:00). The host sits behind a ten-minute edge cache
