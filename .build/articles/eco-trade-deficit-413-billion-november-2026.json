@@ -21,31 +21,31 @@
  ],
  "sources": [
   {
-   "name": "مكتب الصرف — مؤشرات المبادلات الخارجية عند متم نونبر 2026، الصفحة الرسمية والنشرة المرفقة",
-   "outlet": "",
-   "date": "undated",
-   "link": "named-but-unlinked"
+   "name": "مكتب الصرف — مؤشرات المبادلات الخارجية عند متم نونبر 2026",
+   "outlet": "Office des Changes",
+   "url": "https://www.oc.gov.ma/fr/actualites/indicateurs-des-echanges-exterieurs-a-fin-novembre-2026",
+   "date": "2026-12-31"
   },
   {
-   "name": "وكالة المغرب العربي للأنباء — ارتفاع العجز التجاري إلى 413,41 مليار درهم، 31 دجنبر 2026 على الساعة 22:15",
-   "outlet": "",
-   "date": "undated",
-   "link": "named-but-unlinked"
+   "name": "ارتفاع العجز التجاري إلى 413,41 مليار درهم",
+   "outlet": "وكالة المغرب العربي للأنباء",
+   "url": "https://snrtnews.com/ar/article/165098",
+   "date": "2026-12-31"
   },
   {
-   "name": "تحليل مفصل لصادرات أحد عشر شهرا في نشرة مكتب الصرف، 1 يناير 2027",
-   "outlet": "",
-   "date": "undated",
-   "link": "named-but-unlinked"
+   "name": "Export: l’automobile et l’aérien culminent à des sommets, le phosphate reprend des couleurs",
+   "outlet": "challenge.ma",
+   "url": "https://www.challenge.ma/export-lautomobile-et-laerien-culminent-a-des-sommets-le-phosphate-reprend-des-couleurs-328829/",
+   "date": "2027-01-01"
   },
   {
-   "name": "قراءة في أرقام الصادرات والواردات عند متم نونبر، 1 يناير 2027",
-   "outlet": "",
-   "date": "undated",
-   "link": "named-but-unlinked"
+   "name": "Exportations: l’automobile et l’aéronautique maintiennent leur dynamique",
+   "outlet": "lavieeco.com",
+   "url": "https://www.lavieeco.com/affaires/exportations-lautomobile-et-laeronautique-maintiennent-leur-dynamique/",
+   "date": "2027-01-01"
   }
  ],
  "slug": "eco-trade-deficit-413-billion-november-2026",
  "date": "1 يناير 2027",
- "record_rebuilt": "rebuilt from the served page on 2 Jan 2027: the desk data file died in the environment wipe. Sources are the page's own words."
+ "record_rebuilt": "rebuilt from the served page on 2 Jan 2027 (the desk data file died in the wipe); sources supplied by the desk on 2 Jan 2027 with their URLs"
 }
