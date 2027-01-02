@@ -2,7 +2,7 @@
  "sections": {
   "tangier.html": {
    "groups": [
-    53
+    52
    ],
    "order": [
     "tan-tangier-global-cities-index-2026.html",
@@ -57,8 +57,7 @@
     "soc-weather.html",
     "tan-performing-arts.html",
     "tan-film-festival.html",
-    "tan-transport-2030.html",
-    "sport-botola-r8.html"
+    "tan-transport-2030.html"
    ],
    "lead": 1,
    "older": []
@@ -242,14 +241,6 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
-  },
-  "tangier.html|sport-botola-r8.html": {
-   "u": "sport-botola-r8.html",
-   "dek": "الكوكب المراكشي يخسر أمام اتحاد تواركة بهدفين دون رد ويتراجع إلى المركز الثاني.",
-   "img": "<img src=\"https://mawja7.com/images/b25fb99aaat.jpg\" alt=\"ملعب كرة قدم بمرمى من الأعلى\" loading=\"lazy\">",
-   "chip": "رياضة",
-   "k": "رياضة",
-   "cls": "c-sports th"
   },
   "tangier.html|tan-bus-depot-centre-tender.html": {
    "u": "tan-bus-depot-centre-tender.html",
