@@ -98,6 +98,14 @@ def build(spec):
 
 def main(argv):
     spec = json.load(open(argv[1], encoding='utf8'))
+    # 2 Jan 2027: a reel's date comes from its package and from nowhere else. Both reels carried
+    # «1 يناير 2027» from the day they were built while the bulletin had linked them since
+    # 29 دجنبر, because nothing refused a package whose date was missing or stale. Same rule as
+    # build_article: no date, no page.
+    date_ar = (spec.get('date_ar') or '').strip()
+    if not date_ar:
+        raise SystemExit('build_reel: %s has no date_ar; the reel package must carry its date'
+                         % os.path.basename(argv[1]))
     page = build(spec)
     out = SITE + spec['slug'] + '.html'
     if '--check' in argv:
