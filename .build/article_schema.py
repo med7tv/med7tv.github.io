@@ -52,8 +52,10 @@ REQUIRED = ('section', 'title', 'short', 'dek', 'body', 'summary', 'keys',
             'sources', 'slug')
 # brief: the desk's one-line attributed brief, shown in the «الأخبار باختصار» strip and
 # on brief.html when present. Without one those surfaces use the headline (24 Dec 2026).
+# printed_sources: the lines the page prints under the story, exactly as it prints them.
+# 2 Jan 2027 (main): a field of the record, not a by-product of which sources carry URLs.
 OPTIONAL = ('fignote', 'date', 'clip', 'brief', 'byline', 'imagereview', 'image', 'alt', 'fit', 'maxw', 'aspect', 'seealso',
-            'obituary')
+            'obituary', 'printed_sources')
 
 # Drissi's image rule (14 Dec 2026): every picture is looked at, pixel by pixel, before it
 # goes up, and the item records who looked and when. Items dated before that day predate
@@ -376,6 +378,22 @@ def validate(data, site=SITE):
             else:
                 check_plain(errors, 'keys %d' % n, k)
 
+    # 2 Jan 2027 (main): the lines a page prints are the record's own field, so what a page
+    # shows is never a by-product of which sources happen to carry URLs.
+    _ps = data.get('printed_sources')
+    if _ps is not None:
+        if not isinstance(_ps, list) or not all(isinstance(x, str) and norm(x) for x in _ps):
+            errors.append('printed_sources: must be a list of non-empty strings')
+        else:
+            try:
+                import outlet_names as _ON
+                for _x in _ps:
+                    for _o in _ON.NAMES:
+                        if _o.lower() in _x.lower():
+                            errors.append('printed_sources: a printed line names %s' % _o)
+            except Exception:
+                pass
+
     srcs = data.get('sources')
     if not isinstance(srcs, list) or not srcs:
         errors.append('sources: needs at least one source')
@@ -434,6 +452,10 @@ def validate(data, site=SITE):
             errors.append('image: kind is "event" (the picture is the event itself) or '
                           '"illustrative" (an archive or stock fallback); got %r' % kind)
         note = data.get('fignote') if isinstance(data.get('fignote'), str) else ''
+        # 2 Jan 2027: "none" is the documented marker for a frame that carries no note at all
+        # (the note no longer renders anywhere). It is not a label to be judged.
+        if note.strip().lower() == 'none':
+            note = ''
         # Drissi, 15 Dec 2026 (voice 142158674): no label on the picture and none under it.
         # Main, 24 Dec 2026: that was aimed at the bare label, not at the word. Inside a
         # sentence «صورة توضيحية» is the standard Arabic term for an illustrative frame and
