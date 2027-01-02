@@ -121,6 +121,48 @@
    ]
   },
   {
+   "sec": "economy.html",
+   "name": "اقتصاد",
+   "items": [
+    {
+     "type": "big",
+     "u": "eco-marrakech-menara-airport-11-million-passengers-2026.html",
+     "wrap": false,
+     "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/airport-terminal-illustrative-2026t.jpg\" alt=\"واجهة مبنى مطار حديث بسقف معدني منحن\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "مطار مراكش المنارة يتجاوز 11 مليون مسافر لأول مرة في تاريخه",
+     "date": "31 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "eco-arms-ammunition-imports-2025-wits-2026.html",
+     "wrap": false,
+     "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/port-crane-illustrative-2026t.jpg\" alt=\"رافعات حاويات في ميناء مع صناديق مصفاة\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "واردات الأسلحة الأمريكية إلى المغرب تنخفض بنحو الثلثين في سنة",
+     "date": "31 دجنبر 2026",
+     "dek": ""
+    },
+    {
+     "type": "card",
+     "u": "eco-remittances-116-billion-october-2026.html",
+     "wrap": false,
+     "cls": "c-economy ",
+     "img": "<img src=\"https://mawja7.com/piggy-bank-coins-illustrative-2026pt.jpg\" alt=\"يد تضع قطعة نقدية في حصالة شفافة\" loading=\"lazy\">",
+     "label": "اقتصاد",
+     "k": "اقتصاد",
+     "title": "تحويلات مغاربة العالم تتجاوز 116.8 مليار درهم عند متم أكتوبر",
+     "date": "30 دجنبر 2026",
+     "dek": ""
+    }
+   ]
+  },
+  {
    "sec": "sports.html",
    "name": "رياضة",
    "items": [
@@ -246,6 +288,18 @@
    "items": [
     {
      "type": "big",
+     "u": "world-iran-strikes-arab-states-missile-threats-2027.html",
+     "wrap": false,
+     "cls": "th ",
+     "img": "<img src=\"https://mawja7.com/city-night-illustrative-2027.jpg\" alt=\"هجمات صاروخية تطال ثماني دول عربية بعد ضربات أمريكية على إيران\" loading=\"lazy\">",
+     "label": "حول العالم",
+     "k": "حول العالم",
+     "title": "هجمات صاروخية تطال ثماني دول عربية بعد ضربات أمريكية على إيران",
+     "date": "2 يناير 2027",
+     "dek": ""
+    },
+    {
+     "type": "card",
      "u": "world-nile-reservoirs-satellite-decline-2026.html",
      "wrap": false,
      "cls": "c-world ",
@@ -289,18 +343,6 @@
      "label": "حول العالم",
      "k": "حول العالم",
      "title": "هافانا تطالب باحترام سيادتها وترفض حجة الأمن القومي الأميركي",
-     "date": "28 دجنبر 2026",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "world-cuba-havana-strike-drone-programme-2026.html",
-     "wrap": false,
-     "cls": "c-world ",
-     "img": "<img src=\"https://mawja7.com/havana-bay-old-havana-illustrative-2026t.jpg\" alt=\"منظر علوي لأسطح هافانا القديمة وخليجها وميناءها، صورة توضيحية\" loading=\"lazy\">",
-     "label": "حول العالم",
-     "k": "حول العالم",
-     "title": "ترامب يعلن ضربة أميركية على مسيّرات كوبا واستهداف ميناء هافانا",
      "date": "28 دجنبر 2026",
      "dek": ""
     }
@@ -378,27 +420,39 @@
    "items": [
     {
      "type": "big",
-     "u": "health-shellfish-harvest-ban-dakhla-2027.html",
+     "u": "health-amo-financing-report-private-sector-2027.html",
      "wrap": false,
-     "cls": "c-health ",
+     "cls": "th ",
+     "img": "<img src=\"https://mawja7.com/pill-blisters-illustrative-2027.jpg\" alt=\"تقرير: 91 في المائة من نفقات التأمين تؤول إلى القطاع الخاص\" loading=\"lazy\">",
+     "label": "صحة",
+     "k": "صحة",
+     "title": "تقرير: 91 في المائة من نفقات التأمين تؤول إلى القطاع الخاص",
+     "date": "2 يناير 2027",
+     "dek": ""
+    },
+    {
+     "type": "row",
+     "u": "health-shellfish-harvest-ban-dakhla-2027.html",
+     "wrap": true,
+     "cls": "c-health th",
      "img": "<img src=\"https://mawja7.com/oyster-shells-illustrative-2027.jpg\" alt=\"كومة أصداف محار طازجة\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "منع جمع وتسويق الصدفيات بثلاث مناطق مصنفة بالداخلة",
      "date": "1 يناير 2027",
-     "dek": ""
+     "dek": "الوزارة المكلفة بالصيد البحري أعلنت المنع بعد رصد مواد بيولوجية بحرية سامة بكميات غير طبيعية، ودعت المستهلكين إلى عدم اقتناء الصدفيات إلا معبأة وبملصقات صحية"
     },
     {
-     "type": "row",
+     "type": "card",
      "u": "health-hospital-working-hours-review-2027.html",
-     "wrap": true,
-     "cls": "c-health th",
+     "wrap": false,
+     "cls": "c-health ",
      "img": "<img src=\"https://mawja7.com/clock-face-illustrative-2027t.jpg\" alt=\"قرص ساعة جدارية بيضاء بأرقام بارزة على خلفية صفراء\" loading=\"lazy\">",
      "label": "صحة",
      "k": "صحة",
      "title": "الصحة تدعو النقابات إلى لقاء حول مواقيت العمل في 18 يناير",
      "date": "1 يناير 2027",
-     "dek": "مديرية الموارد البشرية تدعو إلى اجتماع تقني لبلورة تصور جديد لزمن العمل وتعويضات الحراسة والمداومة، في أفق مرسوم تطبيقي للمادة 13 من القانون 09.22"
+     "dek": ""
     },
     {
      "type": "card",
@@ -409,18 +463,6 @@
      "label": "صحة",
      "k": "صحة",
      "title": "فجوة التغطية الطبية بين الجهات تتسع إلى 4,6 مرات في 2024",
-     "date": "1 يناير 2027",
-     "dek": ""
-    },
-    {
-     "type": "card",
-     "u": "health-jerada-silicosis-screening-days-2027.html",
-     "wrap": false,
-     "cls": "c-health ",
-     "img": "<img src=\"https://mawja7.com/mine-tunnel-illustrative-2026t.jpg\" alt=\"نفق منجم تحت الأرض بقضبان ضيقة وإضاءة كهربائية على الصخور، صورة توضيحية\" loading=\"lazy\">",
-     "label": "صحة",
-     "k": "صحة",
-     "title": "حملات مجانية للكشف عن السيليكوز بجرادة في ستة أيام من يناير",
      "date": "1 يناير 2027",
      "dek": ""
     }
@@ -459,6 +501,16 @@
  ],
  "tline": [
   {
+   "u": "world-iran-strikes-arab-states-missile-threats-2027.html",
+   "date": "2 يناير 2027",
+   "title": "هجمات صاروخية تطال ثماني دول عربية بعد ضربات أمريكية على إيران"
+  },
+  {
+   "u": "health-amo-financing-report-private-sector-2027.html",
+   "date": "2 يناير 2027",
+   "title": "تقرير: 91 في المائة من نفقات التأمين تؤول إلى القطاع الخاص"
+  },
+  {
    "u": "sci-oncorad-robotic-horseshoe-kidney-tangier-2027.html",
    "date": "1 يناير 2027",
    "title": "أونكوراد تعلن أول استئصال روبوتي لكلية حدوة الحصان بطنجة"
@@ -472,19 +524,19 @@
    "u": "eco-direct-support-electricity-bills-january-2027.html",
    "date": "1 يناير 2027",
    "title": "الدعم الاجتماعي المباشر 600 درهم وتغطية الكهرباء تبدأ مع يناير"
-  },
-  {
-   "u": "eco-mauritania-sheep-import-trial-2027.html",
-   "date": "1 يناير 2027",
-   "title": "شحنة أغنام موريتانية تجريبية تمهد لاتفاق لاستيراد المواشي"
-  },
-  {
-   "u": "eco-onee-kontrolmatik-contract-termination-2027.html",
-   "date": "1 يناير 2027",
-   "title": "المكتب الوطني للكهرباء يفسخ عقدين مع شركة كونترولماتيك التركية"
   }
  ],
  "ticker": [
+  {
+   "u": "world-iran-strikes-arab-states-missile-threats-2027.html",
+   "date": "2 يناير 2027",
+   "title": "هجمات صاروخية تطال ثماني دول عربية بعد ضربات أمريكية على إيران"
+  },
+  {
+   "u": "health-amo-financing-report-private-sector-2027.html",
+   "date": "2 يناير 2027",
+   "title": "تقرير: 91 في المائة من نفقات التأمين تؤول إلى القطاع الخاص"
+  },
   {
    "u": "tan-tangier-global-cities-index-2026.html",
    "date": "1 يناير 2027",
@@ -594,11 +646,6 @@
    "u": "eco-customs-electronic-seals-transit-2027.html",
    "date": "1 يناير 2027",
    "title": "الجمارك تطلق مرحلة تجريبية لأختام إلكترونية لتأمين عبور البضائع"
-  },
-  {
-   "u": "tan-tanger-asilah-school-return-5384-2026.html",
-   "date": "31 دجنبر 2026",
-   "title": "طنجة-أصيلة: إعادة 5384 تلميذا إلى مقاعد الدراسة"
   }
  ],
  "stories": [
@@ -804,10 +851,30 @@
   }
  ],
  "hero": {
-  "cls": "hero c-tech",
+  "cls": "hero th",
   "layers": [
    {
     "on": true,
+    "img": "https://mawja7.com/city-night-illustrative-2027.jpg",
+    "u": "world-iran-strikes-arab-states-missile-threats-2027.html",
+    "title": "هجمات صاروخية تطال ثماني دول عربية بعد ضربات أمريكية على إيران",
+    "whole": false,
+    "ar": "",
+    "k": "حول العالم",
+    "d": "2 يناير 2027"
+   },
+   {
+    "on": false,
+    "img": "https://mawja7.com/pill-blisters-illustrative-2027.jpg",
+    "u": "health-amo-financing-report-private-sector-2027.html",
+    "title": "تقرير: 91 في المائة من نفقات التأمين تؤول إلى القطاع الخاص",
+    "whole": false,
+    "ar": "",
+    "k": "صحة",
+    "d": "2 يناير 2027"
+   },
+   {
+    "on": false,
     "img": "https://mawja7.com/surgical-microscope-illustrative-2027.jpg",
     "u": "sci-oncorad-robotic-horseshoe-kidney-tangier-2027.html",
     "title": "أونكوراد تعلن أول استئصال روبوتي لكلية حدوة الحصان بطنجة",
@@ -831,26 +898,6 @@
     "img": "https://mawja7.com/light-bulb-warm-illustrative-2027.jpg",
     "u": "eco-direct-support-electricity-bills-january-2027.html",
     "title": "الدعم الاجتماعي المباشر 600 درهم وتغطية الكهرباء تبدأ مع يناير",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "1 يناير 2027"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/desert-fence-illustrative-2027.jpg",
-    "u": "eco-mauritania-sheep-import-trial-2027.html",
-    "title": "شحنة أغنام موريتانية تجريبية تمهد لاتفاق لاستيراد المواشي",
-    "whole": false,
-    "ar": "",
-    "k": "اقتصاد",
-    "d": "1 يناير 2027"
-   },
-   {
-    "on": false,
-    "img": "https://mawja7.com/substation-illustrative-2027.jpg",
-    "u": "eco-onee-kontrolmatik-contract-termination-2027.html",
-    "title": "المكتب الوطني للكهرباء يفسخ عقدين مع شركة كونترولماتيك التركية",
     "whole": false,
     "ar": "",
     "k": "اقتصاد",
