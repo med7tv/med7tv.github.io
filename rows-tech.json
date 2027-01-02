@@ -2,9 +2,10 @@
  "sections": {
   "tech.html": {
    "groups": [
-    31
+    32
    ],
    "order": [
+    "sci-china-ai-draft-law-extreme-risks-2027.html",
     "sci-chaabi-bank-netherlands-data-breach-2027.html",
     "sci-oncorad-robotic-horseshoe-kidney-tangier-2027.html",
     "sci-greece-under-15-social-media-ban-2027.html",
@@ -295,6 +296,14 @@
    "u": "sci-chaabi-bank-netherlands-data-breach-2027.html",
    "dek": "البنك أعلن على موقعه تعرض منصته لاختراق بيانات شخصية يومي 27 و28 دجنبر وإغلاقها مؤقتا، ودعا زبناءه إلى الحذر من الرسائل المزيفة",
    "img": "<img src=\"https://mawja7.com/closed-door-handle-illustrative-2027t.jpg\" alt=\"اختراق منصة البنك الشعبي بهولندا واحتمال نسخ ملف الزبناء كاملا\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "th"
+  },
+  "tech.html|sci-china-ai-draft-law-extreme-risks-2027.html": {
+   "u": "sci-china-ai-draft-law-extreme-risks-2027.html",
+   "dek": "مسودة تعرضها اللجنة الدائمة للمجلس الوطني لنواب الشعب تطلب من مطوري الذكاء الاصطناعي التصدي لمخاطر منها الإفلات من السيطرة البشرية، وتمدد باب التعليق العام ثلاثين يوما",
+   "img": "<img src=\"https://mawja7.com/fiber-optic-burst-illustrative-2027t.jpg\" alt=\"الصين تنشر مسودة قانون لضبط «المخاطر القصوى» للذكاء الاصطناعي\" loading=\"lazy\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "th"
