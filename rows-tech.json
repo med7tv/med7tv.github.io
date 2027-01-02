@@ -2,7 +2,7 @@
  "sections": {
   "tech.html": {
    "groups": [
-    33
+    31
    ],
    "order": [
     "sci-chaabi-bank-netherlands-data-breach-2027.html",
@@ -33,8 +33,6 @@
     "tech-court-of-accounts-5g-report.html",
     "tech-microsoft-outage-indigo-flight-cancellations.html",
     "tech-meta-whatsapp-ai-assistants-ban.html",
-    "tech-ride-hailing-regulation-2030.html",
-    "tech-euro-digital-bam-2026.html",
     "tech-patent-applications-per-100-articles-morocco.html",
     "tech-youtube-likeness-detection-all-users.html",
     "tech-adopt-ai.html",
@@ -65,22 +63,6 @@
    "u": "tech-patent-applications-per-100-articles-morocco.html",
    "dek": "بحث في مجلة دولية يرصد اتساع الفجوة بين إنتاج المعرفة العلمية وتثمينها التكنولوجيا في المغرب بين 1980 و2024.",
    "img": "<img src=\"https://mawja7.com/patents-lab-2026t.jpg\" alt=\"باحثة تنظر في مجهر داخل مختبر علمي\" loading=\"lazy\">",
-   "chip": "علوم وتكنولوجيا",
-   "k": "علوم وتكنولوجيا",
-   "cls": "c-tech th"
-  },
-  "tech.html|tech-euro-digital-bam-2026.html": {
-   "u": "tech-euro-digital-bam-2026.html",
-   "dek": "البنك المركزي الأوروبي يحضّر تجربة في النصف الثاني من 2027 مع 36 مؤسسة أداء، والإصدار ما زال رهينا بالمسار التشريعي.",
-   "img": "<img src=\"https://mawja7.com/euro-coins-pexels-2026t.jpg\" alt=\"قطع نقدية وأوراق يورو، صورة توضيحية\" loading=\"lazy\">",
-   "chip": "علوم وتكنولوجيا",
-   "k": "علوم وتكنولوجيا",
-   "cls": "c-tech th"
-  },
-  "tech.html|tech-ride-hailing-regulation-2030.html": {
-   "u": "tech-ride-hailing-regulation-2030.html",
-   "dek": "سؤال إلى وزير الداخلية يسائل غياب إطار قانوني لقطاع يشهد إقبالا متزايدا من المواطنين والسياح.",
-   "img": "<img src=\"https://mawja7.com/city-street-dusk-pexels-2026t.jpg\" alt=\"شارع مدينة عند الغسق مع حركة سير، صورة توضيحية\" loading=\"lazy\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
