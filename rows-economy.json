@@ -2,7 +2,7 @@
  "sections": {
   "economy.html": {
    "groups": [
-    82
+    84
    ],
    "order": [
     "eco-textile-leather-exports-decline-ten-months-2026.html",
@@ -87,7 +87,9 @@
     "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
     "eco-parliament-car-rental-tender-december.html",
     "eco-interior-circular-3365-unbuilt-land-tax.html",
-    "eco-crypto-half-value-slide.html"
+    "eco-crypto-half-value-slide.html",
+    "tech-euro-digital-bam-2026.html",
+    "eco-oecd-global-growth.html"
    ],
    "lead": 1,
    "older": [
@@ -957,10 +959,10 @@
   "economy.html|tech-euro-digital-bam-2026.html": {
    "u": "tech-euro-digital-bam-2026.html",
    "dek": "البنك المركزي الأوروبي يحضّر تجربة في النصف الثاني من 2027 مع 36 مؤسسة أداء، والإصدار ما زال رهينا بالمسار التشريعي.",
-   "img": "<img src=\"https://mawja7.com/euro-coins-pexels-2026t.jpg\" alt=\"أوراق يورو ملفوفة على شكل أسطوانات بين قطع نقدية متناثرة\" loading=\"lazy\">",
-   "chip": "اقتصاد",
-   "k": "اقتصاد",
-   "cls": "c-economy th"
+   "img": "<img src=\"https://mawja7.com/euro-coins-pexels-2026t.jpg\" alt=\"قطع نقدية وأوراق يورو، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   },
   "economy.html|eco-watec-ipo-casablanca-bourse-2026.html": {
    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
