@@ -584,14 +584,15 @@ def check_sources(problems, pending=None):
         # publishing its own figures - whether or not the record also carries its URL. Deleting
         # a printed «المصدر: مكتب الصرف» to satisfy the old rule would have cost us the strongest
         # attribution on the page.
+        # 2 Jan 2027 (main): what the page prints is the record's own field. The guard compares
+        # the page to that field and nothing else, so a builder that derives a line from the
+        # sources cannot drift from the record, and a rebuild cannot delete an attribution
+        # without the record saying so.
         want = []
-        for _s in (d.get('sources') or []):
-            _nm = (_s.get('name') or '').strip()
-            if not _nm:
-                continue
-            if outlet_in_text(_nm):
-                continue
-            want.append(_nm)
+        for _nm in (d.get('printed_sources') or []):
+            _nm = (_nm or '').strip()
+            if _nm:
+                want.append(_nm)
         for g in got:
             if not any(w and (w[:40] in g or g.replace('المصدر: ', '')[:40] in w) for w in want):
                 problems.append(f'sources: {page}: printed a source line the data file does not '
