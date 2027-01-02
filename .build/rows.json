@@ -55,7 +55,7 @@
   },
   "economy.html": {
    "groups": [
-    82
+    84
    ],
    "order": [
     "eco-textile-leather-exports-decline-ten-months-2026.html",
@@ -140,7 +140,9 @@
     "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
     "eco-parliament-car-rental-tender-december.html",
     "eco-interior-circular-3365-unbuilt-land-tax.html",
-    "eco-crypto-half-value-slide.html"
+    "eco-crypto-half-value-slide.html",
+    "tech-euro-digital-bam-2026.html",
+    "eco-oecd-global-growth.html"
    ],
    "lead": 1,
    "older": [
@@ -213,7 +215,7 @@
   },
   "health.html": {
    "groups": [
-    62
+    60
    ],
    "order": [
     "health-amo-financing-report-private-sector-2027.html",
@@ -265,14 +267,12 @@
     "health-amo-cour-des-comptes-11-6-million.html",
     "health-ibn-sina-chu-laayoune-december.html",
     "health-drug-shortage-five-axes.html",
-    "health-who-ebola-drc-fighting.html",
     "health-who-amr-independent-panel.html",
     "health-rural-primary-care-2221.html",
     "health-who-wash-3-8-million-lives.html",
     "health-aids-sidaction-2026.html",
-    "world-unsc-2840-health-care.html",
+    "health-who-ebola-drc-fighting.html",
     "health-pharmacists-supply-substitution.html",
-    "soc-disability-survey.html",
     "health-afrobarometer-bribes.html",
     "health-nurses-parliament-protest.html",
     "health-pj21-hmidi.html",
@@ -333,7 +333,7 @@
   "society.html": {
    "groups": [
     56,
-    7
+    8
    ],
    "order": [
     "soc-marrakech-stray-dogs-soukoma-attack-2027.html",
@@ -391,15 +391,16 @@
     "tangier-school-land-shortage-academy.html",
     "soc-moroccan-phd-honoured-denmark.html",
     "soc-ighil-al-haouz-earthquake-explained.html",
-    "tech-ride-hailing-regulation-2030.html",
     "society-tinhir-cooperatives-ile-saint-denis.html",
+    "tech-ride-hailing-regulation-2030.html",
     "soc-ifrane-snow-clearance-plan.html",
     "soc-education-council-decade-report.html",
     "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
     "soc-education-social-dialogue-500-dh.html",
     "soc-narsa-plates-deadline-2026.html",
     "soc-preschool-fmps-bilan-2026.html",
-    "soc-housing-new-family-patterns-benmoussa.html"
+    "soc-housing-new-family-patterns-benmoussa.html",
+    "soc-disability-survey.html"
    ],
    "lead": 1,
    "older": [
@@ -482,7 +483,7 @@
   },
   "tangier.html": {
    "groups": [
-    53
+    52
    ],
    "order": [
     "tan-tangier-global-cities-index-2026.html",
@@ -537,15 +538,14 @@
     "soc-weather.html",
     "tan-performing-arts.html",
     "tan-film-festival.html",
-    "tan-transport-2030.html",
-    "sport-botola-r8.html"
+    "tan-transport-2030.html"
    ],
    "lead": 1,
    "older": []
   },
   "tech.html": {
    "groups": [
-    33
+    31
    ],
    "order": [
     "sci-chaabi-bank-netherlands-data-breach-2027.html",
@@ -576,8 +576,6 @@
     "tech-court-of-accounts-5g-report.html",
     "tech-microsoft-outage-indigo-flight-cancellations.html",
     "tech-meta-whatsapp-ai-assistants-ban.html",
-    "tech-ride-hailing-regulation-2030.html",
-    "tech-euro-digital-bam-2026.html",
     "tech-patent-applications-per-100-articles-morocco.html",
     "tech-youtube-likeness-detection-all-users.html",
     "tech-adopt-ai.html",
@@ -588,7 +586,7 @@
   },
   "world.html": {
    "groups": [
-    52
+    50
    ],
    "order": [
     "world-iran-strikes-arab-states-missile-threats-2027.html",
@@ -626,7 +624,6 @@
     "world-unodc-africa-drug-trafficking.html",
     "world-somalia-child-malnutrition-aid-cut.html",
     "world-riyadh-houthi-missile-kingdom-tower.html",
-    "health-who-ebola-drc-fighting.html",
     "world-unsc-iran-sanctions-monitoring.html",
     "world-un-water-conference-abu-dhabi.html",
     "world-trump-shutdown-troops-ukraine.html",
@@ -635,7 +632,6 @@
     "world-un-humanitarian-appeal-2027.html",
     "world-kallas-kushner.html",
     "world-barow-gambia.html",
-    "eco-oecd-global-growth.html",
     "world-doha-iran-gulf.html",
     "world-ukraine-talks.html",
     "world-oil-hormuz.html",
@@ -1793,10 +1789,10 @@
   "economy.html|tech-euro-digital-bam-2026.html": {
    "u": "tech-euro-digital-bam-2026.html",
    "dek": "البنك المركزي الأوروبي يحضّر تجربة في النصف الثاني من 2027 مع 36 مؤسسة أداء، والإصدار ما زال رهينا بالمسار التشريعي.",
-   "img": "<img src=\"https://mawja7.com/euro-coins-pexels-2026t.jpg\" alt=\"أوراق يورو ملفوفة على شكل أسطوانات بين قطع نقدية متناثرة\" loading=\"lazy\">",
-   "chip": "اقتصاد",
-   "k": "اقتصاد",
-   "cls": "c-economy th"
+   "img": "<img src=\"https://mawja7.com/euro-coins-pexels-2026t.jpg\" alt=\"قطع نقدية وأوراق يورو، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   },
   "economy.html|eco-watec-ipo-casablanca-bourse-2026.html": {
    "u": "eco-watec-ipo-casablanca-bourse-2026.html",
@@ -2192,14 +2188,6 @@
    "k": "صحة",
    "cls": "c-health th"
   },
-  "health.html|health-who-ebola-drc-fighting.html": {
-   "u": "health-who-ebola-drc-fighting.html",
-   "dek": "المنظمة حذرت يوم 8 دجنبر من موجة جديدة محتملة بعد إغلاق 18 منشأة صحية في نيزي وتعطل الإمدادات أسبوعين، والحصيلة المعلنة حتى 2 دجنبر: 12,550 إصابة و6,209 وفيات في ثماني مقاطعات.",
-   "img": "<img src=\"https://mawja7.com/health-worker-ppe-pexels-2026t.jpg\" alt=\"عاملة صحية بقفازات ونظارات واقية، صورة توضيحية\" loading=\"lazy\">",
-   "chip": "صحة",
-   "k": "صحة",
-   "cls": "c-health th"
-  },
   "health.html|health-who-amr-independent-panel.html": {
    "u": "health-who-amr-independent-panel.html",
    "dek": "حسب منظمة الصحة العالمية، أُطلقت في أبوجا هيئة مستقلة للأدلة ضد مقاومة مضادات الميكروبات تضم 30 خبيرا مستقلا.",
@@ -2232,14 +2220,6 @@
    "k": "صحة",
    "cls": "c-health th"
   },
-  "health.html|world-unsc-2840-health-care.html": {
-   "u": "world-unsc-2840-health-care.html",
-   "dek": "13 دولة أيدت القرار وامتنعت روسيا والولايات المتحدة. ويطالب الأطراف بالسماح بالوصول الطبي والإنساني دون عوائق.",
-   "img": "<img src=\"https://mawja7.com/images/8aeea19d00t.jpg\" alt=\"ممر مستشفى فارغ\" loading=\"lazy\">",
-   "chip": "حول العالم",
-   "k": "حول العالم",
-   "cls": "c-world th"
-  },
   "health.html|health-chu-ibn-sina-rabat.html": {
    "u": "health-chu-ibn-sina-rabat.html",
    "dek": "المشروع يضم برجا استشفائيا بيئيا وبرجا لأمراض القلب والشرايين، دون تحديد موعد للافتتاح.",
@@ -2255,14 +2235,6 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "c-health th"
-  },
-  "health.html|soc-disability-survey.html": {
-   "u": "soc-disability-survey.html",
-   "dek": "نتائج البحث الوطني الثالث حول الإعاقة، الأول منذ 12 سنة: 8.6 في المائة من السكان البالغين سنتين فما فوق، و28.4 في المائة من الأسر تضم شخصا في وضعية إعاقة، و57.6 في المائة بلا أي مستوى دراسي.",
-   "img": "<img src=\"https://mawja7.com/wheelchair-symbol-ground-pexels-2026t.jpg\" alt=\"رمز الكرسي المتحرك مرسوم على الرصيف، صورة توضيحية\" loading=\"lazy\">",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
   },
   "health.html|health-afrobarometer-bribes.html": {
    "u": "health-afrobarometer-bribes.html",
@@ -2680,6 +2652,14 @@
    "chip": "صحة",
    "k": "صحة",
    "cls": "th"
+  },
+  "health.html|health-who-ebola-drc-fighting.html": {
+   "u": "health-who-ebola-drc-fighting.html",
+   "dek": "المنظمة حذرت يوم 8 دجنبر من موجة جديدة محتملة بعد إغلاق 18 منشأة صحية في نيزي وتعطل الإمدادات أسبوعين، والحصيلة المعلنة حتى 2 دجنبر: 12,550 إصابة و6,209 وفيات في ثماني مقاطعات.",
+   "img": "<img src=\"https://mawja7.com/health-worker-ppe-pexels-2026t.jpg\" alt=\"عاملة صحية بقفازات ونظارات واقية، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "c-health th"
   },
   "politics.html|pol-atlantic-dialogues-15th-edition-rabat.html": {
    "u": "pol-atlantic-dialogues-15th-edition-rabat.html",
@@ -3442,14 +3422,6 @@
    "k": "مجتمع",
    "cls": "c-society th"
   },
-  "society.html|tech-ride-hailing-regulation-2030.html": {
-   "u": "tech-ride-hailing-regulation-2030.html",
-   "dek": "سؤال إلى وزير الداخلية يسائل غياب إطار قانوني لقطاع يشهد إقبالا متزايدا من المواطنين والسياح.",
-   "img": "<img src=\"https://mawja7.com/city-street-dusk-pexels-2026t.jpg\" alt=\"طريق مدينة عند الغسق بخطوط ضوء من حركة السير ومبان مضاءة في الخلفية\" loading=\"lazy\">",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
-  },
   "society.html|soc-pensions-minimum-1700-retirees-demands-2026.html": {
    "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
    "dek": "البرلمان صادق نهائيا على ثلاثة مشاريع قوانين ترفع الحد الأدنى للمعاش إلى ألف وسبعمائة درهم من فاتح يناير، مع رفع نصيب الأرمل إلى مائة في المائة، والحكومة تعبئ عشرة مليارات وستمائة مليون درهم إضافية، وهيئات المتقاعدين ترحب وتطالب بالمعاش المتحرك.",
@@ -3666,6 +3638,14 @@
    "k": "مجتمع",
    "cls": "c-society th"
   },
+  "society.html|tech-ride-hailing-regulation-2030.html": {
+   "u": "tech-ride-hailing-regulation-2030.html",
+   "dek": "سؤال إلى وزير الداخلية يسائل غياب إطار قانوني لقطاع يشهد إقبالا متزايدا من المواطنين والسياح.",
+   "img": "<img src=\"https://mawja7.com/city-street-dusk-pexels-2026t.jpg\" alt=\"شارع مدينة عند الغسق مع حركة سير، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
   "sports.html|sport-womens-world-cup-2027-draw-morocco.html": {
    "u": "sport-womens-world-cup-2027-draw-morocco.html",
    "dek": "القرعة تضع المغرب مع إنجلترا وكولومبيا والدنمارك، والنهائي يوم 25 يوليوز 2027 بملعب ماراكانا.",
@@ -3792,14 +3772,6 @@
    "u": "sport-caf-award.html",
    "dek": "الكاف يمنح أسود الأطلس جائزة أفضل منتخب للرجال في حفل بلاغوس، بعد سنة بلغوا فيها نهائي الكان وربع نهائي المونديال.",
    "img": "<img src=\"https://mawja7.com/images/f4bb901cb3t.jpg\" alt=\"كأس وميداليات على طاولة\" loading=\"lazy\">",
-   "chip": "رياضة",
-   "k": "رياضة",
-   "cls": "c-sports th"
-  },
-  "sports.html|sport-botola-r8.html": {
-   "u": "sport-botola-r8.html",
-   "dek": "الكوكب المراكشي يخسر أمام اتحاد تواركة بهدفين دون رد ويتراجع إلى المركز الثاني.",
-   "img": "<img src=\"https://mawja7.com/images/b25fb99aaat.jpg\" alt=\"ملعب كرة قدم بمرمى من الأعلى\" loading=\"lazy\">",
    "chip": "رياضة",
    "k": "رياضة",
    "cls": "c-sports th"
@@ -3988,6 +3960,14 @@
    "k": "رياضة",
    "cls": "c-sports th"
   },
+  "sports.html|sport-botola-r8.html": {
+   "u": "sport-botola-r8.html",
+   "dek": "الكوكب المراكشي يخسر أمام اتحاد تواركة بهدفين دون رد ويتراجع إلى المركز الثاني.",
+   "img": "<img src=\"https://mawja7.com/images/b25fb99aaat.jpg\" alt=\"ملعب كرة قدم بمرمى من الأعلى\" loading=\"lazy\">",
+   "chip": "رياضة",
+   "k": "رياضة",
+   "cls": "c-sports th"
+  },
   "tangier.html|tan-concrete-trucks-controls.html": {
    "u": "tan-concrete-trucks-controls.html",
    "dek": "اللجنة تتفق على تفعيل قرار أكتوبر 2026: غرامة خمسة آلاف درهم وحجز لا يقل عن خمسة عشر يوما، مع مراقبة ميدانية مشددة.",
@@ -4165,14 +4145,6 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
-  },
-  "tangier.html|sport-botola-r8.html": {
-   "u": "sport-botola-r8.html",
-   "dek": "الكوكب المراكشي يخسر أمام اتحاد تواركة بهدفين دون رد ويتراجع إلى المركز الثاني.",
-   "img": "<img src=\"https://mawja7.com/images/b25fb99aaat.jpg\" alt=\"ملعب كرة قدم بمرمى من الأعلى\" loading=\"lazy\">",
-   "chip": "رياضة",
-   "k": "رياضة",
-   "cls": "c-sports th"
   },
   "tangier.html|tan-bus-depot-centre-tender.html": {
    "u": "tan-bus-depot-centre-tender.html",
@@ -4442,22 +4414,6 @@
    "u": "tech-patent-applications-per-100-articles-morocco.html",
    "dek": "بحث في مجلة دولية يرصد اتساع الفجوة بين إنتاج المعرفة العلمية وتثمينها التكنولوجيا في المغرب بين 1980 و2024.",
    "img": "<img src=\"https://mawja7.com/patents-lab-2026t.jpg\" alt=\"باحثة تنظر في مجهر داخل مختبر علمي\" loading=\"lazy\">",
-   "chip": "علوم وتكنولوجيا",
-   "k": "علوم وتكنولوجيا",
-   "cls": "c-tech th"
-  },
-  "tech.html|tech-euro-digital-bam-2026.html": {
-   "u": "tech-euro-digital-bam-2026.html",
-   "dek": "البنك المركزي الأوروبي يحضّر تجربة في النصف الثاني من 2027 مع 36 مؤسسة أداء، والإصدار ما زال رهينا بالمسار التشريعي.",
-   "img": "<img src=\"https://mawja7.com/euro-coins-pexels-2026t.jpg\" alt=\"قطع نقدية وأوراق يورو، صورة توضيحية\" loading=\"lazy\">",
-   "chip": "علوم وتكنولوجيا",
-   "k": "علوم وتكنولوجيا",
-   "cls": "c-tech th"
-  },
-  "tech.html|tech-ride-hailing-regulation-2030.html": {
-   "u": "tech-ride-hailing-regulation-2030.html",
-   "dek": "سؤال إلى وزير الداخلية يسائل غياب إطار قانوني لقطاع يشهد إقبالا متزايدا من المواطنين والسياح.",
-   "img": "<img src=\"https://mawja7.com/city-street-dusk-pexels-2026t.jpg\" alt=\"شارع مدينة عند الغسق مع حركة سير، صورة توضيحية\" loading=\"lazy\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
@@ -4782,14 +4738,6 @@
    "k": "حول العالم",
    "cls": "c-world th"
   },
-  "world.html|health-who-ebola-drc-fighting.html": {
-   "u": "health-who-ebola-drc-fighting.html",
-   "dek": "المنظمة حذرت يوم 8 دجنبر من موجة جديدة محتملة بعد إغلاق 18 منشأة صحية في نيزي وتعطل الإمدادات أسبوعين، والحصيلة المعلنة حتى 2 دجنبر: 12,550 إصابة و6,209 وفيات في ثماني مقاطعات.",
-   "img": "<img src=\"https://mawja7.com/health-worker-ppe-pexels-2026t.jpg\" alt=\"عاملة صحية بقفازات ونظارات واقية، صورة توضيحية\" loading=\"lazy\">",
-   "chip": "صحة",
-   "k": "صحة",
-   "cls": "c-health th"
-  },
   "world.html|world-unsc-iran-sanctions-monitoring.html": {
    "u": "world-unsc-iran-sanctions-monitoring.html",
    "dek": "جلسة مجلس الأمن يوم 8 دجنبر كشفت تباينا بين واشنطن والدول الأوروبية من جهة وموسكو وبكين من جهة أخرى حول شرعية آلية مراقبة العقوبات، مع اتهام روسي لواشنطن وتل أبيب بإجراءات عدوانية.",
@@ -4822,14 +4770,6 @@
    "k": "حول العالم",
    "cls": "c-world th"
   },
-  "world.html|world-unsc-2840-health-care.html": {
-   "u": "world-unsc-2840-health-care.html",
-   "dek": "13 دولة أيدت القرار وامتنعت روسيا والولايات المتحدة. ويطالب الأطراف بالسماح بالوصول الطبي والإنساني دون عوائق.",
-   "img": "<img src=\"https://mawja7.com/images/8aeea19d00t.jpg\" alt=\"ممر مستشفى فارغ\" loading=\"lazy\">",
-   "chip": "حول العالم",
-   "k": "حول العالم",
-   "cls": "c-world th"
-  },
   "world.html|world-kallas-kushner.html": {
    "u": "world-kallas-kushner.html",
    "dek": "مسؤولة السياسة الخارجية بالاتحاد الأوروبي تنتقد مقابلة كوشنر عن بوتين وتصف مشاهدتها بأنها كانت «مؤلمة جدا».",
@@ -4853,14 +4793,6 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
-  },
-  "world.html|eco-oecd-global-growth.html": {
-   "u": "eco-oecd-global-growth.html",
-   "dek": "رُفع توقع النمو العالمي في 2026 إلى 3,2 في المائة بدل 2,9، مع تحذير من تضيّق هامش مواجهة الصدمات.",
-   "img": "<img src=\"https://mawja7.com/images/64c0b9a6fct.jpg\" alt=\"رافعات وسفن حاويات في ميناء\" loading=\"lazy\">",
-   "chip": "اقتصاد",
-   "k": "اقتصاد",
-   "cls": "c-economy th"
   },
   "world.html|world-doha-iran-gulf.html": {
    "u": "world-doha-iran-gulf.html",
@@ -5118,6 +5050,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "th"
+  },
+  "world.html|world-unsc-2840-health-care.html": {
+   "u": "world-unsc-2840-health-care.html",
+   "dek": "13 دولة أيدت القرار وامتنعت روسيا والولايات المتحدة. ويطالب الأطراف بالسماح بالوصول الطبي والإنساني دون عوائق.",
+   "img": "<img src=\"https://mawja7.com/images/8aeea19d00t.jpg\" alt=\"ممر مستشفى فارغ\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "c-world th"
   }
  }
 }
