@@ -2,10 +2,9 @@
  "sections": {
   "politics.html": {
    "groups": [
-    34
+    33
    ],
    "order": [
-    "pol-morocco-condemns-iranian-missile-attacks-arab-states-2027.html",
     "pol-electronic-monitoring-alternative-penalties-2027.html",
     "pol-moulay-abdellah-commune-public-funds-inquiry-2027.html",
     "pol-rabat-bar-election-annulled-2026.html",
@@ -318,14 +317,6 @@
    "chip": "سياسة",
    "k": "سياسة",
    "cls": "c-politics th"
-  },
-  "politics.html|pol-morocco-condemns-iranian-missile-attacks-arab-states-2027.html": {
-   "u": "pol-morocco-condemns-iranian-missile-attacks-arab-states-2027.html",
-   "dek": "بلاغ لوزارة الخارجية يعتبر الاستهداف انتهاكا صارخا للسيادة الوطنية لتلك الدول وتهديدا مباشرا لاستقرار المنطقة، ويؤكد التضامن التام معها",
-   "img": "<img src=\"https://mawja7.com/lectern-empty-hall-illustrative-2027.jpg\" alt=\"المغرب يدين الاعتداء الصاروخي الإيراني على ست دول عربية\" loading=\"lazy\">",
-   "chip": "سياسة",
-   "k": "سياسة",
-   "cls": "th"
   }
  }
 }
