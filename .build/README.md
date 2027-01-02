@@ -666,3 +666,55 @@ The route that works for a file larger than the 262,145-byte editor value cap:
 
 Delete-then-upload is the wrong shape for a name the uploader has seen: it leaves a window with
 no file and may still rename. A rename is a tree operation and cannot fail that way.
+
+## A guard that reads the host must say whether it saw origin or the cache
+
+Main, 2 Jan 2027 (10:00). The host sits behind a ten-minute edge cache
+(`cache-control: max-age=600`). Every check that reads the site within ten minutes of a
+push is measuring the CDN, not the site, and this morning's three 404 pictures, the
+audio files and a credits audit that read zero were all chased before anyone knew which
+copy had been read.
+
+The rule: a guard that reads the host either cache-busts the fetch or states the age of
+the copy it read. A check that cannot say which copy it saw is not evidence, and a guard
+should print «cached, 13 minutes old» rather than a pass or a fail we then argue about.
+
+`.build/hostget.py` is the one way to read the host from a guard:
+
+    import hostget
+    r = hostget.get('https://mawja7.com/audio.html')   # cache-busted fetch
+    print(r['status'], hostget.note(r))               # 200 origin (edge HIT, 4 seconds old)
+    r['body']                                         # bytes as served
+
+`note()` returns "origin (edge …, N seconds old)" or "cached, N minutes old" or
+"unknown copy (host said nothing about its age)". The `age` header settles it when
+present; `last-modified` is the fallback. An edge HIT on its own is not staleness — a
+HIT at age 0 is the current copy.
+
+Guards still to move onto it (they fetch the host directly today): check_assets,
+check_deploy, check_links, check_missing_assets, check_origin, check_page_images,
+check_render, check_served_assets, check_sitemap, check_structured, prove_origin,
+verify_live, verify_push.
+
+## An empty commit is a lie about work done
+
+Main, 2 Jan 2027 (09:59). The editor route commits whatever file it is handed, even when the
+file at origin is already correct, and it commits with a message the UI suggests rather than
+the one we meant. 24 of 509 commits today changed no file; that is also part of why the repo
+was throttled this morning.
+
+Two things stop it, and both are in the path now:
+
+1. **Before the push** — `.build/stage_push.py <listfile>` drops every file whose bytes
+   already match origin (the editor adds one trailing newline, so `origin == local` and
+   `origin == local + 1` both count as already there) and names each one it dropped:
+   `SKIP  <path>: already at origin, nothing to commit`. It exits 3 when nothing is left.
+2. **After the push** — `push_fast.sh` reads the tree back from GitHub's own comparison of
+   the head it started at with the head it finished at, and refuses the run when the commits
+   it made do not each carry a file:
+   `1 file(s) pushed, but the tree shows 1 commit(s) changing 0 file(s) — an empty or extra
+   commit was made` (exit 1). A comparison it cannot read is also a failure, never a pass.
+
+Files over about 100 KB wedge the editor (the page never goes idle and the fill times out with
+"tab 1 is busy running the page's own JavaScript"). Those go by the upload route, `up.sh`,
+which also takes an explicit commit message. clips.json and idx.js both went that way.
