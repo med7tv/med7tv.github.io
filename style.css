@@ -252,3 +252,7 @@ body.rbar-on{padding-bottom:78px}body.rbar-on .briefp{padding-bottom:90px}
 .g3c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 6px}
 .g3c img{width:100%;height:100%;object-fit:cover}
 @media(max-width:520px){.g3c{grid-template-columns:1fr}}
+
+/* 2 Jan 2027 (Drissi, final): no mark on any picture. The chip inside an article figure is hidden;
+   the section chip above the headline (.chip) is a different element and is untouched. */
+.fig .ph span{display:none}
