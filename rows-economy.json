@@ -2,9 +2,10 @@
  "sections": {
   "economy.html": {
    "groups": [
-    84
+    85
    ],
    "order": [
+    "eco-casablanca-stormwater-galleries-465-million-2027.html",
     "eco-textile-leather-exports-decline-ten-months-2026.html",
     "eco-mandarin-prices-citrus-production-drop-2027-reel.html",
     "eco-mandarin-prices-citrus-production-drop-2027.html",
@@ -1314,6 +1315,14 @@
    "u": "eco-textile-leather-exports-decline-ten-months-2026.html",
    "dek": "مذكرة الظرفية الاقتصادية لشهر دجنبر تسجل انخفاض صادرات القطاع إلى 36,2 مليار درهم في عشرة أشهر وتراجع حصتها إلى 8,4 في المائة",
    "img": "<img src=\"https://mawja7.com/knit-fabric-roll-illustrative-2027t.jpg\" alt=\"صادرات النسيج والجلد تتراجع 4,1 في المائة وحدها بين القطاعات\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "th"
+  },
+  "economy.html|eco-casablanca-stormwater-galleries-465-million-2027.html": {
+   "u": "eco-casablanca-stormwater-galleries-465-million-2027.html",
+   "dek": "نظام التقوية الشرقي بشرق الدار البيضاء يتقدم بأزيد من 60 في المائة بكلفة تفوق 465 مليون درهم، ضمن برنامج للتطهير المطري تفوق قيمته 5,6 مليارات درهم",
+   "img": "<img src=\"https://mawja7.com/stormwater-gallery-tunnel-illustrative-2027t.jpg\" alt=\"الدار البيضاء: سراديب على عمق 40 مترا لتصريف مياه الأمطار\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "th"
