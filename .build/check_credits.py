@@ -52,13 +52,24 @@ def base_names(frame):
     return [s + '.jpg' for s in out]
 
 
+CREDITS_PAGE = re.compile(r'^credits(-\d+)?\.html$')
+
+
 def rows_of(site):
-    path = os.path.join(site, 'credits.html')
-    if not os.path.exists(path):
+    """Every row of the attribution table, across the pages it is split into.
+
+    2 Jan 2027: the table moved out of credits.html into credits-1 to credits-4, and this
+    reader went on opening credits.html alone, which now holds the index and no rows. It
+    reported 95 CC frames with 0 complete rows against a site whose table was complete. The
+    rows are wherever a page named credits-N.html carries them.
+    """
+    pages = [f for f in sorted(os.listdir(site)) if CREDITS_PAGE.match(f)]
+    if not pages:
         return {}
-    html = open(path, encoding='utf8', errors='ignore').read()
     rows = {}
-    for m in ROW.finditer(html):
+    for page in pages:
+      html = open(os.path.join(site, page), encoding='utf8', errors='ignore').read()
+      for m in ROW.finditer(html):
         frame, body = m.group(1), m.group(2)
         author = re.sub(r'<[^>]+>', '', (re.search(r'<b>(.*?)</b>', body) or [None, ''])[1]).strip()
         title = ''
@@ -86,7 +97,7 @@ def main(site='.'):
 
     printed, placements, used = [], 0, {}
     for page in pages:
-        if page == 'credits.html':
+        if CREDITS_PAGE.match(page):
             continue
         html = open(os.path.join(site, page), encoding='utf8', errors='ignore').read()
         hits = []
