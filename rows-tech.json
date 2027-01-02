@@ -5,6 +5,7 @@
     31
    ],
    "order": [
+    "sci-oncorad-robotic-horseshoe-kidney-tangier-2027.html",
     "sci-greece-under-15-social-media-ban-2027.html",
     "sci-google-gemini-intrusion-2026.html",
     "sci-narsa-w18-cards-digital-2027.html",
@@ -295,6 +296,14 @@
    "u": "sci-greece-under-15-social-media-ban-2027.html",
    "dek": "التشريع دخل حيز التنفيذ مع بداية السنة ويحمّل المنصات مسؤولية تطبيق القيود تحت طائلة غرامات، ويلزمها بالتحقق من الأعمار بدل الاكتفاء بتواريخ الميلاد",
    "img": "<img src=\"https://mawja7.com/phone-blank-screen-illustrative-2027t.jpg\" alt=\"هاتف ذكي بشاشة بيضاء على سطح داكن قرب نبتة، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
+  },
+  "tech.html|sci-oncorad-robotic-horseshoe-kidney-tangier-2027.html": {
+   "u": "sci-oncorad-robotic-horseshoe-kidney-tangier-2027.html",
+   "dek": "العملية أجريت في 24 دجنبر بتقنية الروبوت مع صبغة الإندوسيانين الخضراء، والمجموعة تعتبرها الأولى في المغرب وإفريقيا دون تأكيد مستقل",
+   "img": "<img src=\"https://mawja7.com/surgical-microscope-illustrative-2027.jpg\" alt=\"مجهر جراحي على ذراع متحركة في غرفة عمليات\" loading=\"lazy\">",
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
