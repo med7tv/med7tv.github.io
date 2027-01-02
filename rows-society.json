@@ -3,7 +3,7 @@
   "society.html": {
    "groups": [
     56,
-    7
+    8
    ],
    "order": [
     "soc-marrakech-stray-dogs-soukoma-attack-2027.html",
@@ -61,15 +61,16 @@
     "tangier-school-land-shortage-academy.html",
     "soc-moroccan-phd-honoured-denmark.html",
     "soc-ighil-al-haouz-earthquake-explained.html",
-    "tech-ride-hailing-regulation-2030.html",
     "society-tinhir-cooperatives-ile-saint-denis.html",
+    "tech-ride-hailing-regulation-2030.html",
     "soc-ifrane-snow-clearance-plan.html",
     "soc-education-council-decade-report.html",
     "soc-ain-sebaa-hyacinth-macaw-first-hatching.html",
     "soc-education-social-dialogue-500-dh.html",
     "soc-narsa-plates-deadline-2026.html",
     "soc-preschool-fmps-bilan-2026.html",
-    "soc-housing-new-family-patterns-benmoussa.html"
+    "soc-housing-new-family-patterns-benmoussa.html",
+    "soc-disability-survey.html"
    ],
    "lead": 1,
    "older": [
@@ -590,14 +591,6 @@
    "k": "مجتمع",
    "cls": "c-society th"
   },
-  "society.html|tech-ride-hailing-regulation-2030.html": {
-   "u": "tech-ride-hailing-regulation-2030.html",
-   "dek": "سؤال إلى وزير الداخلية يسائل غياب إطار قانوني لقطاع يشهد إقبالا متزايدا من المواطنين والسياح.",
-   "img": "<img src=\"https://mawja7.com/city-street-dusk-pexels-2026t.jpg\" alt=\"طريق مدينة عند الغسق بخطوط ضوء من حركة السير ومبان مضاءة في الخلفية\" loading=\"lazy\">",
-   "chip": "مجتمع",
-   "k": "مجتمع",
-   "cls": "c-society th"
-  },
   "society.html|soc-pensions-minimum-1700-retirees-demands-2026.html": {
    "u": "soc-pensions-minimum-1700-retirees-demands-2026.html",
    "dek": "البرلمان صادق نهائيا على ثلاثة مشاريع قوانين ترفع الحد الأدنى للمعاش إلى ألف وسبعمائة درهم من فاتح يناير، مع رفع نصيب الأرمل إلى مائة في المائة، والحكومة تعبئ عشرة مليارات وستمائة مليون درهم إضافية، وهيئات المتقاعدين ترحب وتطالب بالمعاش المتحرك.",
@@ -813,6 +806,14 @@
    "chip": "مجتمع",
    "k": "مجتمع",
    "cls": "c-society th"
+  },
+  "society.html|tech-ride-hailing-regulation-2030.html": {
+   "u": "tech-ride-hailing-regulation-2030.html",
+   "dek": "سؤال إلى وزير الداخلية يسائل غياب إطار قانوني لقطاع يشهد إقبالا متزايدا من المواطنين والسياح.",
+   "img": "<img src=\"https://mawja7.com/city-street-dusk-pexels-2026t.jpg\" alt=\"شارع مدينة عند الغسق مع حركة سير، صورة توضيحية\" loading=\"lazy\">",
+   "chip": "علوم وتكنولوجيا",
+   "k": "علوم وتكنولوجيا",
+   "cls": "c-tech th"
   }
  }
 }
