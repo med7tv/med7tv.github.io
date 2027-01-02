@@ -27,6 +27,8 @@ import re
 REBUILD = False
 import subprocess
 import sys
+import time
+import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE) + '/'
@@ -782,6 +784,16 @@ def main(argv):
     clip_path = argv[argv.index('--clip') + 1] if '--clip' in argv else None
 
     d = json.load(open(data_path, encoding='utf8'))
+    # 2 Jan 2027 (main): a story that goes up without its record is debt the moment it is served.
+    # The data file was allowed to live anywhere, so a publish from /downloads left the site with
+    # a page and no record of it. The record is .build/articles/<slug>.json and the publish puts
+    # it there itself: ordering, not a later pass.
+    _rec = SITE + '.build/articles/' + d.get('slug', '') + '.json'
+    if d.get('slug') and os.path.abspath(data_path) != os.path.abspath(_rec):
+        os.makedirs(os.path.dirname(_rec), exist_ok=True)
+        with open(_rec, 'w', encoding='utf8') as _fh:
+            json.dump(d, _fh, ensure_ascii=False, indent=1)
+        print('record written      %s' % os.path.basename(_rec))
     errors, warnings = schema.validate(d)
     # Main, 30 Dec 2026 (17:37): a licence written in a known form is normalised in the record
     # itself, once, rather than repaired by hand at every publish. The table is in
@@ -969,12 +981,13 @@ def main(argv):
         assert '>صورة توضيحية<' in built, (
             'the page carries an illustrative frame with no note and no chip: the chip '
             '«صورة توضيحية» is what tells the reader the picture is illustrative')
+    # Drissi, 2 Jan 2027 (final): nothing is written on a picture — no chip, no note, no
+    # credit badge. The rule that styled the badge is gone from style.css, and a build that
+    # would put one back on a frame now stops instead of shipping it.
     _cred = credit_line(d['image']) if d.get('image') else ''
-    if _cred:
-        assert '<b class="cred"' in built and ('>%s</b>' % _cred) in built, \
-            'the overlay on the picture does not match credit_line(): %r' % _cred
-    else:
-        assert '<b class="cred"' not in built, 'a credit overlay on a picture that earns none'
+    assert '<b class="cred"' not in built, (
+        'a credit overlay on the picture: nothing may be written on a frame any more '
+        '(credit_line() returns %r for this image)' % _cred)
 
     if clip_path:
         names, k = write_audio(n, clip_path)
@@ -1004,6 +1017,38 @@ def main(argv):
     # other eight fronts and only check_origin could see it. It runs right after
     # publish_list, which is what decides the order the picks are drawn from.
     # Main, 30 Dec 2026: apply_structured runs over the pages this build changed, not the site.
+    # 2 Jan 2027 (main): a story built before its first deploy spends a window live but
+    # unfindable, because the registries only accept a page that answers 200 on the served site.
+    # repair_registry is the tool that gives a live page its section order, its row, its stamp
+    # and its search entry, and it was a manual step, so it was skippable and got skipped.
+    # --wait-deploy N makes the publish path one command: wait for the host to answer 200, repair,
+    # then let the generators and the searchable guard run. A --rebuild after the deploy repairs
+    # too, because the page answers by then.
+    _wait = int(argv[argv.index('--wait-deploy') + 1]) if '--wait-deploy' in argv else 0
+    if _wait or REBUILD:
+        _url = 'https://mawja7.com/' + page
+        _deadline = time.time() + max(_wait, 0)
+        _live = False
+        while True:
+            try:
+                with urllib.request.urlopen(_url + '?v=%d' % int(time.time()), timeout=15) as _r:
+                    _live = _r.status == 200
+            except Exception:
+                _live = False
+            if _live or time.time() >= _deadline:
+                break
+            time.sleep(10)
+        if _live:
+            _rc = subprocess.run([sys.executable, SITE + '.build/repair_registry.py', page]).returncode
+            print('%-24s exit %d' % ('.build/repair_registry.py', _rc))
+            if _rc != 0:
+                print('STOPPED: repair_registry failed; the page would stay half-published')
+                return 1
+        elif _wait:
+            print('DEPLOY NOT SEEN: %s did not answer 200 within %ds; nothing was repaired and this'
+                  ' page is NOT published' % (_url, _wait))
+            return 1
+
     for cmd in (['.build/gen_published_at.py'], ['.build/apply_structured.py', '--changed'],
                 ['.build/gen_clips.py', 'write'], ['.build/publish_list.py'],
                 ['.build/gen_picks.py'],
