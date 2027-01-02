@@ -1291,10 +1291,13 @@
   "economy.html|health-amo-financing-report-private-sector-2027-reel.html": {
    "u": "health-amo-financing-report-private-sector-2027-reel.html",
    "dek": "تقرير استراتيجي صدر في دجنبر 2026 يرصد أن التغطية بلغت 88 في المائة من السكان سنة 2025، وأن الأسر ما زالت تؤدي 37,3 في المائة من الإنفاق الصحي الجاري في معطيات 2023، وأن القطاع الخاص استحوذ على 91 في المائة من نفقات التأمين المفوترة سنة 2024",
-   "img": "",
+   "img": "<img src=\"https://mawja7.com/health-amo-financing-report-private-sector-2027-reel-poster.jpg\" alt=\"لقطة من شريط موجة 7 عن التأمين الصحي والقطاع الخاص\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
-   "cls": "th"
+   "cls": "th",
+   "title": "تقرير: 91 في المائة من نفقات التأمين المفوترة تؤول إلى القطاع الخاص",
+   "date": "2 يناير 2027",
+   "label": "اقتصاد"
   }
  }
 }
