@@ -2,7 +2,7 @@
  "sections": {
   "economy.html": {
    "groups": [
-    77
+    79
    ],
    "order": [
     "eco-onee-kontrolmatik-contract-termination-2027.html",
@@ -29,6 +29,8 @@
     "eco-electricity-demand-imports-2026.html",
     "eco-lekjaa-maroc-telecom-board-chair-2026.html",
     "eco-potato-seed-unlicensed-shops-federation-2026.html",
+    "eco-casablanca-tramway-busway-fares-2027-reel.html",
+    "eco-marrakech-menara-airport-11-million-passengers-2026-reel.html",
     "eco-dirham-import-bill-reserves-2026.html",
     "eco-domestic-tourism-prices-house-2026.html",
     "eco-cmc-audit-cities-trades-skills-tender-2026.html",
@@ -82,9 +84,7 @@
     "eco-wheat-harvest-forecast-7-5-million-tonnes.html",
     "eco-parliament-car-rental-tender-december.html",
     "eco-interior-circular-3365-unbuilt-land-tax.html",
-    "eco-crypto-half-value-slide.html",
-    "eco-casablanca-tramway-busway-fares-2027-reel.html",
-    "eco-marrakech-menara-airport-11-million-passengers-2026-reel.html"
+    "eco-crypto-half-value-slide.html"
    ],
    "lead": 1,
    "older": [
