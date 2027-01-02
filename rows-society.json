@@ -2,10 +2,11 @@
  "sections": {
   "society.html": {
    "groups": [
-    56,
+    57,
     8
    ],
    "order": [
+    "soc-rabat-place-london-market-cleared-2027.html",
     "soc-marrakech-stray-dogs-soukoma-attack-2027.html",
     "soc-agadir-spoiled-meat-dcheira-verdict-2027.html",
     "soc-marrakech-cameras-reel-2026.html",
@@ -814,6 +815,14 @@
    "chip": "علوم وتكنولوجيا",
    "k": "علوم وتكنولوجيا",
    "cls": "c-tech th"
+  },
+  "society.html|soc-rabat-place-london-market-cleared-2027.html": {
+   "u": "soc-rabat-place-london-market-cleared-2027.html",
+   "dek": "ولاية الرباط باشرت يوم فاتح يناير هدم الأكشاك غير المرخصة في الساحة والأزقة المجاورة، والباعة كانوا أشعروا قبل أشهر بعرض محلات في السوق البلدي الجديد قرب باب لعلو",
+   "img": "<img src=\"https://mawja7.com/street-market-stalls-cleared-illustrative-2027t.jpg\" alt=\"الرباط: إزالة سوق ساحة لندن بحي المحيط بعد ثلاثين سنة\" loading=\"lazy\">",
+   "chip": "مجتمع",
+   "k": "مجتمع",
+   "cls": "th"
   }
  }
 }
