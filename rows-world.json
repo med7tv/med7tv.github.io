@@ -2,9 +2,10 @@
  "sections": {
   "world.html": {
    "groups": [
-    51
+    52
    ],
    "order": [
+    "world-iran-strikes-arab-states-missile-threats-2027.html",
     "world-nile-reservoirs-satellite-decline-2026.html",
     "world-hague-court-moroccan-asylum-spain-2026.html",
     "world-spain-king-tasks-feijoo-government-2026.html",
@@ -479,6 +480,14 @@
    "chip": "حول العالم",
    "k": "حول العالم",
    "cls": "c-world th"
+  },
+  "world.html|world-iran-strikes-arab-states-missile-threats-2027.html": {
+   "u": "world-iran-strikes-arab-states-missile-threats-2027.html",
+   "dek": "قطر والسعودية والكويت والأردن تعلن اعتراض صواريخ، والإمارات والبحرين تدعوان السكان إلى أماكن آمنة، وسوريا تغلق جنوب مجالها الجوي وتعلق رحلات دمشق",
+   "img": "<img src=\"https://mawja7.com/city-night-illustrative-2027.jpg\" alt=\"هجمات صاروخية تطال ثماني دول عربية بعد ضربات أمريكية على إيران\" loading=\"lazy\">",
+   "chip": "حول العالم",
+   "k": "حول العالم",
+   "cls": "th"
   }
  }
 }
