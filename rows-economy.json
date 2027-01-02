@@ -2,9 +2,10 @@
  "sections": {
   "economy.html": {
    "groups": [
-    79
+    80
    ],
    "order": [
+    "health-amo-financing-report-private-sector-2027-reel.html",
     "eco-onee-kontrolmatik-contract-termination-2027.html",
     "eco-rice-safeguard-duty-2027.html",
     "eco-rice-import-safeguard-duty-2027-reel.html",
@@ -1286,6 +1287,14 @@
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "c-economy th"
+  },
+  "economy.html|health-amo-financing-report-private-sector-2027-reel.html": {
+   "u": "health-amo-financing-report-private-sector-2027-reel.html",
+   "dek": "تقرير استراتيجي صدر في دجنبر 2026 يرصد أن التغطية بلغت 88 في المائة من السكان سنة 2025، وأن الأسر ما زالت تؤدي 37,3 في المائة من الإنفاق الصحي الجاري في معطيات 2023، وأن القطاع الخاص استحوذ على 91 في المائة من نفقات التأمين المفوترة سنة 2024",
+   "img": "",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "th"
   }
  }
 }
