@@ -1084,6 +1084,10 @@ def main(argv):
                 ['.build/check_audio_map.py'], ['.build/check_clips_agree.py'], ['.build/check_audio_fresh.py', '--warn'],
                 ['.build/check_rules.py'],
                 ['.build/check_topics.py'], ['.build/check_safe.py'],
+                # 2 Jan 2027 (main): a page whose section does not match the rows file that
+                # carries it is a failure at build time, so a package can never declare one
+                # section and be listed in another.
+                ['.build/check_rows_section.py'],
                 # 1 Jan 2027 (main, 07:27): a page a reader can open and search cannot find is
                 # the fault that cost us eleven pages this morning. The guard has the last word.
                 ['.build/check_searchable.py']):
