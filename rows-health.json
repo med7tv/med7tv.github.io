@@ -2,10 +2,11 @@
  "sections": {
   "health.html": {
    "groups": [
-    61
+    62
    ],
    "order": [
     "health-amo-financing-report-private-sector-2027.html",
+    "health-amo-financing-report-private-sector-2027-reel.html",
     "health-shellfish-harvest-ban-dakhla-2027.html",
     "health-hospital-working-hours-review-2027.html",
     "health-doctors-regional-disparity-2027.html",
@@ -594,6 +595,14 @@
    "u": "health-amo-financing-report-private-sector-2027.html",
    "dek": "تقرير للمركز الإفريقي للدراسات الاستراتيجية والرقمنة يسجل أن تعميم التغطية لم يخفف العبء المالي عن الأسر، وأن 37,3 في المائة من الإنفاق الصحي الجاري ما زال يؤديه المواطن مباشرة",
    "img": "<img src=\"https://mawja7.com/pill-blisters-illustrative-2027.jpg\" alt=\"تقرير: 91 في المائة من نفقات التأمين تؤول إلى القطاع الخاص\" loading=\"lazy\">",
+   "chip": "صحة",
+   "k": "صحة",
+   "cls": "th"
+  },
+  "health.html|health-amo-financing-report-private-sector-2027-reel.html": {
+   "u": "health-amo-financing-report-private-sector-2027-reel.html",
+   "dek": "تقرير استراتيجي صدر في دجنبر 2026 يرصد أن التغطية بلغت 88 في المائة من السكان سنة 2025، وأن الأسر ما زالت تؤدي 37,3 في المائة من الإنفاق الصحي الجاري في معطيات 2023، وأن القطاع الخاص استحوذ على 91 في المائة من نفقات التأمين المفوترة سنة 2024",
+   "img": "",
    "chip": "صحة",
    "k": "صحة",
    "cls": "th"
