@@ -647,3 +647,22 @@ their files uploaded and left 502 of 526 pages unchanged at origin; the same nig
 of ten, five and seven, each proved before the next, landed 29 of 29. A file that did not land
 is re-pushed before the next batch starts, and a batch that fails twice is reported to main
 rather than pushed harder.
+
+## A file over the editor cap: rename it, never re-upload it (2 Jan 2027)
+
+The upload page renames any file whose name it has already seen, and it does so silently: the
+commit lands, the tree gains `name (2).js`, and the name the site asks for is absent. That has
+cost three files now, and this morning it left the site with no idx.js at all for four minutes
+between deleting the old one and failing to upload the new one.
+
+The route that works for a file larger than the 262,145-byte editor value cap:
+
+1. open the misnamed copy in the editor (`/edit/main/idx%20(2).js`);
+2. set the **File name** field to the exact name wanted, leaving the contents alone - a rename
+   does not need the content to be rewritten;
+3. commit, then commit in the dialog;
+4. delete the other misnamed copies, and prove the name by the blob and by a cache-busted fetch
+   of the served file.
+
+Delete-then-upload is the wrong shape for a name the uploader has seen: it leaves a window with
+no file and may still rename. A rename is a tree operation and cannot fail that way.
