@@ -2,9 +2,10 @@
  "sections": {
   "economy.html": {
    "groups": [
-    85
+    86
    ],
    "order": [
+    "eco-oncf-fes-taza-high-speed-study-tender-2027.html",
     "eco-casablanca-stormwater-galleries-465-million-2027.html",
     "eco-textile-leather-exports-decline-ten-months-2026.html",
     "eco-mandarin-prices-citrus-production-drop-2027-reel.html",
@@ -1323,6 +1324,14 @@
    "u": "eco-casablanca-stormwater-galleries-465-million-2027.html",
    "dek": "نظام التقوية الشرقي بشرق الدار البيضاء يتقدم بأزيد من 60 في المائة بكلفة تفوق 465 مليون درهم، ضمن برنامج للتطهير المطري تفوق قيمته 5,6 مليارات درهم",
    "img": "<img src=\"https://mawja7.com/stormwater-gallery-tunnel-illustrative-2027t.jpg\" alt=\"الدار البيضاء: سراديب على عمق 40 مترا لتصريف مياه الأمطار\" loading=\"lazy\">",
+   "chip": "اقتصاد",
+   "k": "اقتصاد",
+   "cls": "th"
+  },
+  "economy.html|eco-oncf-fes-taza-high-speed-study-tender-2027.html": {
+   "u": "eco-oncf-fes-taza-high-speed-study-tender-2027.html",
+   "dek": "طلب عروض بكلفة تقديرية تناهز 64,8 مليون درهم لدراسات البنية التحتية والأنظمة السككية والاستطلاعات الجيوتقنية، وفتح الأظرفة في 11 فبراير",
+   "img": "<img src=\"https://mawja7.com/railway-line-countryside-illustrative-2027t.jpg\" alt=\"خط فائق السرعة بين فاس وتازة يدخل مرحلة الدراسات التقنية\" loading=\"lazy\">",
    "chip": "اقتصاد",
    "k": "اقتصاد",
    "cls": "th"
