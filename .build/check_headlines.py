@@ -61,15 +61,34 @@ def main(argv):
             if ('<title>%s | موجة 7</title>' % want) not in s:
                 print('FAIL %s: <title> does not carry the headline' % page); bad += 1
         print('batch: %d page(s) checked, %d failure(s)' % (len(batch), bad))
-    # site-wide: a standalone Latin 'V' is the signature of the octal escape that ate a digit
+    # site-wide: a standalone Latin 'V' is the signature of the octal escape that ate a digit.
+    # It ate an <h1> and a JSON-LD headline, so the scan reads the places a headline is printed
+    # or declared, not the page's prose. Main, 1 Jan 2027: the body-wide scan failed four times
+    # on real names in the credits pages, "Mohammed V International Airport", "Stade Mohamed V",
+    # "Arunodhai V", "Tanhauser Vázquez". A guard that cries wolf on a Roman numeral is a guard
+    # nobody reads, and the damage it exists for always lands in a headline.
+    CARD = re.compile(r'<a class="story[^"]*"[^>]*>(.*?)</a>', re.S)
     scanned = 0
     for p in sorted(glob.glob(SITE + '*.html')):
         scanned += 1
         s = SCRIPT.sub('', open(p, encoding='utf8').read())
-        body = text_of(re.sub(r'<head\b.*?</head>', '', s, flags=re.S))
-        for m in re.finditer(r'(?<![A-Za-z0-9])V(?![A-Za-z0-9])', body):
-            ctx = body[max(0, m.start() - 20):m.end() + 20].replace('\n', ' ')
-            print('FAIL %s: stray V in %r' % (os.path.basename(p), ctx)); bad += 1
+        spots = []
+        h = h1_of(s)
+        if h:
+            spots.append(('h1', h))
+        ld = ld_headline(s)
+        if ld:
+            spots.append(('JSON-LD headline', ld))
+        m = re.search(r'<title>(.*?)</title>', s, re.S)
+        if m:
+            spots.append(('title', text_of(m.group(1))))
+        for n, c in enumerate(CARD.finditer(s), 1):
+            spots.append(('card %d headline' % n, text_of(c.group(1))))
+        for where, text in spots:
+            for m in re.finditer(r'(?<![A-Za-z0-9])V(?![A-Za-z0-9])', text):
+                ctx = text[max(0, m.start() - 20):m.end() + 20].replace('\n', ' ')
+                print('FAIL %s: stray V in the %s, %r' % (os.path.basename(p), where, ctx))
+                bad += 1
     print('site scan: %d page(s), %d stray V token(s)' % (scanned, bad))
     # Main, 30 Dec 2026: the guard measured the record and called the site clean while a page's h1
     # read 82 characters against a 61-character record title. Two records of one fact, and the guard
